@@ -1,0 +1,89 @@
+The quantum wave equation on the line
+Mathematical review of the working note, 17 December 2026
+
+Problem and scope
+
+The note treats the massive defocusing quartic in one spatial dimension.
+The initial representation is the massive free field on the line. Wick
+ordering is relative to this representation. The two limits concern
+the time step and the spatial support of the interaction. The free
+spatial operator acts on the line throughout. There is no lattice limit
+in this note.
+
+The scheme follows Bender, Mead and Milton, hep-ph/9305246, especially
+Sections II, VI and VII. The earlier circle note develops the use of
+commuting midpoint coordinates, the variational phase and moving
+vectors. Local stabilisation in continuous time uses the finite speed
+argument of Glimm and Jaffe, Phys. Rev. 176 (1968), 1945–1951, Section V.
+The growing-cutoff comparison and the local domain estimates need
+separate arguments. No priority claim is intended.
+
+Review by section
+
+1–4. The Fourier measure is dk/(2 pi). The variance contains the square
+of the half-step filter. The logarithm has coefficient 1/(2 pi). A
+positive mass is used at low frequency and for number control. The
+factor of two from integration over signs is included. The convolution
+bound admits an extra weight on one frequency strictly below the
+threshold of integrability. In the field norms take the loss strictly
+less than twice the local Sobolev exponent.
+
+The contraction constant may depend on the sample and the cutoff. The
+maximum bound removes the extension of the cubic. The negative part of
+the derivative is controlled by 3 lambda C_h. The same lower bound
+gives the positive comparison kernel for the uncut elliptic problem.
+Polynomial growth suffices since the kernel decays exponentially.
+The derivative of the minimum contains one R from varying the input.
+The momentum translation and two rotations give the stated operator
+equations. The Gaussian gradient estimate puts the translated inputs
+in the form domain of the number operator. This does not assert
+invariance of higher number domains at discrete times.
+
+5–6. The off-diagonal quartic blocks grow quadratically in particle
+number and have finite bandwidth. Twice differencing the smooth sector
+partition gives exactly two inverse powers. Testing the kernel of the
+adjoint of the positive shifted operator proves self-adjointness.
+The auxiliary free energy estimate uses a strictly subcritical
+fractional derivative on the quartic kernel.
+
+The principal domain issue is that the initial core is only shown to
+belong to powers of the shifted energy strictly below 3/2. On each
+number band the proof charges two of the three factors of the local
+cubic to the local positive quartic. A frequency cutoff polynomial in
+the band size leaves only logarithmic losses. Jensen's inequality uses
+a nonnegative compact mollifier, with the interaction one on the unit
+neighbourhood. Summation of the band estimates with the weighted
+localisation identity proves the local force bound at every power
+1 + beta with 0 < beta < 1/2. This leaves room for a strictly larger
+power below 3/2 to estimate the discarded part of the input.
+
+7–10. Finite propagation is used only for the continuum dynamics. The
+Trotter argument allows a total spatial margin epsilon distributed
+over all factors. In contrast the midpoint resolvent has tails. The
+one-step estimate of order h^(5/4) permits a comparison on the same
+growing region over order 1/h steps. The comparison is on a spectral
+subspace of the cutoff Hamiltonian. Its threshold dominates every
+fixed polynomial of the radius while remaining below every positive
+power of 1/h. This gives the claimed simultaneous limit. No compact
+resolvent on the line or norm convergence of the global unitaries is
+used.
+
+The compact sets in the comparison are continuum local orbits on
+fixed vectors. For unbounded fields the graph inputs tend strongly to
+the desired vectors, with consecutive differences o(h). In the
+telescoping argument the exact equations also bound the next endpoint
+on the previous input. This makes both error sums vanish. Bounded
+Lipschitz functions of the simultaneous midpoint and force give
+tightness of equal-time laws. A joint classical process at different
+times is not part of the construction.
+
+Status
+
+Three independent AI reviews covered Sections 1–4, 5–6 and 7–10.
+They raised no substantive objection. The zero interaction case of the
+elliptic solver and the choice of Gaussian coordinates were clarified.
+This is a research draft without human peer review or formal proof
+verification. It establishes a candidate construction of the dynamics
+on local observables. It does not construct an invariant vacuum, prove
+unrestricted uniqueness of the operator equation, or remove the
+interaction cutoff at arbitrary rates in the midpoint product.

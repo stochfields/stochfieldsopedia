@@ -1,0 +1,34 @@
+The quantum wave equation on the line
+Technical verification of the working note, 17 December 2026
+
+The native source uses Cork encoding and the repository style. Three
+independent TeXmacs 2.1.4 headless processes used an isolated profile.
+All three PDF exports have 12 A4 pages. The layout text of the last two
+exports agrees byte for byte. All pages were rendered with Poppler and
+inspected. Word boxes extend horizontally from 73.68 to 523.54 points.
+The PDF embeds TeX Gyre Pagella regular, italic, bold and Pagella Math.
+
+The tree has 52 unique explicit labels and 29 numbered equations.
+All 94 reference occurrences in the body resolve, including 12
+automatic page references. The four citations use all three keys.
+The style checker flagged only primitives. The delimiter scan found
+418 matched pairs and no loose delimiters. The around_pairs.py,
+fixaround.py and nbsp.py checks showed no pending changes. Inequalities
+use slanted forms. The nine plain capital D products in the markup
+refer to the force norm or the size of a particle number band.
+
+The reading copy omits the account name from the PDF author metadata.
+Three bibliography URI links were added with pypdf. The clone retained
+the 12 outline entries, all 162 named destinations and all 98 internal
+links. All destination names resolve to the same pages. The final
+layout text and all 12 rendered page images at 890 pixels on the long
+edge are byte-identical to those of the third native export.
+
+The mathematical review is in quantum-wave-line-audit.txt. The
+typesetting checks do not certify the mathematical claims.
+
+SHA256
+236054baf4d18d65d0b92317bf9d1983a6d3a57ea6b9791af683c8e260b6a950  quantum-wave-line.tm
+ac51d80e9562bc00c863a743eac45d0314f1a005d44b9d379f185af0f2650ba8  quantum-wave-line.pdf
+987e98a3856e92f16b829f6dc30dddf2976bb090b5bf47338a29d4fc1c0f9822  third native export
+6908a76ae2882876099ba2f1644204aaac00640ce1f2f8fdf8693260dd80d0e0  pdftotext -layout

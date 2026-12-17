@@ -25,3 +25,15 @@ The draft has had an [internal AI review](quantum-wave-audit.txt). It has **not 
 Uniqueness in Proposition 7.1 assumes a regular unitary implementation. The contraction applies to a single implicit step. The proof uses the generator derived from that step to control domains and recover unitarity in the limit. It leaves open a contraction for the continuous wave equation on general operator distributions.
 
 Run [`python3 variance-gap.py`](variance-gap.py) in this folder to reproduce the variance table in Section 8.1 using the Python standard library.
+
+## Infinite volume
+
+[The quantum wave equation on the line](../../html/quantum-wave-line.pdf) · [TeXmacs source](quantum-wave-line.tm) · [Mathematical review](quantum-wave-line-audit.txt) · [Typesetting checks](quantum-wave-line-verification.txt)
+
+The companion draft takes the same massive quartic equation to the real line with free Cauchy data. The free wave propagates on the whole line throughout. The interaction equals the full one on $[-L,L]$ and vanishes outside $[-2L,2L]$.
+
+- **Sections 3–4** solve the commuting midpoint on the line and implement the compactly supported interaction by a unitary step.
+- **Sections 5–7** control the local Wick cube on a common dense domain and use finite propagation to define the continuum dynamics on local observables.
+- **Sections 8–10** let the radius tend to infinity more slowly than every positive power of $1/h$, for example $L=\log(1/h)$. The field, momentum and Wick cube converge together on vectors that vary by $o(h)$ per step. The equal-time spectral laws of midpoint position and force are tight in local negative Sobolev spaces.
+
+The construction gives causal local dynamics. It leaves open unconditional uniqueness for the operator equation and does not select an interacting vacuum. This AI-generated draft has had internal AI review only.
