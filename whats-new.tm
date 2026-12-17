@@ -1,4 +1,4 @@
-<TeXmacs|2.1.5>
+<TeXmacs|2.1.4>
 
 <style|<tuple|article|british|preview-ref|stochfieldsopedia>>
 
@@ -7,6 +7,16 @@
 
   <news-abstract|New, extended and corrected accounts of the collection, most
   recent first.>
+
+  <\news-item>
+    <with|font-series|bold|17 December 2026> \<cdot\>
+    <with|font-shape|italic|research account><next-line><with|font-series|bold|<hlink|The
+    vector Wilson\UFisher field at small epsilon|vector-wilson-fisher.tm#th:main>>
+
+    The new account follows the fractional quartic from the Gaussian end to a
+    non-Gaussian infrared law and measures the approach by the fourth
+    cumulant of the field.
+  </news-item>
 
   <\news-item>
     <with|font-series|bold|16 December 2026> \<cdot\>

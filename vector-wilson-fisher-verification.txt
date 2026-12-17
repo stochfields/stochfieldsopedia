@@ -1,0 +1,161 @@
+The vector Wilson–Fisher field at small epsilon
+Typesetting and verification record
+17 December 2026
+
+The following record describes the first local edition. The final
+section gives the updated entry and news pages for publication. The
+article, its PDF and its HTML have the same hashes in both editions.
+
+Native account
+
+GNU TeXmacs 2.1.4, Cork encoding. Styles article, number-long-article,
+british, preview-ref and stochfieldsopedia. The text and mathematical
+fonts are TeX Gyre Pagella at 11 pt, on A4 with 26 mm margins. The
+two-column contents give the ten parts and 34 numbered sections.
+The notation tables use data-table. The headline Theorem 1.1 uses
+key-result. Of the 106 numbered statements, 18 are theorems, 60 lemmas,
+17 propositions, 7 corollaries and 4 definitions. There are 104 proof
+environments, including 22 with a separate heading.
+
+All 449 labels of the research manuscript have the same numbers in the
+native account. They were compared with both the starting and corrected
+LaTeX outputs. The ten part labels and five bibliography labels bring
+the total to 464. All are distinct. The text has 1,180 equation references
+and 547 other internal references, excluding the generated contents.
+All five citations have a bibliography entry. Script, calligraphic,
+blackboard bold and Fraktur letters have been distinguished.
+
+The first native round trip preserved the input tree. The body after
+typesetting also agrees, apart from the generated table of contents.
+The TeXmacs scan.py, around_pairs.py, nbsp.py -n and native tag checks
+were run on the account and the index. There are 4,283 around and
+148 around* pairs in the account. The 35 remaining single bars are
+separators or restriction signs. No unmatched pair, missing reference
+space, plain leq or plain geq remained. Reports about built-in TeXmacs
+primitives were distinguished from undefined document macros.
+
+PDF and layout
+
+There were three native tm-typeset passes per document with separate
+outputs. The pdftotext -layout results of the second and third passes
+are identical for each document, with no unresolved ?? or [?] markers.
+The final account has 159 pages and the index has nine. The account
+opens with the observation experiment on page 2. Theorems 1.1, 1.2 and
+1.3 are on pages 6, 7 and 8. Other useful locations are (10.13) on
+page 49, (18.1) on page 80, (26.3) on page 111, (30.2) on page 129,
+(32.3) on page 141 and (33.2) on page 150.
+
+All 309 equation numbers occur on their assigned pages. The multiset
+of numbered equations and their references accounts for all 1,489
+expected occurrences in the rendered text. The additional (3.19) is
+a reference to the article of Benedetti and coauthors in §30.
+
+The pages were rendered with pdftoppm and checked on contact sheets
+with enlargements of selected pages. Three reviewers inspected the
+preceding layout in ranges 1–58, 59–113 and 114–158. Adjustments
+included (2.1), the right alignment of (3.6), (4.11) and (33.13),
+and the Wick generating function following (30.6). The final layout
+was checked again, including PDF word bounds and reading order at
+the changed displays. The index retains the existing contents table,
+with reduced vertical spacing to keep the new row on the same page.
+A font lookup in a temporary build copy resolved Source Sans 3 to
+Source Sans Pro. pdffonts confirms the embedded header and body fonts.
+The collection's style packages were left unchanged.
+
+HTML
+
+The HTML build used the preparation steps of build-html.sh, including
+the change of script font for MathJax, the return link to the collection
+and the PDF links. The personal max-html plugin was unavailable. A
+temporary compatibility package provided the export macros. A local
+TeXmacs export adapter emitted equation anchors before their MathJax
+expressions. The resulting pages use the existing collection assets.
+Neither temporary adaptation changes the native documents.
+
+The MathJax checker processed 6,708 expressions in the account and
+59 in the index with mathjax-full 3.2.2. No parse errors were reported.
+The HTML inventory agrees with the native counts for the four special
+alphabets, upright d, D, e and i, norm delimiters, slanted inequalities
+and varepsilon. The account has 509 distinct HTML identifiers including
+all 464 named labels. The contents, the highlighted result, the 106
+numbered statement blocks and the five principal links from the index
+were checked. The local link and fragment check covered 1,913 references
+involving these two pages, including the two review records.
+
+Companion calculations
+
+All seven scripts in numerics/vector-wilson-fisher completed with
+Python 3.9.6, NumPy 2.0.2 and warnings treated as errors. A second
+run reproduced each output. Instructions are in the directory README.
+Selected cross-checks follow.
+
+  • The three-site example gives 9/25 under the original signs and
+    zero under the fresh conditional law. The four-site sums agree
+    when all four sites are retained.
+  • Half of the expected energy in the one-site tilt is 0.1199636210,
+    equal to the observed entropy. The remaining entropy is
+    0.0562075433 and the endpoint entropy is 0.1761711643.
+  • The alternate heat split gives 1.630996068650 for 2 + 4 log 2 − π.
+    The noise cell response and direct variation both give 0.7333052896.
+  • Four variance splittings for each of n = 1, 2, 3, 5 give the
+    one-site coefficients through degree six from the radial moments.
+    The subtracted integral also agrees with the elementary comparison
+    at z = 4.75, 5, 5.25, 16 and 16.4.
+
+See vector-wilson-fisher-audit.txt for the scope of the mathematical
+review and the changes made in preparing this edition.
+
+SHA256 of the initial files
+
+173a86f44fad9005ae66d69015b6d1461761d01ea68a503ee2fdccfeccd3ef50  vector-wilson-fisher.tm
+1f3d5096ef0f8c548cc617a8ed6c9ae3dd7c7e04fa4145cefd407340c47e0e9c  vector-wilson-fisher.pdf
+842a8b618d1aac997bd65bc21e41104d0f591b092471701bccf915d04aaa7f1c  html/vector-wilson-fisher.html
+6848967151f9d5e755a57864716528e174472c2e6af31c3a863ef1cb452a1919  index.tm
+f085a08b4763e951ca397f8b5d21430931d9d35818a0ead624b1eacc4d8e8fd8  index.pdf
+950930cecc1fced9947b40ce7b1ea7a8bf5dc5785e6bdacaad754fe63e5d745d  html/index.html
+
+The copies of the two PDFs and two records in html/ are byte-for-byte
+copies of the corresponding files at the top level of the collection.
+
+SHA256 of the initial pdftotext -layout outputs
+
+b21d504bd772e2b9a83a5231d924374fa8f6e6dcaa970a2bd300013981bea3d3  account
+133fadd62b36ad2dd9250c5e143873ecb28df0cc8f0c64125843a4ff6a8ecb69  index
+
+Publication addendum, 17 December 2026
+
+The collection now groups accounts by model and has a separate news
+page. The Wilson–Fisher section links the scalar and vector accounts
+and the five results described above. The news item links Theorem 1.1.
+The entry page has seven pages and What's new has four. The previous
+table of accounts has been replaced by the collection's index by model.
+
+Both navigation documents were typeset in GNU TeXmacs 2.1.4 in three
+separate passes. The text of passes two and three is identical in each
+case. The table of contents, the links and the page layouts were checked
+again. The PDF of the entry page embeds Source Sans Pro for the header
+and TeX Gyre Pagella for the text. All 29 internal PDF links resolve.
+The website retains every previous link target in these two pages.
+
+The local check of the publication covered 1,970 links and resources
+involving the entry page, news page or article, with no missing targets
+or fragments. The MathJax check passed for 6,708 expressions in the
+article, 44 in the entry page and three in the news. All seven finite
+checks passed again. The proof and the mathematical audit are unchanged.
+
+SHA256 for publication
+
+173a86f44fad9005ae66d69015b6d1461761d01ea68a503ee2fdccfeccd3ef50  vector-wilson-fisher.tm
+1f3d5096ef0f8c548cc617a8ed6c9ae3dd7c7e04fa4145cefd407340c47e0e9c  vector-wilson-fisher.pdf
+842a8b618d1aac997bd65bc21e41104d0f591b092471701bccf915d04aaa7f1c  html/vector-wilson-fisher.html
+b3af02b8fd3cc5ec730165222eea3f48b64b89c40a4413887404a89ebd694b58  index.tm
+b7c633d64f7616a9bca6f9781c34a371665d9ed3bad1aa294699d1ead2814784  index.pdf
+4b1d28daf5f89ff2caf0aa6428711f0df14e77b4183c165ac99675d824fa8e26  html/index.html
+9ecbb463ff7279a43d58627eb33000c494a11830ea2bca17c422604cf7b4546c  whats-new.tm
+25c41a9de43be7f85688b2f58d5ea038d512f4ac53171e817327bdd956464eb4  whats-new.pdf
+6583d3fb29f7ecd206d91008ce00d6e8751289e0641c968de7028280ac0de743  html/whats-new.html
+
+SHA256 of the navigation text from pdftotext -layout
+
+f3acf751d3d288b25a146bbba74afc6fa48dc7a71ab869a1f5bf8a8b9b5efb97  index
+8ffbd1d56c25aa45e53a150c9320b8be2b31a7f01b2243faf1a46e1a79d51f0c  whats-new

@@ -34,6 +34,7 @@ the project and the common notation, and lists the accounts by model.
 | Exponential interaction: uniqueness | `exponential-interaction-uniqueness.tm` | `exponential-interaction-uniqueness-audit.txt`, `exponential-interaction-uniqueness-verification.txt` |
 | The massive exponential field in full space | `exponential-full-space.tm` | `exponential-full-space-audit.txt`, `exponential-full-space-verification.txt` |
 | Scalar Wilson–Fisher field at small ε | `scalar-wilson-fisher.tm` | `scalar-wilson-fisher-audit.txt`, `scalar-wilson-fisher-verification.txt` |
+| The vector Wilson–Fisher field at small epsilon (research account) | `vector-wilson-fisher.tm` | `vector-wilson-fisher-audit.txt`, `vector-wilson-fisher-verification.txt` |
 | Long-range symplectic fermions | `long-range-symplectic-fermions.tm` | `long-range-symplectic-fermions-audit.txt`, `long-range-symplectic-fermions-verification.txt` |
 | The three-dimensional Abelian Higgs field | `abelian-higgs-3d.tm` | `abelian-higgs-3d-audit.txt`, `abelian-higgs-3d-verification.txt` |
 | Abelian Higgs and the Dyson–Schwinger equations | `abelian-higgs-ds.tm` | `abelian-higgs-ds-audit.txt`, `abelian-higgs-ds-verification.txt` |
@@ -63,6 +64,9 @@ Other files:
 - `numerics/fractional-phi4-uniqueness/`: the numerical tests of the uniqueness
   account (one- and two-loop field-uniform bounds on lattice models) and its
   LaTeX draft.
+- `numerics/vector-wilson-fisher/` contains seven finite checks for §34 of
+  the vector account. They cover the conditional exchange, the real tilt,
+  the infrared exponent and the mass recursion.
 - `skills/stochfieldsopedia-texmacs/`: the conventions of this repository,
   for agents working on the documents.
 

@@ -3,7 +3,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:x="https://www.texmacs.org/2002/extensions" xmlns:m="http://www.w3.org/1998/Math/MathML">
   <head>
     <title>Stochfieldsopedia</title>
-    <meta charset="utf-8" content="TeXmacs 2.1.5" name="generator"></meta>
+    <meta charset="utf-8" content="TeXmacs 2.1.4" name="generator"></meta>
     <style type="text/css">
       body { text-align: justify } h5 { display: inline; padding-right: 1em }
       h6 { display: inline; padding-right: 1em } table { border-collapse:
@@ -29,7 +29,7 @@
       white-space: nowrap; } .underline { text-decoration: underline; }
       .overline { text-decoration: overline; } .strike-through {
       text-decoration: line-through; } del { text-decoration: line-through
-      wavy red; } .fill-out { text-decoration: underline dotted; } 
+      wavy red; } .fill-out { text-decoration: underline dotted; }
     </style>
     <link href="favicon-32x32.png" rel="icon"></link>
     <link href="max-html.css" type="text/css" rel="stylesheet"></link>
@@ -93,10 +93,10 @@
       This collection is part of <a href="https://stochfields.github.io/docs/main.html">StochFields</a>, a research
       programme on the stochastic analysis of quantum fields. The goal of the
       project is a comprehensive construction of various models of Euclidean
-      fields in a unified framework. 
+      fields in a unified framework.
     </p>
     <p>
-      
+
     </p>
     <p>
       In every account the field is revealed by resolution. A Gaussian
@@ -113,7 +113,7 @@
       For fermions the noise is a bounded Grassmann noise on a Fock space.
     </p>
     <p>
-      
+
     </p>
     <p>
       The accounts are written in GNU TeXmacs. They are listed below by model.
@@ -184,35 +184,37 @@
           <a href="#auto-17">5</a>
         </p>
         <p>
-          The critical trajectory and its massless fields <span style="margin-left: 5mm"></span>
-          <a href="#auto-18">5</a>
+          The scalar critical trajectory <span style="margin-left: 5mm"></span> <a href="#auto-18">5</a>
+        </p>
+        <p>
+          The vector critical trajectory <span style="margin-left: 5mm"></span> <a href="#auto-19">5</a>
         </p>
         <p style="margin-top: 0.6em; margin-bottom: 0.2em">
           <b><font color="#8c1c13">Long-range symplectic fermions</font></b> <span
-          style="margin-left: 5mm"></span> <a href="#auto-19">5</a>
+          style="margin-left: 5mm"></span> <a href="#auto-20">6</a>
         </p>
         <p>
-          Critical trajectory and scaling limit <span style="margin-left: 5mm"></span> <a href="#auto-20">6</a>
+          Critical trajectory and scaling limit <span style="margin-left: 5mm"></span> <a href="#auto-21">6</a>
         </p>
         <p style="margin-top: 0.6em; margin-bottom: 0.2em">
           <b><font color="#8c1c13">Abelian Higgs field</font></b> <span style="margin-left: 5mm"></span>
-          <a href="#auto-21">6</a>
+          <a href="#auto-22">6</a>
         </p>
         <p>
-          Construction in three dimensions <span style="margin-left: 5mm"></span> <a href="#auto-22">6</a>
+          Construction in three dimensions <span style="margin-left: 5mm"></span> <a href="#auto-23">6</a>
         </p>
         <p>
-          The Dyson&ndash;Schwinger equations <span style="margin-left: 5mm"></span> <a href="#auto-23">6</a>
+          The Dyson&ndash;Schwinger equations <span style="margin-left: 5mm"></span> <a href="#auto-24">6</a>
         </p>
         <p>
           The sharp scalar cutoff in three dimensions <span style="margin-left: 5mm"></span> <a
-          href="#auto-24">6</a>
+          href="#auto-25">6</a>
         </p>
         <p>
-          Construction in two dimensions <span style="margin-left: 5mm"></span> <a href="#auto-25">6</a>
+          Construction in two dimensions <span style="margin-left: 5mm"></span> <a href="#auto-26">7</a>
         </p>
         <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-          <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-26">6</a>
+          <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-27">7</a>
         </p>
       </div>
     </div>
@@ -452,12 +454,12 @@
     </p>
     <h2 id="auto-17">Wilson&ndash;Fisher field<span style="margin-left: 1em"></span></h2>
     <p>
-      The critical scalar model on \(\mathbb{R}^3\) with quartic interaction
-      and fractional kinetic operator \((- \Delta)^{\beta / 2}\), \(\beta = (3
-      + \varepsilon) / 2\), at small \(\varepsilon > 0\).
+      The critical scalar and vector models on \(\mathbb{R}^3\) with quartic
+      interaction and fractional kinetic operator \((- \Delta)^{\beta / 2}\),
+      \(\beta = (3 + \varepsilon) / 2\), at small \(\varepsilon > 0\).
     </p>
-    <h3 id="auto-18"><a href="scalar-wilson-fisher.html">The critical trajectory and its massless fields</a> <a
-    class="sfo-pdf" href="scalar-wilson-fisher.pdf">PDF</a><span style="margin-left: 1em"></span></h3>
+    <h3 id="auto-18"><a href="scalar-wilson-fisher.html">The scalar critical trajectory</a> <a class="sfo-pdf" href="scalar-wilson-fisher.pdf">PDF</a><span
+    style="margin-left: 1em"></span></h3>
     <p>
       <a href="scalar-wilson-fisher.html">The account</a> constructs the entire trajectory from the
       Gaussian theory to the Wilson&ndash;Fisher fixed point (<a href="scalar-wilson-fisher.html#thm:main-continuous-trajectory">Theorem
@@ -467,13 +469,32 @@
       Non-Gaussianity follows from the fluctuations of the posterior
       covariance.
     </p>
-    <h2 id="auto-19">Long-range symplectic fermions<span style="margin-left: 1em"></span></h2>
+    <h3 id="auto-19"><a href="vector-wilson-fisher.html">The vector critical trajectory</a> <a class="sfo-pdf" href="vector-wilson-fisher.pdf">PDF</a><span
+    style="margin-left: 1em"></span></h3>
+    <p>
+      For the \(O (n)\) model with any fixed integer \(n \geqslant 1\) and
+      sufficiently small positive \(\varepsilon\), the physical bare coupling
+      can be any positive number (<a href="vector-wilson-fisher.html#th:main">Theorem 1.1</a>). The proposed
+      construction uses a cubic field equation to control large inputs. An
+      exchange of two conditional observations bounds the influence of distant
+      data.
+    </p>
+    <p>
+      The <a href="vector-wilson-fisher.html#th:phys">field equation</a> gives a strong solution, also under <a
+      href="vector-wilson-fisher.html#th:real">real Schwartz tilts</a>. The account derives reflection positivity
+      and computes the infrared correction exponent through order
+      \(\varepsilon^2\). The same power appears in the <a href="vector-wilson-fisher.html#ob:response">fourth
+      cumulant</a>. The <a href="vector-wilson-fisher.html#ct:thm">critical mass expansion</a> includes the
+      finite part. See the <a href="vector-wilson-fisher-audit.txt">mathematical audit</a> and <a href="vector-wilson-fisher-verification.txt">verification
+      record</a>.
+    </p>
+    <h2 id="auto-20">Long-range symplectic fermions<span style="margin-left: 1em"></span></h2>
     <p>
       Grassmann fields on \(\mathbb{R}^4\) with an even number \(N > 8\) of
       components, free covariance of symbol \(\Omega |p|^{- 2 - \sigma}\),
       with \(\Omega\) the symplectic matrix, and small \(\sigma > 0\).
     </p>
-    <h3 id="auto-20"><a href="long-range-symplectic-fermions.html">Critical trajectory and scaling limit</a> <a class="sfo-pdf" href="long-range-symplectic-fermions.pdf">PDF</a><span
+    <h3 id="auto-21"><a href="long-range-symplectic-fermions.html">Critical trajectory and scaling limit</a> <a class="sfo-pdf" href="long-range-symplectic-fermions.pdf">PDF</a><span
     style="margin-left: 1em"></span></h3>
     <p>
       <a href="long-range-symplectic-fermions.html">The account</a>, joint work with Pawe&#x0142; Duch and Martin
@@ -485,14 +506,14 @@
       the fermionic correlation functionals converge to a dilation-invariant
       field law (<a href="long-range-symplectic-fermions.html#thm:global">Theorem 2.1</a>).
     </p>
-    <h2 id="auto-21">Abelian Higgs field<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-22">Abelian Higgs field<span style="margin-left: 1em"></span></h2>
     <p>
       A real connection \(A\) coupled with charge \(e \ne 0\) to a complex
       scalar with quartic coupling \(\lambda > 0\), in the Coulomb gauge. The
       accounts form a series, which starts with the construction in three
       dimensions.
     </p>
-    <h3 id="auto-22"><a href="abelian-higgs-3d.html">Construction in three dimensions</a> <a class="sfo-pdf" href="abelian-higgs-3d.pdf">PDF</a><span
+    <h3 id="auto-23"><a href="abelian-higgs-3d.html">Construction in three dimensions</a> <a class="sfo-pdf" href="abelian-higgs-3d.pdf">PDF</a><span
     style="margin-left: 1em"></span></h3>
     <p>
       The <a href="abelian-higgs-3d.html#sec:main">construction</a> follows the connection and the charged
@@ -506,7 +527,7 @@
       screening open. <a href="abelian-higgs-3d-audit.txt">Mathematical audit</a> and <a href="abelian-higgs-3d-verification.txt">verification
       record</a>.
     </p>
-    <h3 id="auto-23"><a href="abelian-higgs-ds.html">The Dyson&ndash;Schwinger equations</a> <a class="sfo-pdf" href="abelian-higgs-ds.pdf">PDF</a><span
+    <h3 id="auto-24"><a href="abelian-higgs-ds.html">The Dyson&ndash;Schwinger equations</a> <a class="sfo-pdf" href="abelian-higgs-ds.pdf">PDF</a><span
     style="margin-left: 1em"></span></h3>
     <p>
       The <a href="abelian-higgs-ds.html#classes">identification argument</a> recovers the torus law from
@@ -517,7 +538,7 @@
       excludes this example. Uniqueness with that normalization remains open.
       <a href="abelian-higgs-ds-audit.txt">Mathematical audit</a> and <a href="abelian-higgs-ds-verification.txt">verification record</a>.
     </p>
-    <h3 id="auto-24"><a href="abelian-higgs-sharp-cutoff.html">The sharp scalar cutoff in three dimensions</a> <a class="sfo-pdf"
+    <h3 id="auto-25"><a href="abelian-higgs-sharp-cutoff.html">The sharp scalar cutoff in three dimensions</a> <a class="sfo-pdf"
     href="abelian-higgs-sharp-cutoff.pdf">PDF</a><span style="margin-left: 1em"></span></h3>
     <p>
       The <a href="abelian-higgs-sharp-cutoff.html#model">cutoff comparison</a> treats an ordinary Fourier projection
@@ -528,7 +549,7 @@
       remains open. <a href="abelian-higgs-sharp-cutoff-audit.txt">Mathematical audit</a> and <a href="abelian-higgs-sharp-cutoff-verification.txt">verification
       record</a>.
     </p>
-    <h3 id="auto-25"><a href="abelian-higgs-2d.html">Construction in two dimensions</a> <a class="sfo-pdf" href="abelian-higgs-2d.pdf">PDF</a><span
+    <h3 id="auto-26"><a href="abelian-higgs-2d.html">Construction in two dimensions</a> <a class="sfo-pdf" href="abelian-higgs-2d.pdf">PDF</a><span
     style="margin-left: 1em"></span></h3>
     <p>
       The <a href="abelian-higgs-2d.html#ex:theorem">two-dimensional construction</a> uses a moving magnetic
@@ -538,7 +559,7 @@
       account includes the form and determinant estimates. <a href="abelian-higgs-2d-audit.txt">Mathematical
       audit</a> and <a href="abelian-higgs-2d-verification.txt">verification record</a>.
     </p>
-    <h2 id="auto-26">References<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-27">References<span style="margin-left: 1em"></span></h2>
     <dl>
       <p>
         <dt>

@@ -1,0 +1,190 @@
+The vector Wilson–Fisher field at small epsilon
+Mathematical audit of the research account
+17 December 2026
+
+Scope
+
+This account gives a proposed proof for the fractional O(n) quartic in
+three dimensions. Fix n ≥ 1, the input constant and the heat margin.
+Take ε > 0 sufficiently small, β = (3 + ε)/2 and Δ = (3 − β)/2.
+The free precision has Fourier symbol |p|^β and the quartic density
+is λ|φ|⁴/8. The finite systems have mesh exp(−b), side L with
+L exp(a) ≥ 1 and 0 < λ exp(−εb) ≤ c_in ε. Any fixed physical λ > 0
+meets the last condition at sufficiently fine mesh. The fixed point
+corresponds to a sequence with inverse physical coupling tending to
+zero. The range of ε may depend on n.
+
+The conclusions use three different uniqueness statements.
+
+  • Theorem 1.1 compares interactions in the complete set of §4 and
+    finite masses in the interval and continuation bounds of §§11–12.
+  • Theorem 1.2 specifies a class of entrances for the field equation.
+  • Theorem 1.3 gives pathwise uniqueness for real Schwartz sources
+    with the past cost moments and local-in-time energy condition of
+    Definition 26.1. At zero source the additional drift vanishes.
+
+These statements leave open uniqueness among unrestricted solutions
+and arbitrary Gibbs states. No bound on the covariance at all displaced
+fields is assumed. The control of a conditional mean, locality of a
+change of data and the simultaneous estimates for real sources are
+separate steps.
+
+Review procedure
+
+The starting point was the consolidated manuscript in
+ai-stochfields/field-equations/bosonic-lr-trajectory. The edition
+retains the 34 numbered sections and proofs. It adds an elementary
+observation experiment, a guide to units, worked examples, explanations
+of the transitions between the ten parts and a comparison with the
+literature. It can be read without the other accounts in the collection.
+
+Three independent internal AI reviewers examined the intermediate text
+by line range. Their edit scripts were applied in sequence. The ranges
+were 1–4440 for Parts I–IV, 4441–8774 for Parts V–VII and 8775–12463
+for Parts VIII–X. The SHA256 of that intermediate text was
+1c3a19155600d13643ecf286cf60e36660bd6f47adb8c6fdada14f432812815d.
+The resulting changes and the checks below describe an internal review.
+Independent human refereeing and formal verification remain outstanding.
+
+Parts I–IV. The two boundary conditions
+
+1. In the finite Gaussian calculation the negative logarithm V_t
+   includes the normalising constant. The likelihood through time t
+   is exp(V_s(X_s) − V_t(X_t)). This gives the drift −q_t v_t and
+   the forecast X_t − C_t v_t with v_t = D V_t(X_t). The Wilson force
+   in the notation of the collection is −v_t. The later normalisation
+   V_t(0) = 0 subtracts a scalar and changes neither expression.
+
+2. The mixed equations prescribe the rescaled mass from the infrared
+   and the inverse quartic from the ultraviolet. The supremum over
+   small inputs belongs inside the integral in the rooted kernel norm.
+   The permutation example in §2 separates the two orders of operation.
+   The upper Hessian inequality gives the score bound by translation.
+   Its direction matters because the large-input estimate then comes
+   from inversion of a cubic equation. The argument for exceptional
+   points requiring a ball of radius comparable to P is used only on
+   sufficiently large tori. Small tori are handled separately in §12.
+
+3. In §§6–9 the unordered observations fix the data for an exchange.
+   The auxiliary uniforms include blocks where the exterior prevents
+   the exchange. With exterior midpoints fixed, the signs for a finite
+   insertion are drawn afresh under that conditional law. Keeping the
+   original signs changes the expectation. In the three-site example
+   at J = log(2)/2 the two expectations are 9/25 and zero. The score
+   marks are read from the original observations. A test along a path
+   avoids the maximum over the volume.
+
+4. The review corrected a power in §10 in the account and in the
+   source manuscript. In (10.4) the term from the relative fifth
+   derivative is bounded by C γ_u^(5/2) 𝖩. Division by g_u² leaves
+   C √γ_u 𝖩. Returning from the inverse quartic to the quartic costs
+
+      C γ_s² 𝖩 ∫_s^∞ exp(−ε(u−s)) √γ_u du
+        ≤ C γ_s² (√γ_s / ε) 𝖩 ≤ C γ_s^(3/2) 𝖩.
+
+   Here γ_u ≤ γ_s for u ≥ s in the continuum and γ_s/ε is bounded.
+   The earlier estimate C γ_s² 𝖩 lost the length of the integral.
+   Normalisation by γ_s leaves a coefficient C √γ_s tending to zero
+   uniformly. The six estimates in (10.13) therefore retain their
+   order of choices. No uniform gain of a full γ_s is needed.
+
+5. The contraction at fixed scale ratio and the continuation of the
+   true finite flow are separate constructions. For a unit component e
+   put Y = L^(−3/2) ∫ e·φ. Testing the bottom mass on the constant
+   direction gives 1 − κ_a Var(Y), and the fourth derivative gives
+   the negative of the fourth cumulant times a positive factor. The
+   lattice cell volume and the three pairings of the quartic fix the
+   normalisation. The selected limits obey the fixed point equation
+   in §13. This identification precedes the construction of the field.
+
+Parts V–VII. The field and the source
+
+6. Sections 14–18 derive the estimates for the field, extend the
+   deterministic equation to Schwartz inputs and construct a solution
+   from the infinite past. The compact tests are removed after the
+   upper Hessian estimate has been applied. The two endpoints are
+   limits on tests. A real tilt h gives a finite restart at C_s h.
+   The simultaneous bound (18.1) and the version on unit intervals
+   allow the time of observation to be chosen from the history.
+
+7. For reflection positivity §22 uses the unregulated periodic
+   precision with a selected box mass. The cross-plane interaction
+   is expanded into reflected products, with the local factors on the
+   two sides. The symmetry of the limit then gives every affine plane.
+   This step avoids requiring the intermediate heat cutoff to preserve
+   reflection positivity.
+
+8. The local resampling estimate in §24 applies to translated compact
+   tests and heat probes, including their fixed spatial derivatives.
+   The general Schwartz source is decomposed before summing. Exponential
+   spatial decay of an arbitrary Schwartz source would be too strong.
+   A second distinction concerns the laws used for Hölder's inequality.
+   Under the coupling Q one path has marginal rP. If the additional
+   conditional density is L, a single-path variable F satisfies
+
+      ‖F‖_(p,LQ) ≤ ‖L‖_(2,Q)^(1/p) ‖r‖_(2,P)^(1/(2p)) ‖F‖_(4p,P).
+
+   A square-integrable product density under the original law need
+   not exist. The worked example and audit_comparisons.py test this
+   inference. The stopped comparison in §26 keeps the survival
+   indicator and extends the integrand by zero after stopping. The
+   sign of the score is checked before using entropy duality. Formula
+   (26.3) identifies half the expected additional energy with the
+   relative entropy of the tilt.
+
+Parts VIII–X. Rates, observables and the mass
+
+9. The infrared comparison uses a fixed free projection at the
+   limiting interaction. A signed insertion is evaluated as a first
+   variation of a normalised integral. Its definition avoids assuming
+   that an open ball of arbitrary perturbations preserves every
+   bound. In §30 the Wick product uses the actual covariance of the
+   free input. A line after testing both ends by the heat operator
+   carries the covariance difference C_free − C_0. These conventions
+   affect the two-loop coefficient.
+
+10. With x = α exp(εt), the leading change of the quartic has power
+    x^(ω_ε/ε). Theorem 32.1 transfers this change to the logarithm of
+    the Laplace transform. For the specified annular test the leading
+    change of the fourth cumulant, divided by B_ε x^(ω_ε/ε), has
+    coefficient 3∫ f⁴ + O_f(ε). To pass to the ordinary fourth moment
+    one must include three times the square of the variance. The
+    variation of the variance in those units is O_f(ε), so for one
+    fixed nonzero test the coefficient stays nonzero at small ε.
+
+    Substituting n = 2 checks three normalisations of the account.
+
+      b_ε = 5/(2π²) + O(ε)
+      A_ε = 1 − 8π ε²/375 + O(ε³)
+      ω_ε = ε − 16(2 + 4 log 2 − π) ε²/25 + O(ε³)
+
+11. In §33 the order of expansion is chosen after fixing ε. For
+    z = β/ε, put J = ceil(z) − 1 and N = J + 1. Each integrated
+    mass coefficient has a strictly positive gap β − pε for p ≤ J.
+    The drift at order N uses only arrays through N − 1. Integrating
+    a mass coefficient at order N would lose that gap. The subtracted
+    integral gives the possible logarithm at integer z and the finite
+    part. The expansion through o(1) in physical units describes the
+    selected mass. The exact prescription of §21 is used for the
+    infrared limit at fixed mesh.
+
+    At high orders the preliminary weighted estimate retains the
+    factor exp(ξ(2P)^θ). The Gaussian tail absorbs it. The induction
+    on the smaller ball instead chooses the weight below the available
+    spatial decay for the finite set of orders being used.
+
+Provenance and limits of the checks
+
+The literature comparisons in §§1 and 30 give the relevant settings
+for the kernel norms, the forward–backward formulation and the lattice
+model. The coefficient of ε² is compared with equation (3.19) of
+Benedetti, Gurau, Harribey and Suzuki, arXiv:2007.04603, together with
+the addendum arXiv:2411.00805. The account derives the coefficient in
+its own normalisation. The seven computations described in §34 test
+finite identities and normalisations. They cannot establish the uniform
+bounds on a full scale interval, uniqueness or removal of the cutoffs.
+
+Edition identifiers, SHA256
+
+173a86f44fad9005ae66d69015b6d1461761d01ea68a503ee2fdccfeccd3ef50  vector-wilson-fisher.tm
+1f3d5096ef0f8c548cc617a8ed6c9ae3dd7c7e04fa4145cefd407340c47e0e9c  vector-wilson-fisher.pdf

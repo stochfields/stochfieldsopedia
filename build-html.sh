@@ -75,7 +75,7 @@ for f in "$@"; do               # PDFs of the documents, linked from the pages
   if [ -f "$b.pdf" ]; then cp "$b.pdf" "$OUT/"; else echo "no $b.pdf: typeset it first"; fi
   # The entry page links the local review records of these accounts.
   case "$b" in
-    abelian-higgs-*)
+    abelian-higgs-*|vector-wilson-fisher)
       for record in "$b-audit.txt" "$b-verification.txt"; do
         if [ -f "$record" ]; then cp "$record" "$OUT/"; fi
       done ;;
