@@ -1,0 +1,223 @@
+Gluing the quartic field across a smooth surface
+Typesetting and verification record
+16 December 2026
+
+The initial record covers the 26-page draft. The first addendum covers
+the 79-page extension. For the current 85-page edition and its hashes,
+see the final addendum dated 17 December 2026.
+
+The account is a native GNU TeXmacs 2.1.4 document in Cork encoding,
+using the article, number-long-article, british, preview-ref and
+stochfieldsopedia styles, TeX Gyre Pagella 11 pt on A4. The index retains
+the entry document style. The table of contents uses two columns.
+
+PDF
+
+Three native tm-typeset passes per document produced separate PDF files.
+The pdftotext -layout outputs for passes 2 and 3 agree byte for byte for
+each document. Neither text contains unresolved question marks. The
+account has 26 pages and the updated index has 9 pages. The headline
+Theorem 1.1 is on page 2. Theorem 11.1 gives conditional independence,
+Theorem 13.2 the weak systems, Theorems 14.1 and 15.1 the two responses
+and the transmission law, Proposition 16.1 the projected bulk force,
+Corollary 17.1 the nested cuts and Corollary 18.1 the boundary sigma field.
+
+All pages were rendered with pdftoppm and inspected on contact sheets.
+The first page was also inspected at larger size. The PDF word bounds
+were checked for horizontal overflow. pdffonts confirms the Pagella
+fonts and the index header's Source Sans Pro despite lookup warnings.
+The font alias was changed only in a temporary build copy of the package.
+
+Source checks
+
+The generic TeXmacs scan.py, around_pairs.py, nbsp.py -n and native tag
+checks were run on the two documents. The tag reports include built-in
+TeXmacs primitives. No unmatched pairs or missing reference spaces were
+reported. The remaining single vertical bars are conditional and
+restriction symbols. No plain leq or geq symbols were found. The 97
+explicit account labels are unique, internal references resolve and
+each of the six bibliography keys has matching citations.
+
+HTML
+
+The installed environment lacked max-html. The native MathJax exporter
+used the transformations from build-html.sh, temporary definitions for
+the contents and theorem wrappers and a Scheme hook preserving display
+anchors. The site uses the collection's existing CSS and scripts.
+Trailing spaces were removed from exported lines. No user-level package
+or repository style was changed. A different plugin version may produce
+different markup.
+
+The TeXmacs mathjax-check scripts compiled 964 formulae for the note
+and 52 for the index without reported errors. Local links and fragment
+targets were checked for the two updated pages and incoming links from
+the other accounts. The index includes the recap row, the link to
+thm:main, the two review records and the dated news item.
+
+This verification concerns the source, rendering and links. The scope
+of the mathematical review is in phi4-trace-gluing-audit.txt.
+
+SHA256 of native source and PDF
+
+9e665fdc9d207a828617b451c1ec141505e4ff867c2a5d788cbc5dbdab61c06e  phi4-trace-gluing.tm
+0c9925d5d96bf90316d86f9efa86b1b85d0cfd94ac16c6ace004930c2c55d75e  phi4-trace-gluing.pdf
+1c7716c2602afeef0282f0ca381da7e3b1f67819cf4737ab12d67318b4ae0979  index.tm
+6bdcb2accd08dbdbb1d4a3fe6b818b0f94755b1244d835d0fb1e1b1bb8f65ae6  index.pdf
+
+SHA256 of stable extracted text
+
+5f64f71317d5a7924775ebf52c5d0539d53dccbe93b4f4be70a002d86095b4a0  phi4-trace-gluing
+b679fdda1ed2a5ec32fd39c53bf0eac905830e461253f3e27471529693b37e76  index
+
+
+16 December 2026. Extended edition with Parts V to IX
+
+The source, PDF, links and page counts below refer to this edition.
+The previous record and its hashes identify the 26-page initial version.
+
+PDF and native documents
+
+Three genuine native TeXmacs passes were run on each document with
+a separate PDF output per pass. The pdftotext -layout outputs from
+passes 2 and 3 matched byte for byte on both documents. No unresolved
+references were visible in either extracted text. The note has 79
+pages, the index 9. The table of contents fits on the first page.
+
+All pages of both third-pass PDFs were rendered and visually inspected
+on contact sheets. The title, regulator, continuum definition, separate
+gluing theorem and final selection argument were checked at larger size.
+A word bounding box scan found no horizontal overflow. The embedded
+fonts include TeX Gyre Pagella and its mathematical companion, and
+Source Sans Pro in the index header. The temporary alias and export
+setup described in the initial record were retained.
+
+The following references were checked in the native output.
+
+   1.1    Gluing across a smooth surface                         p.  2
+  19.2    Continuum gluing and uniqueness                        p. 30
+  29.1    Separate tests                                         p. 50
+  29.2    Gluing from separate tests                             p. 51
+  33.1    Gluing on all the components                           p. 59
+  34.1    Noncompact graphs                                      p. 62
+  38.1    The reflection form on the trace                       p. 70
+  39.1    The trace semigroup and its form                       p. 71
+  40.2    The plane trace determines the field                   p. 74
+  41.2    Selection of the plane law                             p. 77
+
+Source and HTML
+
+The 270 explicit labels in the note are distinct. The internal references
+resolve and the six bibliography keys match the citations. There is one
+key-result in the note. No plain leq or geq, unpaired mathematical
+brackets or missing spaces before references were found. The native
+tag reports were checked for unexpected tags. The scan reports single
+bars used for conditioning, restrictions and separators.
+
+The native HTML export used the temporary compatibility definitions
+described in the initial record because max-html was unavailable.
+All 3,211 MathJax expressions in the note and 52 in the index compiled
+without reported errors. The note has 321 distinct HTML identifiers.
+Local resource and fragment checks found no broken links on these
+pages or incoming links to them from other accounts. The index
+links to the main result, both gluing criteria, noncompact graphs,
+reconstruction, the one-sided test and both review records.
+
+These checks concern the files and references. The mathematical scope
+and the assumptions still needed are set out in the companion audit.
+
+SHA256 of native source and PDF
+
+ceb1828edacc6fdb02706f0ff5e5acd45cec46e273de5ea76c01750ee17f2011  phi4-trace-gluing.tm
+e48ad6342417fb5d7906376837afeddeaf47dd03bf3efd99ec54d403ecfb448a  phi4-trace-gluing.pdf
+49ed749b9d7b3ddf2e242d17428c182cd3f15932db80127f0f58be3e8ee0e16c  index.tm
+ab57536273e8fbc11ca195c66dc83b0ac4f483606c9d4169c6c58c1e71adb8a4  index.pdf
+
+SHA256 of stable extracted text
+
+a2ddca8bf9f9f94b5ad3eb75b141e02c4d97a510d4f5c1750649eb583add7588  phi4-trace-gluing
+0a085529fd42bcaad698abc9caf0eae1494116ef58f4c60949d684c967e8b9e5  index
+
+SHA256 of the HTML edition
+
+670027e0c7a369bd885ecaf8e874d2d4134dd0aeac355c0516e7be37f88fcc5d  html/phi4-trace-gluing.html
+7cccb12e165c6f98079964ec6d3061de19d2b9291450618e1741c056d58a2d36  html/index.html
+
+
+17 December 2026. Verification after the second mathematical audit
+
+Three native TeXmacs passes produced distinct PDF files per document.
+For each document the pdftotext -layout output of the last two passes
+agreed byte for byte, with no unresolved references. The research note
+has 85 pages and the index has 9. All pages were rendered and inspected
+on contact sheets. Pages 1, 17, 34, 49, 73, 75 and 83 were also checked
+at larger size. The first run caught a sentence inside a display in
+Proposition 20.3. This was fixed before the final three passes. The final
+PDF word bounds are within the horizontal margins. The embedded fonts
+include TeX Gyre Pagella and Pagella Math, and Source Sans Pro in the
+index header.
+
+Selected native reference checks
+
+   1.1    Gluing across a smooth surface                         p.  2
+  11.1    Conditioning on the trace                             p. 15
+  12.1    Weak terminal prescription                            p. 16
+  13.2    The backward equations and the assembled innovation    p. 18
+  19.2    Continuum gluing and uniqueness                        p. 31
+  20.3    Cost of revealing the trace                            p. 34
+  25.2    The tested drift                                       p. 43
+  29.1    Separate tests                                         p. 53
+  29.2    Gluing from separate tests                             p. 53
+  33.1    Gluing on all the components                           p. 63
+  34.1    Noncompact graphs                                      p. 65
+  37      The equations on the graph                             p. 71
+  38.1    The reflection form on the trace                       p. 76
+  39.1    The trace semigroup and its form                       p. 76
+  40.2    The plane trace determines the field                   p. 80
+  41.2    Selection of the plane law                             p. 83
+
+The 270 account labels are unique. All references resolve and the six
+bibliography keys match the citations. Native scans found no unpaired
+brackets, missing reference spaces or plain leq or geq symbols. The
+tag report lists built-in primitives. The audit retained the temporary
+font alias and compatibility export described in the initial record.
+The local environment lacks the max-html plugin. The HTML output uses
+the existing collection resources. No user-level package was changed.
+
+The MathJax check compiled 3424 expressions from the account and 52
+from the index with an empty error log. The note has 321 HTML ids and
+the index has 21, with no duplicates. Checks on local links and anchors
+to and from both documents found no missing targets.
+
+Reproducing the finite checks from the repository root
+
+    python3 -B numerics/phi4-trace-gluing/finite.py
+    python3 -B numerics/phi4-trace-gluing/skeleton.py
+
+Both use the Python standard library. Both runs passed. The two
+quadratures in finite.py changed the directly computed means by at
+most 1.111e-16. The skeleton.py one-site field equation residuals were
+below 1e-14. The ratios of the cumulant remainder to its bound changed
+by less than 5e-8 between the two quadratures. The audit record gives
+the interpretation and the limits of these checks.
+
+SHA256 of native source and PDF
+
+382f9b47d33c20d35b79e0bba7c7f74d8767d23ebeb1e98ea926ad9b8d507573  phi4-trace-gluing.tm
+8ab2eb2a122a9ecac1c6d2f37b2a84082f7436fce5e419b4585008c169d402c7  phi4-trace-gluing.pdf
+f638c485dd626f446ac5aabe2dad1f3eff8765cc0c5f0b99d0eff2557488f254  index.tm
+12a345e934de0c72b6d0d2180c77a8c0112c1c0065881c61145e79f51acf4e72  index.pdf
+
+SHA256 of stable extracted text
+
+968b70f938d92eb73d3053f2e11c73eaba26f1e73bb0651e06740e95dcc7f3da  phi4-trace-gluing
+b21b499b52fa087de82fbc515d5dec419769a91489e41a727a4d1dca7904a8ee  index
+
+SHA256 of the HTML edition
+
+28de82e202954c48b6b6fee04d0a8a0298e10ab11c51112f8135987c03ee6ae0  html/phi4-trace-gluing.html
+1a460629f2bec23b4434e734f7c513bf43e62c5891c60490ec324fbdb81d3cf4  html/index.html
+
+SHA256 of the finite checks
+
+3369c03a2686a33584a5528501b1f84b1a7871e3d03299833365fe677b979102  numerics/phi4-trace-gluing/finite.py
+43c4e5cee008f78066311bffb2dba24a06a0f723389436f0d9ccfd5f06c52907  numerics/phi4-trace-gluing/skeleton.py

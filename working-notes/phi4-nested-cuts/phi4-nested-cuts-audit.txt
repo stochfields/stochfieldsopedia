@@ -1,0 +1,146 @@
+A second cut with the outer trace fixed
+Mathematical review of the working note, 17 December 2026
+
+Scope
+
+The paper studies the ordinary massive scalar model with m and lambda
+positive and finite real r. The geometry consists of a bounded smooth
+open set D and a smooth U with closure in D, with fixed positive
+separation. Components and holes are allowed. We use the subtraction
+of [G], (2.1), and the inverse of [F] at sigma one and depth four.
+All Dirichlet problems used for selection in this note are bounded.
+
+Theorem 1.2 gives a product given the inner trace and identifies the
+germ there at a prescribed outer datum. The full free set of outer
+values is chosen before any bounded measurable change and before the
+choice of a competing law. It may depend on the geometry and parameters.
+Theorem 1.3 gives equivalence with the inner marginal of each specified
+uncut limit. The comparison with the free field in Definition 1.1 is
+a coupling. It does not assert equivalence with the free trace law.
+
+Method
+
+Nine independent read-only reviews covered sections 1 and 18, 2 to 6,
+7 to 9, 10 and 11, 12 to 14, 15 to 17, 19 and 20, 21 and 22 together
+with resampling in Section 16, and 23 to 25. The reviewers worked from
+draft passages and companion statements supplied to them. Edits were
+applied centrally with unique matches. A further check compared the
+arguments, reference numbers and ranges of the estimates with the
+local companion texts. This is an internal review of the proposed
+proof. It does not independently verify the input constructions.
+
+Sections 1 to 6
+
+The inverse trace covariance on the union acts on the pair (0,v).
+The sign of the coefficient on the outer surface follows by integration
+with the outward normal of the middle domain. This term is recovered
+from the outer strip in the middle response and cancels in the inner
+equation. The two free trace covariances in Sections 1 and 17 have
+different roles.
+
+For the interior trace the innovation gives the Gaussian part and
+the local resolvent estimate gives a correction with positive regularity.
+The separated boundary comparison first takes place on the grid.
+The likelihood ratio estimate survives the passage to local laws by
+duality and lower semicontinuity. A mixed derivative bound by itself
+would still leave divergent absolute moments of the grid trace in
+the entropy estimate. Interpolation by two posterior draws and
+association bound the entropy sum by a covariance of two surface
+averages. This establishes equivalence to the product for separated
+traces. The passage from typical to prescribed data then uses a
+countable exhaustion, approximation in area norm and the common
+versions in [P]. Equivalence inside a fixed tube transfers the
+completed germ. The equivalence for different unaveraged limits uses
+a pairwise comparison with the same Dirichlet problem.
+
+Sections 7 to 11
+
+The localised columns keep the support away from the outer surface.
+Only the change at the outer boundary is smoothed in the first
+comparison. The strip estimates give summable bounds for all positive
+exponents in the prescribed class. The selection in Section 9 yields
+one integrable majorant at each good outer datum for every competing
+inner law. Conditional products require a derivative of each kernel.
+The proof uses absolute continuity on lines and the product identity
+before hiding the inner value. Crossing tests retain the known outer
+value in the history. The two normal derivatives of a smooth crossing
+test cancel at the inner interface. The prediction estimate concerns
+a difference of distributions which admits a representative in total
+variation.
+
+Sections 12 to 16
+
+The errors at the two boundaries are treated differently. At the
+inner surface the projected force on the shrinking layer vanishes.
+At the outer surface the harmonic parts agree in the comparison of
+two observations with the same datum. Proposition 13.2 records the
+integrable interior error and the separate volume bounds needed in
+the finite comparison. Theorem 14.1 compares observations before
+assuming that the joined field satisfies the interior condition on
+all of D. In Section 15 a single signed witness is fixed before
+measurable selection. This prevents cancellation when the free base
+is hidden. The modal tail argument transfers the product identity
+under a bounded change of density, without assuming a new Gaussian
+coupling for that density. The line equation and trivial tail give
+uniqueness among absolutely continuous competitors. Resampling starts
+from an interacting marginal and uses the decreasing martingale
+theorem.
+
+Sections 17 and 18
+
+The dimension independent entropy estimate is for a shared latent
+law. The directional second moment bound controls the norm of the
+mean by taking a supremum over unit directions. The proof needs no
+trace bound on the Gaussian covariance. The comparison is stopped
+at distance one before applying the random Gronwall estimate.
+
+The surface innovation is run first. Its endpoint is supplied to the
+two independent volume innovations. On joining, the conditional mean
+in the larger history is projected onto the record with only the
+outer datum given. The drift correction to the innovation has sign
+revealed minus projected. The backward sum is first projected on
+tests cut off near the inner surface. For the missing layer the
+large precision estimate uses the weight with exponent 1/32 and the
+growth bound with spare exponent 1/64. Both powers after taking the
+mean square norm leave more than 1/8 before logarithmic losses.
+The squared maximal bound is of order delta to the power 1/4.
+
+Sections 19 to 25
+
+The dependence on moment order in the interior comparison is needed
+for the single cost used in the finite programmes. The estimates on
+the coefficients hold at the selected datum before a sequence of
+candidate laws is chosen. The cell estimates use two conditionally
+independent draws to test second moments. Feasibility and weak
+convergence use exact expectations. No computational bound for
+producing the coefficients is established.
+
+Weighted record laws on finite intervals control the changing
+conditional means. The joint convergence includes the innovations
+before reconstruction on the common probability space. The endpoint
+argument uses the marginal Brownian bridge bound. The displayed
+interpolation in Section 25 gives a strict positive exponent at
+p = 1 + kappa/32, so the dyadic tail is summable before applying
+the martingale maximal inequality.
+
+Limits
+
+The proofs depend on [B], [D], [E], [F], [G] and [P], in particular
+on the finite comparisons and unaveraged construction. The results
+do not decide admissibility of an arbitrary specified distribution
+such as zero. The time change retains the conditional Brownian bridge
+requirement. No uniqueness for arbitrary adapted solutions without
+the observation condition, or terminal volume force on every test,
+is asserted.
+
+SHA256 of this working note
+eede222962cec97b3531c6332b3e06c756b31172da2439b4e1d162da0ec286ad  phi4-nested-cuts.tm
+5cd1b632cb0b990b17786feedf293c6691afd87ef4265feb947ad068e4e666fb  phi4-nested-cuts.pdf
+
+SHA256 of companion sources at review
+382f9b47d33c20d35b79e0bba7c7f74d8767d23ebeb1e98ea926ad9b8d507573  ../../phi4-trace-gluing.tm
+b844a40d3aa62598e56319ccdd80778d20137d0a27e45ceb17be8b65e8bdea86  ../../fractional-phi4-ds-fbsde.tm
+bf7fb92d0105ce1a5ae4a7aa7f9f0345566b373018f7553c6c7f08b922c49dae  ../phi4-boundary-forces/phi4-boundary-forces.tm
+286fe4e68e68280aa7308eb41d91b7c1f2dbace26613bb7916352fd450ac706e  ../phi4-dirichlet-uniqueness/phi4-dirichlet-uniqueness.tm
+fa711f1cf4a80ac21cc8c7c44ec4600dec4cb436fd4e727a0e9faacf9b99ef31  ../phi4-gaussian-traces/phi4-gaussian-traces.tm
+439f8521ff3aea903c24d163e7677e0011a928555bed89e2f312895bafb7f4d1  ../phi4-fixed-traces/phi4-fixed-traces.tm

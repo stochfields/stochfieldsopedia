@@ -1,0 +1,108 @@
+The domain Markov property in full space
+Technical verification of the working note, 17 December 2026
+
+The first record covers the 76-page edition. The final addendum
+covers the revised 78-page edition and gives the current hashes.
+
+The final TeXmacs 2.1.4 build used the project style, Cork encoding
+and an isolated profile. Three genuine tm-typeset passes each produced
+76 A4 pages. The last two pdftotext -layout files agree byte for byte.
+All pages were rendered and inspected. The title, abstract and contents
+fit on page 1. Theorem 1.1 is on page 2, the three FBSDEs on page 24,
+the change of rates on pages 46 and 47, the single time test on page 57,
+the susceptibility criterion on pages 60 and 61 and the graph theorem on
+page 66. The surface responses and plane factorisation end the argument
+on pages 75 and 76. No word box crossed the horizontal limits of 52 and
+543 points. There are no unresolved markers or stray formula delimiters.
+Initial font discovery logged approximate matches to system fonts.
+The PDF embeds the TeX Gyre Pagella text and math fonts.
+
+The native tree was scanned for structural, delimiter and spacing
+issues. Single vertical bars occur in particular for restrictions and
+conditioning. There are no plain leq or geq tags. All 259 labels are
+distinct. All 216 distinct reference targets resolve. The citations
+and the bibliography agree on the six keys D, E, F, G, N and P.
+
+The personal max-html plugin was unavailable. A local test used the
+built-in TeXmacs HTML exporter. In the preview only, 158 equation
+identifiers omitted by the exporter were supplied from the native
+references. All 309 identifiers are distinct. All 924 links are
+internal and resolve. The 2835 MathJax checks passed. This preview is
+separate from the HTML edition of the collection.
+
+SHA256 of the extracted text
+fc54f69ff40423977da9c6d41132b7b6c7af5a8a70ab255a6b7610cc83b6e9c3  pdftotext -layout
+
+SHA256 of this working note
+b929871de325e590c42a2eba7f902c93790364c05f0209f381350caea15a70c5  phi4-markov-characterisation.tm
+cd27e400842339207a61875aa6034fc64c7b21ad03cd26f27ad21a7f043b3114  phi4-markov-characterisation.pdf
+
+SHA256 of companion sources at review
+382f9b47d33c20d35b79e0bba7c7f74d8767d23ebeb1e98ea926ad9b8d507573  ../../phi4-trace-gluing.tm
+b844a40d3aa62598e56319ccdd80778d20137d0a27e45ceb17be8b65e8bdea86  ../../fractional-phi4-ds-fbsde.tm
+bf7fb92d0105ce1a5ae4a7aa7f9f0345566b373018f7553c6c7f08b922c49dae  ../phi4-boundary-forces/phi4-boundary-forces.tm
+286fe4e68e68280aa7308eb41d91b7c1f2dbace26613bb7916352fd450ac706e  ../phi4-dirichlet-uniqueness/phi4-dirichlet-uniqueness.tm
+fa711f1cf4a80ac21cc8c7c44ec4600dec4cb436fd4e727a0e9faacf9b99ef31  ../phi4-gaussian-traces/phi4-gaussian-traces.tm
+439f8521ff3aea903c24d163e7677e0011a928555bed89e2f312895bafb7f4d1  ../phi4-fixed-traces/phi4-fixed-traces.tm
+eede222962cec97b3531c6332b3e06c756b31172da2439b4e1d162da0ec286ad  ../phi4-nested-cuts/phi4-nested-cuts.tm
+
+
+17 December 2026. Verification of the 78-page edition
+
+Three separate native TeXmacs 2.1.4 passes produced 78 A4 pages each
+using the repository style with an isolated profile. The last two
+pdftotext -layout outputs agreed byte for byte. All 78 pages were
+rendered and inspected. All word boxes were within the horizontal
+limits of 52 and 543 points. The Pagella text and math fonts are
+embedded. No unresolved marker or stray formula delimiter was found.
+
+The main statement is on page 2. The gluing equations are on pages
+24 to 26, the corrected comparison in Proposition 18.1 on page 32,
+the change of clock on pages 47 to 49 and the coupling in Theorem 30.1
+on pages 55 to 58. The single time test is on page 58. Theorems 33.1,
+34.1 and 36.1 start on pages 62, 63 and 67. The graph responses and
+the reflection identity are on pages 76 and 77.
+
+The 259 labels are unique and the 216 distinct reference targets all
+resolve. The six citation keys match the bibliography. Section, part,
+statement and equation numbers agree with the earlier edition. Native
+tree, delimiter, nonbreaking space and differential checks were repeated.
+The TeXmacs MathJax preview used the built-in exporter with the same
+158 equation identifiers restored locally. All 309 identifiers are
+distinct, all 929 internal links resolve and all 2856 formulae passed
+the MathJax check. No collection HTML page is replaced by this preview.
+
+Finite checks
+
+Run these commands from the repository root with Python 3.9 or later.
+
+    python3 numerics/phi4-trace-gluing/finite.py
+    python3 numerics/phi4-trace-gluing/skeleton.py
+    python3 numerics/phi4-trace-gluing/markov.py
+
+The existing projection, transmission and scalar identity checks
+passed, including their negative controls. On the finer quadrature
+the three projection and force residuals were below 3e-16. Replacing
+the conditional average by evaluation at the posterior mean of the
+trace gave a discrepancy of about 9.89e-3.
+
+The new check uses the same chain. It tests (33.2), (33.5), (33.8)
+and (34.1) with site values, volume weight h^3 and variance rate
+h^(-3). On both grids the response was 0.215676006020. The row and
+mass derivative inequalities passed. The boundary derivative,
+posterior derivative and backward equation residuals were each
+below 2e-11. The wrong edge factor h^3 and a unit site variance rate
+gave discrepancies above 0.09 and 0.016 respectively. These checks
+involve no inference about the limiting field.
+
+SHA256 of the revised extracted text
+15759cb70f3dc03da4d3152a075731f5d43c97189fd5dea2f0768d373039ddcf  pdftotext -layout
+
+SHA256 of the revised working note
+61ca504eab2bc72d2fe17985218d587db5daaaed90c3c6fb8b82300eb2332fad  phi4-markov-characterisation.tm
+19f49b080e044679278f93346898d8b0882284b3f84d87640fa31764c5ae01b1  phi4-markov-characterisation.pdf
+
+SHA256 of finite checks at review
+3369c03a2686a33584a5528501b1f84b1a7871e3d03299833365fe677b979102  ../../numerics/phi4-trace-gluing/finite.py
+43c4e5cee008f78066311bffb2dba24a06a0f723389436f0d9ccfd5f06c52907  ../../numerics/phi4-trace-gluing/skeleton.py
+60d0e767e81f42dbfd5fbb49d43d546e65cc9c69b2f8b61c3b2f73d0072903d5  ../../numerics/phi4-trace-gluing/markov.py

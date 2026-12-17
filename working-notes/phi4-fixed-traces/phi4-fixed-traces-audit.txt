@@ -1,0 +1,85 @@
+The Dirichlet equation at a fixed rough trace
+Mathematical review of the working note, 17 December 2026
+
+Scope
+For a fixed smooth compact boundary and fixed parameters, the order
+of the quantifiers is a full free set, all bounded measurable shifts,
+then all competing laws satisfying Definition 1.1. The high precision
+condition is imposed in the interior. The exterior uses the specified
+small coupling and mass range. The argument depends on the estimates
+and construction in [D], [E], [F] and [G].
+
+Internal review covered the draft in sections and across adjacent
+arguments. Separate read-only reviewers worked from the draft passages
+and companion statements supplied to them. They returned edits or
+comments for their ranges. Revisions were applied centrally and the
+cross references, estimates and conclusions checked against the local
+companion documents. This is an internal research review. It does not
+independently reproduce the companion constructions.
+
+Sections 1 to 3
+The layer potential estimate gives both small conditional variance
+and continuity of truncated normal errors in the area norm. The grid
+sample of a bounded measurable shift uses averages. Positivity, bounded
+overlap and approximation on the surface give convergence of the
+finite norms. The common endpoint kernel keeps the version selected
+from the free input in [E]. Replacing it arbitrarily on a free null
+set would invalidate the argument.
+
+Sections 4 and 5
+Comparison with the uncut record at a late precision controls the
+conditional mean with an integrable power of distance. The estimate
+on centred moments survives conditioning by joint convergence with
+the means. The resolvent identity controls the integrated error on
+dyadic layers. Its summability gives the asserted rates for a single
+datum. The harmonic term uses the tested normal equation and the
+identification of its boundary value on a countable dense set.
+
+Sections 6 to 8
+The weighted test space allows the conditional mean to be singular.
+The resolvent bounds use the area of parallel surfaces and the
+exponent 129/256. The interpolation in Section 6 gives distance
+exponent 1/9 for the singular part. In the comparison argument the
+normal value enters only after projection in the history in which
+it is known. The finite comparison retains the candidate's own
+history separately. The final collar error tends to zero after
+multiplication by the square root of the precision.
+
+Sections 9 and 10
+The qualitative normal requirement uses a separate uniform boundedness
+argument on each compact profile interval. Borel measurability of the
+forecast and the inverse is checked before the two selections.
+The first selection restricts to common averaged bounds with positive
+probability. The second selects bounded shifts of a free variable.
+The common nonanticipating reconstruction can use limits from the
+left. No null set over an uncountable family of competitors is taken
+by intersection.
+
+Sections 11 to 14
+The joint row estimate for constant data and constant record response
+retains coefficient one in the Volterra inequality. The column
+estimate gives the area bound. The common Wiener event is obtained
+first for a dense countable list and then by extension in surface
+L2. The weighted interior argument uses an integrable excess over
+1/s. The powers in (13.2) and the loss 5/32 leave the exponent
+-23/32. Two applications of a separated boundary barrier, with a
+bound on the omitted jump term, give (13.4). The gluing formula uses
+the projection after the boundary is hidden.
+
+Limits
+The theorem gives no criterion deciding whether a specified numerical
+distribution such as zero belongs to the admissible set. The law of
+the separating trace and the required uncut estimates still come
+from the companion results. No uniqueness is asserted for a terminal
+martingale prescription without the observation and interior conditions.
+
+SHA256 of this working note
+439f8521ff3aea903c24d163e7677e0011a928555bed89e2f312895bafb7f4d1  phi4-fixed-traces.tm
+95f943b0dc2efd736fe0aa919fa5c4edc74202804d5776865c6c728a16841e25  phi4-fixed-traces.pdf
+
+SHA256 of companion sources at review
+382f9b47d33c20d35b79e0bba7c7f74d8767d23ebeb1e98ea926ad9b8d507573  ../../phi4-trace-gluing.tm
+b844a40d3aa62598e56319ccdd80778d20137d0a27e45ceb17be8b65e8bdea86  ../../fractional-phi4-ds-fbsde.tm
+bf7fb92d0105ce1a5ae4a7aa7f9f0345566b373018f7553c6c7f08b922c49dae  ../phi4-boundary-forces/phi4-boundary-forces.tm
+286fe4e68e68280aa7308eb41d91b7c1f2dbace26613bb7916352fd450ac706e  ../phi4-dirichlet-uniqueness/phi4-dirichlet-uniqueness.tm
+fa711f1cf4a80ac21cc8c7c44ec4600dec4cb436fd4e727a0e9faacf9b99ef31  ../phi4-gaussian-traces/phi4-gaussian-traces.tm

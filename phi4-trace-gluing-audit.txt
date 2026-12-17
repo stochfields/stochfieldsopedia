@@ -1,0 +1,503 @@
+Gluing the quartic field across a smooth surface
+Mathematical audit of the research note
+16 December 2026
+
+The initial record covers the 26-page draft. The first addendum covers
+the 79-page extension. For the current 85-page edition and its hashes,
+see the final addendum dated 17 December 2026.
+
+Scope and dependencies
+
+This is a proposed proof for the real scalar massive local model in
+three dimensions. It concerns fixed smooth compact separating surfaces
+and unaveraged subsequential periodic limits with the subtraction (2.1).
+All positive couplings and real finite mass parameters are allowed for
+this assertion. The small coupling identification of the limit uses
+[F], Theorem 17.5, with 3 lambda / m small and |r| <= 3 lambda m.
+Mixing different limits by an extra random orientation or phase could
+affect conditional independence. Such mixtures are outside the claim.
+
+The note uses the full-space estimates of [F] at sigma = 1 and the
+two-loop identity of [U]. It also uses finite scalar ferromagnetic
+inequalities. Its new arguments have undergone internal mathematical
+review. This record is neither external peer review nor formal proof
+verification. In particular the proofs of the input results in [F],
+[U], [BD], [DSS] and [BFS] have not been independently reconstructed
+in this review. [BG] is background on gluing in cylinder geometry.
+
+Review of the construction
+
+1. The three finite systems. Sections 2 to 4.
+
+   The Schur complement is in the volume metric before conversion to
+   the surface metric. The covariance kernel on the surface then acts
+   against w_z. The force at a separating site carries h^3/w_z. The
+   negative gradient of the conditional free energy is the adjoint
+   harmonic lift of the initial conditional force. In the directional
+   field equation the derivative of the conditional expectation restores
+   the missing covariance. This fixes the sign of the transmission law.
+   The surface noise and the noise in the full-volume observation have
+   different metrics. The trace endpoint must be hidden when projecting
+   onto the assembled observation filtration.
+
+2. Uniform response estimate. Sections 5 to 7.
+
+   The high precision posterior comparison uses [BD], Lemma 4.5(i),
+   and the one-precision moment estimate in [F], Lemma 16.2. The two
+   skeleton bounds are used before any free convolution on the cut
+   graph. The scalar vertex is 6 lambda with the integration measure
+   supplying h^3. In Lemma 6.1 the centred sunset acts on a cut-off
+   free kernel. The defect in the near rows and columns costs O(M)
+   and hence O(R^(3/2) M) after multiplication by R. This is the
+   absorption step in the diagonal estimate.
+
+   Both one-sided squared differences enter the quadratic barrier.
+   Its positive curvature term approaches 2B. The unbounded exterior
+   estimate uses a bounded annulus and two applications of the barrier
+   on separated collars. The resulting O(h^2) estimate is paired with
+   the O(h) edge factor and O(h^(-2)) crossing edges. This argument
+   avoids a volume-uniform bound on the total susceptibility.
+
+3. Trace and conditional independence. Sections 8 to 11.
+
+   The Gaussian field is driven by the same innovation as the bulk
+   equation. The squared row error is O(q^(-3/2)) up to logarithms.
+   The tail gives an O(q^(-1/4)) error in mean-square norm, again up
+   to logarithms. Both signs of the normal averages use the physical
+   surface area bound, including the diagonal lattice contribution.
+   The correction and the Gaussian are dependent. The finite net of
+   corrections is fixed before the spectral threshold is decreased.
+   Gaussian concentration is applied at deterministic shifts, with a
+   maximum over the finite net. The conditional observables themselves
+   are then approximable by continuous functions of finitely many trace
+   tests. Weak convergence of joint laws alone would not suffice.
+
+4. The continuum equations. Sections 12 to 16.
+
+   The weak terminal condition uses jointly tested limits. The adjoint
+   of the harmonic lift converges on tests using a bounded discrete
+   density, compactness of the surface covariance and the finite net.
+   The harmonic extension has the prescribed trace. The side
+   fluctuation has zero trace. The identification of the full nonlinear
+   backward selection uses the endpoint law and [F], Theorem 16.4.
+
+   The central additional estimate is Lemma 14.3. The two starting
+   costs delta q and delta^(-1) q^(-3/2) balance at q = delta^(-4/5).
+   The local and centred Hessian terms are treated separately. For the
+   regular Hessian, translation invariance transfers the killed row
+   bound to a first moment. In the stochastic term the transpose acts
+   on the test. Subtracting a prediction of the multiplier before
+   taking a martingale increment gains q^(-1/4). The slowest term is
+   delta^(-1/2) q^(-3/4) = delta^(1/10). Logarithmic losses preserve
+   summability. The last layer satisfies the same test bounds at
+   delta = h. Its contribution vanishes.
+
+   Theorem 15.1 defines each response separately via a collar limit
+   of initial conditional side forces and tests their sum against the
+   surface record. Proposition 15.2 treats changes in the conditioning
+   trace by duality. Proposition 16.1 uses conditional independence and
+   stationarity to transfer two derivatives off the cutoff. It identifies
+   the full backward process on smooth bulk observation cylinders.
+
+5. Multiple cuts and the boundary sigma field. Sections 17 and 18.
+
+   For two nested cuts the middle system sees both traces. The joint
+   surface law need not factorise. The germ identity uses second moments
+   of conditional observables along a diagonal sequence of moving cuts.
+   The uniform ball bound is taken at the physical sites before projection
+   to the limiting surface. The norm comparison and the reverse martingale
+   theorem give equality after augmentation by ambient null events.
+
+Limits of the result
+
+The three equations are constructed by joint approximation. The two
+continuum boundary responses are functionals tested under the interacting
+trace law. Their existence as functions of an arbitrary rough deterministic
+trace, separate well-posedness of an autonomous surface system and gluing
+of arbitrary candidate solutions of independently chosen regularisations
+remain open here. The proof uses both nearest-neighbour locality and
+scalar correlation inequalities. It gives no trace Markov assertion
+for a fractional kinetic energy or a multicomponent field.
+
+The finite and weak systems, cut-graph estimates, trace compactness,
+individual response estimates and moving-interface argument were read
+in separate review passes. Revisions included the exterior annulus
+argument, the sign and magnitude of the barrier curvature, the order of
+the Gaussian approximation, zero trace of the fluctuation and the scope
+of the flux tests. The native source and PDF hashes follow below.
+
+SHA256 of native source and PDF
+
+9e665fdc9d207a828617b451c1ec141505e4ff867c2a5d788cbc5dbdab61c06e  phi4-trace-gluing.tm
+0c9925d5d96bf90316d86f9efa86b1b85d0cfd94ac16c6ace004930c2c55d75e  phi4-trace-gluing.pdf
+
+
+16 December 2026. Extended proof and scope of the converse
+
+This addendum covers the new statement of Theorem 1.1 and Parts V to IX.
+The earlier limitations apply to the initial construction in Parts I to IV.
+In particular there is now a sufficient condition for gluing continuum
+laws without a common approximating sequence. The existence argument
+still produces the laws together. A trace system and two conditional
+systems are required to be compatible through the same trace law.
+
+6. Recognising the interaction. Sections 19 to 22.
+
+   The martingale identity for a noisy observation alone holds for any
+   endpoint law with suitable moments. Definition 19.1 adds the Dirichlet
+   terminal error (19.9), transmission on products (19.11) and prediction
+   of the trace (19.13). In the last condition the total variation norm
+   applies to the difference of predictions. The trace need not be a
+   measure. Equations (19.3) and (19.4) give the regulator at finite
+   cutoff. Only the combinations specified in [F] have to converge.
+   The endpoint identity (19.5) uses the sign from (3.3). The resolution
+   condition (19.6) tests a larger family of observables.
+
+   The distance q^(-15/32) is larger than the correlation scale q^(-1/2).
+   Lemma 20.1 uses the centred skeleton inequality and the massive
+   comparison in [BD] to obtain polynomial moments of arbitrary order.
+   The radius average in Proposition 20.3 avoids a loss depending on
+   the number of lattice sites in the separating set. The finite
+   observation has full support at positive time. Thus the comparison
+   of the deterministic inverse with the posterior extends to every
+   input before taking the limit in Lemma 21.2.
+
+   In Theorem 22.1 the large precision telescoping is done on the
+   hidden forecasts conditioned on the enlarged history. Each increment
+   can be estimated on a finite net after separating the error of the
+   reference map. The passage to the limit tests the forecast against
+   the history. There is no appeal to weak continuity of disintegration.
+   The resulting q^(-3/2) bound up to logarithms implies (19.9).
+
+7. From the three laws to a bulk solution. Sections 23 to 28.
+
+   Proposition 24.1 verifies the joint conditions for the constructed
+   laws. The remainder of the proof of Theorem 19.2 takes the continuum
+   conditions as data. It does not require stationarity of the candidate.
+   The two uses of the boundary in this proof are distinct.
+
+   On crossing tests the integral of the derivative profile in (24.5)
+   is one. The outward normal derivatives of the original smooth test
+   cancel. Subtracting the harmonic lifts contributes minus the sum of
+   their outward derivatives. This is the sign needed to cancel the
+   mixed responses by (19.11).
+
+   For the estimate on the tube, (26.1) gains a factor from the zero
+   boundary value of a Dirichlet test. The normal derivative in (26.6)
+   then tests the error of the trace forecast. Proposition 26.2 bounds
+   the expected integral of the absolute bulk error in the tube by
+   c q^(-1/2) times the sum of the trace error and q^(-1/8).
+   The initial crude bound of Lemma 25.1 suffices to handle the tail of
+   the random coefficient in (26.1). Lemma 27.1 leaves a margin of
+   q^(-1/16) in the drift estimate.
+
+   At finite precisions the error may have a locally integrable part
+   near the cut. The approximation of random tests in X preserves
+   a common supremum bound. This permits the ordered iteration (27.6)
+   in duality. The O(T/q) growth on transpose tests is beaten by the
+   O(T^(-1-1/16)) estimate in (27.3). Thus no unknown terminal term
+   survives. The transfer from (19.14) to the measured field equation
+   and the uniqueness argument use Theorems 15.4 and 17.5 of [F].
+   Stationarity, when given, allows the shorter test in Corollary 28.1.
+
+8. Separate tests and multiple regions. Sections 29 to 33.
+
+   Definition 29.1 uses the trace equation on trace cylinders. Each
+   further hypothesis can be tested with one conditional law and the
+   trace law. Uniformity of the response on bounded families is used to
+   pass the product rule to weak trace derivatives in Lemma 30.1. The
+   other region's conditional probabilities are approximated in the
+   probability simplex with a gradient bound in the sum norm. The
+   constant in Proposition 31.3 is independent of the number and
+   derivatives of the observation cylinders. A bound for each
+   coordinate separately would leave an uncontrolled factor.
+
+   The O(sqrt(q)) cost fits inside the gradient allowance q in (29.5).
+   This permits tests on one side to control (30.2) for both records.
+   In the construction, the improved martingale increment in Lemma
+   32.1 is applied to single layer columns on dyadic strips of width r.
+   The starting precision is max(q,1/r). The bound O(q^(-7/32)) of
+   Proposition 32.3 implies (29.8), with 7/32 > 3/16 > 1/8. The fixed
+   test limit precedes taking the supremum. Corollary 33.1 keeps the
+   joint trace on a finite union of components and allows conditional
+   laws depending on their adjacent boundary values. The product
+   estimate for the probability vectors costs a sum over the regions.
+
+9. Noncompact interfaces. Sections 34 to 37.
+
+   Theorem 34.1 uses small 3 lambda / m and |r| <= 3 lambda m. The
+   threshold may be smaller than the one in [F]. The new estimate
+   in Lemma 35.1 uses [BD], Lemma 4.5(ii), at the matching mass and
+   controls the finite mass variation separately. The eighth spatial
+   moment gives decay of the boundary derivative in (35.3).
+
+   Closing the graph at distance R is insufficient by itself. In
+   Lemma 36.1 two independent innovations are rotated outside the
+   retained patch. The integrated second spatial moment of the
+   squared free rows makes the commutator error small. The dependent
+   corrections are treated by finite approximation on compact
+   patches. This order of approximation is needed even though
+   the distant boundary has small influence. Theorem 34.1 provides
+   the Markov and germ identities, the constructed equations and
+   transmission on smooth compact sources. The sufficient conditions
+   in Definition 29.1 are stated for compact interfaces.
+
+10. A plane and its normal evolution. Sections 38 to 41.
+
+   Reflection invariance and conditional independence give (38.1).
+   All functions of the trace belong to the observable space of either
+   open half-space, giving the full L^2 of the trace law after quotient.
+   This argument for positivity requires no lattice reflection inequality.
+   The Markov property used in it relies on scalar lattice estimates.
+
+   Precision in the innovation and height in the normal evolution play
+   different roles. In (39.4) the correction is coupled to the Gaussian.
+   Rotation averaging its finite spectral measure gains a factor of
+   height on tangentially smeared increments in mean-square norm.
+   For (39.7) one conditions a bounded multiplier on the whole free
+   field and then approximates on finite Gaussian coordinates. This
+   identifies the coefficient 1/2 in (39.3) without independence of
+   the correction. The form core in Theorem 40.2 needs an additional
+   argument. The gradient envelope for a time average is bounded by
+   summing overlapping mollifiers before applying the boundary
+   estimate. Weak compactness followed by spectral approximation
+   then gives the closed form domain.
+
+   Theorem 41.2 takes only the plane law as unknown. It assumes
+   translation invariance, (41.1) and a well-defined closable cylinder
+   gradient form. Closing that form supplies the normal transitions.
+   Lemma 41.1 verifies the bulk moment estimate, the trace and the
+   conditional product for the reconstructed law. In (41.3) the
+   one-sided forecast uses the initial trace and the observation
+   history. Duality gives its local error in L^32. The proof of
+   sufficiency uses the weaker reconstructed moment estimate to
+   compare the cut and uncut deterministic inverses. Translation
+   invariance and 32/8 > 3 give the global weighted test from one ball.
+   Selection and uniqueness then follow from [F].
+
+Remaining scope
+
+The proof is proposed for the scalar local model at fixed cuts. The
+existence of the systems for almost every interacting trace leaves the
+Dirichlet problem for an arbitrary deterministic distribution open.
+The plane test uses the normal evolution computed from the candidate
+law. A uniqueness result for an instantaneous surface equation with
+unspecified side responses remains open. No claim is made for
+intersecting interfaces, general fractional powers or vector fields.
+
+Independent internal reviews covered the new sections in separate
+ranges. Revisions included the fixed-test passages, the order of
+conditioning and integration, the cutoffs in the weak drift identity,
+the simplex approximation, the unbounded graph estimates, the form
+core, and the construction from a candidate plane law. The dependencies
+listed at the beginning of this record remain inputs to this research
+draft. These reviews do not constitute external peer review.
+
+SHA256 of native source and PDF
+
+ceb1828edacc6fdb02706f0ff5e5acd45cec46e273de5ea76c01750ee17f2011  phi4-trace-gluing.tm
+e48ad6342417fb5d7906376837afeddeaf47dd03bf3efd99ec54d403ecfb448a  phi4-trace-gluing.pdf
+
+
+17 December 2026. Second audit of the extended proof
+
+The starting point was the 79-page edition identified immediately above.
+The section and equation numbers below refer to the revised edition.
+
+Assessment
+
+The largest missing argument concerned Theorem 34.1. The earlier text
+identified the observation systems on a graph and passed a transmission
+identity from each fixed closed surface. This left the joint limit required
+by Definition 12.1 unjustified. Section 37 now supplies this argument.
+The other main corrections concern sampling surface tests and passing
+from a locally integrable forecast error to the ordered backward equation.
+I found no further obstruction to the stated conclusions under the cited
+input results. This is an internal mathematical audit of a research draft.
+
+What is proved, and for which laws
+
+* Theorem 1.1 concerns the real scalar local model for a fixed smooth
+  compact cut. It concerns unaveraged periodic limits with the specified
+  subtraction. The construction permits m, lambda > 0 and real r.
+  Conditional independence for that law is a conclusion of Theorem 11.1.
+* In the converse the data are a trace law and conditional marginals.
+  The assembly rule is the product given the trace. Changing the coupling
+  while keeping these marginals fixed preserves every separate test.
+  Thus the rule matters. Theorems 19.2 and 29.2 give sufficient conditions
+  for the projected system. They assume neither translation invariance of
+  the candidate nor convergence of a common sequence of its approximants.
+  The finite posterior comparison in Lemma 21.2 estimates a deterministic
+  map on arbitrary inputs.
+* With 3 lambda / m sufficiently small and |r| <= 3 lambda m the bulk
+  uniqueness theorem of [F] fixes the trace by normal averaging and the
+  conditional kernels by disintegration. The graph and plane results
+  in Parts VIII and IX use this regime. The finite compact-cut criteria
+  of Definition 29.1 have not been extended to the entire infinite graph.
+* The weak side equations are tested under the joint law including the
+  interacting trace. Solvability for a prescribed arbitrary distribution
+  on the boundary and uniqueness for a surface equation with unspecified
+  side responses remain open in this account.
+
+Findings and changes
+
+1. Sections 34 to 37. Common approximation on the graph.
+
+   The revised proof closes the graph at radius R and sends R to infinity
+   as h decreases, with L >= c (1+R). For the exterior the deleted layer
+   can use up one extra mesh interval. Applying the barrier at distance
+   at most 2h gives the derivative bound on this side as well. Rotation
+   of the innovation at a fixed intermediate radius M localises the
+   conditional expectation. The finite net for the dependent shift is
+   chosen on a fixed ball before increasing M. This order makes the
+   compact trace coordinates sufficient uniformly along the exhaustion.
+
+   There is a second issue for the tests of the equations. Convergence of
+   the smooth harmonic lifts alone does not allow a rough random trace as
+   boundary data. Section 37 proves a bound on the discrete adjoint densities
+   by a constant times (1+|z|)^(-8). Area growth and the surface L^2 plus
+   L^1 test estimate then control the tails uniformly. On a fixed patch
+   the Gaussian covariance is compact, and (8.2) handles the dependent
+   correction. Applying (3.3) after these limits gives (12.1) in all three
+   experiments. The two contributions (14.1) also converge separately.
+   At fixed collar width use the product rule off the source and the bulk
+   L^2 test estimate. The bound (14.5) on the omitted collars is summable
+   uniformly in R. In particular the separating layer contributes zero.
+
+2. Sections 8 to 16. Test space, disintegration and fluxes.
+
+   Sampling L^2 equivalence classes at projected lattice sites is undefined.
+   Definition 12.1 now starts with smooth tests, compactly supported on
+   open sides. Completion concerns continuum pairings. Proposition 9.1
+   gives tightness in H^(-s) for s > 1 using bounded point evaluation in
+   H^u for 1 < u < s. For the compact adjoint error, first replace the
+   remainder at a fixed high precision. Local tightness and a fourth
+   moment bound then justify convergence in mean square.
+
+   The forward edge gradient satisfies the exact discrete energy identity
+   in Lemma 14.3. A centred first difference would lose control near the
+   edge of the frequency zone. The tested finite field equation uses the
+   original precision m^2. The independent record is averaged first.
+   In the force projection the full experiment hides the trace. A
+   posterior average of forecasts in (4.4) is essential.
+
+3. Sections 19 to 28. Recovering the nonlinear backward equation.
+
+   Lemma 20.1 needs the diagonal of the operator square. In physical
+   coordinates this is the integral of the squared row. The square of
+   the diagonal entry diverges as the mesh decreases. The revised bound
+   integrates (C_s^2)(0,0) <= c s^(-1/2). Proposition 20.3 averages the
+   bound for one common conditional variance over ball radii. This
+   supplies the missing factor of h in converting a surface sum to volume.
+
+   The integral condition (19.9) gives control at almost every precision.
+   Later precisions of finite cost and the tower property give bounds on
+   tests at each fixed precision in Lemma 25.1. The locally integrable
+   part of Z_T need not be continuous on X. In (27.6) truncate it at
+   height M before moving the pairing inside a time integral. The error
+   costs the integrated supremum bound times the L^1 tail on the compact
+   tube, which tends to zero in mean. This avoids assuming the stronger
+   terminal hypothesis of [F], Lemma 15.3.
+
+   For the sign in (26.6), the source of a Dirichlet test extended by
+   zero contains its outward derivative with a plus sign. Formula (19.11)
+   cancels the possible extra term for tests crossing the interface.
+   The drift estimate in Lemma 27.1 leaves q^(-1/16) after integration.
+   Applied to the transposed evolution of size T/q, the bound (27.3)
+   therefore gives a terminal contribution of order T^(-1/16)/q.
+   This proves selection before the bulk uniqueness theorem is invoked.
+
+4. Sections 29 to 33. Meaning of separate tests.
+
+   Here is a check on the logical direction of the claim. Given bounded
+   side observables A_i with |A_i| <= 1, put a_i = A_i - E[A_i | b].
+   Multiply the conditional product by 1 + epsilon a_- a_+, where
+   0 < epsilon < 1/4. It is a probability with the same conditional
+   marginals. The conditional expectation of A_- A_+ changes by
+
+       epsilon Var(A_- | b) Var(A_+ | b).
+
+   Where both variances are positive, the separate tests have no way
+   to detect this change. Definition 29.1 and the statement of Theorem
+   1.1 now specify the product rule directly. The example does not
+   contradict the Markov property proved for the constructed law.
+
+   In (29.6) one first obtains the weak directional derivative on smooth
+   multipliers. Bounded families and uniform convergence of the response
+   allow products with the other conditional expectation. In the proof
+   of (30.3), conditional probabilities must be approximated together
+   in the simplex. The dimension can affect the accuracy of the chosen
+   finite projection. It cannot enter the Lipschitz constant used there.
+   In Section 32 the weighted columns are summed before taking a mesh
+   limit, so the limiting surface sources are smooth. The estimate
+   q^(-3/16) in (29.8) is integrable against q^(1/8) dq/q as required.
+
+5. Sections 38 to 41. Plane observables.
+
+   The symmetry argument proves reflection positivity from the Markov
+   property and invariance. The Markov proof uses scalar lattice bounds.
+   In the energy computation the spherical average of the normal frequency
+   squared times the squared tangential Fourier transform is bounded by
+   2 pi ||a||_2^2. Conditional expectation given the free field handles
+   its dependence on the correction. The time average in Theorem 40.2
+   uses the uniform sum of overlapping mollifiers before the sensitivity
+   bound. This order supplies the form core.
+
+   In (41.3) the spatial outputs alone are localised in the chosen ball.
+   The multipliers have access to the initial trace and the full record
+   in the positive half-space. The process is built from the closed form
+   under the assumptions preceding Lemma 41.1. Rational heights suffice
+   for disintegration. In particular this test uses the normal evolution
+   computed from the candidate law.
+
+6. Sections 2 to 7, 20 and 35. Checks on the inputs.
+
+   The factor 6 lambda in the first tree of [BFS], (1.3)-(1.4), uses
+   lambda x^4/4 in the potential. At the next order the three pairings
+   give 3 (6 lambda)^2 / 2. For an independent check take one centred
+   Gaussian of variance s, and put a = lambda h^3 in the one-site rate
+   a x^4/4. Write S = E[x^2] in the perturbed law. At a = 0 from the
+   positive side the normalised Gaussian moment expansion gives
+
+       S       = s - 3 a s^3 + 24 a^2 s^5 + O(a^3),
+       E[x^4]  = 3 s^2 - 24 a s^4 + 297 a^2 s^6 + O(a^3).
+
+   Indeed the coefficients come from the moments of x^(2j), equal
+   to (2j-1)!! s^j, by expanding numerator and denominator separately.
+   The remainder is bounded by the next Gaussian moment times a^3
+   since the rate is nonnegative. Hence
+
+       E[x^4] - 3 S^2 + 6 a S^4 = 54 a^2 s^6 + O(a^3).
+
+   This agrees with the upper coefficient in (5.3) after factoring out
+   lambda. The bound on general cut graphs uses the skeleton inequalities.
+
+   The external field comparison in [BD], Proposition 2.4, (2.18),
+   is entrywise on covariances. The high precision estimate uses
+   Lemma 4.5(i) with the original subtraction. In Lemma 35.1 the
+   all-scale input from [BD], Lemma 4.5(ii), (4.61), is applied first
+   at matching mass. Variation of the finite shift comes afterwards,
+   using the fourth cumulant sign and the continuity bound in (35.2).
+   It would be unjustified to apply the matching-mass result directly
+   to an arbitrary shifted mass.
+
+   The accompanying finite checks are in numerics/phi4-trace-gluing.
+   finite.py compares direct and projected forecasts, the backward force,
+   two integration by parts identities and both derivatives. The largest
+   absolute discrepancy was below 1e-12. Three deliberate changes gave
+   discrepancies above 0.009. skeleton.py compares connected and cut
+   chains, the external field bound and (5.3). At lambda = 0.0001 the
+   maximal observed ratios of the remainder to its bound were 0.999207
+   and 0.999669 respectively. These checks concern finite algebra only.
+
+Independent internal reviews covered Sections 1-7 and 19-22, Sections
+8-13, 17-18 and 34-37, Sections 14-16, 23-28 and 32, and further passes
+on Sections 29-31, 33 and 38-41. The changes were combined and checked
+against the statements and selected input results. The cited bulk analysis
+of [F] and [U] and the correlation inequalities remain mathematical inputs.
+The scope limitations in the previous record continue to apply.
+
+SHA256 of native source and PDF
+
+382f9b47d33c20d35b79e0bba7c7f74d8767d23ebeb1e98ea926ad9b8d507573  phi4-trace-gluing.tm
+8ab2eb2a122a9ecac1c6d2f37b2a84082f7436fce5e419b4585008c169d402c7  phi4-trace-gluing.pdf

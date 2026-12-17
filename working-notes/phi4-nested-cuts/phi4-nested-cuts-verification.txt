@@ -1,0 +1,40 @@
+A second cut with the outer trace fixed
+Technical verification of the working note, 17 December 2026
+
+The native TeXmacs 2.1.4 build used the project style, with the
+source in Cork encoding. Three passes in an isolated profile each
+produced 54 A4 pages. The last two pdftotext -layout files agree
+byte for byte. The text also agrees with the visually reviewed
+edition before the nonbreaking space correction. All pages were
+rendered and inspected. No word box crossed the horizontal limits
+of 52 and 543 points. There were no unresolved markers or stray
+formula delimiters. The first run logged a font substitution
+warning. The PDF embeds the TeX Gyre Pagella text and math fonts.
+
+The structural, delimiter and spacing scans covered the native tree.
+The single bars indicate restrictions, conditioning or relative
+entropy. There are no plain leq or geq tags. The 172 labels are
+distinct. All 141 distinct reference targets resolve. Citations
+and bibliography have the same six keys B, D, E, F, G and P.
+
+A local test used the built-in TeXmacs HTML exporter because the
+personal max-html plugin was unavailable. In the preview only,
+104 equation identifiers omitted by the exporter were supplied
+from the native references. There are 203 distinct identifiers and
+638 links, all internal and resolved. The 2299 MathJax checks passed.
+The preview is separate from the HTML edition of the collection.
+
+SHA256 of the extracted text
+fde60ff7a08edd4bacce79e24427cd849607b636c90b7bbfd6ffcdb1036cd78c  pdftotext -layout
+
+SHA256 of this working note
+eede222962cec97b3531c6332b3e06c756b31172da2439b4e1d162da0ec286ad  phi4-nested-cuts.tm
+5cd1b632cb0b990b17786feedf293c6691afd87ef4265feb947ad068e4e666fb  phi4-nested-cuts.pdf
+
+SHA256 of companion sources at review
+382f9b47d33c20d35b79e0bba7c7f74d8767d23ebeb1e98ea926ad9b8d507573  ../../phi4-trace-gluing.tm
+b844a40d3aa62598e56319ccdd80778d20137d0a27e45ceb17be8b65e8bdea86  ../../fractional-phi4-ds-fbsde.tm
+bf7fb92d0105ce1a5ae4a7aa7f9f0345566b373018f7553c6c7f08b922c49dae  ../phi4-boundary-forces/phi4-boundary-forces.tm
+286fe4e68e68280aa7308eb41d91b7c1f2dbace26613bb7916352fd450ac706e  ../phi4-dirichlet-uniqueness/phi4-dirichlet-uniqueness.tm
+fa711f1cf4a80ac21cc8c7c44ec4600dec4cb436fd4e727a0e9faacf9b99ef31  ../phi4-gaussian-traces/phi4-gaussian-traces.tm
+439f8521ff3aea903c24d163e7677e0011a928555bed89e2f312895bafb7f4d1  ../phi4-fixed-traces/phi4-fixed-traces.tm

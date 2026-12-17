@@ -1,0 +1,35 @@
+The surface equation for the quartic field
+Technical verification of the working note, 17 December 2026
+
+The native TeXmacs source uses Cork encoding and the style link
+resolves to the repository package. The isolated build used a font
+alias for the unused index header. TeXmacs logged a font substitution
+warning. All 60 pages were rendered and inspected.
+
+Three genuine TeXmacs 2.1.4 passes produced 60 A4 pages each.
+The last two pdftotext -layout outputs are identical. Checks for
+unresolved markers, stray formula delimiters and word boxes outside
+52 to 543 horizontal PDF points found no errors.
+
+There are 162 distinct labels, 135 distinct reference targets and
+matching citation and bibliography keys B, D, F, G. The structural,
+paired delimiter and spacing checks passed. Single bars in formulas
+denote conditioning or restriction. No plain leq or geq tags occur.
+
+An isolated HTML preview used a local compatibility package. The
+preview had 193 unique IDs and 593 links, no broken internal references
+and 2623 MathJax formula checks with no error. The preview is separate
+from the published HTML collection.
+
+SHA256 of the extracted text
+e0afe9183c0d4f57d5f0e893e904fd73a46d4d5206487ac72bd37fe5380a1808  pdftotext -layout
+
+SHA256 of this working note
+fa711f1cf4a80ac21cc8c7c44ec4600dec4cb436fd4e727a0e9faacf9b99ef31  phi4-gaussian-traces.tm
+297c57226ac257e316c0eaf7730a95cbe16cac3b706ac836785e77e76bdbf7fd  phi4-gaussian-traces.pdf
+
+SHA256 of companion sources at review
+382f9b47d33c20d35b79e0bba7c7f74d8767d23ebeb1e98ea926ad9b8d507573  ../../phi4-trace-gluing.tm
+b844a40d3aa62598e56319ccdd80778d20137d0a27e45ceb17be8b65e8bdea86  ../../fractional-phi4-ds-fbsde.tm
+bf7fb92d0105ce1a5ae4a7aa7f9f0345566b373018f7553c6c7f08b922c49dae  ../phi4-boundary-forces/phi4-boundary-forces.tm
+286fe4e68e68280aa7308eb41d91b7c1f2dbace26613bb7916352fd450ac706e  ../phi4-dirichlet-uniqueness/phi4-dirichlet-uniqueness.tm

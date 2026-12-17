@@ -1,0 +1,62 @@
+Conditioning the quartic field on its trace
+Mathematical review of the working note, 17 December 2026
+
+Scope
+The hypotheses are an unaveraged periodic subsequential trace law in
+[G] and the moment, trace and interior conditions in Definition 1.1.
+Theorem 1.2 is a statement about kernels almost everywhere for this
+law. The exterior uses small coupling with the mass restriction of [G].
+The bounded-side argument allows all positive couplings and fixed finite
+mass inputs. Theorem 11.1 also allows all these parameters.
+
+Independent internal mathematical reviews covered the following
+ranges. The bounded-side extension was reviewed again separately.
+
+Sections 1 to 3
+The extra experiment in Lemma 2.1 serves only to obtain the interior
+martingale formula. The traces may differ in that calculation. In
+Proposition 3.1 the harmonic lift cancels for the common trace and the
+forward equation cancels the innovation. The two histories need not be
+a single filtration in which both forecasts are martingales.
+
+Sections 4 to 6
+The positive ordered propagators preserve a function vanishing linearly
+at the boundary up to the mesh correction. The high precision estimate
+has integrable excess over 1/s. At bounded precision the bounded block
+uses a local row bound. The exterior needs the global estimate in [G].
+The future coupling handles a signed, observation-dependent change of
+record. The conditional estimates precede the average in the original
+experiment.
+
+Sections 7 to 10
+Boundary vectors are coupled via the surface quadratures. The limiting
+original filtration omits additional variables from the candidate. The
+innovation and projection identities are tested before the grid limit.
+At fixed terminal precision the collar cost times the vanishing factor
+is O(T^(-9/16-15/32)). The two propagations together cost O(T).
+Taking the high precision limit last gives the gain T^(-1/32). The
+strong representation follows from projections onto the input past.
+
+Sections 11 and 12
+The surface estimates use the sum of the separate forces in [B].
+The finite likelihood calculation bounds the difference of two
+projected drifts in the direction of the record difference. The
+integrated coefficients are tight. No exponential moment of the
+random Gronwall factor is used. The surface experiment runs to its
+endpoint before the two sides are sampled. The bulk innovation is
+computed in the smaller history of the joined record.
+
+Limitations
+Neither pointwise uniqueness at each deterministic boundary value nor
+selection of the trace law by a scalar surface equation alone is claimed.
+The note depends on [G], [F], [B] and the cited finite comparison result.
+This is a research draft with internal checks.
+
+SHA256 of this working note
+286fe4e68e68280aa7308eb41d91b7c1f2dbace26613bb7916352fd450ac706e  phi4-dirichlet-uniqueness.tm
+303562abecb6ab5cad3c5021934d5946380f73e316f43ba9fac67b740110665e  phi4-dirichlet-uniqueness.pdf
+
+SHA256 of companion sources at review
+382f9b47d33c20d35b79e0bba7c7f74d8767d23ebeb1e98ea926ad9b8d507573  ../../phi4-trace-gluing.tm
+b844a40d3aa62598e56319ccdd80778d20137d0a27e45ceb17be8b65e8bdea86  ../../fractional-phi4-ds-fbsde.tm
+bf7fb92d0105ce1a5ae4a7aa7f9f0345566b373018f7553c6c7f08b922c49dae  ../phi4-boundary-forces/phi4-boundary-forces.tm

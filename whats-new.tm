@@ -40,6 +40,15 @@
   </news-item>
 
   <\news-item>
+    <with|font-series|bold|17 December 2026> \<cdot\>
+    <with|font-shape|italic|proof revision><next-line><with|font-series|bold|<hlink|The
+    three equations on an unbounded graph|phi4-trace-gluing.tm#sec:graphsystems>>
+
+    The revised proof specifies the boundary tests and obtains all three
+    terminal forces along the same sequence of closed surfaces.
+  </news-item>
+
+  <\news-item>
     <with|font-series|bold|16 December 2026> \<cdot\>
     <with|font-shape|italic|edition><next-line><with|font-series|bold|<hlink|The
     entry page by model|index.tm>>
@@ -75,6 +84,26 @@
     three-dimensional full-space limits are subsequential. These research
     accounts have undergone internal review. External mathematical review is
     pending.
+  </news-item>
+
+  <\news-item>
+    <with|font-series|bold|16 December 2026> \<cdot\>
+    <with|font-shape|italic|extended research
+    note><next-line><with|font-series|bold|<hlink|Gluing and reconstruction
+    from a plane|phi4-trace-gluing.tm#thm:separate>>
+
+    The converse uses separate tests on each region. At small coupling the
+    trace on a plane gives reflection positivity and the energy form of
+    normal translations.
+  </news-item>
+
+  <\news-item>
+    <with|font-series|bold|16 December 2026> \<cdot\>
+    <with|font-shape|italic|research note><next-line><with|font-series|bold|<hlink|Gluing
+    the quartic field across a smooth surface|phi4-trace-gluing.tm#thm:main>>
+
+    A boundary estimate and a Gaussian coupling give the Markov property for
+    the scalar field. Observing the glued field recovers the bulk innovation.
   </news-item>
 
   <\news-item>

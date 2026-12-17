@@ -1,0 +1,367 @@
+The domain Markov property in full space
+Mathematical review of the working note, 17 December 2026
+
+The first record covers the 76-page edition. The final addendum
+covers the revised 78-page edition and gives the current hashes.
+
+Scope and method
+
+The field is the ordinary massive real scalar field in three dimensions.
+The definition is the quantitative one in [F] at sigma one, depth four,
+with m and lambda positive and r real and finite. The subtraction is
+(2.4) of this note. No assertion about all solutions of a formal system
+of identities for moments is intended.
+
+Independent read-only reviews of the draft covered Sections 1 to 4,
+5 and 6, 7 to 10, 11, 12, 13 and 14, 15 to 17, 18 and 19, 20 and 21,
+22 and 23, the reconstruction argument in 24 and 26, the collar in 25,
+the revised rates and limits in 26 and 27, each of 28, 29, 30 and 31,
+the mixture example in 32, the separate arguments in 33 and 34,
+35 and 36, 37 and 38, and 39 and 40. The section numbers here refer
+to the final order. Reviewers worked from draft passages and companion
+statements supplied to them. The edits were applied centrally by
+scripts checking that each passage occurred exactly once. A further
+check compared the uses of the hypotheses, estimates and reference
+numbers with the local companion texts.
+
+This is an internal mathematical audit. It does not certify the
+construction in [F] or redo all of [G], [B], [D], [E], [P] and [N].
+In particular the proofs use auxiliary periodic grids, finite scalar
+ferromagnetic comparisons, the deterministic inverse at high precision,
+and the bounded Dirichlet construction.
+
+Sections 1 to 7
+
+The order of the quantifiers in Theorem 1.1 matters. The bulk law is
+chosen first. A sufficiently high precision for uniqueness of the
+continuation can be fixed without bounds particular to this law. In
+Lemma 4.1 the differentiated ordered exponential and the differentiated
+inverse both contribute. Their terms can be estimated after the
+cancellation in the defect. In Proposition 4.2 the difference in the
+forward inputs starts at zero. This is what permits the unweighted
+estimate on the difference despite the growth of the individual data.
+The posterior is computed at the actual smoothed record. Its grid linear
+field is obtained by applying the grid precision operator to the sampled
+smoothed record. The grid posterior need not be a restriction of the
+given law. The comparison is made in the same future innovation.
+
+Conditional expectations in Section 6 pass through the iterations with
+the independent future increments held in common. One cannot in general
+pass a conditional mean by weak convergence. The recovery of the endpoint
+uses an additional finite interval, followed by its length tending to
+infinity. The improved moment bound and the decomposition in Section 7
+give a common trace by normal averaging, with a dependent regular
+correction. They require no original stationarity assumption.
+
+Sections 8 to 11
+
+The ball estimate at large precision is independent of the imposed
+linear field. First reveal finitely many opposite tests and pass by
+duality. The passage from a tested estimate to an interior supremum
+uses later precisions, conditional expectation and a spatial net with
+a high moment order. It is important here that the deep interior at
+the starting precision stays inside the later interiors. A bounded
+exterior change of density in (10.2) leaves the trace law fixed and
+preserves the observation noise. The changed law still satisfies the
+bounded interior prescription by projection. Its identification uses
+the averaged uniqueness in [P]. Local equivalence and the completed
+germ follow by enclosing the region and using [N] and [G].
+
+For the converse the mixture argument of Lemma 11.1 obtains uniform
+estimates by translating to one ball. Lemma 11.2 uses only the cube
+moment bound in its approximation by smoothing. Proposition 11.3
+projects from the full record with the exterior signal given. The
+omitted layer has vanishing norm on compact tests. The sum over the
+cover converges since the moment order times the weight exponent is
+larger than three. No uniqueness in an unbounded domain enters.
+
+Sections 12 to 14
+
+The low starting precision for the tube is the reciprocal width.
+In the stochastic increment estimate the mesh limit at fixed
+precisions precedes the choice of the terminal precision as the
+inverse cube of the width. This leaves a bound of order width to
+the power 1/8 in mean square norm. The two initial responses have
+separate limits by dyadic summation. The normal derivative of a test
+has opposite signs on the two sides. The sum in the integration
+by parts identity is the free trace precision less the two responses.
+
+The volume innovations are independent conditionally on the common
+trace and their laws do not depend on it. After joining, the full
+innovation includes the integral of the revealed forecast minus
+its projection. The boundary observation is hidden. The backward
+values on tests with a layer removed must also be projected. The
+expected squared maximum of the error is bounded by a constant
+times width to the power 1/4 on arbitrary finite time lists.
+At a continuous version this controls the path supremum. The
+finite terminal formulation retains its conditional bridge law.
+
+Sections 15 to 19
+
+In (15.3) the values on successive enclosing surfaces are related by
+the bounded Dirichlet equations of [N]. Uniformity is required for
+the induced laws on the covering balls. Disintegration in (15.6)
+then reconstructs the exterior on each bounded middle region.
+In Section 16 the reverse and forward conditional densities use
+different reference measures. The ratio is normalised at fixed outer
+value before averaging. Equivalence to the interacting reference
+follows from [N], with no assertion of equivalence to a Gaussian.
+
+Theorem 17.1 fixes responses of a realising pair of kernels. It
+uses absolute continuity with respect to the interacting reference,
+positivity of the one dimensional conditional densities and the
+trivial modal tail on the compact surface. It does not prove that
+two exterior kernels have the same responses. The proof of closure
+in Section 18 uses a linear identity on an enlarged observation
+space. Bounded changes by spatial tail densities preserve the
+interior estimates by Proposition 11.3. Conversely, likelihood
+ratios of dominated states are measurable at infinity. The limit
+in (19.1) recovers the extreme component from enclosing traces.
+
+Sections 20 to 23
+
+Continuity of the restarted posterior for deterministic inputs and
+the exponential tilt identity are established before the use of a
+single forecast. Equation (21.1) includes the expected future defect.
+The conditional mean on each scalar measurement line determines
+the normalised Laplace transform there. In (22.1) the law of the
+smoothed record is the only unknown. The multiplier argument uses
+a conditional equation on lines and cutoff before differentiating
+the posterior integral. It recovers independent Gaussian noise.
+The common moment bounds then give the required bulk integrability.
+
+The localisation in Section 23 is for the raw record. The square
+root of a finite coordinate density is estimated under the product
+reference. The tail of the local forecast energy controls the
+Hellinger approximation. Invariance under translations of finitely
+many coordinates gives the reverse absolute continuity. The spatial
+tail equality at high precision uses the common posterior under a
+bounded change of the bulk law at infinity.
+
+Sections 24 to 27
+
+The Hilbert space criterion requires finite expected squared norm
+of the forecast at arbitrarily late finite times. The extra unit
+of observation controls the largest directional second moment,
+uniformly in the rank. It does not require finite second moment of
+the spatial norm of the signal. The compact cut creates a separate
+singularity. Subtract the known massive harmonic lift before applying
+the criterion. On a shell of width r the first moment costs r to
+the power 5/8. Interpolation with the integrated eighth moment
+costing r to the power 1 minus 8 times 11/20 gives the positive
+power 1/20 in (25.1). The uncorrected estimate fails even locally.
+
+In Theorem 26.1 rates decrease only outside the prescribed ball.
+They are strictly positive. After the change of rate the equations
+are strong for each chosen state. Brownian scaling is applied to
+the records separately on each annulus and the projections are
+recomputed. This restores the ordinary equation in law. The
+conversion can use arbitrarily late times far away. Proposition 27.1
+distinguishes coupling by measurements from coupling by innovations.
+Its iterated squared difference equals twice a conditional variance.
+
+Sections 28 to 32
+
+The estimate at infinity in (28.2) is integrated over an annulus.
+A pointwise bound independent of the position would be insufficient.
+Revealing the enclosing ball and estimating the response at each
+edge gives the factor h squared that compensates the number of
+boundary sites. At low precision the diagonal loss comparison is
+with a small bounded ball. No low precision exterior estimate at
+general coupling is assumed. The collar and annulus estimates
+leave the exponent 2 + 1/50 for the norm in (28.1).
+
+Comparison with the uncut continuation uses a compact lift and
+weighted estimates before the weight is removed. Centring before
+taking the directional variance is necessary in infinite volume.
+For the two copies in Theorem 30.1 the first measurement noise is
+Brownian in the enlarged filtration by conditional independence of
+histories and future innovation increments. The stopped shifts have
+bounded energy. The resulting density bounds and the moment strictly
+above one in (29.4) allow passage from finite coordinate derivatives
+at random inputs. The common exterior version integrates over the
+missing bounded experiment with its known datum.
+
+The single time criterion uses the martingale property after
+projection to the innovation history. The identification of the
+initial germ uses equivalence with a product after removing a
+bounded part of the exterior, with the known harmonic term subtracted.
+Interchanging an intersection and the addition of the trace sigma
+field needs this equivalence. The obstruction in Section 32 is
+conditional on coexistence and does not prove coexistence. Triviality
+of the initial germ alone is not proved sufficient for strength.
+
+Sections 33 to 35
+
+The finite susceptibility test concerns a periodic subsequential
+limit or its rotation average. In the response test the radius is
+fixed before taking the mesh limit. Local mass bounds propagate
+the eighth displacement moment on the block from high precision.
+The boundary estimate supplies one additional mesh factor. In the
+reverse implication contraction of a row controls an exponential
+moment on the period. For uniqueness one approximating sequence
+suffices. Apply its posterior to the projection of each candidate
+record. In the backward and forward estimates the amplification
+at a fixed earlier time grows at most linearly in the final
+precision. The error of order final precision to the power -3/2
+up to logarithms tends to zero even after this amplification.
+Take the mesh limit first. Only after uniqueness is the common
+bound extended to all sequences.
+
+Section 35 specifies which low precision estimates in the companion
+arguments can be replaced by the exponential row bound. The large
+absolute r assertion uses the quadratic shift in (35.1). No numerical
+threshold or necessity of the criterion for uniqueness is claimed.
+
+Sections 36 to 40
+
+Both sides of the graph may be unbounded. The first two derivatives
+of the graph function are bounded. The decay estimate (36.1) uses
+a heat kernel at high precision followed by the mass comparison,
+so the small coupling positivity assumption for a different estimate
+in [G] is not needed here. The finite patch comparison restricts the
+innovation of the full experiment. Integrating the squared kernel
+across the patch boundary on a surface requires a sum over rings.
+Bounding it by a diagonal supremum would lose uniformity in the mesh.
+
+In Section 38 the discarded measurements are replaced by a Gaussian
+observation with the corresponding free covariance on the surface.
+The entropy bound uses the same latent pair in the two experiments
+and permits dependence of the correction on the free field. The
+estimate is on laws of records with their initial data. An additional
+time increment in (39.1) identifies the forecasts from those laws.
+Martingale left sums control the integrated forecasts. Strength on
+a fixed patch identifies the joint limit driven by the restricted
+innovation, then the patches exhaust the region.
+
+For a compact surface direction the extension can be a compact
+bulk test. The correction in (40.1) cancels the change of extension.
+The normal terms cancel in the sum. Under finite susceptibility
+the resulting trace equation is for the marginal of the unique
+bulk law. Selection among arbitrary proposed laws on the infinite
+surface is left open. For a plane the reflection form is an inner
+product of conditional expectations. Its factorisation uses no
+lattice reflection positivity argument. The construction of the
+law and proof of separation still use the finite comparisons.
+
+SHA256 of this working note
+b929871de325e590c42a2eba7f902c93790364c05f0209f381350caea15a70c5  phi4-markov-characterisation.tm
+cd27e400842339207a61875aa6034fc64c7b21ad03cd26f27ad21a7f043b3114  phi4-markov-characterisation.pdf
+
+SHA256 of companion sources at review
+382f9b47d33c20d35b79e0bba7c7f74d8767d23ebeb1e98ea926ad9b8d507573  ../../phi4-trace-gluing.tm
+b844a40d3aa62598e56319ccdd80778d20137d0a27e45ceb17be8b65e8bdea86  ../../fractional-phi4-ds-fbsde.tm
+bf7fb92d0105ce1a5ae4a7aa7f9f0345566b373018f7553c6c7f08b922c49dae  ../phi4-boundary-forces/phi4-boundary-forces.tm
+286fe4e68e68280aa7308eb41d91b7c1f2dbace26613bb7916352fd450ac706e  ../phi4-dirichlet-uniqueness/phi4-dirichlet-uniqueness.tm
+fa711f1cf4a80ac21cc8c7c44ec4600dec4cb436fd4e727a0e9faacf9b99ef31  ../phi4-gaussian-traces/phi4-gaussian-traces.tm
+439f8521ff3aea903c24d163e7677e0011a928555bed89e2f312895bafb7f4d1  ../phi4-fixed-traces/phi4-fixed-traces.tm
+eede222962cec97b3531c6332b3e06c756b31172da2439b4e1d162da0ec286ad  ../phi4-nested-cuts/phi4-nested-cuts.tm
+
+
+17 December 2026. Second review of the 78-page text
+
+Result and scope
+
+The review covered Sections 1 to 40 of the ordinary massive one-component
+model. It found no defect requiring a change to a theorem or parameter
+range. The proof of Proposition 18.1 needed a distinction between two
+potentials. Other revisions make the measurability, conditioning and order
+of limits explicit. This is an internal review conditional on the cited
+companion results. It does not independently establish the construction
+in [F] or certify all the estimates used there.
+
+Separate read-only reviews covered Sections 1 to 7, 8 to 14, 15 to 19,
+20 to 23, 24 to 27, 28 to 32, 33 to 35, 36 to 38 and 39 to 40. Reviewers
+used the manuscript passages and selected companion excerpts. The
+revisions were applied centrally with unique matches. The theorem
+statements, hypotheses and equation numbers remain unchanged.
+
+Findings and changes
+
+1. Section 18, page 32. The scalar Hessian of the tree interaction at
+   t y is 3 lambda t^2 y^2. Its integral from zero to one is lambda y^2.
+   The smaller potential lambda y^2/3 in [F], Lemma 16.2, is the
+   comparison used in the bound. Positivity compares the two inverses
+   in the required direction. Cauchy-Schwarz for the larger positive
+   inverse and the absolute Neumann bound still give (18.2). No change
+   to the constant is needed.
+
+2. Sections 4, 20 and 24, pages 8, 36 and 43. Spatial smoothing gives
+   a jointly measurable density of the progressive bounded input.
+   The endpoint recovered from record increments on dyadic lengths
+   has summable mean-square errors on each test. A countable family
+   and a Borel inverse recover the field itself. For reconstruction
+   from a driving past the limits use only times strictly to the left
+   of the evaluation time. Assigning a default at a failed limit does
+   not require inspecting future values.
+
+3. Sections 13 and 14, pages 22 to 26. The two outward normal derivatives
+   of a global smooth extension cancel. The term remaining in (13.6)
+   has the minus sign. The expected squared maximum in (14.5) costs
+   order delta^(1/4) by (12.1) and the martingale maximal inequality.
+   Smooth surface tests suffice for the observation sigma field.
+   The converse in the finite clock retains both the independent bridge
+   condition and the requirement that the Brownian driver be the
+   innovation of the observed path.
+
+4. Sections 25 to 31, pages 44 to 60. The weighted integral of a test
+   bounded by one on a fixed bounded collar is uniform over the list
+   in (25.5). The powers in the interpolation for (28.1), before the
+   p-th root, are -7.93 on a large annulus and 0.0485 on a small shell.
+   Both dyadic sums converge. In the coupling in Theorem 30.1 the
+   second history through s, conditioned on the entire first experiment,
+   uses only the common data through s. This checks the filtration in
+   which the first measurement noise is Brownian. The proof now
+   details the first moment passage and common subsequence in (30.4).
+
+5. Sections 33 to 40, pages 61 to 77. The factor d+h in (33.9) gives
+   a response at most a constant times R^(-6) after summing crossing
+   edges. Fix the radius before taking the mesh limit. The posterior
+   comparison uses a fixed terminal precision T before passing to the
+   mesh limit. The factor of T in (34.5) leaves T^(-1/2) times powers
+   of the logarithm. For the exterior extension [D], Section 4 also
+   covers precisions above the inverse squared mesh. The graph proof
+   now separates the truncation, finite net, intermediate radius and
+   closing radius in the use of [G], Section 37. The area of a ring of
+   possible roots of an omitted pair on a surface patch costs O(k r)
+   on a shell of radius r. The weighted contribution is O(k^(-7) r).
+   Section 39 needs convergence with the innovation, obtained by
+   comparing full and restricted forecasts through an extra observed
+   increment and using strength on each fixed patch.
+
+Checks on dependencies
+
+The review compared the high precision use of [F], Sections 11 and
+13 to 17, with the original mass anchors. It checked the conditional
+change of law in Section 10 against the averaged problem in [P],
+Proposition 3.1. The uses of [N], Propositions 6.2 and 16.1, concern
+local equivalence and the tail of the surface modes, respectively.
+For the graph, [G], Sections 35 to 37 supply the localisation and
+conditional kernel arguments. The finite-field comparison at arbitrary
+linear sources and the high precision estimate used by [G] were
+checked against Bauerschmidt and Dagallier, Proposition 2.4 and
+Lemma 4.5(i), including (4.80), https://arxiv.org/pdf/2202.02295.
+
+Limits of the conclusions
+
+The bulk class is the quantitative class of [F] at sigma one. The
+bounded-side uniqueness is for the indicated admissible data. The
+all-coupling compact-cut result gives the ordinary gluing in law.
+Changing rates at infinity gives three strong observations. Conversion
+to uniform precision can use arbitrarily late exterior measurements.
+At unit rate, strength from a trivial initial germ alone remains open,
+as do coexistence and selection among arbitrary laws on an infinite
+surface. The graph result here uses finite susceptibility. Plane
+reflection positivity follows by conditioning in the continuum once
+separation and invariance hold. The proof of those inputs uses finite
+comparisons. The finite numerical checks recorded with this edition
+test algebra and normalisations only.
+
+SHA256 of the revised working note
+61ca504eab2bc72d2fe17985218d587db5daaaed90c3c6fb8b82300eb2332fad  phi4-markov-characterisation.tm
+19f49b080e044679278f93346898d8b0882284b3f84d87640fa31764c5ae01b1  phi4-markov-characterisation.pdf
+
+SHA256 of finite checks at review
+3369c03a2686a33584a5528501b1f84b1a7871e3d03299833365fe677b979102  ../../numerics/phi4-trace-gluing/finite.py
+43c4e5cee008f78066311bffb2dba24a06a0f723389436f0d9ccfd5f06c52907  ../../numerics/phi4-trace-gluing/skeleton.py
+60d0e767e81f42dbfd5fbb49d43d546e65cc9c69b2f8b61c3b2f73d0072903d5  ../../numerics/phi4-trace-gluing/markov.py

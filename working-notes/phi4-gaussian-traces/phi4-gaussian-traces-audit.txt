@@ -1,0 +1,103 @@
+The surface equation for the quartic field
+Mathematical review of the working note, 17 December 2026
+
+Scope
+The surface is a fixed smooth compact separating boundary in three
+dimensions. The scalar field, regulator and mass subtraction are those
+of [F] and [G]. The exterior, the scalar selection theorem and Part IV
+use the small coupling and finite mass input restrictions of Section 1.
+The bounded Dirichlet problem allows every positive coupling.
+
+The arguments depend on the earlier estimates of [F], [G], [B] and [D].
+The reviews checked the applications of those results. They do not
+provide an independent reconstruction of all four works.
+
+Independent internal mathematical reviews covered the successive
+sections. A second review across sections covered Sections 1 to 7,
+8 to 14 and 15 to 25. Section 26 was reviewed separately.
+
+Sections 1 to 7
+For any trace law in the free comparison class, obtain the correct
+normal averages using a late finite-energy change of the uncut driving
+path at fixed precision before the high precision limit. Control of
+the density need only hold at this fixed precision. The grid estimate
+for a changed record applies even to correlated boundary data. The
+zero-boundary comparison on the bounded side uses local row bounds.
+The exterior uses the small coupling estimate. The proof chooses a
+smooth partition of unity on the cover of the cut. The joint history
+retains both records, their common drivers and the initial variables.
+The original and changed forecasts project separately into their own
+histories. A candidate's additional variables are kept out of the
+joint history in the comparison. Mixtures of initial laws allow a
+common version of the conditional endpoint kernel.
+
+Sections 8 to 14
+The resolvent derivative cancels the increment of the harmonic lift
+for unequal traces. After transfer of the change to the strip, the
+leading term is a centred square of the uncut Gaussian process times a
+possibly dependent change. Freeze that change on small cubes and use
+Cauchy-Schwarz and the Gaussian fourth moment separately on each cube.
+The exponent left over from replacement is positive. The force limits
+are first absolute moment estimates averaged over the surface. The
+finite covariance identity includes its terminal covariance term.
+In differentiating at the original separating values the widths down
+to mesh to the power 3/4 obey the required relation to precision. A
+truncated polynomial and positive association treat the last layers.
+For shifted data, first take the smaller width to zero before increasing
+the precision of the innovation shift. The return to a fixed width
+has a common bound. This order also permits a finite list selected
+using the random change of trace.
+
+Sections 15 to 18
+Disintegration along a smooth direction gives a density with integrable
+weak derivative. It suffices for the product rule before proving the
+density strictly positive. The two conditional covariances and the
+initial means recover both mixed responses. Check the sum of outward
+normal derivatives using the single layer, then project the two forces
+to verify the prediction condition in [G]. This step closes the scalar
+surface equation without assuming an extra equation on mixed products.
+The proof of triviality of the tail of the chosen modes uses the full
+gluing criterion under bounded conditioning. It makes no closure
+assumption on the comparison class under this conditioning.
+
+Sections 19 to 22
+The selected law supplies a competitor for the finite programmes and
+a uniform bound on their optimal costs. The second moments needed
+for the partition test are obtained with two pairs of conditional
+replicas and a single translation density. Compactness of the changes,
+a common free marginal and continuity under changes of a fixed trace
+give convergence at fixed width before sending the width to zero.
+The finite surface equation uses the same Brownian motion in its
+finite part and the linear reconstruction.
+
+Sections 23 to 26
+The proof of [G], Proposition 31.3, already includes all endpoint
+coordinates beyond a fixed collar in the enlarged variance estimate.
+The uniform bound gives compactness at each fixed smooth shift and
+convergence in variation at bounded observation times. Quasi-invariance
+gives domination of these observation laws. The density martingales
+compare forecasts on a single record space in probability. On the
+space with the same three drivers each forecast on its own record
+converges in mean square of the supremum on bounded intervals. Coupling
+the side innovations precedes identifying the surface innovation.
+The initial response columns converge in a moment of order strictly
+larger than one. The integrated forward error tends to zero through
+infinite time. The backward error is controlled on bounded intervals.
+
+Limits
+The assertions concern prescribed laws and their almost sure versions.
+No Gaussian density of the selected trace, converse to the terminal
+fixed point alone, computational rate or convergence at a specified
+exceptional deterministic trace is claimed. The proof uses the prior
+bulk existence and uniqueness results and finite ferromagnetic bounds.
+This is a research draft with internal checks.
+
+SHA256 of this working note
+fa711f1cf4a80ac21cc8c7c44ec4600dec4cb436fd4e727a0e9faacf9b99ef31  phi4-gaussian-traces.tm
+297c57226ac257e316c0eaf7730a95cbe16cac3b706ac836785e77e76bdbf7fd  phi4-gaussian-traces.pdf
+
+SHA256 of companion sources at review
+382f9b47d33c20d35b79e0bba7c7f74d8767d23ebeb1e98ea926ad9b8d507573  ../../phi4-trace-gluing.tm
+b844a40d3aa62598e56319ccdd80778d20137d0a27e45ceb17be8b65e8bdea86  ../../fractional-phi4-ds-fbsde.tm
+bf7fb92d0105ce1a5ae4a7aa7f9f0345566b373018f7553c6c7f08b922c49dae  ../phi4-boundary-forces/phi4-boundary-forces.tm
+286fe4e68e68280aa7308eb41d91b7c1f2dbace26613bb7916352fd450ac706e  ../phi4-dirichlet-uniqueness/phi4-dirichlet-uniqueness.tm

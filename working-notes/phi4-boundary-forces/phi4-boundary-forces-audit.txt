@@ -1,0 +1,51 @@
+The boundary forces of the quartic field
+Mathematical review of the working note, 17 December 2026
+
+Scope
+Theorem 1.1 uses the periodic limits and estimates in the revised 85-page
+companion [G]. The surface is smooth and compact. The estimate for the
+two separate responses allows any positive mass and positive coupling
+and any fixed real finite mass input. The small-coupling restriction
+belongs to the uniqueness conclusion of Corollary 6.1.
+
+Three independent internal reviews were incorporated before typesetting.
+
+Sections 1 and 2
+The surface measurement and forecast have their own definition before
+the terminal representation is proved. In Lemma 2.1 the comparison
+precision is deterministic. The mesh tends to zero first at fixed
+precision and fixed test. The enlarged observation history contains
+the separating values needed to evaluate the trace quadrature.
+
+Sections 3 and 4
+The positive majorant carries the two differences in the regular part of
+the force. The weighted sixth moment suffices for the second moment in
+(3.4). The increment estimate is summed only to a finite precision.
+The two ranges of strip widths give a summable bound, uniform in the
+surface point, and the same estimate compares different profiles.
+Mean-square continuity in the source point does not imply sample
+continuity. The inverse surface operator in (1.4) acts on the test.
+
+Sections 5 and 6
+At initial bulk precision the side forecast depends only on the trace.
+The observation identity and martingale convergence give (1.5). The
+integration by parts identity gives closability on cylinder functions.
+Lemma 30.2 of [G] gives a limit for the sum. The separate limits in the
+proof of (6.3) use the new hypothesis for each side. The bound (6.1)
+with exponent above 1/8 gives the required integrability in [G].
+The trace, moment, conditional product, interior, surface and response
+hypotheses remain in force.
+
+Remaining question
+Uniqueness of the compatible triple does not settle uniqueness for one
+side given a trace law. In particular, no theorem here constructs a
+unique solution for arbitrary deterministic rough boundary data.
+This is a research draft and the reviews are internal.
+
+SHA256 of this working note
+bf7fb92d0105ce1a5ae4a7aa7f9f0345566b373018f7553c6c7f08b922c49dae  phi4-boundary-forces.tm
+96bb04fa911f796231702c3fd89562fa98da47e7245cdebed4e4b6af5dbaa49b  phi4-boundary-forces.pdf
+
+SHA256 of companion sources at review
+382f9b47d33c20d35b79e0bba7c7f74d8767d23ebeb1e98ea926ad9b8d507573  ../../phi4-trace-gluing.tm
+b844a40d3aa62598e56319ccdd80778d20137d0a27e45ceb17be8b65e8bdea86  ../../fractional-phi4-ds-fbsde.tm
