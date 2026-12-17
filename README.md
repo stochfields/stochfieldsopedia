@@ -65,7 +65,7 @@ Other files:
 - `numerics/fractional-phi4-uniqueness/`: the numerical tests of the uniqueness
   account (one- and two-loop field-uniform bounds on lattice models) and its
   LaTeX draft.
-- `numerics/vector-wilson-fisher/` contains seven finite checks for §34 of
+- `numerics/vector-wilson-fisher/` contains seven finite checks for §35 of
   the vector account. They cover the conditional exchange, the real tilt,
   the infrared exponent and the mass recursion.
 - [The nine Yang–Mills checks](numerics/yang-mills-3d/README.md) include

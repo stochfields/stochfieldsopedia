@@ -1,13 +1,13 @@
-"""Small exact tests for the probability arguments of Sections 6, 8, 24 and 26.
+"""Finite checks for Sections 6, 8, 11, 24 and 26.
 
-The finite sign calculation uses original pairs drawn from a nonsymmetric
-law. At each truncation it recomputes the conditional sign distribution
-with exterior midpoints. All sums in that calculation are rational.
+Check the exact exchange on the original observations, then illustrate
+why replacing the exterior by midpoints changes the sign law. Check the
+conditional derivative recursion using a rational heat convolution.
 """
 from collections import defaultdict
 from fractions import Fraction as F
 from itertools import product
-from math import exp, fsum, log, prod
+from math import comb, exp, fsum, log, prod
 
 N = 4
 EDGES = ((0, 1), (1, 2), (2, 3), (0, 3))
@@ -35,7 +35,7 @@ def insertion(x):
 
 
 def exact_reversal(unordered, m):
-    """Integrate the auxiliary uniforms on a finite conditional sign space."""
+    """Sum over retained edges, checking every conditional reversal."""
     rows = {}
     for signs in product((0, 1), repeat=m):
         x = tuple(v[signs[i]] if i < m else sum(v)//2
@@ -94,13 +94,65 @@ def finite_signs():
             truncated = x[:m] + tuple(sum(v)//2 for v in key[m:])
             old[m] += p*(observable(x)-observable(y))*insertion(truncated)
     assert sum(unordered_mass.values()) == 1 and covariance != 0
-    for m in range(2, N+1):
+    original = sum(p*exact_reversal(key, N) for key, p in unordered_mass.items())
+    assert original == covariance == old[N]
+    print(f'Original pair law, exact exchange covariance {original}')
+    # Diagnostic only. A midpoint cutoff would require a new sign law.
+    for m in range(2, N):
         fresh = sum(p*exact_reversal(key, m) for key, p in unordered_mass.items())
-        if m == N:
-            assert fresh == old[m] == covariance
-        else:
-            assert fresh != old[m]
+        assert fresh != old[m]
         print(f'{m} signs, fresh law {float(fresh):.8f}, old order {float(old[m]):.8f}')
+
+
+def conditional_derivatives():
+    """Scalar heat flow for w = 1+x^2+x^4 varied by v = 1-x+2*x^4.
+
+    For the heat averages W,V of w,v write p = -log W and d = -V/W.
+    Differentiate both quotients exactly. Compare their drift under
+    the tilted heat flow with the two subset sums for G_j and L_j.
+    """
+    def multiply(a, b):
+        return [sum(comb(j, i)*a[i]*b[j-i] for i in range(j+1))
+                for j in range(min(len(a), len(b)))]
+
+    def divide(a, b):
+        out = []
+        for j in range(min(len(a), len(b))):
+            known = sum(comb(j, i)*out[i]*b[j-i] for i in range(j))
+            out.append(F(a[j]-known, b[0]))
+        return out
+
+    for x, variance in product([F(1, 3), F(-2, 5)], [F(1, 5), F(3, 4)]):
+        z = x**4+6*variance*x**2+3*variance**2
+        z1, z2 = 4*x**3+12*variance*x, 12*(x**2+variance)
+        W = [1+x*x+variance+z, 2*x+z1, 2+z2, 24*x, 24]+[0]*10
+        V = [1-x+2*z, -1+2*z1, 2*z2, 48*x, 48]+[0]*10
+        p = [None]+divide([-r for r in W[1:]], W)
+        d = divide([-r for r in V], W)
+        # Time increases as the remaining variance decreases.
+        pt = divide(W[2:], W)
+        dt = divide(V[2:], W)
+        correction = multiply(d, pt)
+        for j in range(1, 10):
+            g = sum(comb(j, i)*p[i+1]*p[j-i+1] for i in range(1, j))/F(2)
+            ell = sum(comb(j, i)*p[i+1]*d[j-i+1] for i in range(1, j+1))
+            assert (pt[j]+p[j+2])/2-p[1]*p[j+1] == g
+            assert (dt[j]+correction[j]+d[j+2])/2-p[1]*d[j+1] == ell
+    print('Conditional derivative identities at four inputs, orders 1 to 9 passed')
+
+
+def three_site_example():
+    """Midpoint diagnostic, with k = exp(2J). The second copy is the negative of the first."""
+    triples = list(product((-1, 1), repeat=3))
+    for k in (1, 2, 3, 5, 8):
+        weights = [(x*y, F(k)**(z*(x+y))) for x, y, z in triples]
+        original = sum(v*p for v, p in weights)/sum(p for _, p in weights)
+        # After replacing both exterior values by zero, all weights equal one.
+        fresh = F(sum(v for v, _ in weights), len(weights))
+        assert original == F(k*k-1, k*k+1)**2 and fresh == 0
+        if k == 2:
+            assert original == F(9, 25)
+            print(f'Three sites at J=log(2)/2, original {original}, fresh {fresh}')
 
 
 def density_test():
@@ -132,20 +184,6 @@ def density_test():
         print(f'K <= {maximum:4d}, E[r^2] {r2:.6f}, E[(r L)^2] {fsum(combined2):.6f}')
 
 
-def three_site_example():
-    """Section 8, with k = exp(2J). The second copy is the negative of the first."""
-    triples = list(product((-1, 1), repeat=3))
-    for k in (1, 2, 3, 5, 8):
-        weights = [(x*y, F(k)**(z*(x+y))) for x, y, z in triples]
-        original = sum(v*p for v, p in weights)/sum(p for _, p in weights)
-        # After replacing both exterior values by zero, all weights equal one.
-        fresh = F(sum(v for v, _ in weights), len(weights))
-        assert original == F(k*k-1, k*k+1)**2 and fresh == 0
-        if k == 2:
-            assert original == F(9, 25)
-            print(f'Three sites at J=log(2)/2, original {original}, fresh {fresh}')
-
-
 def stopped_score():
     # Rademacher score, surviving only at +1. Conditioning destroys centring.
     unnormalised = exp(1)/2
@@ -156,7 +194,8 @@ def stopped_score():
 
 
 if __name__ == '__main__':
-    three_site_example()
     finite_signs()
+    three_site_example()
+    conditional_derivatives()
     density_test()
     stopped_score()

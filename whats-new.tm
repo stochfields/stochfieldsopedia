@@ -20,6 +20,17 @@
 
   <\news-item>
     <with|font-series|bold|17 December 2026> \<cdot\>
+    <with|font-shape|italic|revised proof><next-line><with|font-series|bold|<hlink|Constructing
+    the vector critical trajectory|vector-wilson-fisher.tm#part:selection>>
+
+    The proof now starts with a finite system. After passing to the limit,
+    the mass and inverse quartic determine the trajectory from opposite ends
+    of the scale axis. The <hlink|iteration
+    argument|vector-wilson-fisher.tm#part:iteration> can be read separately.
+  </news-item>
+
+  <\news-item>
+    <with|font-series|bold|17 December 2026> \<cdot\>
     <with|font-shape|italic|research account><next-line><with|font-series|bold|<hlink|The
     vector Wilson\UFisher field at small epsilon|vector-wilson-fisher.tm#th:main>>
 

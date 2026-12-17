@@ -2,9 +2,9 @@ The vector Wilson–Fisher field at small epsilon
 Typesetting and verification record
 17 December 2026
 
-The following record describes the first local edition. The final
-section gives the updated entry and news pages for publication. The
-article, its PDF and its HTML have the same hashes in both editions.
+The first two entries below document the original article and its
+publication. For the current files see “Verification of the revised
+proof order” at the end, including the updated SHA256 values.
 
 Native account
 
@@ -159,3 +159,89 @@ SHA256 of the navigation text from pdftotext -layout
 
 f3acf751d3d288b25a146bbba74afc6fa48dc7a71ab869a1f5bf8a8b9b5efb97  index
 8ffbd1d56c25aa45e53a150c9320b8be2b31a7f01b2243faf1a46e1a79d51f0c  whats-new
+
+17 December 2026. Verification of the revised proof order
+
+The account has 11 parts and 35 numbered sections. All 449 original
+manuscript labels are retained. In the revised editions the 35 sections,
+115 numbered statements and 317 equations agree in order and number
+for every one of the 467 shared keys. Eleven part labels and five
+bibliography labels give 483 distinct named labels in the native text.
+There are 18 theorems, 65 lemmas, 20 propositions, 7 corollaries and
+5 definitions. The 112 proofs include 22 with a separate heading.
+
+The TeXmacs 2.1.4 round trip preserved the body tree. After typesetting
+the only generated material excluded from that comparison was the
+table of contents. The native tag check, delimiter scan, bracket and
+reference-space checks covered the article, index and news. The article
+uses 4,453 around pairs and 148 around* pairs. The 35 other bars are
+separators or restriction signs. No bare leq or geq remains.
+
+All three documents were printed in three separate passes each. Text
+extracted by pdftotext -layout agrees exactly between passes two and
+three for each one. The article has 164 pages, the entry page seven and
+the news four. All pages were rendered for visual review with selected
+enlargements. Bounding boxes and unresolved references were checked.
+The entry header uses Source Sans Pro via a temporary font lookup.
+The collection's style packages are unchanged.
+
+All 317 equation numbers appear on the assigned pages. Together with
+1,222 equation references this accounts for 1,539 occurrences. The
+only additional occurrence is the citation of (3.19) in §30. All
+1,866 internal PDF links in the article and 31 in the entry page have
+valid destinations. TeXmacs repeats some destination names in the PDF
+dictionary. All copies of each repeated entry give the same position.
+The web edition carries the links between documents.
+
+The HTML export used the same temporary max-html compatibility package
+and anchor handling described above. The article has 531 anchors and
+includes all 483 native labels. All 115 statements and 112 proofs have
+headings. MathJax 3.2.2 processed 6,948 expressions in the article,
+48 in the entry page and three in the news without a parsing error.
+The check of local links and resources covered 1,872 references from
+the article, 141 from the entry page, 45 from the news and 18 incoming
+links from other pages. All local files and fragments resolved.
+
+All seven finite checks passed with warnings as errors using Python
+3.9.6 and NumPy 2.0.2. The original two-draw covariance on four sites
+is 270657/31423 by direct summation and by the component exchange. The
+eight-block example gives 0.003461951 for exceptional retention and
+0.003593578 for obstruction by the exterior when the exception is
+absent. The conditional derivative check verifies both recursions up
+to order nine at four rational inputs. These tests cover finite
+identities. They cannot establish the uniform estimates or the limits.
+
+The public entry and news pages were rebuilt against the catalogue at
+80dc4cc. They retain the Yang–Mills account. Checks of the three
+typesetting passes, document links and web formulas above refer to
+these publication copies.
+
+SHA256 of the revised files
+
+801e700cf553ae32928bcce67470996af170c14a9a2709771d0f494fe7dafdac  vector-wilson-fisher.tm
+e5e84798cdf7e6e3883364f942675916f6a330525470baf152e400a13f91629e  vector-wilson-fisher.pdf
+1cfc106a9a240d66f49c7b5d18f6a2ea421159ec4f2678e548a3b6e9bb0db210  html/vector-wilson-fisher.html
+4ed6d4c48c6f3dd352be391f85230bb2198114aa6d316be5e5e6d3f96a43cba9  index.tm
+9b1c4e91824f7cfe0c9d4ae390679e1a8ec5aeca3b98db0a41c77e23c407527d  index.pdf
+3e1c018cf82ede116552df764cb6739a0a06d8c97ddf1d824a64d3bf823ca7d5  html/index.html
+54ae899070d6d6a2aac20a22fb56b4e802ea186e1b9b9da17f7f18b1de153a6e  whats-new.tm
+b8bf72d6ad77160f25b1a45a8c45aa11d2d329ed82cfb56c354d491e283cc3ac  whats-new.pdf
+49db9f8b5d3dd7b000a8360527744cbca9cd254d939120e91793080f00dfa3a3  html/whats-new.html
+3ee6f2343e8328b9618cf9c7a56a8b529619668e3dcff11d1c16aabae7311967  vector-wilson-fisher-audit.txt
+2ccc665918896303f142f90f45e7ae6142f7532bf5c1826c081640741239c744  numerics/vector-wilson-fisher/README.md
+2db6bd974ed7700c31f6ff859a7c6e03cc285e623c6c069dd3173ccd032c13c2  numerics/vector-wilson-fisher/audit_comparisons.py
+693b859403f069c3eff595cd90b2575cdff74422547c35825326d9ddb61e54db  numerics/vector-wilson-fisher/counterterms.py
+c19be4e9ca165cb97c327676b0357d4d9c3c24fdb736c7e8e32a049320ecd854  numerics/vector-wilson-fisher/infrared_exponent.py
+7badb690ac60a8fd8e8abfde6c34b351f2fa992e6ca1424c59d0c402cea165fc  numerics/vector-wilson-fisher/local_swap.py
+dd343d9b2ab39a4bb9def94471d8836dd4dc1fee9e34300c2cbe9eb12384e09f  numerics/vector-wilson-fisher/shell_forecast.py
+8d76de667b1e4468504a02bf3cf62f50d73341291855be0e9d23df06c6a27c0f  numerics/vector-wilson-fisher/tilted_source.py
+088a401d0856abb3f7105123bcd5f5427e0de519a3ae374313f80ad6beac52e6  numerics/vector-wilson-fisher/vector_trajectory.py
+
+PDF digests refer to the copies in html/. The two article records
+in html/ are identical to the corresponding files at the top level.
+
+SHA256 of text from pdftotext -layout
+
+3f8a4ad8eaeaa0338d3536c865b9a7085e82d33f5775f2ee896a9a9644e3fe74  vector-wilson-fisher
+a65ceb4230ad60650677798a92909c6df25a06fb37cf2bbb184226f0aec07012  index
+4610fa0c564186ab82c2a3eeb17f3f42f56f962b292f24f2e65e900628f2fc93  whats-new

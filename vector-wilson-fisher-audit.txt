@@ -2,6 +2,10 @@ The vector Wilson–Fisher field at small epsilon
 Mathematical audit of the research account
 17 December 2026
 
+The opening review records the original ten-part edition. The addendum
+“Construction before iteration” at the end gives the current section
+numbers, the new comparison argument and the scope of the revised proof.
+
 Scope
 
 This account gives a proposed proof for the fractional O(n) quartic in
@@ -188,3 +192,71 @@ Edition identifiers, SHA256
 
 173a86f44fad9005ae66d69015b6d1461761d01ea68a503ee2fdccfeccd3ef50  vector-wilson-fisher.tm
 1f3d5096ef0f8c548cc617a8ed6c9ae3dd7c7e04fa4145cefd407340c47e0e9c  vector-wilson-fisher.pdf
+
+17 December 2026. Construction before iteration
+
+The revised account has eleven parts. Sections 1–7 and 14–33 retain
+their section numbers. The projected comparison moves from §9 to §8,
+mass selection from §11 to §9 and compactness from §13 to §10. The
+insertion argument of §8 is now §11. Section 12 proves direct uniqueness
+and scaling. The finite mass comparison of §12 follows in §13. The
+iteration of §10, together with the update and starting point formerly
+in §4, is in §34. The order of choices and the finite checks are in §35.
+Numbers in this addendum refer to the revision.
+
+1. Definition 4.4 requires the continuous averaged identities (3.12)
+   and the exact Gaussian transition (4.15) with one fixed ratio M.
+   A single step does not by itself justify differentiation in time.
+   Proposition 9.3 selects a mass while improving the other continuation
+   bounds. Proposition 10.1 passes both identities to subsequential
+   limits. At the upper end, Lemma 9.4 differentiates the finite moment
+   formula for cumulants. The quadratic lower bound in (9.11) permits
+   the polynomial insertions. A real exponential of a Gaussian cubic
+   could fail to be integrable.
+
+2. In §6 the conditional weight of each interaction splits into its
+   minimum and the excess. Retain the support when the excess is chosen.
+   Reversing entire components then preserves the conditional law. In
+   Lemma 11.2 the covariance identity uses independence of the two
+   original draws before conditioning on the unordered observations.
+   Equation (11.7) measures the change in the extensive insertion under
+   the reversal. There is no need to replace exterior observations by
+   their midpoints and resample the signs. That procedure can change
+   the conditional expectation, as the three-site example shows.
+
+3. The derivative recursion and the comparison of the two transitions
+   follow from the same conditional covariance formula (8.2). In (8.7)
+   the gradient of a test uses the true evolution to the intermediate
+   time and the projected evolution thereafter. The drift difference
+   is measured along the true evolution. This placement of the two
+   laws matters for the uniform estimate near a root.
+
+4. For exact trajectories at fixed inverse bare coupling, (11.15)
+   controls the weak sixth derivative distance by the force distances.
+   Write N₀ for the sum of the five remaining distances. The dimensional
+   mass mₜ = κₜ ϱₜ tends to zero at the infrared end. The rescaled mass
+   ϱₜ may have a nonzero limit. Propagating the mass from the infrared
+   and the subtracted rows from the ultraviolet gives L_S ≤ C ε N₀.
+   In the equation for 1/g − 1/γ the leading quadratic drift cancels.
+   The factor γ at the lower time pays for the integral of length 1/ε.
+   Lemma 12.1 then gives L_g ≤ C √ε N₀. With the fifth derivative and
+   force estimates (11.15) and (11.18), Proposition 12.2 gives N₀ = 0.
+   This identifies all subsequences without an iteration on trial data.
+
+5. Theorem 34.1 constructs the same trajectory by a contraction on the
+   full set of trials. Both corrections vanish on the trajectory of
+   Proposition 12.2. Proposition 34.6 gives a variant using one stronger
+   sixth derivative distance in place of two distances. Its extra
+   absolute seventh derivative bound propagates with a changing weight
+   in (34.12), even when the reference coupling tends to zero. Neither
+   convergence of these iterations nor completeness of the trial space
+   is a premise for the field equation.
+
+The review of the revised argument covered the retained interactions,
+the conditioning in the projected comparison, both endpoints in
+Proposition 12.2 and the separate iteration. The field and real-source
+results retain their own cost and energy classes. In particular, direct
+uniqueness is within Definition 4.4. Uniqueness among arbitrary Gibbs
+states and conformal invariance remain outside the claims. These are
+internal mathematical checks of a proposed proof. Independent human
+review and formal verification remain outstanding.

@@ -1,9 +1,9 @@
-"""Deterministic algebra and finite exchange tests for Sections 5-10.
+"""Deterministic algebra and finite exchange tests for Sections 5-11.
 
 These check the two-scale equations, the contact inequality used in
 last-contact.tex, conditional reversal and a relative covariance formula.
 An unequal-input example includes the full sign decomposition, the
-discarded exterior error and reversals blocked by strong terms.
+retained exterior error and reversals blocked by the exterior.
 The probability and cutoff-uniform estimates require proofs.
 """
 from fractions import Fraction as Q
@@ -70,7 +70,7 @@ def observation():
 
 
 def exchanges():
-    # In a tiny sign space use exact enumeration of the uniform slices.
+    # Enumerate the sets of retained interactions in a tiny sign space.
     # Each factor is invariant under common reversal on its own support.
     m = 5
     supports = [{0, 1}, {1, 2}, {2, 3, 4}, {1, 4}]
@@ -82,8 +82,8 @@ def exchanges():
         h = .13*(a @ rng.normal(size=len(support)))**2
         factors.append(np.exp(h.min()-h))
     density = np.prod(factors, axis=0)
-    # Conditional on the signs each mark is uniform up to its factor.
-    # Integrating it over the active piece gives factor - minimum.
+    # The two weights for each factor are its minimum and the excess
+    # over that minimum. Their sum restores the original factor.
     # A fixed active set thus has a simple exact unnormalised weight.
     total = np.zeros_like(density)
     operator = rng.normal(size=m)
@@ -114,13 +114,13 @@ def exchanges():
     close(total, density)
     close(moment, exchanged)
     assert abs(np.dot(density, rows[:, 0]*rows[:, 4])) <= prob+1e-12
-    print('Exact auxiliary uniform exchange and insertion identity passed')
+    print('Exact component exchange and insertion identity passed')
 
 
 def unequal_exchange():
     """Two eight-site vector observations, conditioned on unordered pairs.
 
-    Check both approximations of the density and the involution on the
+    Check the unmodified sign density and the involution on the
     enlarged space. The weak supports are deliberately allowed to overlap
     the strong ones and to reach the exterior of the comparison region.
     """
@@ -192,36 +192,43 @@ def unequal_exchange():
         loss += bound
 
     modified = exterior+sum(term for _, _, term in factors)
-    tv = np.abs(law(energy)-law(modified)).sum()/2
-    assert 0 < tv < loss < .25
+    defect = np.exp(modified-energy)
+    retention = 1-defect.min()/defect
+    assert 0 < retention.max() <= 2*loss < .5
     assert np.max(np.abs(energy-modified)) <= loss+1.e-12
     factors.sort(key=lambda entry: -entry[0])
-    # Keep the largest anchor interaction strong so reversal of the
-    # origin really changes more than one sign on a successful exchange.
-    strong = [next(i for i, (_, support, _) in enumerate(factors) if 0 in support)]
-    assert max(factors[strong[0]][1]) < inside
-    weak = [i for i in range(len(factors)) if i not in strong]
-    marginal = np.zeros(len(rows))
-    failed = 0.
-    for flags in product((False, True), repeat=len(weak)):
-        active = strong+[k for k, flag in zip(weak, flags) if flag]
-        # Compute the mass after integrating out each auxiliary uniform.
-        mass = np.exp(-exterior)
-        for k, (_, _, term) in enumerate(factors):
-            factor = np.exp(-term)
-            if k in strong:
-                mass *= factor
-            else:
-                mass *= factor-factor.min() if k in active else factor.min()
-        marginal += mass
+    # All terms, including the strongest, are randomised. The larger
+    # graph for the reach estimate always includes the strongest term.
+    strong = next(i for i, (_, support, _) in enumerate(factors) if 0 in support)
+    assert max(factors[strong][1]) < inside
+
+    def component(retained):
         seen = {0}
         for _ in range(m):
-            for k in active:
+            for k in retained:
                 support = factors[k][1]
                 if support & seen:
                     seen |= support
+        return seen
+
+    marginal = np.zeros(len(rows))
+    exceptional = blocked = upper = 0.
+    for flags in product((False, True), repeat=len(factors)):
+        active = {k for k, flag in enumerate(flags) if flag}
+        mass = np.exp(-exterior)
+        for k, (_, _, term) in enumerate(factors):
+            factor = np.exp(-term)
+            mass *= factor-factor.min() if k in active else factor.min()
+        marginal += mass*defect
+        exceptional += (mass*(defect-defect.min())).sum()
+        mass *= defect.min()
+        seen = component(active)
+        larger = component(active | {strong})
+        assert seen <= larger
+        if max(larger) >= inside:
+            upper += mass.sum()
         if max(seen) >= inside:
-            failed += mass.sum()
+            blocked += mass.sum()
             continue
         swapped = rows.copy()
         swapped[:, sorted(seen)] *= -1
@@ -230,12 +237,16 @@ def unequal_exchange():
         close(mass[index], mass)
         close(np.dot(mass, rows[:, 0]), 0.)
 
-    close(marginal, np.exp(-modified))
-    failed /= marginal.sum()
+    close(marginal, np.exp(-energy))
+    exceptional /= marginal.sum()
+    blocked /= marginal.sum()
+    upper /= marginal.sum()
+    assert 0 < blocked <= upper+1.e-14 and 0 < exceptional <= 2*loss
+    failed = exceptional+blocked
     assert 0 < failed < 1
-    assert abs(np.dot(law(energy), rows[:, 0])) <= failed+2*tv+1.e-12
-    print(f'Unequal-input sign truncation: TV {tv:.7f}, cost {loss:.7f}, '
-          f'blocked probability {failed:.7f}')
+    assert abs(np.dot(law(energy), rows[:, 0])) <= failed+1.e-12
+    print(f'Original sign law, exceptional {exceptional:.9f}, '
+          f'blocked {blocked:.9f}, total {failed:.9f}')
 
 
 def gaps():
