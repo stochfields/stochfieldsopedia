@@ -221,3 +221,26 @@ SHA256 of the finite checks
 
 3369c03a2686a33584a5528501b1f84b1a7871e3d03299833365fe677b979102  numerics/phi4-trace-gluing/finite.py
 43c4e5cee008f78066311bffb2dba24a06a0f723389436f0d9ccfd5f06c52907  numerics/phi4-trace-gluing/skeleton.py
+
+17 December 2026. Catalogue integration
+
+The index now lists both the rotation-invariance account and the gluing
+note. What's new retains the three dated entries on gluing. The account,
+its mathematical audit and the finite checks are unchanged.
+
+TeXmacs ran three passes on each catalogue page. The last two passes
+gave identical pdftotext -layout output and no unresolved references.
+All eight pages of the index and four pages of What's new were inspected.
+The two existing HTML exports were combined because max-html was absent.
+All 31 contents links match the page numbers of the rebuilt index.
+MathJax rendered 50 expressions in the index and three in What's new.
+All local links and fragments in both pages and both accounts resolve.
+
+SHA256 of the integrated catalogue
+
+5bec290bf361268f69831b58e53d4c75ec2317e9b0a39fc485e686092c023553  index.tm
+96c0ca17136237dc8a64d8c042b8ca72b0a0082dfe2f9b60a81956baf77b7da5  html/index.pdf
+055a428b36f527ba28c87066ba8d0024338265a65ec2bba78afcf1e45c78905b  html/index.html
+80ec9f12f5db565dc0c680791da05b548d13bcd905bafc819cb78952603ec29f  whats-new.tm
+97b0d41b5860567379a5c8f5d238090b92bc641390222c8e964690e897b0dbfd  html/whats-new.pdf
+fe3f249bc05e7fa41ed4b1f32618bf54990d504f6d725fb8c113b9c6a96fa93a  html/whats-new.html

@@ -1,0 +1,169 @@
+Rotation invariance in full space
+Mathematical audit, 17 December 2026
+
+Scope of Theorem 1.1
+
+The result concerns each subsequential limit of the prescribed periodic
+constructions, including joint removal of the cutoffs. The orthogonal group
+acts on the spatial arguments. The fractional quartic field in dimension
+three has finitely many real components, 3/4 < σ ≤ 1, m, λ > 0 and arbitrary
+finite real r. The sine–Gordon field in dimension two has m > 0, real λ and
+0 < β² < 8π. The constants can deteriorate at the ends of the ranges.
+Neither uniqueness of the thermodynamic limit nor an identification of all
+solutions of an infinite-volume field equation is required or proved.
+
+The companion takes the estimates and constructions in [Q], [D], [S], [F]
+and [R] of its bibliography as inputs. The verification record identifies
+the versions. This audit checks their use in the argument. It does not
+independently reprove the two underlying ultraviolet constructions.
+
+What comes from Duch
+
+Paweł Duch, Rotational invariance of the Φ⁴ model on the plane,
+https://arxiv.org/abs/2612.26637, Section 3.1, Lemma 8, (22)–(23).
+Reflection positivity makes correlations of separated reflected copies of
+an odd local observable nonpositive. Lemma 2.2 uses the midpoint argument
+for translates by a discrete period. Every midpoint is a reflection seam.
+Only O(N) of the N² pairs can meet the support or smoothing margin.
+
+Duch's planar theorem has hypotheses about Wick powers and integration by
+parts. The present argument uses the sign estimate and the principle of
+local changes of variables. It does not invoke that theorem for either
+model. In particular no bare Wick cube is assumed in three dimensions.
+
+Common argument, Sections 2–4
+
+1. An odd cylinder tests reflection invariance in a chosen frame. An upper
+bound for its mean comes from the pressure of its exponential spatial
+integral. Rotating the source in the pressure does not require the pressure
+to be differentiable or the endpoint law to be unique. For a fixed positive
+tilt the comparison error is taken to zero before dividing out small tilts.
+
+2. In Lemma 2.1 the exponential weights factor across opposite cuts.
+Cauchy–Schwarz reflects either half of a maximizing sign pattern and
+reverses the signs in its copy. A longest alternating run must therefore
+cover the entire even cycle. Reflection positivity persists after the
+alternating tilt. Grid translations suffice in the comparison argument.
+The transverse integrals do not need a lattice quadrature.
+
+3. In Proposition 2.3 the derivative of the odd part has the same mean as
+the original derivative. The average over N translates retains this mean
+and has second moment O(1/N). A plateau of length O(N) times a transverse
+logarithmic cutoff has cost O(N/log R + R²/N). Sending N to infinity first
+is essential. In two dimensions the logarithmic cutoff works directly.
+
+4. In Lemmas 3.1–3.2 the flow on the white variables includes the square
+root of the Jacobian. Thus its generator is skew on spatial L². The
+density comparison controls a cylinder derivative by its second moment
+times the mean second variation. The two commutators in (3.5)–(3.6)
+remove the undifferentiated cutoff. Stationarity cancels the terms in
+f times its derivative. For a periodic law the average is over translates
+of the deformation, preserving the response on the plateau. The argument
+does not assume continuous translation invariance of the tilted state.
+
+5. Lemma 4.1 compares variational problems by rotating large matched cubes
+of white noise. Entropy per volume controls the mean squared local negative
+norm. The strict subquadratic growth in (4.1) gives uniform integrability on
+matched cubes and makes the discarded regions negligible. Lemma 4.2 passes
+local density increments after removing the grid. Truncation gives a
+measure inequality for each sign, and the inverse change forces equality.
+
+Fractional quartic field, Sections 5–7
+
+The matching uses [Q], (6.14)–(6.26), before clipping, and [D], (3.3)–(4.2).
+At zero momentum the Legendre Hessian is u/(1-u/q₀). The coefficient
+of order j ≤ 1/ε from u = zr is r^j q₀^(1-j). Both truncations include all
+these orders. At a fixed grid the terminal Legendre change is the identity.
+Vacuum constants cancel. The even grids used to reflect the source are
+comparison systems only. A tied face in the winding estimate is handled by
+summing nonzero images in a half-open cell.
+
+Lemma 5.1 uses [D], in particular Propositions 13.5, 13.24 and 14.2,
+Theorem 13.23, Lemmas 14.1, 15.1 and 17.1–17.3, and the segment estimate in
+the proof of Proposition 18.1. The source at high mass is arbitrary. The
+tail contraction uses the original counterterms and a large starting
+scale. The terminal matching is taken at fixed grid and volume, with the
+propagator growth t/v. A final backward update justifies evaluation at
+the single initial time.
+
+In (6.1)–(6.5) the extra Gaussian observation compensates the long jumps of
+the fractional kinetic energy. Its sampled covariance is exact by the
+squared Fourier partition. Only the local observation P is reflected.
+Its support margin is fixed until after the pressure argument. For σ = 1
+the extra multiplier vanishes. Lemma 6.2 keeps the leading coefficient one
+in the large-mass Hessian bound. The Gaussian restoration of the missing
+quadratic form is contractive uniformly in the source.
+
+In Proposition 7.1 the skew term in (7.2) has positive sign. An upper bound
+for the symmetric conjugation difference suffices by testing both signs
+on disjoint blocks. The terminal expansion is uniform in the mode at
+each fixed grid. Only its leading off-site term needs a mesh-independent
+bound. The weight in the scalar comparison is comparable to (1+t)^(-2).
+Proposition 7.2 first passes the contraction on stationary probes in mean
+square per volume. Exponential locality and full support of the Gaussian
+probe then identify the deterministic response. This avoids inferring
+pointwise convergence from a volume-averaged error alone.
+
+The two systems in (7.5) may have different meshes. The tilted limit uses
+the joint white variables for the deformation and the P marginal for the
+sign bound. The return to the original law uses [D], Lemmas 16.2–16.3,
+the aliasing estimate for [Q], Gaussian deconvolution and then removal of
+the compact mollifier. The fixed-plane positivity of [D], Theorem 20.4,
+therefore extends to every affine plane for these limits.
+
+Sine–Gordon field, Sections 8–9
+
+The estimates use the finite Legendre expansion and absolute rooted
+bounds of [S], Sections 15–18, and the high-scale choice of [R], Section 14.
+For each fixed δ = 1-β²/(8π) > 0 choose (N+1)δ > 2. The coupling becomes
+small at sufficiently high resolution. The spatial factors c are attached
+to original labels and multiply at fixed positions. No derivative in the
+argument falls on a mask. In the neutral term of (9.1) choose θ < 1 with
+1+θ > 2ν. This gives strict subquadratic growth even above 4π.
+
+The scalar bound (8.6) suffices for the homogeneous pressure comparison.
+It would give an error growing like 1/b in the final response at fixed
+resolution. Proposition 8.2 instead obtains locality of the exact Hessian
+by the two backward estimates (8.8)–(8.9). The weights on that Hessian are
+independent of time. In the integrated trace estimate of Lemma 8.1 one
+retains the square root of the faster weight after conjugation. The
+third variation in (8.8) costs O(t^(-P-δ)).
+
+Reflection positivity in Proposition 9.3 is proved after ultraviolet
+removal at fixed volume. The deleted strips, the truncated convolution
+and the normalization of the masked law are all needed. Reflection
+positivity of the heat cutoff or of arbitrary simultaneous limits has
+not been assumed. Equation (9.4) allows an independent terminal sequence
+at each volume. In (9.5) the replacement error is uniform after division
+by b. The resolution stays fixed through the weak limit and the vanishing
+tilt and goes to infinity last.
+
+Stochastic observables, Sections 10–11
+
+The endpoint and the independent Gaussian bridge determine the joint
+observations. Conditional expectation in the observation past respects
+their common spatial isometries. Corollary 10.1 gives [D], (19.1),
+without averaging. The argument applies to bounded smooth cylinders and
+to quartic model product moments by the cited moment bounds.
+
+Proposition 11.1 treats the extra history in [S], Section 13.6, and the
+analogous weak records of quartic posterior means. Weak convergence alone
+would not identify conditional expectations. Lemma 11.2 bounds the entropy
+of a last observation in the limit. Lemma 11.3 uses translated finite
+test families and a projection in the driving space. The heat inverse
+is used first with compact Fourier support. The entropy cost of the
+quartic observation channel is controlled by (11.8) before removing the
+mollifier. Orthogonality then identifies the total drift with its
+predictable projection locally in space-time. Corollary 11.4 differentiates
+products at fixed observation pasts. It requires no pointwise
+differentiability of a conditional probability kernel.
+
+Review history
+
+17 December 2026. Independent AI-assisted readings covered the common
+argument, the quartic and sine–Gordon estimates, and the weak records.
+A second set of readings exchanged the model-specific assignments.
+Revisions made the high-mass starting condition, the even-grid seam,
+the symmetric barrier, the conditioning of the auxiliary iteration,
+the two weight rates and the domain of the inverse heat operator explicit.
+These checks are internal. No external mathematical review has taken place.
