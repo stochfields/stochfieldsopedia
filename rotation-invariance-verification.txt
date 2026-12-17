@@ -1,0 +1,106 @@
+Rotation invariance in full space
+First edition and catalogue update, 17 December 2026
+
+Scope
+
+The companion uses the periodic constructions in the five accounts listed
+below. No change was made to their source, counterterms or estimates.
+The separate mathematical audit describes the proof and its limitations.
+The checks here concern the edition and its cross-references. They provide
+no independent certification of the mathematical results.
+
+Typesetting
+
+The native document was prepared as a TeXmacs tree with the local article
+package. The catalogue entries were edited in Cork encoding. GNU TeXmacs
+2.1.5 ran three independent headless passes with tm-typeset and overwriting
+enabled on the article, the index and What's new. MuPDF 1.28.5 extracted
+identical text from the last two passes of each. No unresolved reference
+or citation markers remained. The article has 35 pages, the index seven
+and What's new four. The local and web copies of each PDF are identical.
+
+All 46 pages were rendered for visual inspection. Page extents were
+checked from structured text. The final clarification of the recorded
+heat path changes only page 35, which was inspected again. All 318
+internal article PDF destinations in use and all 32 in the index resolve.
+Use the HTML or native edition for links between documents.
+
+Native checks
+
+The saved tree has 101 distinct labels including the six bibliography
+labels, 65 reference calls, 147 equation references and 69 citations.
+All resolve. There are 57 numbered and 61 unnumbered displays, 18 uses
+of eq-table, 1,164 inline formulae, 21 proof environments and one named
+proof. Theorem 1.1 is on page 2, Corollary 10.1 and Proposition 11.1
+start on page 30 and Corollary 11.4 is on page 35.
+
+Ran scan.py, around_pairs.py and nbsp.py in dry-run mode as appropriate
+on the three saved trees. All 804 bracket pairs in the article are
+structured. The eleven single vertical bars denote conditional expectations
+or relative entropies. The citation spacing check found no outstanding
+edits. Checked slanted inequalities, upright derivatives and differentials,
+and the absence of duplicate spacing before differentials.
+
+Web checks
+
+Built the three pages with build-html.sh and max-html. Removed trailing
+horizontal whitespace in all three exports. MathJax 3.2.2 rendered
+all 1,304 expressions in the article, including 22 end-of-proof symbols,
+and the 48 and three expressions on the two catalogue pages. No empty
+formula or rendering error was found. The ordered symbols of all 1,282
+article formulae, including all 118 displays, were compared to the drafting
+source after normalizing notation, spacing, grouping markup and array
+formatting. The comparison found no discrepancies.
+
+Checked local files, HTML resources, unique anchors and fragment targets.
+There are 332 local links and resources in the article, 321 with fragments.
+The index has 150, of which 76 use fragments. What's new has 47, of which
+20 use fragments. Checked the links to the numbered results in the
+companion and to the three underlying construction theorems. External
+services and future availability of external URLs are outside this check.
+
+Catalogue integration, 17 December 2026
+
+The final checks and digests include the vector Wilson–Fisher and
+Yang–Mills entries as of d470381. Both catalogue pages were typeset
+again in three passes and inspected after integration. The article
+source, PDF, HTML and mathematical audit were unchanged.
+
+SHA-256 of the extracted arXiv source, version 1 of 2612.26637
+
+903fcb5d5cf383d1d1d05e7c1f3e21ee2a2d68fc5d8ba04359916d01a4b235e1  phi42_rotational-invariance.tex
+
+SHA-256 of the project sources used for the proof
+
+da6d15dc275294238073ffd16b50d1eb03063520ba50d04cf84da12f415d2525  fractional-phi4-full-space.tm
+b844a40d3aa62598e56319ccdd80778d20137d0a27e45ceb17be8b65e8bdea86  fractional-phi4-ds-fbsde.tm
+8060a596b782f705076cf7ba4fe11e15a414617d9b4995f7ba19d7c17d4a4832  sine-gordon-full-space.tm
+9f56eeebf548d9664bfdd0c7e6d1845dadae271a18c75f67a254aa7fe3d1d200  sine-gordon-ds-fbsde.tm
+e1a676a33d85fc0e7237b1265cf098b4f16fe7dd2971d2c9bea75c6fa4116fc7  sine-gordon-regularity.tm
+
+SHA-256 of the local style and revised build files
+
+4526b5837a28ab1b647df51c8dfbed4064a0a04f8fb04109377e33d6374bc2e9  stochfieldsopedia.ts
+7b507b25d73026166df09844412e299e211febb5a0fff0a4a66913559465ffa4  stochfieldsopedia-html.ts
+321e7db349e4989e64448efc7d241d08ba0511874bfc4c97e1d4eb40a549d7d6  stochfieldsopedia.css
+ef583481be09ad346a1e20211cb69c260e736523897a218ff095a8d23c984541  build-html.sh
+
+SHA-256 of the new account and its mathematical audit
+
+3fa1c25c1a4a53046ca2c4f831fb304356781250944c85f770a41884737e17a7  rotation-invariance.tm
+15dadd7553d9bd04b088d6c05604644ad2b1654ef819279851ab8acdeeda105d  rotation-invariance.pdf
+3898ed1c1f78e63d4d48af01c7ef100a63741d1c2718e41de87c956d634fc605  rotation-invariance-audit.txt
+bcfac21d6661c7062d3c45f12bd5146d208a3e843575ab89d5d1a48fc443e46d  html/rotation-invariance.html
+15dadd7553d9bd04b088d6c05604644ad2b1654ef819279851ab8acdeeda105d  html/rotation-invariance.pdf
+3898ed1c1f78e63d4d48af01c7ef100a63741d1c2718e41de87c956d634fc605  html/rotation-invariance-audit.txt
+
+SHA-256 of the updated catalogue and news
+
+4aeed1a9fd038a593bf08ae10ecfdbaeeee197b207d12ec30e6b92dab825770c  index.tm
+c7bfb01902fbfe71f95f42f3589474c325a695dab558fa6e412914e5df0d9e7d  index.pdf
+9bdc2758d70ab6cbdd07c7c59b0db25f95cbeea1a190a9a5bc4f54127b543b87  html/index.html
+c7bfb01902fbfe71f95f42f3589474c325a695dab558fa6e412914e5df0d9e7d  html/index.pdf
+ff75f6111af63951bdeb6bfb96058dbe1f8242929ed17692c77eedf6f630c5b6  whats-new.tm
+dec4146d2c9a5e38e99a50da39595f4ea3ea73083f8f086bc7a9da52d4def294  whats-new.pdf
+78402120e10022ed2e4aefa202e143cccc0e9f1eacf8ad4a6c2d6dc750bdafa6  html/whats-new.html
+dec4146d2c9a5e38e99a50da39595f4ea3ea73083f8f086bc7a9da52d4def294  html/whats-new.pdf

@@ -30,6 +30,7 @@ the project and the common notation, and lists the accounts by model.
 | Massive sine-Gordon field in full space | `sine-gordon-full-space.tm` | `sine-gordon-audit.txt`, `sine-gordon-verification.txt` |
 | Fractional quartic field: uniqueness from the Dyson–Schwinger equation | `fractional-phi4-ds-uniqueness.tm` | `fractional-phi4-ds-uniqueness-audit.txt`, `fractional-phi4-ds-uniqueness-verification.txt` |
 | The fractional quartic field from its field equations | `fractional-phi4-ds-fbsde.tm` | `fractional-phi4-ds-fbsde-audit.txt`, `fractional-phi4-ds-fbsde-verification.txt` |
+| Rotation invariance in full space | `rotation-invariance.tm` | `rotation-invariance-audit.txt`, `rotation-invariance-verification.txt` |
 | Sine-Gordon: from the Dyson–Schwinger equation to the FBSDE | `sine-gordon-ds-fbsde.tm` | `sine-gordon-ds-fbsde-audit.txt`, `sine-gordon-ds-fbsde-verification.txt` |
 | Exponential interaction: uniqueness | `exponential-interaction-uniqueness.tm` | `exponential-interaction-uniqueness-audit.txt`, `exponential-interaction-uniqueness-verification.txt` |
 | The massive exponential field in full space | `exponential-full-space.tm` | `exponential-full-space-audit.txt`, `exponential-full-space-verification.txt` |
@@ -41,6 +42,14 @@ the project and the common notation, and lists the accounts by model.
 | The sharp scalar cutoff in the Abelian Higgs model | `abelian-higgs-sharp-cutoff.tm` | `abelian-higgs-sharp-cutoff-audit.txt`, `abelian-higgs-sharp-cutoff-verification.txt` |
 | The two-dimensional Abelian Higgs field | `abelian-higgs-2d.tm` | `abelian-higgs-2d-audit.txt`, `abelian-higgs-2d-verification.txt` |
 | [Covariant filtering for SU(N) Yang–Mills on a three-torus](html/yang-mills-3d.html) (research draft) | [yang-mills-3d.tm](yang-mills-3d.tm) · [PDF](html/yang-mills-3d.pdf) | — |
+
+[Rotation invariance in full space](html/rotation-invariance.html#thm:main)
+applies to each subsequential limit of the periodic fractional quartic
+and sine–Gordon constructions throughout their subcritical ranges. It
+adapts [Duch’s estimate for odd observables](https://arxiv.org/abs/2612.26637)
+and gives rotation Ward identities without averaging over orientations.
+The [audit](rotation-invariance-audit.txt) records the inputs and the scope
+of the internal review.
 
 The four Abelian Higgs accounts form a series. Start with the
 [three-dimensional construction](html/abelian-higgs-3d.html). The companions

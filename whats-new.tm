@@ -1,4 +1,4 @@
-<TeXmacs|2.1.4>
+<TeXmacs|2.1.5>
 
 <style|<tuple|article|british|preview-ref|stochfieldsopedia>>
 
@@ -7,6 +7,20 @@
 
   <news-abstract|New, extended and corrected accounts of the collection, most
   recent first.>
+
+  <\news-item>
+    <with|font-series|bold|17 December 2026> \<cdot\>
+    <with|font-shape|italic|new account><next-line><with|font-series|bold|<hlink|Rotation
+    invariance in full space|rotation-invariance.tm#thm:main>>
+
+    The new account adapts <hlink|Duch's reflection
+    argument|https://arxiv.org/abs/2612.26637> to the fractional quartic
+    field in three dimensions and the sine\UGordon field in two. It treats
+    every full-space limit of the periodic constructions at all subcritical
+    parameters, without assuming uniqueness. The final section identifies the
+    <hlink|total drift in weak limits|rotation-invariance.tm#prop:controls>.
+    External mathematical review is pending.
+  </news-item>
 
   <\news-item>
     <with|font-series|bold|17 December 2026> \<cdot\>
