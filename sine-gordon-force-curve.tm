@@ -86,9 +86,13 @@
     remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-14><vspace|0.2fn>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-15><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-15><vspace|0.2fn>
+    <no-break><pageref|auto-16><vspace|0.2fn>
   </table-of-contents>
 
   <section|Introduction><label|sgc:sec:intro>
@@ -99,10 +103,11 @@
   by a Gaussian filtering: the measure is observed along the heat scales
   through Gaussian bridges, as a function is observed through its caloric
   extension, and the observation solves a forward equation whose drift, the
-  force, is a martingale. The companion note<nbsp><cite|TSF> to the
-  paper<nbsp><cite|BCG26> organizes this structure, for a general field
-  theory, as a geometry on the space of theories in which the force is the
-  coordinate:
+  force, is a martingale. Bailleul, Chevyrev and Gubinelli<nbsp><cite|BCG23>
+  use a local force to specify the evolution of a Wilson\UItô diffusion in
+  scale. The companion note<nbsp><cite|TSF> to the paper<nbsp><cite|BCG26>
+  organizes this structure, for a general field theory, as a geometry on the
+  space of theories in which the force is the coordinate:
 
   <\itemize>
     <item>a theory is a measure, and its coordinate is its force, a
@@ -170,15 +175,17 @@
   <math|C<rsub|t>=C-Q<rsub|t>>, <math|J<rsub|t>=e<rsup|-K/t>>,
   <math|\<frak-C\><rsub|t>=Q<rsub|t>*<around|(|1-J<rsub|t>|)>>, and the Wick
   factor <math|a<rsub|t>=e<rsup|\<beta\><rsup|2>*Q<rsub|t><around|(|0|)>/2>>.
-  The heat time is <math|1/t>: fine scales are <math|t\<to\>\<infty\>>. At a
-  finite terminal resolution <math|T>, <math|C<rsub|t>> is replaced by
-  <math|C<rsub|t,T>=Q<rsub|T>-Q<rsub|t>>. The letter <math|g> denotes the
-  coupling constant of the cosine, and with a superscript or subscript a
-  metric; the curves below multiply it by <math|\<lambda\>>, so that the
-  coupling of the cosine is <math|\<lambda\>*g>. We write
-  <math|\<delta\>=1-\<beta\><rsup|2>/8*\<pi\>>, <math|t<rsub|\<lambda\>*g>>
-  for the scale above which the effective coupling is small (<hlink|[REG,
-  (14.1)]|sine-gordon-regularity.tm#rg:eq:tg>),
+  The heat time is <math|1/t>: fine scales are <math|t\<to\>\<infty\>>. In
+  the heat kernel decomposition of Gubinelli and Paulovics<nbsp><cite|GP26>,
+  equation<nbsp>(2.7), the operator denoted by <math|Q<rsub|t>> is our
+  <math|\<Sigma\><rsub|t>>. At a finite terminal resolution <math|T>,
+  <math|C<rsub|t>> is replaced by <math|C<rsub|t,T>=Q<rsub|T>-Q<rsub|t>>. The
+  letter <math|g> denotes the coupling constant of the cosine, and with a
+  superscript or subscript a metric; the curves below multiply it by
+  <math|\<lambda\>>, so that the coupling of the cosine is
+  <math|\<lambda\>*g>. We write <math|\<delta\>=1-\<beta\><rsup|2>/8*\<pi\>>,
+  <math|t<rsub|\<lambda\>*g>> for the scale above which the effective
+  coupling is small (<hlink|[REG, (14.1)]|sine-gordon-regularity.tm#rg:eq:tg>),
   <math|U<rsup|<math-up|ref>><rsub|t>> for the reference potential of [REG]
   (the Legendre reference of depth <math|N>, written <math|U<rsub|t>> there)
   and <math|R> for the remainder of the force relative to its germ
@@ -271,8 +278,10 @@
 
   <paragraph|Observables>Observables, germs and local observables are those
   of<nbsp><cite|BCG26> (Definitions<nbsp>1 and<nbsp>14), recalled
-  in<nbsp><cite|TSF>, Section<nbsp>2. The free field has exactly caloric
-  germs (<cite|TSF>, Example<nbsp>2.2), among which the one we need.
+  in<nbsp><cite|TSF>, Section<nbsp>2. For the martingale definition and
+  approximation by a germ in <math|L<rsup|1>>, see also Definitions<nbsp>2.1
+  and<nbsp>2.2 of<nbsp><cite|GP26>. The free field has exactly caloric germs
+  (<cite|TSF>, Example<nbsp>2.2), among which the one we need.
 
   <\example>
     <dueto|The sine observable><label|sgc:ex:sine>For
@@ -414,7 +423,10 @@
     with explicit corrections of this type, of first and second order in the
     coupling and truncated (clipped) at large field values, for
     <math|<around|\||\<gamma\>|\|>*\<beta\>\<less\>4*\<pi\>> and further
-    conditions.
+    conditions. For <math|\<beta\><rsup|2>\<less\>6*\<pi\>>,
+    Theorems<nbsp>1.1 and<nbsp>1.2 of<nbsp><cite|GP26> construct the vertices
+    in this charge range and their products at distinct points along a
+    possibly subsequential limit.
 
     <item><em|The sine at every coupling.> The same draft constructs, for
     every coupling and all <math|\<beta\><rsup|2>\<less\>8*\<pi\>>, the sine
@@ -426,7 +438,10 @@
     conditional on inputs from another work, which the draft does not prove.
     For <math|\<beta\><rsup|2>\<geqslant\>4*\<pi\>> the Wick sine alone is
     not a germ: a correction of second order in the coupling (a dipole term),
-    which the bounds do not show to vanish at fine scales, is part of it.
+    which the bounds do not show to vanish at fine scales, is part of it. For
+    the treatment of neutral pairs in the force expansion below
+    <math|6*\<pi\>>, see Section<nbsp>3.2 and Proposition<nbsp>4.7
+    of<nbsp><cite|GP26>.
   </enumerate>
 
   The labelling is not canonical. When the correction is not integrable at
@@ -644,6 +659,8 @@
   <math|U=\<partial\><rsub|\<lambda\>>V>, at the level of the potential, and
   on the plane localizes the perturbation to make them random variables. That
   description is exact at finite volume and is the shadow of the present one.
+  For the passage from a Gibbs density to the corresponding Polchinski FBSDE,
+  see equations<nbsp>(9)\U(11) of<nbsp><cite|BCG23>.
 
   <paragraph|Infinite volume>On the plane the law of <math|\<Phi\><rsub|t>>
   is, for ergodic <math|\<nu\>\<neq\>\<mu\><rsub|C>>, mutually singular with
@@ -687,6 +704,28 @@
     Jacobian<nbsp><eqref|sgc:eq:jacobian> separates them.
   </enumerate>
 
+  <section*|Literature review><label|literature-review>
+
+  Kutasov<nbsp><cite|Kut89> reads the connection on a family of conformal
+  field theories from contact terms in products of local fields. For the
+  massive sine\UGordon family a related choice arises when one transports a
+  free observable to nonzero coupling. The Wilson\UItô formulation of
+  Bailleul, Chevyrev and Gubinelli<nbsp><cite|BCG23> describes an observable
+  by a martingale in the resolution. Its germ specifies the fine-scale
+  behaviour, so that one can ask which counterterms to include in the germ
+  even when the martingale has no terminal random variable.
+
+  The preprint of Gubinelli and Paulovics<nbsp><cite|GP26> gives a concrete
+  test of this distinction. For <math|\<beta\><rsup|2>\<less\>6*\<pi\>> and
+  arbitrary coupling, their Proposition<nbsp>4.7 constructs the effective
+  force along a limiting scale process on the plane. Their Theorem<nbsp>1.1
+  also constructs vertex fields of real charge <math|\<gamma\>> for
+  <math|<around|\||\<gamma\>|\|>*\<beta\>\<less\>4*\<pi\>>. The limit may be
+  taken along a subsequence. To obtain the curve of
+  Section<nbsp><reference|sgc:sec:existence> one would still have to select
+  the laws jointly in the coupling and control their derivatives under a
+  common innovation.
+
   <section*|References>
 
   <\bib-list|BCG26>
@@ -721,6 +760,15 @@
     <bibitem*|TSF><label|bib-TSF> <em|Theory space in force coordinates:
     filtering, tangent observables, metrics and connection>, companion note
     to<nbsp><cite|BCG26>, in preparation.
+
+    <bibitem*|BCG23><label|bib-BCG23> I. Bailleul, I. Chevyrev and M.
+    Gubinelli, <em|Wilson\UItô diffusions>,
+    <hlink|arXiv:2307.11580|https://arxiv.org/abs/2307.11580> (2023).
+
+    <bibitem*|GP26><label|bib-GP26> M. Gubinelli and P. Paulovics,
+    <em|Composite local observables of sine\UGordon via stochastic analysis>,
+    preprint, <hlink|arXiv:2611.14296|https://arxiv.org/abs/2611.14296>
+    (2026). <hlink|TeXmacs source in mgubi/papers|https://github.com/mgubi/papers/blob/1ac6db65e997671cec62b9bd8378a1de47300ef8/ocfl/em4v3kp5btra7jlggxhvl5y6uluymzk2ezcdjg4pnptnk5tygora/xfvnn4spmhht2q6rhk6ietyogwb2het7auiakc22c33nyj7sdpnq/v1/content/sine-gordon-composite-observables.tm>.
   </bib-list>
 </body>
 
@@ -749,6 +797,7 @@
     <associate|auto-13|<tuple|6|8>>
     <associate|auto-14|<tuple|8|8>>
     <associate|auto-15|<tuple|4|8>>
+    <associate|auto-16|<tuple|4|8>>
     <associate|auto-2|<tuple|1|2>>
     <associate|auto-3|<tuple|2|2>>
     <associate|auto-4|<tuple|2|2>>
@@ -757,14 +806,17 @@
     <associate|auto-7|<tuple|3|4>>
     <associate|auto-8|<tuple|4|4>>
     <associate|auto-9|<tuple|5|5>>
+    <associate|bib-BCG23|<tuple|BCG23|9>>
     <associate|bib-BCG26|<tuple|BCG26|8>>
-    <associate|bib-CQFT|<tuple|CQFT|8>>
-    <associate|bib-DS|<tuple|DS|8>>
-    <associate|bib-Kut89|<tuple|Kut89|8>>
-    <associate|bib-REG|<tuple|REG|8>>
-    <associate|bib-SG|<tuple|SG|8>>
-    <associate|bib-TS|<tuple|TS|8>>
-    <associate|bib-TSF|<tuple|TSF|8>>
+    <associate|bib-CQFT|<tuple|CQFT|9>>
+    <associate|bib-DS|<tuple|DS|9>>
+    <associate|bib-GP26|<tuple|GP26|9>>
+    <associate|bib-Kut89|<tuple|Kut89|9>>
+    <associate|bib-REG|<tuple|REG|9>>
+    <associate|bib-SG|<tuple|SG|9>>
+    <associate|bib-TS|<tuple|TS|9>>
+    <associate|bib-TSF|<tuple|TSF|9>>
+    <associate|literature-review|<tuple|4|8>>
     <associate|sgc:eq:forward|<tuple|2.1|3>>
     <associate|sgc:eq:jacobian|<tuple|2.2|3>>
     <associate|sgc:eq:parallel|<tuple|5.1|5>>
@@ -792,39 +844,7 @@
 
       BCG26
 
-      TSF
-
-      BCG26
-
-      TSF
-
-      TSF
-
-      TSF
-
-      TSF
-
-      TSF
-
-      TSF
-
-      TSF
-
-      TSF
-
-      TSF
-
-      BCG26
-
-      TSF
-
-      TSF
-
-      TSF
-
-      BCG26
-
-      TSF
+      BCG23
 
       TSF
 
@@ -843,6 +863,48 @@
       TSF
 
       TSF
+
+      TSF
+
+      GP26
+
+      TSF
+
+      BCG26
+
+      TSF
+
+      TSF
+
+      TSF
+
+      BCG26
+
+      TSF
+
+      TSF
+
+      BCG26
+
+      TSF
+
+      GP26
+
+      TSF
+
+      TSF
+
+      TSF
+
+      TSF
+
+      TSF
+
+      TSF
+
+      GP26
+
+      GP26
 
       Kut89
 
@@ -862,11 +924,19 @@
 
       TSF
 
+      BCG23
+
       TSF
 
       Kut89
 
       TSF
+
+      Kut89
+
+      BCG23
+
+      GP26
 
       BCG26
     </associate>
@@ -927,9 +997,13 @@
       remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-14><vspace|0.2fn>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-15><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-15><vspace|0.2fn>
+      <no-break><pageref|auto-16><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

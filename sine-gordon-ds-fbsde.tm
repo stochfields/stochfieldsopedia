@@ -172,9 +172,13 @@
     remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-31><vspace|0.2fn>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-32><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-32><vspace|0.2fn>
+    <no-break><pageref|auto-33><vspace|0.2fn>
   </table-of-contents>
 
   <section|Question and results><label|ds:sec:results>
@@ -461,11 +465,13 @@
   </hypothesis>
 
   The window is nonempty exactly when <math|\<beta\><rsup|2>\<less\>4*\<pi\>>.
-  The sine\UGordon measure satisfies the hypothesis for every
-  <math|\<alpha\>\<less\>1>: by <hlink|[SG,
-  Theorem<nbsp>14.1]|sine-gordon-full-space.tm#un:thm:main> and <hlink|[SG,
-  (20.1)]|sine-gordon-full-space.tm#un:eq:terminal>, its terminal field is
-  <math|\<cal-W\>+\<Xi\>> with <math|\<Xi\>> having stationary local
+  For comparison, Theorem<nbsp>1.2 of Bauerschmidt and
+  Hofstetter<nbsp><cite|BH22> gives a coupling on the torus whose difference
+  has a Hölder continuous gradient in this range. The sine\UGordon measure
+  satisfies the hypothesis for every <math|\<alpha\>\<less\>1>: by
+  <hlink|[SG, Theorem<nbsp>14.1]|sine-gordon-full-space.tm#un:thm:main> and
+  <hlink|[SG, (20.1)]|sine-gordon-full-space.tm#un:eq:terminal>, its terminal
+  field is <math|\<cal-W\>+\<Xi\>> with <math|\<Xi\>> having stationary local
   <math|H<rsup|\<alpha\>>> second moments for every
   <math|\<alpha\>\<less\>2*\<delta\>>, and <math|2*\<delta\>\<gtr\>1> below
   <math|4*\<pi\>>.
@@ -535,7 +541,10 @@
   <math|\<varphi\>>. For <math|\<nu\>=\<mu\><rsub|C>> it is the Gaussian
   scale process itself, and for the finite-terminal Gibbs measures of
   <hlink|[SG]|sine-gordon-full-space.tm> the analogous construction with
-  terminal time <math|T> is the exact tilted law.
+  terminal time <math|T> is the exact tilted law. For the finite-dimensional
+  Brownian bridge with a prescribed endpoint density, see Section<nbsp>2.5 of
+  Lehec<nbsp><cite|Leh13>. Here the mixture also makes sense for a singular
+  endpoint law.
 
   <\lemma>
     <dueto|Conditional structure><label|ds:lem:conditional>Conditionally on
@@ -734,7 +743,9 @@
   Nothing in this section uses the interaction: the forward equation and the
   martingale property of the force hold for every measure with second
   moments. The model enters only through the terminal value of the
-  martingale.
+  martingale. In the terminology of Definition<nbsp>2.1 of Gubinelli and
+  Paulovics<nbsp><cite|GP26>, the force tested against any fixed Schwartz
+  function is therefore a stochastic observable.
 
   <section|The Dyson\USchwinger equation as a terminal
   condition><label|ds:sec:terminal>
@@ -1469,6 +1480,12 @@
 
   <section|Below <math|4*\<pi\>>: a regularity property><label|ds:sec:below>
 
+  Gubinelli and Paulovics<nbsp><cite|GP26> treat interacting vertex
+  insertions by a flow equation. For either charge of the sine, the Wick
+  condition in their Proposition<nbsp>5.9 reduces to
+  <math|\<beta\><rsup|2>\<less\>4*\<pi\>>. Here we start with a candidate law
+  and use its coupling to the free field to compare two regularizations.
+
   <\lemma>
     <dueto|Vertex operators><label|ds:lem:vertex>Let
     <math|\<beta\><rsup|2>\<less\>4*\<pi\>> and assume
@@ -1632,6 +1649,10 @@
 
   <section|The full subcritical range: a Fisher-information
   tail><label|ds:sec:fisher>
+
+  In a scalar Gaussian observation, Tweedie's formula expresses the posterior
+  mean in terms of the score of the observation density<nbsp><cite|Efr11>.
+  Here the score is relative to the free field at the observed scale.
 
   <\lemma>
     <dueto|Tweedie's formula><label|ds:lem:tweedie>Assume
@@ -2667,11 +2688,15 @@
   study <math|\<nu\>> through the random fields it induces at each resolution
   <math|t> (the observation <math|\<Phi\><rsub|t>>, the forecast
   <math|\<psi\><rsub|t>>, the force <math|F<rsub|t>>), together with the
-  filtration <math|<around|(|\<cal-F\><rsub|t>|)>> of the observer. This
-  section reinterprets the previous results in that language. Apart from the
-  classical entropy identity<nbsp><eqref|ds:eq:follmer>, whose proof is
-  sketched, and an explicitly heuristic remark, every statement below is
-  proved in Sections<nbsp><reference|ds:sec:forward>\U<reference|ds:sec:renorm>;
+  filtration <math|<around|(|\<cal-F\><rsub|t>|)>> of the observer. For the
+  interacting sine\UGordon process at <math|\<beta\><rsup|2>\<less\>6*\<pi\>>,
+  Proposition<nbsp>4.7 of Gubinelli and Paulovics<nbsp><cite|GP26>
+  reconstructs the effective force from a sufficiently high order truncation
+  of its expansion. Here we recover the force from the conditional mean of a
+  given law. This section reinterprets the previous results in that language.
+  Apart from the classical entropy identity<nbsp><eqref|ds:eq:follmer>, whose
+  proof is sketched, and an explicitly heuristic remark, every statement
+  below is proved in Sections<nbsp><reference|ds:sec:forward>\U<reference|ds:sec:renorm>;
   the analogies are interpretations, not theorems. The entropy
   identity<nbsp><eqref|ds:eq:follmer> is a statement on a torus.
 
@@ -2902,6 +2927,35 @@
     bounds of Section<nbsp><reference|ds:sec:reference>.
   </enumerate>
 
+  <section*|Literature review><label|literature-review>
+
+  Wilson\UItô diffusions<nbsp><cite|BCG23> describe a field by its evolution
+  in scale. Gubinelli and Meyer<nbsp><cite|GM> use such an evolution to
+  construct the sine\UGordon law. Here we start with a candidate law and use
+  Gaussian bridges to recover a force martingale. The Dyson\USchwinger
+  equation identifies its averages against fixed past tests. Terminal
+  selection also requires control of tests that vary with the resolution.
+
+  Bauerschmidt and Hofstetter<nbsp><cite|BH22> couple the sine\UGordon and
+  free fields on the torus for <math|\<beta\><rsup|2>\<less\>6*\<pi\>> in our
+  notation. The restriction <math|\<beta\><rsup|2>\<less\>4*\<pi\>> in our
+  coupling argument comes from multiplying imaginary chaos by a function of
+  the remainder<nbsp><cite|JSW>. Gubinelli and Paulovics<nbsp><cite|GP26>
+  construct local observables on the plane for
+  <math|\<beta\><rsup|2>\<less\>6*\<pi\>>. For a real vertex charge
+  <math|\<alpha\>> their Wick condition is
+  <math|<around|\||\<alpha\>*\<beta\>|\|>\<less\>4*\<pi\>>. For the sine, the
+  charges <math|\<pm\>\<beta\>> reduce this condition to
+  <math|\<beta\><rsup|2>\<less\>4*\<pi\>>.
+
+  For a finite lattice, Shukla, Jayakumar and Lokhov<nbsp><cite|SJL25> use
+  score matching to estimate couplings from samples before and after coarse
+  graining. Here the Fisher condition requires the mean square difference of
+  the smoothed force and its reference to decay over successive scale
+  intervals. At small rescaled coupling it characterizes the law throughout
+  the subcritical range. Whether the mollified Dyson\USchwinger equation
+  alone gives this decay from <math|4*\<pi\>> onwards remains open.
+
   <section*|References>
 
   <\bib-list|BCG26>
@@ -2926,6 +2980,35 @@
     <bibitem*|SG><label|bib-SG> <hlink|<em|The massive sine\UGordon field in
     full space>|sine-gordon-full-space.tm>, the companion account of this
     collection.
+
+    <bibitem*|BCG23><label|bib-BCG23> I. Bailleul, I. Chevyrev and M.
+    Gubinelli, <em|Wilson\UItô diffusions>,
+    <hlink|arXiv:2307.11580|https://arxiv.org/abs/2307.11580> (2023).
+
+    <bibitem*|BH22><label|bib-BH22> R. Bauerschmidt and M. Hofstetter,
+    <hlink|<em|Maximum and coupling of the sine\UGordon
+    field>|https://doi.org/10.1214/21-AOP1537>, Ann. Probab. 50 (2022),
+    455\U508.
+
+    <bibitem*|GP26><label|bib-GP26> M. Gubinelli and P. Paulovics,
+    <em|Composite local observables of sine\UGordon via stochastic analysis>,
+    preprint, <hlink|arXiv:2611.14296|https://arxiv.org/abs/2611.14296>
+    (2026).
+
+    <bibitem*|SJL25><label|bib-SJL25> S. Shukla, A. Jayakumar and A. Y.
+    Lokhov, <em|Learning of statistical field theories>,
+    <hlink|arXiv:2511.09859|https://arxiv.org/abs/2511.09859> (2025). Julia
+    notebooks for the two-dimensional lattice model in
+    <hlink|lanl-ansi/LearningFieldTheories|https://github.com/lanl-ansi/LearningFieldTheories/tree/4e2c310de1589e1e228cf180831596251f4c9db0/2D%20Sine-Gordon>.
+
+    <bibitem*|Leh13><label|bib-Leh13> J. Lehec, <hlink|<em|Representation
+    formula for the entropy and functional
+    inequalities>|https://doi.org/10.1214/11-AIHP464>, Ann. Inst. Henri
+    Poincaré Probab. Stat. 49 (2013), 885\U899.
+
+    <bibitem*|Efr11><label|bib-Efr11> B. Efron, <hlink|<em|Tweedie's formula
+    and selection bias>|https://doi.org/10.1198/jasa.2011.tm11181>, J. Amer.
+    Statist. Assoc. 106 (2011), 1602\U1614.
   </bib-list>
 </body>
 
@@ -2950,7 +3033,7 @@
     <associate|auto-1|<tuple|1|2>>
     <associate|auto-10|<tuple|4|9>>
     <associate|auto-11|<tuple|7|9>>
-    <associate|auto-12|<tuple|5|13>>
+    <associate|auto-12|<tuple|5|12>>
     <associate|auto-13|<tuple|8|13>>
     <associate|auto-14|<tuple|9|14>>
     <associate|auto-15|<tuple|10|16>>
@@ -2972,18 +3055,25 @@
     <associate|auto-3|<tuple|2|3>>
     <associate|auto-30|<tuple|6|24>>
     <associate|auto-31|<tuple|13|25>>
-    <associate|auto-32|<tuple|2|25>>
+    <associate|auto-32|<tuple|2|26>>
+    <associate|auto-33|<tuple|2|26>>
     <associate|auto-4|<tuple|3|3>>
     <associate|auto-5|<tuple|2|4>>
     <associate|auto-6|<tuple|3|5>>
     <associate|auto-7|<tuple|4|6>>
     <associate|auto-8|<tuple|5|7>>
     <associate|auto-9|<tuple|6|8>>
-    <associate|bib-BCG26|<tuple|BCG26|25>>
+    <associate|bib-BCG23|<tuple|BCG23|26>>
+    <associate|bib-BCG26|<tuple|BCG26|26>>
+    <associate|bib-BH22|<tuple|BH22|26>>
+    <associate|bib-Efr11|<tuple|Efr11|26>>
     <associate|bib-Fol85|<tuple|Fol85|26>>
     <associate|bib-GM|<tuple|GM|26>>
+    <associate|bib-GP26|<tuple|GP26|26>>
     <associate|bib-JSW|<tuple|JSW|26>>
+    <associate|bib-Leh13|<tuple|Leh13|26>>
     <associate|bib-SG|<tuple|SG|26>>
+    <associate|bib-SJL25|<tuple|SJL25|26>>
     <associate|ds:cor:characterization|<tuple|9.5|16>>
     <associate|ds:cor:propagator|<tuple|7.3|10>>
     <associate|ds:cor:renorm|<tuple|10.5|18>>
@@ -3027,7 +3117,7 @@
     <associate|ds:lem:inverse|<tuple|7.1|9>>
     <associate|ds:lem:moment|<tuple|7.4|11>>
     <associate|ds:lem:size|<tuple|9.2|15>>
-    <associate|ds:lem:tweedie|<tuple|9.1|14>>
+    <associate|ds:lem:tweedie|<tuple|9.1|15>>
     <associate|ds:lem:vertex|<tuple|8.1|13>>
     <associate|ds:prop:SG-tail|<tuple|9.4|16>>
     <associate|ds:prop:coupling|<tuple|10.6|19>>
@@ -3057,6 +3147,7 @@
     <associate|ds:thm:renorm|<tuple|10.4|18>>
     <associate|ds:thm:terminal|<tuple|5.1|7>>
     <associate|ds:thm:torus|<tuple|11.1|23>>
+    <associate|literature-review|<tuple|2|26>>
   </collection>
 </references>
 
@@ -3067,11 +3158,35 @@
 
       JSW
 
+      BH22
+
+      Leh13
+
+      GP26
+
+      GP26
+
       JSW
+
+      Efr11
 
       BCG26
 
+      GP26
+
       Fol85
+
+      BCG23
+
+      GM
+
+      BH22
+
+      JSW
+
+      GP26
+
+      SJL25
     </associate>
     <\associate|toc>
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>Question
@@ -3203,9 +3318,13 @@
       remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-31><vspace|0.2fn>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-32><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-32><vspace|0.2fn>
+      <no-break><pageref|auto-33><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

@@ -151,7 +151,11 @@
         <span style="margin-left: 5mm"></span> <a href="#auto-14">8</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-15">8</a>
+        <b><font color="#8c1c13">Literature review</font></b> <span style="margin-left: 5mm"></span> <a
+        href="#auto-15">8</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-16">8</a>
       </p>
     </div>
     <h2 id="auto-1"><a id="sgc:sec:intro"></a>1<span style="margin-left: 1em"></span>Introduction<span style="margin-left: 1em"></span></h2>
@@ -161,8 +165,10 @@
       analyse the sine&ndash;Gordon measure by a Gaussian filtering: the
       measure is observed along the heat scales through Gaussian bridges, as a
       function is observed through its caloric extension, and the observation
-      solves a forward equation whose drift, the force, is a martingale. The
-      companion note [<a href="#bib-TSF">TSF</a>] to the paper [<a href="#bib-BCG26">BCG26</a>]
+      solves a forward equation whose drift, the force, is a martingale.
+      Bailleul, Chevyrev and Gubinelli [<a href="#bib-BCG23">BCG23</a>] use a local force
+      to specify the evolution of a Wilson&ndash;It&ocirc; diffusion in scale.
+      The companion note [<a href="#bib-TSF">TSF</a>] to the paper [<a href="#bib-BCG26">BCG26</a>]
       organizes this structure, for a general field theory, as a geometry on
       the space of theories in which the force is the coordinate:
     </p>
@@ -257,12 +263,14 @@
         = \partial_t Q_t\), \(C_t = C - Q_t\), \(J_t = e^{- K / t}\),
         \(\mathfrak{C}_t = Q_t  (1 - J_t)\), and the Wick factor \(a_t =
         e^{\beta^2 Q_t (0) / 2}\). The heat time is \(1 / t\): fine scales are
-        \(t \to \infty\). At a finite terminal resolution \(T\), \(C_t\) is
-        replaced by \(C_{t, T} = Q_T - Q_t\). The letter \(g\) denotes the
-        coupling constant of the cosine, and with a superscript or subscript a
-        metric; the curves below multiply it by \(\lambda\), so that the
-        coupling of the cosine is \(\lambda g\). We write \(\delta = 1 -
-        \beta^2 / 8 \pi\), \(t_{\lambda g}\) for the scale above which the
+        \(t \to \infty\). In the heat kernel decomposition of Gubinelli and
+        Paulovics [<a href="#bib-GP26">GP26</a>], equation (2.7), the operator denoted by
+        \(Q_t\) is our \(\Sigma_t\). At a finite terminal resolution \(T\),
+        \(C_t\) is replaced by \(C_{t, T} = Q_T - Q_t\). The letter \(g\)
+        denotes the coupling constant of the cosine, and with a superscript or
+        subscript a metric; the curves below multiply it by \(\lambda\), so
+        that the coupling of the cosine is \(\lambda g\). We write \(\delta =
+        1 - \beta^2 / 8 \pi\), \(t_{\lambda g}\) for the scale above which the
         effective coupling is small (<a href="sine-gordon-regularity.html#rg:eq:tg">[REG, (14.1)]</a>),
         \(U^{\text{ref}}_t\) for the reference potential of [REG] (the
         Legendre reference of depth \(N\), written \(U_t\) there) and \(R\)
@@ -412,9 +420,11 @@ C_t^{- 1} - C_t^{-
       <h5>Observables.<span style="margin-left: 1em"></span></h5>
       <div style="display: inline">
         Observables, germs and local observables are those of [<a href="#bib-BCG26">BCG26</a>]
-        (Definitions 1 and 14), recalled in [<a href="#bib-TSF">TSF</a>], Section 2. The
-        free field has exactly caloric germs ([<a href="#bib-TSF">TSF</a>], Example
-        2.2), among which the one we need.
+        (Definitions 1 and 14), recalled in [<a href="#bib-TSF">TSF</a>], Section 2. For
+        the martingale definition and approximation by a germ in \(L^1\), see
+        also Definitions 2.1 and 2.2 of [<a href="#bib-GP26">GP26</a>]. The free field
+        has exactly caloric germs ([<a href="#bib-TSF">TSF</a>], Example 2.2), among
+        which the one we need.
       </div>
     </p>
     <p style="margin-top: 1em">
@@ -568,7 +578,10 @@ F_t, \mathrm{D} O^0_t \rangle,\)
           \(a^{(\gamma)}_t e^{i \gamma \Phi_t}\) with explicit corrections of
           this type, of first and second order in the coupling and truncated
           (clipped) at large field values, for \(| \gamma | \beta < 4 \pi\)
-          and further conditions.
+          and further conditions. For \(\beta^2 < 6 \pi\), Theorems 1.1 and
+          1.2 of [<a href="#bib-GP26">GP26</a>] construct the vertices in this charge
+          range and their products at distinct points along a possibly
+          subsequential limit.
         </p>
       </li>
       <li>
@@ -583,7 +596,9 @@ F_t, \mathrm{D} O^0_t \rangle,\)
           which the draft does not prove. For \(\beta^2 \geqslant 4 \pi\) the
           Wick sine alone is not a germ: a correction of second order in the
           coupling (a dipole term), which the bounds do not show to vanish at
-          fine scales, is part of it.
+          fine scales, is part of it. For the treatment of neutral pairs in
+          the force expansion below \(6 \pi\), see Section 3.2 and Proposition
+          4.7 of [<a href="#bib-GP26">GP26</a>].
         </p>
       </li>
     </ol>
@@ -827,7 +842,9 @@ F_t, \mathrm{D} O^0_t \rangle,\)
         observables \(U = \partial_{\lambda} V\), at the level of the
         potential, and on the plane localizes the perturbation to make them
         random variables. That description is exact at finite volume and is
-        the shadow of the present one.
+        the shadow of the present one. For the passage from a Gibbs density to
+        the corresponding Polchinski FBSDE, see equations (9)&ndash;(11) of
+        [<a href="#bib-BCG23">BCG23</a>].
       </div>
     </p>
     <p>
@@ -890,7 +907,30 @@ F_t, \mathrm{D} O^0_t \rangle,\)
         </p>
       </li>
     </ol>
-    <h2 id="auto-15">References<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-15"><a id="literature-review"></a>Literature review<span style="margin-left: 1em"></span></h2>
+    <p>
+      Kutasov [<a href="#bib-Kut89">Kut89</a>] reads the connection on a family of
+      conformal field theories from contact terms in products of local fields.
+      For the massive sine&ndash;Gordon family a related choice arises when
+      one transports a free observable to nonzero coupling. The
+      Wilson&ndash;It&ocirc; formulation of Bailleul, Chevyrev and Gubinelli
+      [<a href="#bib-BCG23">BCG23</a>] describes an observable by a martingale in the
+      resolution. Its germ specifies the fine-scale behaviour, so that one can
+      ask which counterterms to include in the germ even when the martingale
+      has no terminal random variable.
+    </p>
+    <p>
+      The preprint of Gubinelli and Paulovics [<a href="#bib-GP26">GP26</a>] gives a
+      concrete test of this distinction. For \(\beta^2 < 6 \pi\) and arbitrary
+      coupling, their Proposition 4.7 constructs the effective force along a
+      limiting scale process on the plane. Their Theorem 1.1 also constructs
+      vertex fields of real charge \(\gamma\) for \(| \gamma | \beta < 4
+      \pi\). The limit may be taken along a subsequence. To obtain the curve
+      of Section <a href="#sgc:sec:existence">6</a> one would still have to select the laws
+      jointly in the coupling and control their derivatives under a common
+      innovation.
+    </p>
+    <h2 id="auto-16">References<span style="margin-left: 1em"></span></h2>
     <dl>
       <p>
         <dt>
@@ -983,6 +1023,31 @@ F_t, \mathrm{D} O^0_t \rangle,\)
             <a id="bib-TSF"></a> <em>Theory space in force coordinates: filtering,
             tangent observables, metrics and connection</em>, companion note
             to [<a href="#bib-BCG26">BCG26</a>], in preparation.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[BCG23]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-BCG23"></a> I. Bailleul, I. Chevyrev and M. Gubinelli,
+            <em>Wilson&ndash;It&ocirc; diffusions</em>, <a href="https://arxiv.org/abs/2307.11580">arXiv:2307.11580</a>
+            (2023).
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[GP26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-GP26"></a> M. Gubinelli and P. Paulovics, <em>Composite local
+            observables of sine&ndash;Gordon via stochastic analysis</em>,
+            preprint, <a href="https://arxiv.org/abs/2611.14296">arXiv:2611.14296</a> (2026). <a href="https://github.com/mgubi/papers/blob/1ac6db65e997671cec62b9bd8378a1de47300ef8/ocfl/em4v3kp5btra7jlggxhvl5y6uluymzk2ezcdjg4pnptnk5tygora/xfvnn4spmhht2q6rhk6ietyogwb2het7auiakc22c33nyj7sdpnq/v1/content/sine-gordon-composite-observables.tm">TeXmacs
+            source in mgubi/papers</a>.
           </p>
         </dd>
       </p>
