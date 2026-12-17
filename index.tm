@@ -561,9 +561,7 @@
   frame|yang-mills-3d.tm#sec:trace> as its endpoint. Its drift comes from the
   finite Wilson integrals (<hlink|Theorem<nbsp>57.4|yang-mills-3d.tm#flow:closed>).
   This research draft awaits independent review. See <hlink|how the paper was
-  written|yang-mills-3d.tm#sec:creation>, the <hlink|mathematical
-  audit|yang-mills-3d-audit.txt> and the <hlink|verification
-  record|yang-mills-3d-verification.txt>.
+  written|yang-mills-3d.tm#sec:creation>.
 
   <section*|References>
 

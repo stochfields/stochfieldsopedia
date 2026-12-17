@@ -23,4 +23,4 @@ done
 
 Several tests deliberately remove a hypothesis. For example, on a grid of side eight, the unchanged embedding in `embedding.py` gives a ratio of about 0.81057 in a rotated frame. Transporting the embedding restores the ratio to one. The nonzero residual for the wrong coordinate in `reversal.py` is also expected.
 
-These checks concern finite identities and normalisations. The [audit](../../yang-mills-3d-audit.txt) identifies the estimates that must hold uniformly as the number of scales grows.
+These checks test finite identities and normalisations. Uniform estimates as the number of scales grows require a separate mathematical argument.

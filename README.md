@@ -2,7 +2,7 @@
 
 Euclidean field theories constructed in a unified stochastic framework. Each
 model has a self-contained account with complete proofs, an explicit statement of
-the scope of its results, and review records. Authors: Massimiliano
+the scope of its results and, where available, review records. Authors: Massimiliano
 Gubinelli and Sarah-Jean Meyer. The collection is part of
 [StochFields](https://stochfields.github.io/docs/main.html).
 
@@ -40,7 +40,7 @@ the project and the common notation, and lists the accounts by model.
 | Abelian Higgs and the Dyson–Schwinger equations | `abelian-higgs-ds.tm` | `abelian-higgs-ds-audit.txt`, `abelian-higgs-ds-verification.txt` |
 | The sharp scalar cutoff in the Abelian Higgs model | `abelian-higgs-sharp-cutoff.tm` | `abelian-higgs-sharp-cutoff-audit.txt`, `abelian-higgs-sharp-cutoff-verification.txt` |
 | The two-dimensional Abelian Higgs field | `abelian-higgs-2d.tm` | `abelian-higgs-2d-audit.txt`, `abelian-higgs-2d-verification.txt` |
-| [Covariant filtering for SU(N) Yang–Mills on a three-torus](html/yang-mills-3d.html) (research draft) | [yang-mills-3d.tm](yang-mills-3d.tm) · [PDF](html/yang-mills-3d.pdf) | [Audit](yang-mills-3d-audit.txt) · [Verification](yang-mills-3d-verification.txt) |
+| [Covariant filtering for SU(N) Yang–Mills on a three-torus](html/yang-mills-3d.html) (research draft) | [yang-mills-3d.tm](yang-mills-3d.tm) · [PDF](html/yang-mills-3d.pdf) | — |
 
 The four Abelian Higgs accounts form a series. Start with the
 [three-dimensional construction](html/abelian-higgs-3d.html). The companions
