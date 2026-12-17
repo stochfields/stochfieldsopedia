@@ -10,6 +10,16 @@
 
   <\news-item>
     <with|font-series|bold|17 December 2026> \<cdot\>
+    <with|font-shape|italic|research draft><next-line><with|font-series|bold|<hlink|Covariant
+    filtering for SU(N) Yang\UMills on a three-torus|yang-mills-3d.tm#th:main>>
+
+    The paper proposes a fixed-volume ultraviolet limit for the Wilson
+    action. One stochastic equation samples the fine links at each scale. A
+    second recovers the connection from noisy observations.
+  </news-item>
+
+  <\news-item>
+    <with|font-series|bold|17 December 2026> \<cdot\>
     <with|font-shape|italic|research account><next-line><with|font-series|bold|<hlink|The
     vector Wilson\UFisher field at small epsilon|vector-wilson-fisher.tm#th:main>>
 

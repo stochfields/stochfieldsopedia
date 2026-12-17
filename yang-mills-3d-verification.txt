@@ -1,0 +1,99 @@
+Covariant filtering for SU(N) Yang–Mills on a three-torus
+Verification of the Stochfieldsopedia edition
+17 December 2026
+
+Source and scope
+
+This edition presents the complete research draft from the sibling
+ai-stochfields project. The source directory is
+yang_mills_wetterich_fbsde/covariant_filter/wide.
+References to notes in the original repository refer to that project.
+The creation history on page 12 gives the prompts and the accounting
+for the source draft through the audit. Its figures exclude the work of
+preparing this edition.
+
+The article has ten parts and preserves all 57 sections of the source.
+The unnumbered main theorem is on page 2. Page 13 gives the contents.
+Theorems 15.1, 19.2 and 57.4 appear on pages 84, 105 and 283.
+Section 32 on the temporal trace starts on page 163.
+
+Native text
+
+GNU TeXmacs 2.1.4, Cork encoding, article, number-long-article,
+british, preview-ref and stochfieldsopedia. The text and mathematics
+use TeX Gyre Pagella at 11 pt on A4 with 26 mm margins.
+
+The native tree was compared with the audited manuscript. After
+accounting for the part headings, contents, labels, citation keys,
+highlighting and display layout, all 1,848 text and mathematical
+blocks from the abstract to the end of Section 57 matched. The input
+tree survived a native round trip. A further comparison after
+typesetting excluded only the automatically generated contents.
+
+The cross-check against the LaTeX auxiliary file compared all 736
+numbered labels, including 529 equation labels and 145 numbered
+theorems, propositions, lemmas and corollaries. The order and targets
+of 948 ordinary cross-references and 1,892 equation references agree.
+There are four citations to three bibliography entries.
+
+Of the 142 alignment blocks, 94 have one number and 15 are unnumbered.
+They use eq-table. The other 33 retain align with 69 individually
+numbered rows. The structural checks found 7,217 around and 201 around*
+pairs. The bracket, nonbreaking-space and tag scans were run on the
+article and the navigation documents. Reported primitive tags were
+checked against the native syntax. No unmatched delimiter pairs,
+ordinary leq or geq signs, or missing reference spaces were detected.
+
+PDF
+
+Three separate tm-typeset runs per document produced distinct PDF
+files. The layout text of the last two passes agreed in each case.
+The article has 288 pages. Each equation number was located on the
+page assigned by the native file. The pages were rendered and inspected
+in contact sheets and selected enlargements. The horizontal word bounds
+were checked throughout. The index uses a local font alias to resolve
+Source Sans 3 to Source Sans Pro. The shared style files are unchanged.
+The automatic system user name was removed from the article PDF's
+author field. Its text and internal destinations were checked again.
+Use the HTML edition for links between documents.
+
+HTML
+
+The export used the preparation steps of build-html.sh and the
+collection's existing stylesheets and scripts. The local environment
+lacked the personal max-html plugin. A temporary compatibility package
+supplied the theorem and contents renderings, and a TeXmacs export
+adapter preserved anchors for labels inside MathJax expressions.
+The generated HTML was checked directly.
+
+MathJax 3.2.2 compiled all 12,463 expressions in the article without
+a reported error. The HTML has 821 distinct identifiers. All 2,914
+internal links have targets. Each of the 529 displayed equation
+numbers occurs once as a number. The inventories of upright d and D,
+blackboard bold, calligraphic, script and Fraktur letters, and slanted
+inequalities agree with the native source. The entry page links the
+article, PDF, main theorem, integer cutoffs, backward PDE estimates,
+temporal trace, closed FBSDE, creation history and both review records.
+The news item links the main theorem.
+
+Calculations
+
+The nine scripts in numerics/yang-mills-3d are identical to the source
+checks. All passed with assertions enabled and warnings treated as
+errors under Python 3.9.6 and 3.15.0. The embedding check included
+8,104 nonzero Fourier modes on odd and even grids. Reversal was checked
+on 1,898 centred and reflected intervals using rational arithmetic.
+The calculation of the conditional Hessian and the convolution test
+had residuals below 6 × 10⁻⁸ and 8 × 10⁻¹² respectively.
+
+These checks concern transcription, navigation and finite calculations.
+The mathematical audit identifies the remaining proof obligations for
+an independent reader, in particular uniformity over the scale depth.
+
+SHA256 of the source manuscript, then the collection files
+
+ee76e2b1b9722f5262d8647a2e736c1cdef36d5b0ebb64b2640051eea3dd9761  main.tm (source draft)
+68a3c18f185052e7c2306bdeac84589bc959d37a4f1309ab5e9fd14338c3003e  yang-mills-3d.tm
+864552434cec74a9fb9b007e48da558c2af09c4f3dbeaaf5a8e0c6fff3f573d9  yang-mills-3d.pdf
+b248d67259ed2eea71549190786b2904ddc065238278531e0ecd6e18aa4903b4  yang-mills-3d.html
+36735f5db90392e0beb2a23a43fef38c1498a567e40f5ac5c357f80efca6810d  yang-mills-3d-audit.txt

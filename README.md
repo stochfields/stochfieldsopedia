@@ -40,6 +40,7 @@ the project and the common notation, and lists the accounts by model.
 | Abelian Higgs and the Dyson–Schwinger equations | `abelian-higgs-ds.tm` | `abelian-higgs-ds-audit.txt`, `abelian-higgs-ds-verification.txt` |
 | The sharp scalar cutoff in the Abelian Higgs model | `abelian-higgs-sharp-cutoff.tm` | `abelian-higgs-sharp-cutoff-audit.txt`, `abelian-higgs-sharp-cutoff-verification.txt` |
 | The two-dimensional Abelian Higgs field | `abelian-higgs-2d.tm` | `abelian-higgs-2d-audit.txt`, `abelian-higgs-2d-verification.txt` |
+| [Covariant filtering for SU(N) Yang–Mills on a three-torus](html/yang-mills-3d.html) (research draft) | [yang-mills-3d.tm](yang-mills-3d.tm) · [PDF](html/yang-mills-3d.pdf) | [Audit](yang-mills-3d-audit.txt) · [Verification](yang-mills-3d-verification.txt) |
 
 The four Abelian Higgs accounts form a series. Start with the
 [three-dimensional construction](html/abelian-higgs-3d.html). The companions
@@ -67,6 +68,8 @@ Other files:
 - `numerics/vector-wilson-fisher/` contains seven finite checks for §34 of
   the vector account. They cover the conditional exchange, the real tilt,
   the infrared exponent and the mass recursion.
+- [The nine Yang–Mills checks](numerics/yang-mills-3d/README.md) include
+  link reversal, the detail equation, gauge transport and the Wilson force.
 - `skills/stochfieldsopedia-texmacs/`: the conventions of this repository,
   for agents working on the documents.
 

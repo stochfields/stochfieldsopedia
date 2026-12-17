@@ -1,0 +1,113 @@
+Covariant filtering for SU(N) Yang–Mills on a three-torus
+Mathematical audit of the research draft
+17 December 2026
+
+Scope and status
+
+The main theorem concerns the Wilson plaquette measure on a fixed
+periodic three-dimensional grid, with N ≥ 2, side length L > 0 and
+coupling g > 0. The draft proposes a unique limit through all integer
+lattice sides. The limiting state is a gauge orbit of a trajectory at
+positive resolutions. The initial connection is a distribution in a
+chosen frame. The claims do not include convergence of unsmoothed loop
+integrals, independence of every regularisation, an infinite-volume law
+or a mass gap.
+
+This record summarises the internal AI-assisted review of the source
+manuscript. It involved separate readings by section, checks of the
+dependencies between sections, attempts at counterexamples and finite
+calculations. The review found several places where a hypothesis or an
+estimate needed strengthening. The revised draft incorporates the
+corrections below. Independent mathematical review remains necessary.
+In particular, a finite calculation cannot test uniformity through
+arbitrarily many changes of scale.
+
+Two equations and three time variables
+
+In Sections 1–8 the forward variable on a restricted fibre parametrises
+the detail of fine links over a fixed coarse field. Its time runs from
+zero to one. The backward value renormalises the coarse action and the
+innovation samples the detail. The physical comparison uses a separate
+deterministic heat evolution of the original links. Its time is a
+spatial resolution. Sections 53–57 use a third variable, the precision
+of a noisy observation of the connection. Its infinite-precision limit
+is the temporal trace. The construction on fibres supplies the prior
+for this observation. Pathwise uniqueness for the resulting drift in
+Theorem 57.4 cannot establish convergence of its defining integrals.
+
+Corrections incorporated in this edition
+
+1. Sections 14–15. On a fibre with prescribed coarse link C the colour
+rotation in the reversed logarithm is fixed by C. Indeed,
+
+    log(v⁻¹ C) = −Ad(C⁻¹) log(v C⁻¹).
+
+Using just the crossing mean in place of C lets the internal segment
+means enter this rotation. Its derivative can then mix the internal and
+face coordinates. The corrected proof uses the full link. In the SU(2)
+test in reversal.py the fixed-link rotation error is below 6 × 10⁻¹⁷.
+The wrong coordinate gives a residual of 0.0389.
+
+2. Sections 18 and 20. The starting level in the last irregular step
+may itself approach the cutoff. The bound now uses a geometric sum
+uniform up to that level. For fixed higher Haar coordinates a physical
+crossing is P C Q, with P and Q fixed unitary matrices. Its derivative
+preserves the velocity norm of C. This removes a possible dependence on
+the microscopic side from a compactness argument. The last lift uses
+the pinned frame of Section 14.
+
+3. Lemma 5.1 now requires the interaction to be real at real inputs for
+the assertion about a real logarithm. A deterministic imaginary
+interaction of arbitrarily small coefficient norm would otherwise be
+a counterexample. Sections 37–38 record the stronger rank estimate
+needed to absorb the logarithm in the entropy bound.
+
+4. The main theorem specifies compact intervals of positive resolutions.
+The convergence of smooth Haar densities concerns fixed regular prefixes.
+The estimates in Sections 9 and 19 apply the tail restrictions separately
+to each lift. In Sections 29 and 45 the representative is selected before
+drawing the independent measurement noise.
+
+5. Section 57. In the mixed lattice and continuum approximation the
+embedding must travel with the frames. If O and Oₐ are the rotations in
+the two spaces, the transformed embedding is O ιₐ Oₐ⁻¹. For a constant
+colour vector rotated by angle 4πx₁/L, ordinary averaging over a cell
+introduces a factor sin(2π/n)/(2π/n). Its square is about 0.810569 at
+n = 8. This violates the claimed exact quadratic identity if the map is
+left unchanged. The transported map restores the identity in
+embedding.py. The fixed-frame argument is unaffected.
+
+Priorities for an independent reading
+
+• Check (4.11) and (5.8) together with (16.2), (17.2), (18.3) and
+  (18.5). In the differentiated estimates only one input column may be
+  summed. The order of choosing the block sizes and the chart radii
+  must leave a positive radius independent of depth.
+
+• In Sections 7–8 follow the competitor in (7.8) with the exterior
+  held fixed as in (8.1). At each first failure check that the
+  comparison has a neighbourhood of positive volume. Equation (18.7)
+  needs this comparison on the uneven final grid as well.
+
+• For Theorem 19.2, check uniformity of the derivative product in
+  (19.16) and compatibility of the early integral and the fine tail in
+  (19.15) and (19.22). A fixed multiplicative loss at every step would
+  invalidate the bound. For the temporal trace, follow Proposition 29.1
+  and Theorems 32.1, 33.4 and 34.3. Changing the frame at zero requires
+  control of the transition functions down to the initial boundary.
+
+• In Section 57, check the evaluation prescription (57.6) on both
+  paths in (57.13) and the stopped approximations of (57.14). Keep
+  separate the diagonal scheme up to infinite precision and the two
+  independent approximation limits on bounded precision intervals.
+
+Source and checks
+
+The full line-by-line findings and their scope are in the sibling
+ai-stochfields project, under
+yang_mills_wetterich_fbsde/covariant_filter/wide/AUDIT.md.
+The original line numbers there refer to the pre-audit LaTeX draft.
+The section, statement and equation numbers match this account.
+The nine calculation scripts are in numerics/yang-mills-3d. The
+companion verification record describes the checks on the TeXmacs,
+PDF and HTML editions.
