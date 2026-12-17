@@ -1,0 +1,68 @@
+The quantum wave equation on the circle
+Mathematical review of the working note, 17 December 2026
+
+Question and choices
+
+The Cauchy data are the canonical free massive pair on the circle of length
+2 pi. Space has one dimension. The interaction is lambda times the quartic
+divided by four, with positive coupling. The finite part of the Wick
+subtraction is fixed using the free representation. The result concerns
+the real-time operator equation. No claim of priority is made.
+
+The source for the scheme is Bender, Mead and Milton, hep-ph/9305246.
+Equations (2.14), (6.3)–(6.7) and (7.5)–(7.8) motivate the implicit equation,
+the joint spectral coordinates and the choice of the lattice variables.
+Equations (7.9) and (7.21) describe the time expansion and spatial dispersion.
+The estimates for passing to the limit are arguments of this working note.
+Gérard and Jäkel, math-ph/0403048, Section 5.2, provide a comparison with the
+circle Hamiltonian. Baez and Zhou, J. Funct. Anal. 106 (1992), discuss a
+different ordering involving a self-consistent vacuum.
+
+Checks by section
+
+1–4. Independent review of the step and the single-time estimates.
+The free average is R q in the rotated coordinates. The variance contains R
+squared. The input Q + h P/2 is a commuting family by a common rotation and
+smearing. The derivative bound on the extended cubic gives the contraction
+factor in Section 2. Its size depends on the spectral input. The estimate
+(2.6) controls the difference between the two cubic forces. In (3.5) the
+highest term requires nine Gaussian factors, covered by the fifth number
+power. Differentiation of the minimum gives R times the force. Inserting
+the phase between half rotations yields (4.3) with the minus sign in the
+momentum translation. Added the number form domain check for that phase.
+
+5–7. Independent review of the limiting argument.
+The sector matrix has growth at most quadratic and bandwidth four.
+The second difference of a smooth number cutoff cancels that growth in
+the localisation identity. In (5.3) the operator on a finite sector cutoff
+is the closure, justified by Fourier approximation. A separate compactness
+argument identifies the weak limit of the states and recovers their norm.
+The input identifications in (6.1) have increments o(h) on Dom(G^5).
+Both endpoint pairings in (6.4) are then controlled, allowing an actual
+sum of the nonlinear difference equations. The weak generator argument
+only asserts uniqueness under the hypotheses of Proposition 7.1.
+
+8. Independent review of the odd lattice.
+The tangent multiplier, canonical site normalisation and alias sums were
+checked. Near the edge the momentum estimate has an extra logarithm, which
+the negative order absorbs. The projection in (8.2) affects the inputs used
+for testing only. Clarified the precise spatial smearing and the argument
+for convergence of the endpoint resolvents. No mesh ratio is imposed for
+the matched subtraction.
+
+Further review covered the one-mode calculation, the uniform tightness
+argument and Section 8.1. The finite shift is obtained from a Riemann sum.
+For equal spacings the variance difference tends to 1/(4 pi), giving the
+linear shift -3 lambda/(4 pi). Re-evaluating the sums agreed with the table.
+The script variance-gap.py uses only the Python standard library.
+
+Scope
+
+Graph convergence here means the explicit input and output convergence
+in (6.2). The tests move by an amount of vanishing total variation. Uniform
+strong resolvent convergence applies separately to smooth real smearings.
+Tightness concerns commuting observables at one time. There is no assertion
+of a joint classical path law, convergence of all unbounded products on
+unchanged vectors, or a contraction for the full continuous wave map.
+The proof uses the generator derived from a single step. This is an
+internal mathematical review, not external peer review or a formal proof.
