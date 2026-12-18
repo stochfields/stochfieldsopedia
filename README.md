@@ -66,18 +66,6 @@ the Dyson–Schwinger exterior estimate and clarifies the likelihood and
 drift estimates in three dimensions. Each article's verification record
 ends with the digests of the corrected files.
 
-**Working note.** [The quantum wave equation on the circle](working-notes/quantum-wave/)
-([PDF](html/quantum-wave.pdf)) studies the real-time quartic field using
-implicit midpoint steps. It treats compactness of the field and its Wick
-cube, the periodic lattice limit and the mass shift from changing the
-variance subtraction.
-
-The [whole-line companion](working-notes/quantum-wave/#infinite-volume)
-([PDF](html/quantum-wave-line.pdf)) constructs causal local dynamics
-for free initial data. It takes the time step to zero while the
-interaction region grows and proves local compactness for the field
-and the force.
-
 Other files:
 
 - `stochfieldsopedia.ts`: the style package of the documents (palette,
