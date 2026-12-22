@@ -27,6 +27,7 @@ the project and the common notation, and lists the accounts by model.
 |---|---|---|
 | Massive fractional quartic field in full space | `fractional-phi4-full-space.tm` | `audit.txt`, `verification.txt` |
 | Uniqueness of the fractional quartic field at large mass | `fractional-phi4-uniqueness.tm` | `fractional-phi4-uniqueness-audit.txt`, `fractional-phi4-uniqueness-verification.txt` |
+| Critical sine-Gordon at 8π (research account) | `critical-sine-gordon.tm` | `critical-sine-gordon-audit.txt`, `critical-sine-gordon-verification.txt` |
 | Massive sine-Gordon field in full space | `sine-gordon-full-space.tm` | `sine-gordon-audit.txt`, `sine-gordon-verification.txt` |
 | Fractional quartic field: uniqueness from the Dyson–Schwinger equation | `fractional-phi4-ds-uniqueness.tm` | `fractional-phi4-ds-uniqueness-audit.txt`, `fractional-phi4-ds-uniqueness-verification.txt` |
 | The fractional quartic field from its field equations | `fractional-phi4-ds-fbsde.tm` | `fractional-phi4-ds-fbsde-audit.txt`, `fractional-phi4-ds-fbsde-verification.txt` |

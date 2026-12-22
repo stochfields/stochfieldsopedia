@@ -1,4 +1,4 @@
-<TeXmacs|2.1.4>
+<TeXmacs|2.1.5>
 
 <style|<tuple|article|british|preview-ref|stochfieldsopedia>>
 
@@ -7,6 +7,18 @@
 
   <news-abstract|New, extended and corrected accounts of the collection, most
   recent first.>
+
+  <\news-item>
+    <with|font-series|bold|22 December 2026> \<cdot\>
+    <with|font-shape|italic|new account><next-line><with|font-series|bold|<hlink|Critical
+    sine-Gordon and dynamical mass generation|critical-sine-gordon.tm#th:main>>
+
+    At <math|b<rsup|2>=8*\<pi\>> a single account follows the field from the
+    ultraviolet flow to the real plane state. It identifies the <hlink|lower
+    edge of the two-point mass spectrum|critical-sine-gordon.tm#prop:edge>
+    and derives its dependence on a response measured in a fixed square.
+    External mathematical review is pending.
+  </news-item>
 
   <\news-item>
     <with|font-series|bold|17 December 2026> \<cdot\>

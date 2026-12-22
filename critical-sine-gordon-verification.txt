@@ -1,0 +1,127 @@
+Critical sine–Gordon at 8π
+Verification of the 22 December 2026 issue
+
+The native document was typeset with GNU TeXmacs 2.1.5 in the collection
+style. The PDF has 99 pages. Theorem 1.1 is on page 3 and the proof
+overview occupies pages 3 and 4. The conclusion and references are
+on page 99.
+
+Consistency with the mathematical working text
+
+Six parts, 29 numbered sections, 15 theorems, 24 lemmas, 14 propositions,
+two corollaries and 51 proof environments. All 352 source labels,
+604 equation references, 272 other cross-references and eight citations
+were compared by key and multiplicity. There are three bibliography
+entries. The manuscript contains no links to companion proofs.
+
+The native checks found 339 absolute values and 240 norms. The nested
+integral norms of the local backward energy estimate were protected
+during import. The three half-open intervals are intentional. The
+discrete gradient is upright, and the product of distance and direction
+in the wall comparison remains a product. The delimiter scans,
+inequality audit and nonbreaking-space check passed. The tag check
+reported built-in primitives only.
+
+Three genuine typesetting passes were made for the article, the
+catalogue and the news page. The final two extracted texts matched
+for each document. There are no unresolved references. Repeated
+identical destination keys from the PDF writer were removed without
+moving byte offsets. Poppler rendered the same pixels before and
+after this step. Strict PDF reading found 1,313 named destinations
+and 921 internal links in the article. All targets resolve. All
+pages were rendered and the main theorem, the stochastic estimates,
+the strictness argument, the gap and the final calculation inspected.
+The page-boundary check found no text outside the checked limits.
+
+The HTML was generated with the collection's TeXmacs and max-html
+export. MathJax parsed 3,879 formulas in the account, 49 in the
+catalogue and four on the news page. All manuscript labels appear
+as HTML anchors. The collection links to Theorem 1.1, Theorem 23.2,
+Proposition 27.1 and equation (29.1) were checked.
+
+These checks concern the edition and its cross-references. The scope
+of the mathematical review is given in the audit record.
+
+SHA256
+
+918b22fe5c54619cca74463bdeb1738d27befd95de3d09ed9a3312de1c9d213b  critical-sine-gordon.tm
+98ca52bc3474b86cb704595a5723cd14b25207e32232bf546e8c737dcf8dfdcd  critical-sine-gordon.pdf
+
+Addendum of 22 December 2026 for the revised manuscript
+
+The manuscript was typeset three times with GNU TeXmacs. The final two
+text extractions agree. The 99 pages have the same section, theorem and
+equation numbering as before. The first page of Theorem 1.1 is still
+page 3. Equations (12.2) and (12.7) now start on pages 34 and 36.
+
+Replaying the exact replacements on the archived native source gives
+the same body up to automatic line wrapping. The 352 labels, 606
+equation references, 272 other cross-references and eight citations
+were checked by key and multiplicity. There are two additional equation
+references. One section reference now points directly to Lemma 12.2.
+The delimiter, space, tag, inequality and page-boundary checks passed.
+
+Strict PDF reading verified 1,315 destinations and 923 internal links.
+All 99 pages rendered identically before and after removing repeated
+identical destination keys. The changed pages were inspected. The
+substantive changes are on pp. 8–9, 14 and 97. Pages 30–41 reflowed.
+MathJax parsed 3,888 formulas in the revised HTML. All labels have
+anchors. The 929 local targets in the article, 158 in the catalogue
+and 49 on the news page resolved.
+
+SHA256 of the revision
+
+92fc262a2fe03f1fe6ef03b7a8131cfa7e7ac61cd9e35215f2679dd1e5fc6b81  critical-sine-gordon.tm
+a6057df72e743334b4f2fbdafdd03ad3c002ad66cd6a5b2af0bcdfaaae9b7a6c  critical-sine-gordon.pdf
+
+Editorial addendum of 22 December 2026
+
+The new introduction occupies page 2. The lattice model and calibration
+start on page 3. The 102-page PDF was typeset three times with GNU
+TeXmacs. The last two text extractions agreed. The native trees of the
+15 theorems, 24 lemmas, 14 propositions and two corollaries match the
+reviewed edition. All earlier numbered and unnumbered displays agree,
+including every row of the eight alignments. Two unnumbered displays
+were added in the introduction. The text of the 51 proof environments
+agrees up to spacing. The six long passages split into paragraphs were
+also compared as continuous text.
+
+The 352 manuscript labels and three bibliography labels retain their
+numbering. There are 611 equation references, 277 other cross-references
+and eight citations. The delimiter, inequality, tag and nonbreaking
+space checks passed. All PDF pages were rendered and the text margins
+checked. Removing duplicate identical destinations left the rendering
+unchanged. Strict PDF reading verified 1,327 named destinations and 934
+internal links. All manuscript labels appear in the HTML. MathJax parsed
+3,924 formulas in the article. The local targets in the article (940),
+catalogue (158) and news (49) all resolved.
+
+SHA256 of the edition with the introduction
+
+038a899d6300c723eab8e0c18921f70c90f748755f7c04cb8038225b0d407f53  critical-sine-gordon.tm
+0e8e0e3c31509de1d248f63a7c419e55f2fb243c1c32833ac493040c24b1265a  critical-sine-gordon.pdf
+
+Verification of the expanded introduction, 22 December 2026
+
+The introduction occupies pages 2–3. The measurement is on page 4 and
+Theorem 1.1 on page 5. The PDF has 102 pages. Three native typesetting
+passes were completed and the text of the final two passes agrees.
+
+The TeXmacs document tree from Section 1 through the bibliography and
+its numbered transcription match the preceding edition. The abstract
+and all formal results are unchanged. The 352 manuscript labels and
+three bibliography labels retain their numbering. There are 616 equation
+references, 277 other cross-references and eight citations. All nine
+links from the introduction were checked against their destinations.
+
+The delimiter, space, tag, inequality and text margin checks passed.
+All 102 pages were rendered. Removing repeated identical PDF destination
+keys preserved the rendered pixels. Strict PDF reading verified 1,332
+destinations and 939 internal links. MathJax parsed 3,956 formulas in
+the account. The 945 local links in the article, 158 in the catalogue
+and 49 in the news resolved.
+
+SHA256 of the edition with the two-page introduction
+
+7fe526a8e6319b41c0f6283fbe29b3dd2e1c5a9be4a71ad877477b465602d459  critical-sine-gordon.tm
+604e8c75f9fe577add669fcdc87bf6267b001ccb736ca8f68683b5b73d075fa5  critical-sine-gordon.pdf

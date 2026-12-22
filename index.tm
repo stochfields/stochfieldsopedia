@@ -1,4 +1,4 @@
-<TeXmacs|2.1.4>
+<TeXmacs|2.1.5>
 
 <style|<tuple|article|british|preview-ref|stochfieldsopedia>>
 
@@ -75,27 +75,27 @@
       quartic field> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-3><vspace|0.2fn>
 
-      <with|par-left|1tab|<locus|<id|%134E32780-2D85C60>|<link|hyperlink|<id|%134E32780-2D85C60>|<url|fractional-phi4-full-space.tm>>|Construction
+      <with|par-left|1tab|<locus|<id|%15780B150-498FC40>|<link|hyperlink|<id|%15780B150-498FC40>|<url|fractional-phi4-full-space.tm>>|Construction
       in full space> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-4>>
 
-      <with|par-left|1tab|<locus|<id|%134E32780-2D84A40>|<link|hyperlink|<id|%134E32780-2D84A40>|<url|fractional-phi4-uniqueness.tm>>|Uniqueness
+      <with|par-left|1tab|<locus|<id|%15780B150-498FD20>|<link|hyperlink|<id|%15780B150-498FD20>|<url|fractional-phi4-uniqueness.tm>>|Uniqueness
       at large mass> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-5>>
 
-      <with|par-left|1tab|<locus|<id|%134E32780-2D840C0>|<link|hyperlink|<id|%134E32780-2D840C0>|<url|fractional-phi4-ds-uniqueness.tm>>|Uniqueness
+      <with|par-left|1tab|<locus|<id|%15780B150-4988680>|<link|hyperlink|<id|%15780B150-4988680>|<url|fractional-phi4-ds-uniqueness.tm>>|Uniqueness
       from Dyson\USchwinger> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-6>>
 
-      <with|par-left|1tab|<locus|<id|%134E32780-2D864A0>|<link|hyperlink|<id|%134E32780-2D864A0>|<url|fractional-phi4-ds-fbsde.tm>>|Construction
+      <with|par-left|1tab|<locus|<id|%15780B150-49890C0>|<link|hyperlink|<id|%15780B150-49890C0>|<url|fractional-phi4-ds-fbsde.tm>>|Construction
       from the field equations> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-7>>
 
-      <with|par-left|1tab|<locus|<id|%134E32780-2D87900>|<link|hyperlink|<id|%134E32780-2D87900>|<url|rotation-invariance.tm>>|Rotation
+      <with|par-left|1tab|<locus|<id|%15780B150-4989DC0>|<link|hyperlink|<id|%15780B150-4989DC0>|<url|rotation-invariance.tm>>|Rotation
       invariance in full space> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-8>>
 
-      <with|par-left|1tab|<locus|<id|%134E32780-2D8A6E0>|<link|hyperlink|<id|%134E32780-2D8A6E0>|<url|phi4-trace-gluing.tm>>|Gluing
+      <with|par-left|1tab|<locus|<id|%15780B150-498A820>|<link|hyperlink|<id|%15780B150-498A820>|<url|phi4-trace-gluing.tm>>|Gluing
       across a smooth surface> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-9>>
 
@@ -103,92 +103,96 @@
       field> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-10><vspace|0.2fn>
 
-      <with|par-left|1tab|<locus|<id|%134E32780-2D8ACA0>|<link|hyperlink|<id|%134E32780-2D8ACA0>|<url|sine-gordon-full-space.tm>>|Construction
-      in full space> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|1tab|<locus|<id|%15780B150-49803E0>|<link|hyperlink|<id|%15780B150-49803E0>|<url|critical-sine-gordon.tm>>|Critical
+      sine-Gordon> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-11>>
 
-      <with|par-left|1tab|<locus|<id|%134E32780-2D8B100>|<link|hyperlink|<id|%134E32780-2D8B100>|<url|sine-gordon-ds-fbsde.tm>>|From
-      Dyson\USchwinger to the FBSDE> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|1tab|<locus|<id|%15780B150-4981260>|<link|hyperlink|<id|%15780B150-4981260>|<url|sine-gordon-full-space.tm>>|Construction
+      in full space> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-12>>
 
-      <with|par-left|1tab|<locus|<id|%134E32780-2D88580>|<link|hyperlink|<id|%134E32780-2D88580>|<url|sine-gordon-regularity.tm>>|A
-      regularity theory for Euclidean fields>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|1tab|<locus|<id|%15780B150-49818E0>|<link|hyperlink|<id|%15780B150-49818E0>|<url|sine-gordon-ds-fbsde.tm>>|From
+      Dyson\USchwinger to the FBSDE> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-13>>
 
-      <with|par-left|1tab|<locus|<id|%134E32780-2D880E0>|<link|hyperlink|<id|%134E32780-2D880E0>|<url|theory-space-tangent-observables.tm>>|Theory
-      space and tangent observables> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|1tab|<locus|<id|%15780B150-4981F80>|<link|hyperlink|<id|%15780B150-4981F80>|<url|sine-gordon-regularity.tm>>|A
+      regularity theory for Euclidean fields>
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-14>>
 
-      <with|par-left|1tab|<locus|<id|%134E32780-2E10BA0>|<link|hyperlink|<id|%134E32780-2E10BA0>|<url|sine-gordon-force-curve.tm>>|The
+      <with|par-left|1tab|<locus|<id|%15780B150-49826A0>|<link|hyperlink|<id|%15780B150-49826A0>|<url|theory-space-tangent-observables.tm>>|Theory
+      space and tangent observables> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-15>>
+
+      <with|par-left|1tab|<locus|<id|%15780B150-4982DE0>|<link|hyperlink|<id|%15780B150-4982DE0>|<url|sine-gordon-force-curve.tm>>|The
       sine-Gordon curve in force coordinates>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-15>>
+      <no-break><pageref|auto-16>>
 
       <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Exponential
       interaction> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-16><vspace|0.2fn>
+      <no-break><pageref|auto-17><vspace|0.2fn>
 
-      <with|par-left|1tab|<locus|<id|%134E32780-2E97280>|<link|hyperlink|<id|%134E32780-2E97280>|<url|exponential-full-space.tm>>|Existence
+      <with|par-left|1tab|<locus|<id|%15780B150-4983EA0>|<link|hyperlink|<id|%15780B150-4983EA0>|<url|exponential-full-space.tm>>|Existence
       and uniqueness in full space> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-17>>
-
-      <with|par-left|1tab|<locus|<id|%134E32780-2E96AC0>|<link|hyperlink|<id|%134E32780-2E96AC0>|<url|exponential-interaction-uniqueness.tm>>|Uniqueness
-      by monotone coupling> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-18>>
+
+      <with|par-left|1tab|<locus|<id|%15780B150-499C900>|<link|hyperlink|<id|%15780B150-499C900>|<url|exponential-interaction-uniqueness.tm>>|Uniqueness
+      by monotone coupling> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-19>>
 
       <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Wilson\UFisher
       field> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-19><vspace|0.2fn>
+      <no-break><pageref|auto-20><vspace|0.2fn>
 
-      <with|par-left|1tab|<locus|<id|%134E32780-2E992A0>|<link|hyperlink|<id|%134E32780-2E992A0>|<url|scalar-wilson-fisher.tm>>|The
+      <with|par-left|1tab|<locus|<id|%15780B150-499D880>|<link|hyperlink|<id|%15780B150-499D880>|<url|scalar-wilson-fisher.tm>>|The
       scalar critical trajectory> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-20>>
-
-      <with|par-left|1tab|<locus|<id|%134E32780-2E98F80>|<link|hyperlink|<id|%134E32780-2E98F80>|<url|vector-wilson-fisher.tm>>|The
-      vector critical trajectory> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-21>>
+
+      <with|par-left|1tab|<locus|<id|%15780B150-499DD60>|<link|hyperlink|<id|%15780B150-499DD60>|<url|vector-wilson-fisher.tm>>|The
+      vector critical trajectory> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-22>>
 
       <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Long-range
       symplectic fermions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-22><vspace|0.2fn>
+      <no-break><pageref|auto-23><vspace|0.2fn>
 
-      <with|par-left|1tab|<locus|<id|%134E32780-2E81680>|<link|hyperlink|<id|%134E32780-2E81680>|<url|long-range-symplectic-fermions.tm>>|Critical
+      <with|par-left|1tab|<locus|<id|%15780B150-499FE00>|<link|hyperlink|<id|%15780B150-499FE00>|<url|long-range-symplectic-fermions.tm>>|Critical
       trajectory and scaling limit> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-23>>
+      <no-break><pageref|auto-24>>
 
       <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Abelian
       Higgs field> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-24><vspace|0.2fn>
+      <no-break><pageref|auto-25><vspace|0.2fn>
 
-      <with|par-left|1tab|<locus|<id|%134E32780-2E83A60>|<link|hyperlink|<id|%134E32780-2E83A60>|<url|abelian-higgs-3d.tm>>|Construction
+      <with|par-left|1tab|<locus|<id|%15780B150-49947C0>|<link|hyperlink|<id|%15780B150-49947C0>|<url|abelian-higgs-3d.tm>>|Construction
       in three dimensions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-25>>
-
-      <with|par-left|1tab|<locus|<id|%134E32780-2EACA60>|<link|hyperlink|<id|%134E32780-2EACA60>|<url|abelian-higgs-ds.tm>>|The
-      Dyson\USchwinger equations> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-26>>
 
-      <with|par-left|1tab|<locus|<id|%134E32780-2F696E0>|<link|hyperlink|<id|%134E32780-2F696E0>|<url|abelian-higgs-sharp-cutoff.tm>>|The
-      sharp scalar cutoff in three dimensions>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|1tab|<locus|<id|%15780B150-4995160>|<link|hyperlink|<id|%15780B150-4995160>|<url|abelian-higgs-ds.tm>>|The
+      Dyson\USchwinger equations> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-27>>
 
-      <with|par-left|1tab|<locus|<id|%134E32780-2F1C980>|<link|hyperlink|<id|%134E32780-2F1C980>|<url|abelian-higgs-2d.tm>>|Construction
-      in two dimensions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|1tab|<locus|<id|%15780B150-4995DE0>|<link|hyperlink|<id|%15780B150-4995DE0>|<url|abelian-higgs-sharp-cutoff.tm>>|The
+      sharp scalar cutoff in three dimensions>
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-28>>
+
+      <with|par-left|1tab|<locus|<id|%15780B150-49968A0>|<link|hyperlink|<id|%15780B150-49968A0>|<url|abelian-higgs-2d.tm>>|Construction
+      in two dimensions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-29>>
 
       <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Yang\UMills
       theory> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-29><vspace|0.2fn>
+      <no-break><pageref|auto-30><vspace|0.2fn>
 
-      <with|par-left|1tab|<locus|<id|%134E32780-2F387E0>|<link|hyperlink|<id|%134E32780-2F387E0>|<url|yang-mills-3d.tm>>|Covariant
+      <with|par-left|1tab|<locus|<id|%15780B150-4997AA0>|<link|hyperlink|<id|%15780B150-4997AA0>|<url|yang-mills-3d.tm>>|Covariant
       filtering on a three-torus> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-30>>
+      <no-break><pageref|auto-31>>
 
       <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-31><vspace|0.2fn>
+      <no-break><pageref|auto-32><vspace|0.2fn>
     </table-of-contents>
   </index-toc>
 
@@ -319,11 +323,26 @@
 
   <section*|Sine-Gordon field>
 
-  The two-dimensional field with free covariance
-  <math|<around|(|m<rsup|2>-\<Delta\>|)><rsup|-1>>, <math|m\<gtr\>0>, and
-  renormalized interaction <math|-\<lambda\>*cos
-  <around|(|\<beta\>*\<phi\>|)>>, in the whole subcritical range
-  <math|0\<less\>\<beta\><rsup|2>\<less\>8*\<pi\>>.
+  The interaction is periodic in a real field on the plane. Below
+  <math|\<beta\><rsup|2>=8*\<pi\>> the accounts use the massive free
+  covariance <math|<around|(|m<rsup|2>-\<Delta\>|)><rsup|-1>> and the
+  renormalised cosine. At the endpoint the kinetic and periodic coefficients
+  run together.
+
+  <subsection*|<hlink|Critical sine-Gordon|critical-sine-gordon.tm>>
+
+  <hlink|Theorem<nbsp>1.1|critical-sine-gordon.tm#th:main> constructs the
+  real field selected by zero Dirichlet walls at a small positive response
+  <math|r> measured at length <math|a<rsub|\<ast\>>>. A forward\Ubackward
+  equation controls the Polchinski flow. The field becomes free at short
+  distances on tests of integral zero but remains non-Gaussian in every open
+  set. A winding estimate and a current identity give a <hlink|positive mass
+  gap|critical-sine-gordon.tm#th:gap> after removal of the Gaussian mass. In
+  reference units its <hlink|small-response
+  asymptotic|critical-sine-gordon.tm#eq:physmass> is
+  <math|C*<sqrt|r>*\<mathe\><rsup|-1/r>>. See the <hlink|mathematical
+  audit|critical-sine-gordon-audit.txt> and <hlink|verification
+  record|critical-sine-gordon-verification.txt>.
 
   <subsection*|<hlink|Construction in full space|sine-gordon-full-space.tm>>
 
@@ -650,14 +669,14 @@
     <associate|auto-15|<tuple|?|5>>
     <associate|auto-16|<tuple|?|5>>
     <associate|auto-17|<tuple|?|5>>
-    <associate|auto-18|<tuple|?|6>>
+    <associate|auto-18|<tuple|?|5>>
     <associate|auto-19|<tuple|?|6>>
     <associate|auto-2|<tuple|?|2>>
     <associate|auto-20|<tuple|?|6>>
     <associate|auto-21|<tuple|?|6>>
     <associate|auto-22|<tuple|?|6>>
     <associate|auto-23|<tuple|?|6>>
-    <associate|auto-24|<tuple|?|7>>
+    <associate|auto-24|<tuple|?|6>>
     <associate|auto-25|<tuple|?|7>>
     <associate|auto-26|<tuple|?|7>>
     <associate|auto-27|<tuple|?|7>>
@@ -665,7 +684,8 @@
     <associate|auto-29|<tuple|?|7>>
     <associate|auto-3|<tuple|?|2>>
     <associate|auto-30|<tuple|?|7>>
-    <associate|auto-31|<tuple|?|8>>
+    <associate|auto-31|<tuple|?|7>>
+    <associate|auto-32|<tuple|?|8>>
     <associate|auto-4|<tuple|?|2>>
     <associate|auto-5|<tuple|?|3>>
     <associate|auto-6|<tuple|?|3>>
@@ -697,27 +717,27 @@
       quartic field> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-3><vspace|0.2fn>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2D85C60>|<link|hyperlink|<id|%134E32780-2D85C60>|<url|fractional-phi4-full-space.tm>>|Construction
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-498FC40>|<link|hyperlink|<id|%15780B150-498FC40>|<url|fractional-phi4-full-space.tm>>|Construction
       in full space> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-4>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2D84A40>|<link|hyperlink|<id|%134E32780-2D84A40>|<url|fractional-phi4-uniqueness.tm>>|Uniqueness
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-498FD20>|<link|hyperlink|<id|%15780B150-498FD20>|<url|fractional-phi4-uniqueness.tm>>|Uniqueness
       at large mass> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-5>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2D840C0>|<link|hyperlink|<id|%134E32780-2D840C0>|<url|fractional-phi4-ds-uniqueness.tm>>|Uniqueness
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-4988680>|<link|hyperlink|<id|%15780B150-4988680>|<url|fractional-phi4-ds-uniqueness.tm>>|Uniqueness
       from Dyson\USchwinger> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-6>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2D864A0>|<link|hyperlink|<id|%134E32780-2D864A0>|<url|fractional-phi4-ds-fbsde.tm>>|Construction
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-49890C0>|<link|hyperlink|<id|%15780B150-49890C0>|<url|fractional-phi4-ds-fbsde.tm>>|Construction
       from the field equations> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-7>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2D87900>|<link|hyperlink|<id|%134E32780-2D87900>|<url|rotation-invariance.tm>>|Rotation
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-4989DC0>|<link|hyperlink|<id|%15780B150-4989DC0>|<url|rotation-invariance.tm>>|Rotation
       invariance in full space> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-8>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2D8A6E0>|<link|hyperlink|<id|%134E32780-2D8A6E0>|<url|phi4-trace-gluing.tm>>|Gluing
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-498A820>|<link|hyperlink|<id|%15780B150-498A820>|<url|phi4-trace-gluing.tm>>|Gluing
       across a smooth surface> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-9>>
 
@@ -725,92 +745,96 @@
       field> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-10><vspace|0.2fn>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2D8ACA0>|<link|hyperlink|<id|%134E32780-2D8ACA0>|<url|sine-gordon-full-space.tm>>|Construction
-      in full space> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-49803E0>|<link|hyperlink|<id|%15780B150-49803E0>|<url|critical-sine-gordon.tm>>|Critical
+      sine-Gordon> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-11>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2D8B100>|<link|hyperlink|<id|%134E32780-2D8B100>|<url|sine-gordon-ds-fbsde.tm>>|From
-      Dyson\USchwinger to the FBSDE> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-4981260>|<link|hyperlink|<id|%15780B150-4981260>|<url|sine-gordon-full-space.tm>>|Construction
+      in full space> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-12>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2D88580>|<link|hyperlink|<id|%134E32780-2D88580>|<url|sine-gordon-regularity.tm>>|A
-      regularity theory for Euclidean fields>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-49818E0>|<link|hyperlink|<id|%15780B150-49818E0>|<url|sine-gordon-ds-fbsde.tm>>|From
+      Dyson\USchwinger to the FBSDE> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-13>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2D880E0>|<link|hyperlink|<id|%134E32780-2D880E0>|<url|theory-space-tangent-observables.tm>>|Theory
-      space and tangent observables> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-4981F80>|<link|hyperlink|<id|%15780B150-4981F80>|<url|sine-gordon-regularity.tm>>|A
+      regularity theory for Euclidean fields>
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-14>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2E10BA0>|<link|hyperlink|<id|%134E32780-2E10BA0>|<url|sine-gordon-force-curve.tm>>|The
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-49826A0>|<link|hyperlink|<id|%15780B150-49826A0>|<url|theory-space-tangent-observables.tm>>|Theory
+      space and tangent observables> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-15>>
+
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-4982DE0>|<link|hyperlink|<id|%15780B150-4982DE0>|<url|sine-gordon-force-curve.tm>>|The
       sine-Gordon curve in force coordinates>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-15>>
+      <no-break><pageref|auto-16>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Exponential
       interaction> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-16><vspace|0.2fn>
+      <no-break><pageref|auto-17><vspace|0.2fn>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2E97280>|<link|hyperlink|<id|%134E32780-2E97280>|<url|exponential-full-space.tm>>|Existence
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-4983EA0>|<link|hyperlink|<id|%15780B150-4983EA0>|<url|exponential-full-space.tm>>|Existence
       and uniqueness in full space> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-17>>
-
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2E96AC0>|<link|hyperlink|<id|%134E32780-2E96AC0>|<url|exponential-interaction-uniqueness.tm>>|Uniqueness
-      by monotone coupling> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-18>>
+
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-499C900>|<link|hyperlink|<id|%15780B150-499C900>|<url|exponential-interaction-uniqueness.tm>>|Uniqueness
+      by monotone coupling> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-19>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Wilson\UFisher
       field> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-19><vspace|0.2fn>
+      <no-break><pageref|auto-20><vspace|0.2fn>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2E992A0>|<link|hyperlink|<id|%134E32780-2E992A0>|<url|scalar-wilson-fisher.tm>>|The
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-499D880>|<link|hyperlink|<id|%15780B150-499D880>|<url|scalar-wilson-fisher.tm>>|The
       scalar critical trajectory> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-20>>
-
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2E98F80>|<link|hyperlink|<id|%134E32780-2E98F80>|<url|vector-wilson-fisher.tm>>|The
-      vector critical trajectory> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-21>>
+
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-499DD60>|<link|hyperlink|<id|%15780B150-499DD60>|<url|vector-wilson-fisher.tm>>|The
+      vector critical trajectory> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-22>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Long-range
       symplectic fermions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-22><vspace|0.2fn>
+      <no-break><pageref|auto-23><vspace|0.2fn>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2E81680>|<link|hyperlink|<id|%134E32780-2E81680>|<url|long-range-symplectic-fermions.tm>>|Critical
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-499FE00>|<link|hyperlink|<id|%15780B150-499FE00>|<url|long-range-symplectic-fermions.tm>>|Critical
       trajectory and scaling limit> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-23>>
+      <no-break><pageref|auto-24>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Abelian
       Higgs field> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-24><vspace|0.2fn>
+      <no-break><pageref|auto-25><vspace|0.2fn>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2E83A60>|<link|hyperlink|<id|%134E32780-2E83A60>|<url|abelian-higgs-3d.tm>>|Construction
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-49947C0>|<link|hyperlink|<id|%15780B150-49947C0>|<url|abelian-higgs-3d.tm>>|Construction
       in three dimensions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-25>>
-
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2EACA60>|<link|hyperlink|<id|%134E32780-2EACA60>|<url|abelian-higgs-ds.tm>>|The
-      Dyson\USchwinger equations> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-26>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2F696E0>|<link|hyperlink|<id|%134E32780-2F696E0>|<url|abelian-higgs-sharp-cutoff.tm>>|The
-      sharp scalar cutoff in three dimensions>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-4995160>|<link|hyperlink|<id|%15780B150-4995160>|<url|abelian-higgs-ds.tm>>|The
+      Dyson\USchwinger equations> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-27>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2F1C980>|<link|hyperlink|<id|%134E32780-2F1C980>|<url|abelian-higgs-2d.tm>>|Construction
-      in two dimensions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-4995DE0>|<link|hyperlink|<id|%15780B150-4995DE0>|<url|abelian-higgs-sharp-cutoff.tm>>|The
+      sharp scalar cutoff in three dimensions>
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-28>>
+
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-49968A0>|<link|hyperlink|<id|%15780B150-49968A0>|<url|abelian-higgs-2d.tm>>|Construction
+      in two dimensions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-29>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Yang\UMills
       theory> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-29><vspace|0.2fn>
+      <no-break><pageref|auto-30><vspace|0.2fn>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%134E32780-2F387E0>|<link|hyperlink|<id|%134E32780-2F387E0>|<url|yang-mills-3d.tm>>|Covariant
+      <with|par-left|<quote|1tab>|<locus|<id|%15780B150-4997AA0>|<link|hyperlink|<id|%15780B150-4997AA0>|<url|yang-mills-3d.tm>>|Covariant
       filtering on a three-torus> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-30>>
+      <no-break><pageref|auto-31>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-31><vspace|0.2fn>
+      <no-break><pageref|auto-32><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>
