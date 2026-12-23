@@ -1,0 +1,34 @@
+The sine-Gordon flow at general b
+Verification of the 23 December 2026 issue
+
+The native document was generated from the Cork source of
+critical-sine-gordon.tm (Part I verbatim, Part II by whitespace-
+insensitive unique replacements) and new text, and typeset with GNU
+TeXmacs 2.1.5 in the collection style. The PDF has 35 pages. Theorem 1.1
+is on page 3; the references are on page 35.
+
+Three parts, 12 numbered sections, 7 theorems, 14 lemmas, 5 propositions,
+165 labels. The assembly script checked that no label is duplicated and
+that every reference and equation reference has a target, and that angle
+brackets balance in every paragraph.
+
+Three genuine typesetting passes were made for the account, the
+catalogue and the news page; the last two extracted texts are identical
+for each. There are no unresolved references or citations. The delimiter
+scan (774 parentheses, 228 absolute values, 97 norms, 86 square
+brackets, 19 angle brackets, 4 braces as arounds; no bare delimiters),
+the impossible-pair scan, the non-breaking-space check and the
+inequality grep passed. The first four pages and two inner pages were
+rendered and inspected; the remaining pages were read in the Markdown
+conversion, not as images.
+
+The HTML was generated with build-html.sh for the account, the catalogue
+and the news page. The account has 587 internal links, all with anchors,
+and 1,964 formulas, none empty. The links from the catalogue and the
+news page to Theorems 1.1, 8.1, 9.1 and 10.1 resolve. The MathJax parse
+check of the formulas was not run.
+
+SHA256 (edition after the second audit)
+
+38a57da49b7e110cb65cf750984397c41a5510c457e96629197bfd44711b21b2  sine-gordon-flow.tm
+ddb49022c3e5f9aa5bdb452cf507565d7402171c85e6dbdf3e93bfd9eda8a27c  sine-gordon-flow.pdf

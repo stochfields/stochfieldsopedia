@@ -1,0 +1,137 @@
+Audit record: The sine-Gordon flow at general b
+(sine-gordon-flow.tm)
+
+23 December 2026. New account. It merges three working notes
+(working-notes/sine-gordon-subcritical-flow, -supercritical-flow,
+-uniform-flow) into one self-contained text.
+
+Provenance
+
+Part I (Sections 2, 3, 4.1-4.3) is copied without change from
+critical-sine-gordon.tm (22 December 2026 issue); Section 4.4 of that
+account is not used and was dropped. Part II (Sections 5-7) is Sections
+5-7 of the critical account rewritten at general b, with proofs: damping
+exponent omega_n = min(n^2 b^2/(4 pi), 8), separate neutral and charged
+free bounds, neutral coordinate for every b, two coordinates for
+7 pi <= b^2 <= 8 pi, Theorem 7.2 for b^2 <= 8 pi under the three
+conditions (7.3). Part III (Sections 8-11) is the content of the three
+notes, now quoting Part II. Each note had been audited twice by one
+independent referee, relative to the statements of the critical account.
+
+Audit A1 (the merged text, 23 December 2026)
+
+One independent referee agent read the Markdown conversion of the typeset
+document against the critical account and the three notes. Part I was
+taken as given: its proofs were NOT re-examined. Scope: every change in
+Part II, the consistency of Part III with the new Part II, Theorem 1.1
+against Theorems 8.1, 9.1, 10.1, 11.4, self-containedness and notation.
+
+Verdict. No mathematical error found.
+- Part II (Lemma 5.1, Lemma 5.2, (5.9), Proposition 5.3, (5.16)-(5.18),
+  Lemma 5.4, Proposition 6.1, Lemma 7.1, Theorem 7.2): proved given
+  Part I; the induction of Theorem 7.2 is closed and not circular.
+- Theorems 8.1 and 9.1: proved given Part I.
+- Theorem 10.1: proved given Part I and the two points the account
+  flags itself (Lemma 10.3: difference estimate at a translated centre
+  with inputs controlled in two orders; Lemma 10.4: phase averaging for
+  one integration of long ratio and non-translation-invariant functions).
+- Theorem 11.4: proved given Part I and the flagged reading that
+  Sections 3-4 apply to a first step with the covariance B'.
+- Theorem 1.1: each item is implied by the corresponding theorem.
+
+Steps the referee reports as checked: both cases at the end of the proof
+of Lemma 5.1 and the cap at 8; the b-dependence of (5.9); all three lines
+of (5.11) including higher orders and the second line of (5.12); the lower
+bound on a_{l,r}; the exponent 3-2 delta and the series in Section 7.3;
+the identities of Section 7.4 and the choice of K_c; Lemma 9.2 and the
+non-existence argument of Remark 9.3; the recursions of Section 10; the
+constants of Lemma 11.1.
+
+Findings (justification and exposition) and what was done
+- B1 Lemma 5.1 was stated on the plane but used on tori. Fixed: statement
+  extended to tori of side at least 8d, with a sentence on the zero mode
+  in the proof. The torus argument is indicated, not written in detail
+  (listed in Section 12).
+- B2 Bare term in the proof of Theorem 7.2 on a torus. Fixed: torus
+  attenuation is at most that of the plane.
+- B3 "Part I does not involve b" was false as worded (the period 2 pi/b
+  enters (4.1) and the first remark after (4.10)). Fixed in the abstract,
+  the introduction and Section 1.3; non-uniformity as b -> 0 stated in
+  Sections 8 and 12.
+- B4 Discrete Gaussian limit: supported by Remark 11.5 only. Abstract
+  weakened; Section 12 says the convergence as v -> infinity is not
+  written out.
+- B5 Bound of 1 - I_r p_r for all b >= b_min in Proposition 5.3. Fixed
+  by one sentence (p^v vanishes on neutral functionals).
+- B7 Section 12, sentence on a Gaussian mass: marked as heuristic.
+- B8 Limitations added to Section 12: sparse sequence of lengths,
+  hypothesis of Theorem 9.1 on flow coordinates, 7 pi a convenience,
+  b -> 0.
+- C1 source typo (vartheta) fixed. C4 (6.3) for every b: sentence added.
+  C5 Section 7.2: the part specific to b^2 <= 8 pi is marked. C6 garbled
+  sentence in Section 10.4 fixed. C7 dependence of the constant in
+  Lemma 5.1 stated. C8 Theorem 1.1 preamble (no h_* in case (iv)) fixed.
+- NOT changed: notation overloads listed by the referee (C2: v activity
+  and field, d_l attenuation and centres, C_r and C_1 covariances and
+  constants, M_0, g_l, j as length and index); two leftovers of the
+  critical account in Part I and Section 5.1 (C3), covered in general
+  terms by Section 1.3.
+
+The corrections after A1 were reviewed in A2 below.
+
+Audit A2 (the installed text after the A1 corrections, 23 December 2026)
+
+A second independent referee agent, asked to form its own judgement,
+reviewed the post-A1 corrections, re-derived the hardest new steps and
+decided the points the account had flagged. Part I was again taken as
+given. Verdict: no mathematical error or real gap.
+- Lemma 5.1 (plane and torus), Proposition 5.3, Lemma 5.4,
+  Proposition 6.1, Theorem 7.2, Theorems 8.1, 9.1, Proposition 8.2:
+  proved.
+- Theorem 10.1: proved; both flagged points hold (Lemma 10.3: the
+  two-order use of (4.10) follows from the statement of Theorem 4.2;
+  Lemma 10.4: Lemma 5.1 allows unbounded ratio and needs no translation
+  invariance).
+- Theorem 11.4: proved; the referee went through every use of the
+  covariance in Sections 3-4 and found that only positivity, the
+  realisation by a coefficient G, (2.4)-(2.7), (2.12) and the moment
+  bound of Lemma 2.2 enter, so the first step with B' is legitimate.
+- Post-A1 corrections found correct: direction of the torus/plane
+  attenuation inequality (also for sigma^2 in 7.4), p^v on neutral
+  functionals, (6.3) for every b, the wording on b in Part I.
+
+Findings and what was done
+- B1 The post-A1 sentence on the zero mode in the proof of Lemma 5.1 was
+  not an argument. Replaced: the bound on the B^{-1} norm of the trial
+  function is mode by mode and holds at the zero mode, so the plane
+  proof applies on tori of side >= 8d.
+- B2 Section 11.1: the list of what Sections 3-4 use of (Q, B) is now
+  stated (as a sentence, not as a separate lemma); the case
+  t lambda >= 1 in the proof of Lemma 11.2 is rewritten.
+- B3 Section 12 understated the results: every real l >= M is the end of
+  an admissible sequence, so only 1 < l < M is open. Corrected.
+- B4 Definition of U_{l_1} on the plane for large v: stated in Section 12
+  as not written out.
+- B5 Lemma 10.3: periodicity of E_j up to a constant added.
+- C: marker in Section 7.2 moved; wording of the bare term in
+  Theorem 7.2; second use of the cap noted in Proposition 5.3; typo in
+  Remark 9.3; remark that the massless Gaussian measure does not exist.
+- NOT changed: B6 (Remark 11.5: Lemma 7.1 for the limit model and the
+  convergence of U_l are not written; said in Section 12); C4, C6, C7,
+  C10 (further sources of degeneration as b -> 0 in Section 8; a
+  constant omitted in K_c in Section 11.2; e_b <= 1/20 in
+  Proposition 11.3; hypotheses of Theorem 7.2 set before, not inside,
+  the statement); notation overloads.
+
+The corrections after A2 were not reviewed again.
+
+Not verified
+- The proofs of Part I (they are those of the critical account).
+- The passage between large tori and the plane (Section 7.5) beyond its
+  use as in the critical account.
+- The first renormalisation step of Bauerschmidt-Park-Rodriguez was not
+  compared in detail with Section 11; the bibliographic data of both
+  papers were checked against the publisher (Ann. Probab. 52 (2024),
+  1253-1359 and 1360-1398).
+- This is an internal AI review, not a formal proof check or external
+  refereeing.

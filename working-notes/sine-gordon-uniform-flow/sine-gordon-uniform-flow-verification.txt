@@ -1,0 +1,45 @@
+The sine-Gordon flow up to 8 pi
+Technical verification of the working note, 23 December 2026
+
+The source was generated in Cork encoding and typeset with the native
+TeXmacs 2.1.4 build and the project style. Three passes each produced
+5 A4 pages. The text extracted from the last two passes (mutool draw
+-F txt) agrees byte for byte and contains no unresolved reference
+marker. Pages 3 and 4 were rendered and inspected (an earlier layout
+of display (4.3) was corrected afterwards and the note retypeset).
+
+Scans on the native tree: every bracket pair in mathematics is an
+around (round, single bar, double bar, square, angle), with no
+impossible pair; no plain leq or geq; no missing non-breaking space.
+A first version had one malformed bracket, found by the scan and
+corrected.
+
+Links: to the critical account at th:step, prop:free, prop:quadratic;
+to the note below 8 pi at lem:growth, lem:phase, prop:free, thm:real,
+prop:stiff. All these labels exist in the two sources.
+
+A mathematical audit was made afterwards: see the audit record. No HTML export was made.
+
+SHA256
+169e62260cca82d0460879f28314d1f6bc2080ac0fe9fd466c37d709d3906127  sine-gordon-uniform-flow.tm
+b3429819b20ffc017c1b627afe3654c1ebd9d3b57350c8ca8bd5140ef8ae7ebf  sine-gordon-uniform-flow.pdf
+
+Addendum, second edition (after audit A1). Regenerated with the
+corrections F1-F7 and the new Remark 4.2. Three passes, 5 pages, last
+two identical, no unresolved reference; scans clean (111 round, 18
+single bar, 20 double bar, 8 square, 2 angle arounds; no impossible
+pair, no plain leq/geq, no missing non-breaking space). Pages were
+not inspected again by eye.
+
+SHA256 (second edition)
+943335f142d87ed70c7ec6a8d717cf2af1d943fe5f341aa83c46eee66dbc63ba  sine-gordon-uniform-flow.tm
+af9581404754fe5322d41125aaeb709316abdfbc658cf7457017f32d8c970cc8  sine-gordon-uniform-flow.pdf
+
+Addendum, third edition (after the second-round audit). Regenerated with
+its corrections. Three passes, same number of pages as before, last
+two identical, no unresolved reference; bracket, pair and
+non-breaking-space scans clean. Pages were not inspected by eye.
+
+SHA256 (third edition)
+8c548fead2d4c3ca692818659e920cb16eaba6dc3fe850b1a1e5231fa0f476c1  sine-gordon-uniform-flow.tm
+26eb9c268dcd5fe974144bc57dd7b2f85ca70f5145d0de54d44c9c9420a76b7f  sine-gordon-uniform-flow.pdf

@@ -1,0 +1,84 @@
+The sine-Gordon flow below 8 pi
+Mathematical review of the working note, 23 December 2026
+
+Scope
+
+One independent referee (A1) read the first edition of the note
+against Sections 1-7 of the critical sine-Gordon account [C], taking
+the results of [C] at b^2 = 8 pi as given and checking every place
+where the note says that a proof of [C] is unchanged or changes in a
+stated way. All exponents were rederived by hand. No numerics.
+
+Verdict
+
+On the plane no error was found: Lemma 1.1, Lemma 3.1, Proposition
+3.2, Theorem 4.1, the induction of Section 5 and Proposition 6.1 are
+correct given [C], and no use of b^2 = 8 pi in Sections 2-7 of [C]
+was found that the note misses in substance. The key step, the
+leading term (4.2) with the loss T^(2 delta) compensated by the
+growth of the coupling uniformly in T, was confirmed. The order of
+the constants has no circularity.
+
+Findings and their resolution in the second edition
+
+F1 (gap, with a literal error). Theorem 1.2 claimed (1.5) on bulk
+   tori of side at least 8 l_n. Section 7.5 of [C] gives the real
+   bounds on tori only above a threshold depending on the finite
+   prefix, and with the plane attenuation d_l the remainder on a
+   torus has a first-harmonic term of order g_l. Resolved: Theorem
+   1.2 and Proposition 6.1 are stated on the plane; (1.6) on large
+   tori as in [C]; (1.5) on tori is not claimed; Section 7 says so.
+F2 (minor). Smallness at the last length did not literally give it
+   at earlier lengths. Resolved: M_0 is taken with
+   c_theta M_0^(2 delta) >= 1, so g is nondecreasing along the
+   lengths as [C] requires.
+F3 (minor). The condition for the multiplier sum is now
+   2 (1 - delta) log T >= C + 1.
+F4 (minor). The period 2 pi / b occurs also in Sections 5.2, 7.2 and
+   7.5 of [C]; the count "two places" is removed.
+F5 (minor). Boundedness of I_r p_r, used in Proposition 3.2, is now
+   stated with its one-line reason.
+F6 (minor). The symbol C_I had two meanings; the one in Section 4 is
+   removed.
+F7 (minor). M_0 is now said to exceed the thresholds of Sections 4
+   and 5 of [C] and of Proposition 3.2; the dependence on the
+   normalisation c is stated.
+F8 (minor). The growth condition of Lemma 3.2 of [C] on the whole
+   lattice is mentioned.
+
+Not verified by the referee
+
+Torus versions of Proposition 5.2 of [C] and of Lemma 1.1 (not
+claimed any more). The Riemann-sum limit in Remark 6.2 beyond its
+exponent and prefactor (marked in the note as not written out). The
+comparison with the subcritical account in Section 7, which was not
+given to the referee. The corrections above were applied after the
+report and have not been reviewed again.
+
+SHA256 of the second edition
+cc432b795545a47f1549b10382bbfff27132f3923d1fe06af607c1fef2b8a87b  sine-gordon-subcritical-flow.tm
+
+
+A2, 23 December 2026 (second round, all three notes).
+One independent referee read the current editions of the three notes
+(below, above and up to 8 pi) in Markdown, with Sections 1-7 of [C],
+forming a view of each before opening the earlier reports. Verdict:
+all four main theorems are proved as stated relative to [C] and to
+its passage between tori and the plane; no error; no correction of
+the first round introduced a new error. All earlier findings were
+found resolved except the two marked "partly" below. The independence
+of b of the neutral coordinate of the note below 8 pi was verified
+against that note and [C].
+
+Findings for this note: one reference slip ("(4.1)" meant (4.1) of
+[C]); corrected. Earlier findings F1-F8: all resolved.
+
+Not verified in this round: the proofs of the results of [C]; tori
+and plane; the Markdown renderings were read, not the sources.
+
+These last corrections were applied after the report and were not
+reviewed again.
+
+SHA256 (third edition)
+6aa1feeb0eb47922695dd40fad8a0184009e9ceb294bff5cc9a0a2e8d73a7ea1  sine-gordon-subcritical-flow.tm
+5d41ccbd8544128ff2bb7fc360f25baa3f012fb86375169ab316b4f9f0a4f101  sine-gordon-subcritical-flow.pdf

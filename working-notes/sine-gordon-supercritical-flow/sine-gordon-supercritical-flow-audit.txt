@@ -1,0 +1,126 @@
+The sine-Gordon flow above 8 pi
+Audit record, 23 December 2026
+
+A1. One independent referee read the first edition in its Markdown
+rendering, together with Sections 1-7 of the critical account [C] and
+the note [S] below 8 pi, taking the statements of [C] as true at 8 pi.
+
+Verdict. Theorem 1.1 is proved as stated, to the standard of [C] and
+[S]. No error affecting the theorem. The proof inherits the
+unquantified torus/plane passage of [C] Section 7.5 and the torus
+version of [C] Lemma 5.1, which [C] asserts in one sentence.
+
+Findings and resolutions
+F1 (error, local). Proof of Lemma 2.1 (iii): the heat-kernel terms of
+   the expansion are not bounded uniformly in k at a fixed rate.
+   Replaced by analyticity of the symbol in a strip of width c_1/l
+   and the contour shift of [C] Lemma 2.1; gamma <= c_1 assumed.
+F2 (gap). Real hypotheses of [C] Theorem 4.2 on the bases of (3.4):
+   now proved in Section 5 on the convex hull of 0, U_l, N_l, G_l(x_l).
+F3 (gap, inherited). Section 4 is a torus argument: stated in
+   Section 5, with the comparison of the attenuation on torus and
+   plane.
+F4 (minor). Lemma 4.2: periodicity, continuity and large ratio added.
+F5 (minor). Constants: C_h = 2 C_I with its smallness condition;
+   range of x_l from |x_l| <= K v^2; 3 C_gamma K_* v <= eta; bare
+   length covered in K_c, K_*; C_M a supremum over ratios; two
+   constants and two meanings of d_r separated.
+F6 (minor). Abstract ("our bound does not decay"); remark after the
+   theorem (rescaling of b removed, sense of convergence stated);
+   precision on the failure of (7.2); wording on J in Lemma 4.1.
+
+Not verified by the referee: the proofs of the results of [C]; the
+uniform bound for the neutral coordinate claimed in [S]; the torus
+version of [C] Lemma 5.1 and the passage to the plane; whether the
+neutral Hessian really fails to decay; sign and leading coefficient
+of the limiting stiffness.
+
+The corrections were applied after the report and were not reviewed
+again.
+
+SHA256 (second edition)
+0c87152e0ef2c9d3e8ce867fb775f0bbfb04583d98f66dec524a32c9ebb81712  sine-gordon-supercritical-flow.tm
+c99a9e1900f0494cf12f9122bf54a447d5a25abdfe2d0084ac2e7254ecfae864  sine-gordon-supercritical-flow.pdf
+
+
+A2, 23 December 2026. Section 6 ("Every activity at large b") was
+added after A1. One independent referee read it with Sections 1-5 and
+with Sections 1-7 of [C]; the note [S] was not given to this referee.
+
+Verdict. Theorem 6.4 is proved as stated, given the statements of
+[C], Sections 1-5 of the note and the neutral coordinate of [S]. No
+error. Both readings of [C] on which the section relies were checked
+against its proofs and found legitimate: (A) Sections 2.3, 3 and 4 of
+[C] use the kernels (Q, B, G) only through properties that hold for
+the modified first step; (B) the constants are bounded as b grows,
+b entering only through the period and through damping factors that
+are monotone in b.
+
+Findings and resolutions
+F1 (gap). Lemma 6.2, symbol of B' in the strip: argument written out
+   (two cases t lambda <= 1 and >= 1).
+F2 (gap). Lemma 6.2, row bounds of G': the factor is analytic on the
+   larger strip used in [C] for the heat kernel at time s; stated.
+F3 (gap, not verifiable by the referee without [S]). Independence of
+   b of the neutral coordinate: stated in the "Constants" paragraph
+   (b enters only through the average defining Pi_0). Not checked
+   against [S] by a referee.
+F4 (minor gap). Remark 6.5: the object (effective interactions from
+   the limit of u) and the reason the theorem applies are stated; the
+   diverging constant mentioned.
+F5 (minor). Order of the rate c_0 stated.
+F6 (minor). Choice of b_0 and order of constants restated; lower
+   bounds of K_* and K_1 for the first length.
+F7 (minor). eps_b = b^10 exp(-b^2/34), independent of the first
+   length; centres named d and d'; solvability of the centring.
+F8 (minor). (7.5) of [C] uses the period; tori mentioned.
+F9 (minor). Abstract reworded; "expected to be necessary"; the first
+   step of Bauerschmidt-Park-Rodriguez is said, from recollection and
+   unchecked, to use the same splitting; the claim about the scaling
+   limit removed.
+F10 (optional sharpening) not taken up.
+
+Not verified by this referee: [S]; the proofs of the statements of
+[C]; tori and plane; the description of the cited paper.
+
+The corrections were applied after the report and were not reviewed
+again.
+
+SHA256 (third edition)
+a1a99d0741b3f1cce9af1d050506b15307ddb6fe6b7aeeb51d9f7c357bdce961  sine-gordon-supercritical-flow.tm
+a2d970118d3e9b0b7fbf7bdab7c1ef6c6be890af9f193bdd98ffea96898c6573  sine-gordon-supercritical-flow.pdf
+
+
+A3, 23 December 2026 (second round, all three notes).
+One independent referee read the current editions of the three notes
+(below, above and up to 8 pi) in Markdown, with Sections 1-7 of [C],
+forming a view of each before opening the earlier reports. Verdict:
+all four main theorems are proved as stated relative to [C] and to
+its passage between tori and the plane; no error; no correction of
+the first round introduced a new error. All earlier findings were
+found resolved except the two marked "partly" below. The independence
+of b of the neutral coordinate of the note below 8 pi was verified
+against that note and [C].
+
+Findings for this note and resolutions
+1 (gap, small; earlier F2 partly resolved). The smallness condition
+  for the Gaussian vertex of the bases, C_G K v^2 <= eta, was missing
+  from the list of Section 5 and from the choice of b_0. Added.
+2 (minor). Theorem 6.4: lower bounds K_c >= 2 C_M M^{2 kappa} and
+  C_h >= 2 C_M at the first length. Added.
+6 (minor). (3.4) of [C] instead of (7.7) in Proposition 6.3; order of
+  C_M' in Section 5; second paper of Bauerschmidt-Park-Rodriguez
+  added to the references (title from memory, not checked).
+7 (minor). Status statements made exact.
+8. The abstract's "including the discrete Gaussian limit" rests on
+  Remark 6.5, which the referee found correct; unchanged.
+
+Not verified in this round: the proofs of the results of [C]; tori
+and plane; the Markdown renderings were read, not the sources.
+
+These last corrections were applied after the report and were not
+reviewed again.
+
+SHA256 (fourth edition)
+afad16e2582043467df980ab29f07d44e42cacfcbb7767f66a9b496eac556daa  sine-gordon-supercritical-flow.tm
+7ffede8d2f76a6a54a7866d3d31743a4e3b5dc08fbbded7b5f16ad4b759687ef  sine-gordon-supercritical-flow.pdf

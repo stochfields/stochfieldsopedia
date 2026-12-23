@@ -9,6 +9,21 @@
   recent first.>
 
   <\news-item>
+    <with|font-series|bold|23 December 2026> \<cdot\>
+    <with|font-shape|italic|new account><next-line><with|font-series|bold|<hlink|The
+    sine\UGordon flow at general <math|b>|sine-gordon-flow.tm#g:thm:main>>
+
+    The one-step estimates of the critical account are carried to every
+    <math|b\<gtr\>0>. The effective interaction of the lattice model is
+    controlled at all real fields <hlink|below
+    <math|8*\<pi\>>|sine-gordon-flow.tm#g:thm:below>, <hlink|uniformly up to
+    <math|8*\<pi\>>|sine-gordon-flow.tm#g:thm:upto> and <hlink|above
+    <math|8*\<pi\>>|sine-gordon-flow.tm#g:thm:above>, where it becomes
+    Gaussian. The account replaces three working notes. External mathematical
+    review is pending.
+  </news-item>
+
+  <\news-item>
     <with|font-series|bold|22 December 2026> \<cdot\>
     <with|font-shape|italic|new account><next-line><with|font-series|bold|<hlink|Critical
     sine-Gordon and dynamical mass generation|critical-sine-gordon.tm#th:main>>

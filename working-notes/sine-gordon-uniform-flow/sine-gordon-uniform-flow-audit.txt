@@ -1,0 +1,77 @@
+The sine-Gordon flow up to 8 pi
+Audit record, 23 December 2026
+
+A1. One independent referee read the first edition in its Markdown
+rendering, together with Sections 1-7 of the critical account [C] and
+the note [S] below 8 pi, taking the statements of [C] as true at 8 pi.
+
+Verdict. Theorem 1.1 is proved as stated, relative to [C] Sections
+2-7 and the bookkeeping of [S], with constants independent of delta
+in [0, 1/8], including delta = 0. No error in the chain Lemma 2.1,
+Lemma 3.1, (4.3)-(4.4), Lemma 4.1, Section 5, Section 6; no
+circularity in the constants. The two uniformity assertions (constants
+of [S] Proposition 3.2 and Theorem 4.1 at fixed M) were checked
+against the proofs and confirmed.
+
+Findings and resolutions
+F1 (gap, remark only). "The hypothesis holds while lambda (eps l)^
+   {2 delta} is small" was unproved and is not uniform in delta.
+   Replaced by Remark 4.2: sufficient condition v sum_i l_i^{2 delta}
+   small, proved from (4.3) and d_+.
+F2 (minor). "Number of steps a multiple of 1/v" at delta = 0 was not
+   proved. Replaced by the bound 1/v^2 that follows from (1.4).
+F3 (minor). The model flow has unmatched coefficients (1 - delta for
+   x nu; the nu^2 coefficient depends on c); nu_0 was dropped in the
+   invariant. Abstract and Section 4 reworded.
+F4 (minor). The bare stiffness is zero, which is a relation; at
+   delta = 0 the trajectory is not the asymptotically free one of
+   [C]. Abstract and Section 1 say so.
+F5 (minor). Hypothesis of Theorem 1.1 restated step by step.
+F6 (minor). c_a depends on c.
+F7 (minor). c_theta exponent; factor 2 instead of 4; doubling of all
+   constants; alpha_- > 0 stated.
+
+Not verified by the referee: the internal proofs of [C]; that the
+constants of [C] Section 4 depend on b only through the period, beyond
+reading the statements and proofs; the passage between large tori and
+the plane.
+
+The corrections were applied after the report and were not reviewed
+again.
+
+SHA256 (second edition)
+943335f142d87ed70c7ec6a8d717cf2af1d943fe5f341aa83c46eee66dbc63ba  sine-gordon-uniform-flow.tm
+af9581404754fe5322d41125aaeb709316abdfbc658cf7457017f32d8c970cc8  sine-gordon-uniform-flow.pdf
+
+
+A2, 23 December 2026 (second round, all three notes).
+One independent referee read the current editions of the three notes
+(below, above and up to 8 pi) in Markdown, with Sections 1-7 of [C],
+forming a view of each before opening the earlier reports. Verdict:
+all four main theorems are proved as stated relative to [C] and to
+its passage between tori and the plane; no error; no correction of
+the first round introduced a new error. All earlier findings were
+found resolved except the two marked "partly" below. The independence
+of b of the neutral coordinate of the note below 8 pi was verified
+against that note and [C].
+
+Findings for this note and resolutions
+3 (minor). Remark 4.2, last sentence: non-existence of a threshold
+  independent of delta is provable from Theorem 1.1; the argument
+  replaces the heuristic.
+4 (minor). The induction of Remark 4.2 runs jointly with Section 6;
+  said.
+5 (minor). Upper bound of Lemma 3.1 quoted from the proof, not the
+  statement, of Proposition 6.1 of the note below 8 pi.
+6 (minor). Missing full stop in Theorem 1.1.
+7. Status statement updated. Earlier findings F1-F7: all resolved.
+
+Not verified in this round: the proofs of the results of [C]; tori
+and plane; the Markdown renderings were read, not the sources.
+
+These last corrections were applied after the report and were not
+reviewed again.
+
+SHA256 (third edition)
+8c548fead2d4c3ca692818659e920cb16eaba6dc3fe850b1a1e5231fa0f476c1  sine-gordon-uniform-flow.tm
+26eb9c268dcd5fe974144bc57dd7b2f85ca70f5145d0de54d44c9c9420a76b7f  sine-gordon-uniform-flow.pdf

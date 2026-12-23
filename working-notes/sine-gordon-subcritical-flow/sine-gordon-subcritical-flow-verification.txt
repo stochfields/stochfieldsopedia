@@ -1,0 +1,48 @@
+The sine-Gordon flow below 8 pi
+Technical verification of the working note, 23 December 2026
+
+The source was generated in Cork encoding and typeset with the native
+TeXmacs 2.1.4 build and the project style. Three passes each produced
+7 A4 pages. The text extracted from the last two passes (mutool draw
+-F txt) agrees byte for byte and contains no unresolved reference
+marker. Pages 1, 2, 3, 5 and 6 were rendered and inspected.
+
+Scans on the native tree: every bracket pair in mathematics is an
+around (132 round, 31 single bar, 13 double bar, 6 square, 1 angle,
+1 mixed), with no impossible pair; no plain leq or geq; no missing
+non-breaking space; the tag check reports primitives only.
+
+The links to the critical account point to its labels lem:heat,
+lem:slack, prop:noise, lem:mixed, lem:eval, th:step, prop:localenergy,
+lem:phase, prop:free, lem:theta and th:real, with the numbers written
+out from its stored references (2.1, 2.2, 3.1, 3.2, 4.1, 4.2, 4.3,
+5.1, 5.2, 7.1, 7.2). Equation numbers of that account are quoted as
+text and were read from its Markdown rendering of 22 December 2026.
+
+No HTML export was made.
+
+SHA256
+b2feca5c4685519449cc13d60571d29adb60b0073dd7a0d074323b0ca964b53e  sine-gordon-subcritical-flow.tm
+91480602c7bea21ef5f2020267488f00375111eadb2164a7c4cdcc45d66c994c  sine-gordon-subcritical-flow.pdf
+
+Addendum, 23 December 2026 (second edition, after the audit)
+
+The corrections F1-F8 of the audit record were applied in the
+generator and the note was typeset again: three passes, 7 pages, the
+text of the last two identical, no unresolved marker. The bracket
+scan (132 round, 31 single bar, 14 double bar, 6 square, 1 angle,
+1 mixed), the pair check and the non-breaking space check are clean.
+Page 2 was rendered and inspected.
+
+SHA256
+cc432b795545a47f1549b10382bbfff27132f3923d1fe06af607c1fef2b8a87b  sine-gordon-subcritical-flow.tm
+1f8045d2201ab2ad5c567ec7502fb6b6cb736cd3245f06c414c47c75b58a247f  sine-gordon-subcritical-flow.pdf
+
+Addendum, third edition (after the second-round audit). Regenerated with
+its corrections. Three passes, same number of pages as before, last
+two identical, no unresolved reference; bracket, pair and
+non-breaking-space scans clean. Pages were not inspected by eye.
+
+SHA256 (third edition)
+6aa1feeb0eb47922695dd40fad8a0184009e9ceb294bff5cc9a0a2e8d73a7ea1  sine-gordon-subcritical-flow.tm
+5d41ccbd8544128ff2bb7fc360f25baa3f012fb86375169ab316b4f9f0a4f101  sine-gordon-subcritical-flow.pdf
