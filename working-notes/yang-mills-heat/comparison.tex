@@ -504,6 +504,9 @@ bounded on this one segment by the inner induction.
 All scale ratios here are bounded, so the two new
 sources and these contributions have the asserted
 bound at their output scale, uniformly under $\mathcal K_R$.
+As in the proof of~\eqref{eq:massF}, take smaller tubes
+at each increase in degree. Holding a coefficient at a
+larger radius needs no differentiation on a diagonal.
 
 Expand the remaining diagonal by~\eqref{eq:listsum}.
 All the intermediate held arguments are the same final
@@ -519,6 +522,8 @@ For bounded $R/p$ use the one-interval bound with a
 fixed constant. At $n=0$, $i\ge1$, the subtraction and
 \eqref{eq:scalarpower} increase the exponent to $i-\xi$.
 At $n=1$ the ordinary vector bound gives $i-\xi$ also.
+Partitions of a one-slot density at intermediate radii sum
+to the identity along the diagonal by linearity of $J$.
 Here one adds the complete one-slot density before taking
 its norm. At scale $p$ its height for a per-box charge $B_p$
 is at most $C B_p/p$. At $R$ one may first use the factor
@@ -540,9 +545,9 @@ This proves~\eqref{eq:scalarbound}. It also bounds
 the constants. At radius $p$ only the new sources in
 the zeroth jet contribute to the subtraction. Summing
 their values at the identity over the volume costs at
-most $C_i p^{i-4}(a/p)^\omega$. Thus $c_0=0$ and
-$|c_i|\le C_i(1+|\log a|)\max(1,a^{i-4})$ for $i\ge1$
-by the length bound for each list.
+most $C_i p^{i-4}(a/p)^\omega$. Thus for $i\ge1$ we have
+$|c_i|\le C_i(1+|\log a|)\max(1,a^{i-4})$ by the length
+bound for each list. There is no degree zero subtraction.
 
 For the vectors, a degree $i$ scalar of charge $C r^{i-1}$
 produces a test of charge $C r^{i+1}$ on a unit direction
@@ -643,15 +648,15 @@ intervals. At their endpoints $s=s_u$, including zero, use
 the product over all faces $p$ of
 \[
   \vartheta\left(
-     \frac{|V_p(s)-I|^2}{(c_2 |p| u^{\eta-2})^2}\right)
+     \frac{|V_p(s)-I|^2}{(b_\chi |p| u^{\eta-2})^2}\right)
 \]
 and multiply over the times. This gives~\eqref{eq:early}
-on the support of $\chi$ for small enough $c_2$,
+on the support of $\chi$ for small enough $b_\chi$,
 with $\chi=1$ on a smaller such set. Indeed
 $|\partial_s V_p|\le C a^{-2}$ and the smallest allowed
 defect is at least $c a^2$. The relative variation of
 $|p|u^{\eta-2}$ on one time step is $O(a^{10}/a^2)$.
-The constant $c_2$ allows also for the comparison of
+The constant $b_\chi$ allows also for the comparison of
 the defect and the logarithm. The bound
 \eqref{eq:gfromF} gives $u^3\norm{G(V[u])}_\infty\le
 C c_0'u^\eta$ through $R$. Hence the hypothesis of
@@ -722,8 +727,10 @@ the product is $O((\epsilon'')^4 u^{2\eta})$. Thus one
 square has defect at least $c(\epsilon'')^2 u^\eta$.
 Choose $\epsilon''$ small, then $b_1$ smaller. Use the
 margin in~\eqref{eq:early} for the first time.
-The argument applies also on the supports of the derivatives
-of the product. On the other hand on the good event up to
+The same argument applies on $\supp\chi$ whenever all
+$Z_u\le 1$. This covers all terms where $\psi$ or one
+of its derivatives is nonzero, since $\vartheta$ vanishes
+to every order at and above one. On the good event up to
 $b_0^{1/2}$ from~\eqref{eq:stopping} each $Z_u$ is at
 most $C u^{2m(\alpha-\eta)-3}$ by~\eqref{eq:sumF}.
 Consequently removal of $\psi$ in a bounded expectation

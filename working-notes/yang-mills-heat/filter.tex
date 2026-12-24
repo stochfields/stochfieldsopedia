@@ -1,7 +1,8 @@
-\section{Solving the system with the innovation}\label{sec:filter}
+\section{Forecasts for the same innovation}\label{sec:filter}
 
-We now pass from uniqueness in law to a solution for a
-given innovation. With the limits just proved put
+We now identify the backward martingales and their
+terminal values on the space of the given innovation.
+With the limits just proved put
 \begin{equation}\label{eq:coeff}
  M_t(B;y)=N_t(B;y)/D_t(y),\qquad
  Z_t(B;y)=\Lambda_t(B;y)/D_t(y)-M_t(B;y)\otimes b_t(y).
@@ -51,8 +52,10 @@ and require no initial continuum distribution.
 
 \subsection{The backward martingales}
 
-First use the solution on the observation space in
-Theorem~\ref{th:weak}. By~\eqref{eq:outputexperiment},
+Theorem~\ref{th:drift} already gives the strong solution,
+uniqueness and the quantitative convergence for
+$Y-I,H,\beta$. To identify the forecasts use first the
+observation space in Theorem~\ref{th:weak}. By~\eqref{eq:outputexperiment},
 \eqref{eq:outputlaw} and the Gaussian shift calculation,
 \[
            M_t(B)=\E_P[B(\mathsf X)\mid\cY_t],
@@ -109,32 +112,17 @@ forecasts true martingales in the larger filtration too.
 
 \subsection{Two records driven by the same innovation}
 
-Here is a pathwise uniqueness argument. We include the
-details because a pointwise version of a Wiener integral
-need not be continuous in the path topology.
-Suppose $y,y'$ are two solutions on the same filtered
-space with common Brownian innovation $I$. By
-Theorem~\ref{th:weak} the drift of each is $b$ evaluated
-on its observation. We prove uniqueness even for two
-solutions of this forward equation alone with finite drift
-energy. On a finite interval either observation law is
-absolutely continuous with respect to $\W$. Indeed write
-its drift as $b_v$
-and stop it at energy $m$. Under the density
-\[
-  \exp\left(-\int_0^T\ip{b_v{\bf1}_{v\le\tau_m}}{\dd I_v}
-               -\tfrac12\int_0^{T\wedge\tau_m}\norm{b_v}^2\dd v\right)
-\]
-the innovation plus this stopped drift is Wiener.
-For completeness the exponential is a true density
-since its localised squares have expectation at most
-$e^m$, by factoring off the nonnegative exponential
-local martingale for twice the integrand. The product
-rule and the bracket argument above identify the new
-Brownian motion. The density is strictly positive.
-Let $m\to\infty$ to obtain absolute continuity for the
-unstopped observation. In particular neither solution
-sees exceptional reference paths.
+We record a useful consequence even for the forward
+equation alone, once $b$ has been found. Suppose
+$y,y'$ solve it with a common Brownian innovation and
+locally finite drift energies. On a bounded interval
+each observation law is absolutely continuous with
+respect to $\W$ by the stopping argument of
+Theorem~\ref{th:weak}. The stopped exponential is
+strictly positive and the shifted path agrees with
+the given one on the event that the energy stays below
+the stopping level. Thus neither path sees exceptional
+reference paths.
 
 Use~\eqref{eq:outputlaw} and let $\rho_t,\rho_t'$ denote
 the probability measures with densities proportional to
@@ -164,22 +152,10 @@ both paths and subtract the finite sums before taking
 the limit. This proves~\eqref{eq:shiftratio}. It needs
 no common exceptional set for arbitrary translations.
 
-Write $p,p'$ for the two posterior densities at time $t$.
-Their symmetrised entropy, by~\eqref{eq:shiftratio}, is
-\[
- H=\int(p-p')\log(p/p')\dd\nu
-    =\int(p-p')\int_0^t\ip{h_v}{b_v(y)-b_v(y')}\dd v\dd\nu .
-\]
-All integrals are finite by the posterior second moments
-and the assumed energy. For $r>0$ the elementary inequality
-$(r-1)\log r\ge2(r-1)^2/(r+1)$ follows by differentiation.
-Hence for any Hilbert valued $f$,
-\[
-       \norm{(\rho_t-\rho'_t)f}^2
-             \le\tfrac12 H\,(\rho_t+\rho'_t)\norm f^2 .
-\]
-Apply it to the inner time integral in $H$ and then to $h_t$.
-With $d_t=b_t(y)-b_t(y')$ this gives
+This permits the use of~\eqref{eq:entropyshift} for
+the limiting posterior. All integrals there are finite
+by the posterior second moments and the assumed drift
+energy. With $f=h_t$ and $d_t=b_t(y)-b_t(y')$ it gives
 \begin{equation}\label{eq:twopoint}
  \norm{d_t}^2\le\tfrac14
      \left((\rho_t+\rho'_t)\norm{h_t}^2\right)
@@ -195,45 +171,6 @@ The same proof at fixed mesh uses its own finite integral.
 This two-point estimate does not require exponential
 moments of the energy.
 
-\paragraph{Strong existence}
-Take the weak solution~\eqref{eq:innovlimit}. On the
-countable product of continuous path spaces take a regular
-conditional law of $y$ given $I$. One direct construction
-uses a complete separable metric for this product and
-nested countable Borel partitions with cells of diameter
-at most $2^{-m}$ at level $m$. Obtain them by successive
-refinements using countable covers by small open balls.
-Take conditional probabilities given $I$ for all cells.
-Outside one null set these are consistent along every
-refinement. With independent uniform random variables,
-choose successive cells using the probabilities of the
-children divided by that of the parent. Representatives
-of the nested cells converge by completeness. For a bounded
-Lipschitz function its value at level $m$ differs from its
-limit by at most its Lipschitz constant times $2^{-m}$.
-Conditioning on $I$ and using the cell probabilities proves
-the required conditional expectation identity, first for
-these functions and then for all bounded Borel functions.
-
-Draw two independent copies using this law given the
-same $I$. The latter remains
-Brownian in the joint filtration. Indeed the conditional
-expectation of any bounded function of $y$ up to time
-$t$, given the full $I$, depends only on $I$ up to $t$,
-since the future increments are independent of $\cY_t$.
-Multiply two such conditional expectations and use this
-same independence. This proves the assertion first for
-cylinder functions and then for the generated sigma fields.
-The copies coincide by~\eqref{eq:twopoint}. Thus their
-conditional law is a point mass, as is seen by testing
-a countable separating family. The path is a measurable
-function of $I$, non-anticipating by the conditional
-expectation property at rational times and continuity.
-This constructs it on any Brownian space. The backward
-variables are uniquely specified by~\eqref{eq:pathlaw}
-and~\eqref{eq:coeff}. The argument works on a single
-interval as well as on the half line.
-
 \subsection{Convergence for a common innovation}
 
 Let $Y^n,Y$ be the strong solutions with the same $I$.
@@ -246,13 +183,8 @@ continuous two-parameter families and take the diagonal.
 Convergence in probability of the coefficients evaluated
 at the \emph{same} path persists when this path has the
 law of $Y^n$, by absolute continuity of $P$ and total
-variation convergence. To compare two different paths,
-set
-\[
-  d_v=b_v^n(Y^n)-b_v(Y),\qquad
-  \epsilon_n=\sup_{v\le T}\norm{b_v^n(Y^n)-b_v(Y^n)} .
-\]
-Then $\epsilon_n\to0$ in probability. Let $\rho_t^y$
+variation convergence. For the change of path put
+$d_v=\beta_v^n-\beta_v$ and let $\rho_t^y$
 denote the \emph{limiting} posterior evaluated at $y$, and
 put
 \[
@@ -276,20 +208,13 @@ Thus the entropy argument for~\eqref{eq:twopoint} gives
 \end{equation}
 Here $f$ may be $h_t$, $B$ or $B\otimes h_t$, using
 the estimate pointwise in any family parameter and then
-taking suprema. Apply it first to $h_t$ to obtain
-\[
-   \norm{d_t}^2\le2\epsilon_n^2+
-                \frac{T K_n^2}{2}\int_0^t\norm{d_v}^2\dd v .
-\]
-Gronwall bounds $\sup_{t\le T}\norm{d_t}^2$ by
-$2\epsilon_n^2\exp(T^2 K_n^2/2)$, which tends to zero
-in probability by tightness of $K_n$.
-No moment of the exponential of $K_n$ is needed. This
-proves convergence of the observations in the stated
-difference norm. The other two choices of $f$ and the
-covariance formula give uniform convergence in probability
-of the forecasts and integrands, since all the means
-under the two limiting posteriors are bounded by $K_n$.
+taking suprema. The right side tends to zero uniformly
+in probability by tightness of $K_n$ and
+\eqref{eq:driftrate}. Combining this with convergence
+on the same path and the covariance formula gives uniform
+convergence in probability of the forecasts and integrands.
+For the product of means use the bound $K_n$ under both
+limiting posteriors.
 
 These convergences hold also in every finite $L^p$.
 Indeed the suprema of the drift, forecasts and integrands
@@ -298,21 +223,7 @@ of the forecast of the corresponding $J^2$. Apply Doob's
 inequality at any exponent above one, Jensen's inequality
 and the uniform moments in the definition of admissibility.
 The same reasoning applies to the limit. Uniform
-integrability proves the assertion. For the scalar process,
-\[
- H_t^n-H_t=\int_0^t\ip{d_v}{\dd I_v}
-       +\frac12\int_0^t\ip{d_v}{b_v^n(Y^n)+b_v(Y)}\dd v .
-\]
-The second term tends to zero in the same norms by
-Cauchy--Schwarz. For the martingale $M$ in the first
-term, the bound
-$\E\sup_{t\le T}|M_t|^{2j}
- \le C_j\E(\int_0^T\norm{d_v}^2\dd v)^j$ for positive
-integers $j$ follows by applying Doob's inequality and
-Itô's formula to the stopped martingale, bounding the
-resulting integral by $\sup|M|^{2j-2}\int\norm d^2$,
-then using Hölder and removing the stopping. This
-proves the asserted convergence for $H$.
+integrability proves the assertion.
 
 Finally fix $j$. For all sufficiently large $t$,
 \[

@@ -2,11 +2,13 @@
 
 We prove Theorem~\ref{th:orbit}. In this proof the Brownian
 motion takes its scalar coordinates in $\bar{\cH}$.
-There is just one forward path. In particular we give
-a direct construction of its backward data and a direct
-argument for recovery from that path. The earlier analysis
-on the links applies before solving either of the
-observation problems.
+There is just one forward path. Theorem~\ref{th:terminal}
+and Proposition~\ref{prop:partial} give the terminal
+data~\eqref{eq:orbitboundary} for this observation.
+Theorem~\ref{th:drift} constructs its forward path and
+log likelihood on the given innovation space. It remains
+to read the orbit from that solution, to construct its
+posterior and to prove uniqueness of the kernel.
 
 \subsection{The space of orbits}
 
@@ -52,108 +54,24 @@ from their separating property in
 Section~\ref{sec:intrinsic}. For the same reason the
 inverses agree on intersections.
 
-\subsection{Computation of the scalar terminal data}
-
-Here are the details of the first line
-of~\eqref{eq:orbitboundary}. They allow arbitrary
-deterministic projections, including projections which
-are nonlinear functions of the original force. On
-$[0,T]$ the finite signals $\bar h$ lie in compact subsets
-of $C([0,T];\bar{\cH})$ with uniformly high probability
-and their supremum norms have all finite moments uniformly.
-Indeed for each fixed $T$ the extra amplitude in
+On every $[0,T]$ the finite unmarked signals are in
+compact subsets of $C([0,T];\bar{\cH})$ with uniformly
+high probability. Indeed the extra amplitude in
 \eqref{eq:orbitobservation} is absent for large $n$.
-The construction is continuous on the compact records
-used above. For finitely many $C_i(q)$ this follows
-from~\eqref{eq:forceprobes} and simultaneous conjugation
-of the full anchor matrices and the force. The other
-entries have summably small tails. Convergence of $z_t$
-is uniform in $q,t$, and convergence of the tensors
-follows by their geometric bound. Use
-\eqref{eq:orbitobservation} and~\eqref{eq:W} for the
-moments. The remaining finitely many grids cause no
-change in these assertions.
+On a convergent sequence of compact records, convergence
+of each $C_i(q)$ is uniform in $q$, by conjugating the
+full matrices and force in a common marking. The tails
+of the weighted coordinates are summably small, and
+the geometric tensor estimate in Lemma~\ref{lem:whole}
+gives convergence of the signal. The remaining finitely
+many grids have compact ranges. For moments we have
+\eqref{eq:siginc}.
 
-At a fixed $m$, the vector of the $m$ signal projections
-can be approximated arbitrarily well in mean, uniformly
-for all sufficiently large $n$, by a bounded smooth
-function with bounded derivatives of a finite list
-as in Theorem~\ref{th:responses}. To prove this, project
-$h^1$ in space and time on a finite orthonormal list of
-smooth compact tests dense in $L^2((0,T);\cH_1)$ as
-the list increases. The projection error tends to zero
-uniformly on the compact sets of marked forces in this
-norm. First fix $J$ and retain only the first $J$
-weighted coordinates in $z_t$. The discarded part has
-squared norm at most $\sum_{i>J}4^{-i}$ uniformly in
-$t,q$. Keep all matrix entries for each anchor loop used.
-To recompute the Haar integral, conjugate the projected
-field and these matrices by the same $k\in K$, starting
-from the given mark. The projection need not commute
-with conjugation, since rotating its error preserves
-its norm. To extend this formula to arbitrary matrix
-inputs, clip each real and imaginary entry to $[-1,1]$
-after conjugation. This leaves the actual data unchanged.
-For the retained odd entries one only needs the part
-of the field up to $T$, since an entry with $T_j>T$
-never occurs. Each active odd entry changes by at most
-$\norm{\phi_j}_{L^2}$ times the projection error by
-\eqref{eq:forceprobes}. Choose $J$ large first and then
-the rank of the projection. The map
-$x\mapsto x/\sqrt{1+\norm x^2}$ is one-Lipschitz.
-On the ball of radius $\sqrt{4/3}$
-the tensor map is Lipschitz since
-\[
-  \sum_{j\ge1}4^{-j}j^2(4/3)^{j-1}<\infty .
-\]
-Normalisation is Lipschitz on vectors of norm at least
-one. Hence the error of the directions in the time
-$L^2$ norm tends to zero uniformly on the compact sets.
-For the product with the amplitude, use the true
-supremum there times the error of directions, plus
-the $L^2$ error of the amplitudes. Off those sets
-the time $L^2$ norms of the true and approximating
-products are bounded by that of $h^1$ for large $n$.
-This proves the assertion with a continuous function of
-the finite data. Cut off the inputs at large fixed norm
-and convolve in the finite-dimensional data space.
-The tail of the inputs is controlled by their uniform
-moments. This proves the claimed smooth approximation.
-It is used only to compute a terminal likelihood, so
-the projections need not be adapted.
-
-For bounded $z$ each derivative in $z$ of
-$\exp(z\cdot x-|x|^2/2)$ is uniformly bounded and
-Lipschitz in $x$. For $L^1(\gamma_m)$ the cost of
-changing $x$ to $x'$ is at most $|x-x'|$ by
-\eqref{eq:hellinger}. For a fixed smooth approximation
-the argument of Proposition~\ref{prop:partial} now
-applies verbatim to its Gaussian shift. In particular
-one can sum~\eqref{eq:series} for the approximation,
-by applying the comparison to functions of the finite
-inputs. The initial mark can be averaged here since
-the exact vector is independent of it. Taking the
-approximation error to zero proves the all-integer
-claim in~\eqref{eq:orbitboundary}. Jensen gives a strictly
-positive lower bound on each bounded set of arguments,
-as in Proposition~\ref{prop:partial}, since the projected
-vectors have uniformly bounded second moments.
-No lower bound on the instantaneous force was required.
-
-The proof of Theorem~\ref{th:terminal} uses just this
-convergence, compactness of the signals in time $L^2$
-and the moment bound. It gives the second line of
-\eqref{eq:orbitboundary}, independence of basis,
-convergence of the full likelihoods in $L^1$ of Wiener
-measure, and a consistent strictly positive martingale.
-By Theorem~\ref{th:weak} the scalar equations for $Y,H$
-with unknown $\beta$ therefore have a unique law.
-We denote the observation law on the half line by
-$\bar P$. Its restriction to every $[0,T]$ is a limit
-in total variation of the finite experiments
+Denote the observation law on the half line by $\bar P$.
+Its restriction through $T$ has density $\bar D_T$ and
+is a limit in total variation of the finite experiments
 $\dd Y=\bar h\dd t+\dd W$ with independent Brownian
-noise $W$. This constructs the law of the driving
-observation before identifying an orbit.
+noise $W$, by~\eqref{eq:wholerate} and Theorem~\ref{th:weak}.
 
 \subsection{How to read the terminal orbit}
 
@@ -310,21 +228,16 @@ $\bar D_t$, with continuous forecasts on each compact
 time interval by~\eqref{eq:maxexp}. For the given
 path, outside one null event, the integrable supremum
 in the formula also gives continuity of the densities
-in $L^1(\bar\nu)$. The pathwise uniqueness and
-conditional-copy construction of Theorem~\ref{th:filter}
-for the scalar equations use just the independent-signal
-experiment, the signal moments, and the scalar
-law~\eqref{eq:pathlaw}. They provide the unique
-$(Y,H,\beta)$ driven by $I$, and the stated posterior
-satisfies $\beta_t=\pi_t\bar h_t$. This proves existence
-in~\eqref{eq:orbitFBSDE}.
+in $L^1(\bar\nu)$. The resulting posterior satisfies
+$\beta_t=\pi_t\bar h_t$ by the scalar martingale
+integrand identity in Theorem~\ref{th:weak}. This proves
+existence in~\eqref{eq:orbitFBSDE}.
 
-For common innovations the argument
-of~\eqref{eq:twopath} gives convergence in all finite
-$L^p$ on compact observation intervals for $H,\beta$
-in time supremum and for $Y$ in the norm of the
-difference with square integrable time derivative.
-It gives the time supremum conclusion also for
+For common innovations, Theorem~\ref{th:drift} gives
+\eqref{eq:driftrate} and convergence of the observations
+in the norm of the difference with square integrable time
+derivative. The argument of~\eqref{eq:twopath} gives
+convergence in every finite $L^p$ in time supremum for
 forecasts and covariance integrands of continuous
 invariant queries satisfying the moment and compact
 continuity requirements of Section~\ref{sec:coefficients},

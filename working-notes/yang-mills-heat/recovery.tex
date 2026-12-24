@@ -1,0 +1,109 @@
+\subsection{The terminal field as a function of the solution}
+
+For the rest of the section we take the marked signal.
+The corresponding recovery for the unmarked signal is
+proved in Section~\ref{sec:quotient}.
+
+Let $P$ denote the law just constructed on the half line.
+Until now we have used no joint limit of the observation
+and a hidden variable. We construct the latter from the
+solution, using both the memory and the force.
+
+\begin{theorem}[Recovery]\label{th:recover}
+For each $i$ there is an $L^2(P)$ limit $c_i$ of
+$\widehat C_{i,t}$ in~\eqref{eq:estimator} after clipping
+to $[-1,1]$. The sequence $c$ is almost surely the list
+of coordinates of a unique smooth marked heat orbit
+$\mathsf X$. With $\nu=\Law_P(\mathsf X)$, the joint law of
+the terminal field and the solution of the forward equation
+is the law of the experiment
+\begin{equation}\label{eq:outputexperiment}
+       x\sim\nu,\qquad
+       y_t=\int_0^t h_v(x)\dd v+W_t ,
+       \qquad W\text{ independent of }x .
+\end{equation}
+The joint finite experiments converge in law to this pair
+on compact observation intervals and in the record topology
+of Lemma~\ref{lem:trajectories}.
+\end{theorem}
+
+\begin{proof}
+Denote the clipped estimates by $F_{i,t}(y)$. For any two
+sufficiently large times $t,v$, at every mesh
+\[
+  \E|F_{i,t}(Y)-F_{i,v}(Y)|^2\le 2e_i(t)+2e_i(v)
+\]
+by comparison with the same $C_i$. The estimate passes
+to $P$, since the observation laws converge in total
+variation through $\max(t,v)$ by Theorem~\ref{th:terminal}.
+This proves existence of each stated limit $c_i$. To
+keep the sharper error, the triangle inequality at finite
+mesh gives
+\[
+    \norm{F_{i,t}(Y)-F_{i,v}(Y)}_{L^2}
+                   \le\sqrt{e_i(t)}+\sqrt{e_i(v)}.
+\]
+Transfer this bound to $P$ and let $v\to\infty$ to get
+$\E_P|F_{i,t}(y)-c_i|^2\le e_i(t)$. In particular for every
+fixed $T$,
+\begin{equation}\label{eq:jointcoordinates}
+                  (C,Y|_{[0,T]})\ \Longrightarrow\
+                         (c,y|_{[0,T]}) .
+\end{equation}
+Indeed use a bounded Lipschitz test involving just finitely
+many entries and the observation up to $T$. Replace each
+entry by its estimate at a common time $t>T$. The two
+errors are uniformly small as $t$ increases. At fixed $t$
+the claim follows by total variation, even for these
+measurable functions. The tail of the cube has arbitrarily
+small diameter in the product metric.
+
+Take $\mathcal K$ as in Lemma~\ref{lem:trajectories}, with
+failure probability $\epsilon$. Every closed neighbourhood
+of its image in the product cube contains all good grid
+coordinate lists for sufficiently large $n$, by compactness.
+By~\eqref{eq:jointcoordinates} the law of $c$ gives mass at
+least $1-\epsilon$ to each of these neighbourhoods and
+therefore to the image. On this compact image the list
+has a continuous inverse. Take a countable union of such
+images with $\epsilon\to0$. Their inverses agree on
+intersections by the determination argument of the lemma,
+which applies to any smooth marked solutions. This defines
+a measurable record $\mathsf X$ from $c$ almost surely.
+
+For clarity, convergence of the records jointly with the
+observation now follows from tightness. Any subsequential
+limit is supported on smooth marked records by the same
+compact-set argument, and by~\eqref{eq:jointcoordinates}
+its coordinates and observation have the joint law already
+found. Hence it is the pair $(\mathsf X,y)$ in law. Finally
+the map from the pair to the record and
+$y-\int_0^\cdot h_v\dd v$ is continuous for the indicated
+topologies on each bounded time interval. On every grid
+the latter path is independent of the record and has
+Wiener law. Testing products of bounded continuous functions
+proves~\eqref{eq:outputexperiment} on all finite intervals,
+and hence on the half line.
+\end{proof}
+
+The mark retains its Haar interpretation. Replacing $q$ by
+$q k$, $k\in K$, conjugates all marked matrix fields by
+$k$ and preserves the finite-grid law. This invariance
+passes to $\mathsf X$. Averaging a bounded measurable
+function of $\mathsf X$ over these right translations gives
+its conditional mean given the unmarked orbit, using the
+sigma field of functions constant on all markings. Indeed
+the average has this invariance and has the same integral
+against every bounded function of the unmarked orbit.
+The physical law is independent of the observation weights,
+of the enumeration, and of the choice of $s_0$. To compare
+different starting times, use finite lists of based
+polygons at arbitrary positive heat times, conjugated by
+the same mark. Their joint distributions are identical for
+the two descriptions on every grid, and the functionals
+are continuous along the converging records by the transport
+and transition formulae of Lemma~\ref{lem:trajectories}.
+The resulting lists at a dense set of times determine
+the marked orbit by that lemma's argument. A countable
+compact exhaustion of full measure for the two laws gives
+a measurable inverse as above.

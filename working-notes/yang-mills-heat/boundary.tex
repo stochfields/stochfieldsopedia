@@ -1,5 +1,12 @@
-\section{Solving the boundary problem in law}\label{sec:boundary}
+\section{Construction from the innovation}\label{sec:boundary}
 
+\subsection{The scalar equation in law}
+
+Use either observation, writing $h,D,\cH$ in both
+cases in this subsection and until the recovery argument.
+Use $D^n$ for the corresponding finite density
+$\mathsf D^n$ of Section~\ref{sec:limit} and $N^n$ for
+its numerators as in~\eqref{eq:likelihood}.
 Start from the scalar equation~\eqref{eq:logFBSDE} with
 terminal datum~\eqref{eq:boundary}. A solution consists of
 continuous adapted $Y,H$ and a predictable integrand
@@ -33,9 +40,12 @@ absolute height $\delta$. Its stopped integrated squared
 integrand has expectation at most $\delta^2$ by the
 isometry, and the probability of stopping before $T$
 tends to zero at fixed $\delta$ by Theorem~\ref{th:terminal}.
-This gives a limit of finite pathwise energy in probability
-in $L^2(0,T;\cH)$. To take a predictable version, observe
-that convergence in this sense implies convergence in
+Thus for any $\eta>0$ the upper limit of the probability
+that the $L^2$ distance exceeds $\eta$ is at most
+$\delta^2/\eta^2$. Let $\delta$ tend to zero and use
+completeness for convergence in probability of random
+variables in $L^2(0,T;\cH)$. To take a predictable
+version, convergence in this sense implies convergence in
 measure for the product of time and probability, by
 truncating the integrated squared distance at one. Use the
 pointwise limit of an almost everywhere convergent
@@ -49,7 +59,17 @@ Consequently
            \dd D_t=\ip{\Lambda_t}{\dd y_t},
                      \qquad b_t=\Lambda_t/D_t .
 \]
-Strict positivity gives locally finite energy for $b$.
+Strict positivity and continuity on $[0,T]$ give locally
+finite energy for $b$. We use path versions measurable
+in the past. Indeed the finite $\Lambda^n$ have continuous
+adapted versions by~\eqref{eq:likelihood}. On a fixed grid
+the signal norm is bounded on $[0,T]$, so that
+$\mu_n[\sup_{t\le T}E_t(h,y)]<\infty$ almost surely
+by the squared martingale bound and Doob's inequality.
+This gives continuity by dominated convergence. Take
+left-step approximations on deterministic partitions
+and then pointwise limits with zero at failures to have
+predictable versions on the raw coordinate filtration.
 
 Set $P=D_T\dd\W$ on the observations through $T$. Then
 \begin{equation}\label{eq:innovlimit}
@@ -66,8 +86,8 @@ $\log D_t(y)$ now gives a solution.
 Conversely, let $(Y,H,\beta)$ solve the boundary problem.
 Then $R_t=e^{-H_t}$ is a positive local martingale with
 $\dd R_t=-R_t\ip{\beta_t}{\dd I_t}$ and $R_0=1$.
-Stop at $\tau_m$, the first time the drift energy reaches
-$m$, or at $T$ if earlier. The stopped exponential is a
+Stop at $\tau_m=\inf\{t:\int_0^t\norm{\beta_v}^2\dd v\ge m\}
+\wedge T$. The stopped exponential is a
 true martingale. In fact its localised squares have mean
 at most $e^m$, by factoring off the nonnegative exponential
 local martingale for twice the integrand. Under the
@@ -89,15 +109,21 @@ we get
 \end{align*}
 Let $m\to\infty$. The two measures have the same total
 mass one, hence are equal. This proves the first assertion
-of~\eqref{eq:pathlaw}. It gives also $\E R_T=1$, so $R$
-is a true martingale on $[0,T]$.
+of~\eqref{eq:pathlaw}. It gives also
+$\E R_T=\int D_T^{-1} D_T\dd\W=1$ by strict positivity.
+A positive local martingale is a supermartingale, so
+equality of the endpoint means makes $R$ a true
+martingale on $[0,T]$.
 
 Under the equivalent probability with density $R_T$, $Y$
-is Brownian in the given filtration and $1/R$ is the
-martingale with terminal value $D_T(Y)$. Its conditional
-expectation at $t$ is $D_t(Y)$ even in this larger
-filtration, since future increments are independent of
-its past sigma field. Comparing brackets with every
+is Brownian in the given filtration by the product rule,
+and $1/R$ is the martingale with terminal value $D_T(Y)$
+by the change of density. Its conditional expectation
+at $t$ is $D_t(Y)$ even in this larger filtration. Indeed
+the finite lists of future increments of $Y$ are independent
+of the given sigma field at $t$. Conditioning first for
+cylinder functions and then by approximation in $L^1$
+gives the assertion. Comparing brackets with every
 coordinate of $Y$ gives $\beta=b(Y)$. In detail,
 $\dd(1/R_t)=R_t^{-1}\ip{\beta_t}{\dd Y_t}$ under this
 probability, and the reference integral representation
@@ -110,109 +136,3 @@ entire half line by extension on countably many successive
 unit path intervals, and~\eqref{eq:innovlimit} supplies
 the other processes on that space.
 \end{proof}
-
-\subsection{The terminal field as a function of the solution}
-
-Let $P$ denote the law just constructed on the half line.
-Until now we have used no joint limit of the observation
-and a hidden variable. We construct the latter from the
-solution, using both the memory and the force.
-
-\begin{theorem}[Recovery]\label{th:recover}
-For each $i$ there is an $L^2(P)$ limit $c_i$ of
-$\widehat C_{i,t}$ in~\eqref{eq:estimator} after clipping
-to $[-1,1]$. The sequence $c$ is almost surely the list
-of coordinates of a unique smooth marked heat orbit
-$\mathsf X$. With $\nu=\Law_P(\mathsf X)$, the joint law of
-the terminal field and the solution of the forward equation
-is the law of the experiment
-\begin{equation}\label{eq:outputexperiment}
-       x\sim\nu,\qquad
-       y_t=\int_0^t h_v(x)\dd v+W_t ,
-       \qquad W\text{ independent of }x .
-\end{equation}
-The joint finite experiments converge in law to this pair
-on compact observation intervals and in the record topology
-of Lemma~\ref{lem:trajectories}.
-\end{theorem}
-
-\begin{proof}
-Denote the clipped estimates by $F_{i,t}(y)$. For any two
-sufficiently large times $t,v$, at every mesh
-\[
-  \E|F_{i,t}(Y)-F_{i,v}(Y)|^2\le 2e_i(t)+2e_i(v)
-\]
-by comparison with the same $C_i$. The estimate passes
-to $P$, since the observation laws converge in total
-variation through $\max(t,v)$ by Theorem~\ref{th:terminal}.
-This proves existence of each stated limit $c_i$. To
-keep the sharper error, the triangle inequality at finite
-mesh gives
-\[
-    \norm{F_{i,t}(Y)-F_{i,v}(Y)}_{L^2}
-                   \le\sqrt{e_i(t)}+\sqrt{e_i(v)}.
-\]
-Transfer this bound to $P$ and let $v\to\infty$ to get
-$\E_P|F_{i,t}(y)-c_i|^2\le e_i(t)$. In particular for every
-fixed $T$,
-\begin{equation}\label{eq:jointcoordinates}
-                  (C,Y|_{[0,T]})\ \Longrightarrow\
-                         (c,y|_{[0,T]}) .
-\end{equation}
-Indeed use a bounded Lipschitz test involving just finitely
-many entries and the observation up to $T$. Replace each
-entry by its estimate at a common time $t>T$. The two
-errors are uniformly small as $t$ increases. At fixed $t$
-the claim follows by total variation, even for these
-measurable functions. The tail of the cube has arbitrarily
-small diameter in the product metric.
-
-Take $\mathcal K$ as in Lemma~\ref{lem:trajectories}, with
-failure probability $\epsilon$. Every closed neighbourhood
-of its image in the product cube contains all good grid
-coordinate lists for sufficiently large $n$, by compactness.
-By~\eqref{eq:jointcoordinates} the law of $c$ gives mass at
-least $1-\epsilon$ to each of these neighbourhoods and
-therefore to the image. On this compact image the list
-has a continuous inverse. Take a countable union of such
-images with $\epsilon\to0$. Their inverses agree on
-intersections by the determination argument of the lemma,
-which applies to any smooth marked solutions. This defines
-a measurable record $\mathsf X$ from $c$ almost surely.
-
-For clarity, convergence of the records jointly with the
-observation now follows from tightness. Any subsequential
-limit is supported on smooth marked records by the same
-compact-set argument, and by~\eqref{eq:jointcoordinates}
-its coordinates and observation have the joint law already
-found. Hence it is the pair $(\mathsf X,y)$ in law. Finally
-the map from the pair to the record and
-$y-\int_0^\cdot h_v\dd v$ is continuous for the indicated
-topologies on each bounded time interval. On every grid
-the latter path is independent of the record and has
-Wiener law. Testing products of bounded continuous functions
-proves~\eqref{eq:outputexperiment} on all finite intervals,
-and hence on the half line.
-\end{proof}
-
-The mark retains its Haar interpretation. Replacing $q$ by
-$q k$, $k\in K$, conjugates all marked matrix fields by
-$k$ and preserves the finite-grid law. This invariance
-passes to $\mathsf X$. Averaging a bounded measurable
-function of $\mathsf X$ over these right translations gives
-its conditional mean given the unmarked orbit, using the
-sigma field of functions constant on all markings. Indeed
-the average has this invariance and has the same integral
-against every bounded function of the unmarked orbit.
-The physical law is independent of the observation weights,
-of the enumeration, and of the choice of $s_0$. To compare
-different starting times, use finite lists of based
-polygons at arbitrary positive heat times, conjugated by
-the same mark. Their joint distributions are identical for
-the two descriptions on every grid, and the functionals
-are continuous along the converging records by the transport
-and transition formulae of Lemma~\ref{lem:trajectories}.
-The resulting lists at a dense set of times determine
-the marked orbit by that lemma's argument. A countable
-compact exhaustion of full measure for the two laws gives
-a measurable inverse as above.

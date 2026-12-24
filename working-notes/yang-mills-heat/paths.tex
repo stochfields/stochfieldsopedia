@@ -1,0 +1,485 @@
+\section{The terminal functions}\label{sec:limit}
+
+Fix $0<T<\infty$. We now compare the laws of the
+\emph{whole observations} on $[0,T]$. This permits the
+construction of the solution from the innovation by a
+convergent sum of differences of finite systems. We shall
+make the sum before constructing the continuum field.
+
+In this section $u$ denotes either signal~\eqref{eq:record}
+or~\eqref{eq:orbitobservation}, with values in $\mathsf H$
+equal to $\cH$ or $\bar{\cH}$, respectively. Write
+$\mathsf L_T=L^2((0,T);\mathsf H)$ and
+\[
+  \mathsf D_t^n(y)=\mu_n E_t(u,y),
+     \qquad l_n=1+\log n,\qquad \epsilon_n=\exp(-l_n^{1/256}).
+\]
+In the second case the mark is integrated out in the
+signal itself. Neither the observation times nor the
+noise space need to be discretised.
+
+\subsection{Comparing functions of the full signal}
+
+\begin{lemma}\label{lem:whole}
+There is a finite $k_0$ such that for any smooth real
+function $f$ on $\mathsf L_T$ with value and derivatives
+through order $k_0$ bounded by one in operator norm,
+\begin{equation}\label{eq:whole}
+ |\mu_{pn} f(u)-\mu_n f(u)|
+       +|\mu_{n+1}f(u)-\mu_n f(u)|
+                       \le C_T\epsilon_n^c,\qquad p=2,3 ,
+\end{equation}
+with $c>0$ independent of $n,f$. The signal in each
+expectation is formed on that grid. Also for every finite
+$p\ge1$,
+\begin{equation}\label{eq:siginc}
+ \sup_n\mu_n\norm{u}_{C^{1/2}([0,T];\mathsf H)}^p
+                                                  <\infty .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Throughout the proof we keep $T$ fixed. All heat times
+read on this interval are at least $s_0 e^{-2T}>0$.
+On a cubic grid write $v=h^1$ in the marked frame of
+Section~\ref{sec:record}. The supremum over observation
+times, sites and marks of $v$, its first time derivative
+and its first spatial differences divided by the mesh
+have moments of every finite order uniformly in $n$.
+Use Section~\ref{sec:regularity} in a box on the cover
+containing the fundamental cube. We take ordinary
+differences there before the cell embedding, without
+identifying the frames on opposite faces. Changing the
+mark acts by a single isometry. This gives~\eqref{eq:siginc} for
+the marked signal since the new part of the memory on
+an interval of length $b$ costs at most $C_T\sqrt b$
+times the supremum of $v$.
+
+For the other signal use two facts. The map
+$v\mapsto v/\sqrt{1+\norm v^2}$ on a Hilbert space is
+one-Lipschitz by differentiation. The map
+\[
+  z\longmapsto (2^{-m}z^{\otimes m})_{m\ge0}
+\]
+has bounded derivatives of each fixed order on the
+ball of radius $\sqrt{4/3}$. Indeed the bound on the
+$m$th component for an order $j\le m$ is
+$2^{-m}m^j(4/3)^{(m-j)/2}$ on unit inputs. The squares
+are summable, also on a slightly larger ball. Averaging
+over the mark preserves the bounds. Normalisation of
+the result has bounded derivatives since its zeroth
+component is one. The delayed coordinates in $z_t$
+have time dependence only through the Lipschitz factors
+$\zeta$. Apply the product rule for differences to
+\eqref{eq:orbitobservation}, using the Lipschitz property
+of the norm for the amplitude, also with the extra grid
+coordinate. This proves~\eqref{eq:siginc}.
+
+We give the approximation used in proving~\eqref{eq:whole}.
+In each comparison use the same
+\[
+             d=\epsilon_n,\qquad J=\lceil l_n^{1/256}\rceil
+\]
+on all the intervening grids. For~\eqref{eq:record}
+keep the loop entries with $j\le J$. For
+\eqref{eq:orbitobservation} keep the delayed coordinates
+with $i\le J$. Set the discarded entries to zero in
+their respective spaces. To smooth $v$, multiply it on
+$(0,T)\times D^\circ$ by a smooth function between zero
+and one which vanishes within distance $d$ of the boundary,
+equals one from distance $2d$ onwards and has first
+derivatives bounded by $C/d$. Convolve the zero extension with a
+nonnegative smooth kernel of mass one and radius $d/2$,
+obtained by dilation of a fixed function in four variables.
+Call the result $v_d$. Use it throughout the definitions
+of $u$, including in the force tests for the active odd
+coordinates. By the delay each such test uses $T_j\le T$. In
+\eqref{eq:orbitobservation} replace the amplitude by
+$\sqrt{\norm{v_d(t)}^2+d^2}$. The grid addition there is
+zero on $[0,T]$ for sufficiently large $n$. Call the
+resulting signal $u_d$. It is used in a terminal test
+only. We make no adaptation claim for the smoothing.
+
+On the ordinary cubic ends the error in replacing $v$ by
+$v_d$ in the space-time $L^2$ norm is bounded by
+$C_T(\sqrt d+a)$ times a random variable with uniformly
+bounded moments of all orders, for a mesh comparable to
+$a=L/n$. In a boundary strip of width $3d$ use the
+supremum estimate and the volume bound $O_T(d)$. Elsewhere
+the oscillation costs $O_T(d+a)$ by the first difference
+bounds, allowing for the cell embedding. The bound holds
+simultaneously in the mark.
+The error on the memory is at most $C_T$ times this
+error by integration. Each active odd coordinate costs
+at most $\norm{\phi_j}_{L^2}\le j$ times this error,
+so the weighted sum is bounded by a constant times the
+error. The discarded coordinates have norm $O(2^{-J})$.
+Use the Lipschitz estimates just proved for the direction
+and multiply its error by the true amplitude in supremum.
+The amplitude error itself in time $L^2$ is bounded by
+the error on $v$ plus $d\sqrt T$. Thus
+\begin{equation}\label{eq:pathapprox}
+       \mu\norm{u-u_d}_{\mathsf L_T}
+               \le C_T(\sqrt d+a+2^{-J})
+\end{equation}
+at both ends, with the respective ordinary Wilson laws.
+
+We verify uniformity in this approximation by repeating
+the proof of Theorem~\ref{th:responses}. For each output
+time and point, each real component of $v_d$ uses a
+test~\eqref{eq:forcedata}. The four-dimensional kernel
+costs $C d^{-4}$ in supremum, with an additional factor
+$C/d$ for one derivative, also on the cutoff. Take the
+\emph{same} $\sigma=s_0 e^{-2T}$ in~\eqref{eq:spatialpair}
+for all these tests. After changing time variables the
+$C^1$ bound remains $C_T d^{-5}$ and the input support
+lies strictly inside $(\sigma,s_0)\times D^\circ$.
+In particular $a=o(d)$ ensures a margin of many mesh
+lengths at the faces. Use~\eqref{eq:spatialpair} for each
+test during the interpolations, with identical quadrature
+at common rectangular ends. Thus only the two ordinary
+cubic ends require~\eqref{eq:pathapprox}.
+Changing from cell averages to point tests there costs
+at most $C_T a d^{-5}$ times the force bound in every
+finite moment. An error in the field of this size gives
+the same order in mean for the signal by the estimates
+above. The observation norm of $v_d(t)$ in the amplitude
+is always the ordinary norm over $D$, independent of the
+moving grid. It is independent of the mark by equivariance.
+
+Three estimates in the proof of Theorem~\ref{th:responses}
+must hold uniformly for the test $f(u_d)$. We check them
+with $k_0=k+1$ from Section~\ref{sec:comparison}. Write
+$a^{-o(1)}$ here for a deterministic factor bounded by
+$C_\varepsilon a^{-\varepsilon}$ for every $\varepsilon>0$.
+In particular, for any fixed $C$,
+\begin{equation}\label{eq:costsmooth}
+    d^{-C}(1+J)^C
+      \exp\big(C b_0^{-8}+C(1+J)^2 b_0^{-4}\big)
+                                      =a^{-o(1)} .
+\end{equation}
+Indeed $b_0^{-8}$ is of order $l_n^{1/4}$, and the second
+term in the exponential is of order at most
+$l_n^{1/8+2/256}$.
+
+First consider the jets in~\eqref{eq:jetcost}. Change
+the mark as in Section~\ref{sec:forcejet} for every
+entry at once and differentiate with this new mark fixed.
+On the complex input ball at $R$ used there,
+the bound~\eqref{eq:forcecomplex} and the relative rotation
+estimate bound all entries of $v_d$ by
+$C_T d^{-5} l^{-3}\exp(C_T b_0^{-8})$, where $l=c b_0^4$.
+This is uniform in the output point, time and new mark.
+The retained loops have at most $C(1+J)^2$ runs
+and length at most
+$C(1+J)^2$ each. Their products and inverses cost at most
+$\exp(C(1+J)^2 b_0^{-4})$ on the complex ball by multiplying
+the link bounds along the runs. Thus the real jets of
+these inputs are $a^{-o(1)}$ in supremum by Cauchy's
+formula. Indeed the inverse input radius costs at most
+$\exp(C b_0^{-8})$ for each derivative. The uniform
+bounds on the Taylor coefficients on smaller balls give
+the derivatives in the supremum norm over the whole
+output domain.
+
+For the remaining differentiations use the real inputs
+in this supremum norm. In particular we form the nonlinear
+functions pointwise in time before passing to $\mathsf L_T$.
+The derivatives
+of each fixed positive order of $\rho$ and of
+$v\mapsto v/\sqrt{1+\norm v^2}$ are bounded, by repeated
+differentiation. For the regularised amplitude an order
+$j\ge1$ costs at most $C_j d^{1-j}$ by dilation. For the
+delayed readings we have the weights $2^{-i}$, and a
+retained linear functional of $v_d$ has norm at most
+$C_T J$ when active. At the real argument the loop entries
+have modulus at most one. Hence the tensor estimates
+apply in a neighbourhood of this argument, including for
+derivatives of the integral over the mark. The ordinary
+Taylor remainders in these estimates are uniform in
+time by the bounds one order higher. The memory is
+linear, with squared norm at most
+$T\sup_{[0,T]}w^2$ as a map in time $L^2$, by integration
+in the two time variables. These facts and
+\eqref{eq:costsmooth} show that every jet through order
+$k_0$ of the signal is $a^{-o(1)}$ in $\mathsf L_T$.
+The bound for $f$ in the lemma now gives exactly
+\eqref{eq:jetcost} upon multiplication by the cutoff.
+
+Second, in the derivative holding the field fixed at
+$s_{R_-}$, use the common gauge of
+Section~\ref{sec:responses} for all the inputs at once.
+All integrals against the smoothing kernel have the
+same estimate there, with at most the factor $C_T d^{-5}$
+from the test and its derivatives. The integration by
+parts in heat time still has zero boundary terms.
+The cost for a loop grows at most linearly in its length
+since the real factors are unitary. By the same real
+chain rule, the differentiated terminal test, before
+multiplication by the cutoff, costs at most
+\[
+        a^{-o(1)} C_T\big(R^{-6}(a/R)^{2\omega}+a\big).
+\]
+Here and for the jets, in the marked case one averages
+$f$ of the signal over the mark. In the unmarked case
+one makes the change of variable in the integral defining
+the tensors themselves. In both cases the differentiated
+scalar annihilates the same common gauge term. The cost
+of differentiating the late cutoff is unchanged, since
+$|f|\le1$.
+
+Third, at a blended end the column comparison of
+Section~\ref{sec:responses} has error at most
+$C_T a^\gamma d^{-5}$ times a polynomial in $1/b_0$
+per unit volume, on its good event. This again holds
+uniformly in the output time and point. Throughout each
+deformation take the loop runs on fixed labels, choosing
+retained vertices for agreement at the blended end.
+Length changes move these vertices by at most $C a$.
+At an ordinary end move to the prescribed rounding in
+the lift. Each run of length $b$ sweeps strips of total
+area at most $C a(b+a)$, with the short connectors
+cancelling between runs. This costs a loop at most
+$C a(1+J)^2$ times the curvature supremum. The root
+is fixed at the origin. The preceding
+Lipschitz estimates, or the real derivative bounds on the
+good event, absorb all these factors. Exceptional sets
+cost only twice their probabilities.
+
+For clarity, the rates left by normalisation and by the
+omitted integral are positive powers of $a$ times
+$a^{-o(1)}$, as checked after~\eqref{eq:comparisoncov}.
+The early cutoff errors have an exponential in $R^{-1/4}$
+and the initial marginal error one in $a^{-1}$ by
+Proposition~\ref{prop:micro}. For the late cutoff and
+the blended chart it suffices to have~\eqref{eq:stopping}
+through $\sqrt{b_0}$ with $\alpha=1/4$. The failure
+probability is bounded by
+\[
+        C\exp(-c b_0^{-1/4})
+                    \le C'\exp(-c' l_n^{1/128}).
+\]
+In particular the exceptional probabilities for the late
+cutoff and chart multiply only bounded tests. They incur
+none of the factors in~\eqref{eq:costsmooth}. For each
+fixed $\delta>0$ the product of $a^\delta$ with any
+fixed power of~\eqref{eq:costsmooth} is $O(a^{\delta/2})$.
+Combining the three axis comparisons
+with~\eqref{eq:pathapprox} gives~\eqref{eq:whole}, since
+$2^{-J}\le d^{\log 2}$.
+\end{proof}
+
+\subsection{The likelihood on all noise coordinates}
+
+\begin{theorem}[Terminal likelihood]\label{th:terminal}
+The full densities on each bounded time interval have
+a limit $\mathsf D$ satisfying
+\begin{equation}\label{eq:wholerate}
+   \E_{\W}\sup_{0\le t\le T}
+             |\mathsf D_t^n-\mathsf D_t|
+                       \le C_T\epsilon_n^c
+\end{equation}
+for some $c>0$. This limit is a strictly positive
+continuous martingale starting at one, consistent as
+$T$ varies. We have
+\begin{equation}\label{eq:fullseries}
+   \mathsf D=\mathsf D^n+
+       \sum_{j=0}^\infty
+         \big(\mathsf D^{2^{j+1}n}-\mathsf D^{2^j n}\big)
+\end{equation}
+with absolute convergence in $L^1(\W;C[0,T])$.
+Each summand uses two ordinary Wilson integrals.
+\end{theorem}
+
+\begin{proof}
+Let $F$ be any Borel function on cylindrical paths through
+$T$ with $|F|\le1$. For $w\in\mathsf L_T$ put
+\[
+ f(w)=\int F\left(y+\int_0^\cdot w_v\dd v\right)\W(\dd y).
+\]
+This is smooth with $\norm{\D^j f}_\infty\le C_j$.
+Indeed for an increment $z$ express $f(w+z)$ by inserting
+$E_T(z,y)$ in this integral. This is the Gaussian shift
+identity proved in Section~\ref{sec:record}. Put
+$X=\int_0^T\ip{z_v}{\dd y_v}$. It is a centred normal
+of variance $\norm z^2$. For $\norm z\le1$ the Taylor
+series of $\exp(X-\norm z^2/2)$ is absolutely summable
+in $L^1$, uniformly on this ball, by the exponential
+moments of a standard normal. More precisely, for $z\ne0$
+use $\exp(\lambda X-\lambda^2\norm z^2/2)$ on the circle
+$|\lambda|=2/\norm z$. Its modulus is bounded by
+$\exp(2|X|/\norm z+2)$, integrable with a uniform bound
+since $X/\norm z$ is standard normal. Thus the
+homogeneous terms are bounded in $L^1$ by
+$C2^{-j}\norm z^j$. Each is a continuous polynomial by
+the Gaussian moments, and polarisation gives the claimed
+bounds. They are independent of $F$ and $w$.
+
+Now $\mu_n f(u)=\E_{\W}[F\mathsf D_T^n]$. Divide $f$
+by a constant depending only on $k_0$ and apply
+Lemma~\ref{lem:whole}. Taking the supremum in $F$
+separately for each difference gives~\eqref{eq:whole}
+for the terminal densities in $L^1(\W)$. The use of
+the smooth function on signals integrates out the noise
+before differentiating in~\eqref{eq:weakscore}.
+
+We give the passage from these comparisons to a single
+limit for any sequence $x_n$ in a Banach space satisfying
+the same bounds. The sequence $x_{\lfloor 2^k v\rfloor}$
+converges locally uniformly for $v>0$ by summing the
+differences between consecutive $k$. The additional
+rounding costs at most one unit step. The estimate used
+in summing is, for $b,c>0$ and $l\ge1$,
+\[
+   \sum_{j=0}^\infty e^{-c(l+j)^b}
+              \le e^{-c l^b/2}\sum_{j=0}^\infty e^{-c j^b/2}.
+\]
+The limit is continuous by linear interpolation since
+the jumps tend uniformly to zero on compact sets. It
+is invariant under multiplication by $2$ and $3$,
+allowing at most two unit steps for the second equality.
+Integer combinations of $\log 2,\log 3$ are dense in
+$\R$. Indeed their ratio is irrational by unique
+factorisation, and taking differences among the first
+$m+1$ multiples modulo one gives a nonzero step of
+size at most $1/m$. Continuity gives a constant limit.
+Summing from $n$ along the doubles, using
+$l_{2^j n}=l_n+j\log 2$, gives convergence of all $x_n$
+to that constant with the same bound after decreasing $c$.
+
+To pass to the supremum in time we use
+\[
+  \sup_n\E_{\W}\mathsf D_T^n
+                           (\log_+\mathsf D_T^n)^2<\infty .
+\]
+Indeed $x\mapsto x(\log_+ x)^2$ is convex, with value
+zero at zero. Use Jensen in the Wilson integral. Under
+the shift of a fixed $u$, $\log E_T(u,y)$ is normal with
+mean $\norm u_{\mathsf L_T}^2/2$ and variance
+$\norm u_{\mathsf L_T}^2$. Now use~\eqref{eq:siginc}.
+The same bound holds for
+$A=|\mathsf D_T^n-\mathsf D_T^{n'}|$, since $A$ is
+bounded by the larger density. For $r=\E_{\W} A\in(0,1)$,
+the probability that the absolute difference of the
+two martingales exceeds $v$ at some time is bounded by
+$2v^{-1}\E_{\W}[A{\bf1}_{A>v/2}]$. Indeed bound it
+by the corresponding probability for the martingale
+of conditional expectations of $A$, split $A$ at $v/2$
+and apply the maximal inequality to the large part. Integrating
+above $\sqrt r$ gives
+\[
+   \E_{\W}\sup_t|\mathsf D_t^n-\mathsf D_t^{n'}|
+       \le\sqrt r+2\E_{\W}A\log_+(2A/\sqrt r)
+       \le C\sqrt r
+\]
+since $\E_{\W} A\log_+A\le
+\sqrt{r\,\E_{\W} A(\log_+ A)^2}$ and
+$r\log(2/\sqrt r)\le C\sqrt r$. The case $r=0$ is
+immediate. This gives~\eqref{eq:wholerate} and absolute
+convergence of~\eqref{eq:fullseries}. The finite
+martingales agree on overlapping time intervals at
+each $n$ and converge in this norm. Consequently the
+limit is a consistent continuous martingale.
+
+At a fixed terminal time Jensen gives
+\[
+  \log\mathsf D_T^n\ge
+          \int_0^T\ip{\mu_n u_v}{\dd y_v}
+                 -\tfrac12\mu_n\int_0^T\norm{u_v}^2\dd v .
+\]
+The interchange of the Wilson integral and the Wiener
+integral follows by the isometry. The negative tails of
+the right side tend to zero uniformly by~\eqref{eq:siginc}.
+Thus $\mathsf D_T>0$ almost surely.
+A continuous nonnegative martingale cannot hit zero
+before a strictly positive terminal value, by optional
+sampling.
+\end{proof}
+
+\subsection{Deterministic arguments}
+
+Take any orthonormal basis $(\xi_i)$ of $\mathsf L_T$.
+Write $x^{(m)}$ for the first $m$ coordinates of $u$,
+and $(y^\circ)^{(m)}$ for the first $m$ Wiener integrals
+of the basis functions. Put
+\begin{equation}\label{eq:finitechannel}
+        d_{n,T}^{m}(z)=\mu_n\left[
+             \exp\left(z\cdot x^{(m)}-\tfrac12|x^{(m)}|^2\right)
+                              \right].
+\end{equation}
+
+\begin{proposition}[Finite-dimensional backward data]\label{prop:partial}
+For each $T,m$ the functions~\eqref{eq:finitechannel}
+converge to a strictly positive function $d_T^m$ in
+$L^1(\gamma_m)$ for standard Gaussian measure $\gamma_m$
+and locally uniformly with all derivatives in $z$.
+In these norms we have the absolutely convergent series
+\begin{equation}\label{eq:series}
+       d_T^m=d_{n,T}^{m}
+           +\sum_{j=0}^\infty
+              (d_{2^{j+1}n,T}^{m}-d_{2^j n,T}^{m}).
+\end{equation}
+The $L^1$ error after stopping at mesh index $n'$ is at
+most $C_T\epsilon_{n'}^c$ independently of $m$ and the
+basis. With the convention $\mathsf D=D$ for the marked
+signal and $\mathsf D=\bar D$ for the unmarked signal,
+\begin{equation}\label{eq:boundary}
+         \mathsf D_T(y)=\lim_{m\to\infty}
+                        d_T^m((y^\circ)^{(m)})
+                      \qquad\text{in }L^1(\W).
+\end{equation}
+In particular the same limit is obtained by evaluating
+$d_{n,T}^{m(n)}$ on these coordinates along any sequence
+$m(n)\to\infty$ in a fixed basis.
+\end{proposition}
+
+\begin{proof}
+For bounded $z$ the exponential and any fixed number
+of its derivatives in both $x^{(m)}$ and $z$ are bounded
+by completing the square. The projection from $\mathsf L_T$
+has norm at most one. Apply Lemma~\ref{lem:whole} to
+these scalar tests, dividing by their derivative bounds
+through order $k_0$ in the signal. Taking the supremum
+in $z$ and all $z$ derivatives through order $j$ gives
+the comparisons in $C^j$ on each closed ball. The Banach
+space argument above applies there. For positivity Jensen gives
+\[
+    \log d_{n,T}^m(z)\ge z\cdot\mu_n x^{(m)}
+                                  -\tfrac12\mu_n |x^{(m)}|^2 ,
+\]
+with a uniform lower bound on compact sets by
+\eqref{eq:siginc}. The projected terminal density on the
+reference space is the conditional expectation of
+$\mathsf D_T^n$ given $(y^\circ)^{(m)}$. Indeed for
+fixed signal decompose the Gaussian integral into its
+projection and its independent orthogonal complement.
+The exponential of the latter, with its compensation,
+has expectation one. This proves the claimed $L^1$ bound
+by contraction and~\eqref{eq:wholerate} and identifies
+the limit with the conditional expectation of $\mathsf D_T$.
+The coordinates generate the completed Wiener sigma
+field through $T$, by the isometry applied to the
+indicators of intervals in each noise coordinate.
+Martingale convergence proves~\eqref{eq:boundary}, and
+the uniform error estimate gives the last assertion.
+Projection on a whole interval need not commute with
+restriction. At earlier times we always condition the
+full terminal function on the observations up to that time.
+\end{proof}
+
+All terminal functions may be taken Borel measurable on
+the countable product of real continuous path spaces. For
+example take pointwise limits along almost surely converging
+subsequences, first for the Wiener integrals against
+deterministic test functions, then in~\eqref{eq:boundary}.
+Set the terminal value to one in case of failure or a
+nonpositive answer. To obtain non-anticipating versions of
+the processes, take pointwise limits of the finite continuous
+martingales along a subsequence converging uniformly almost
+surely on each integer interval. Exceptional sets through
+any finite time are contained in null events of that
+interval, by the uniform Cauchy criterion on rational
+times. We always use the local completions. No assumption
+about equivalence with Wiener measure on an infinite
+interval will be made. We use $D,d$ for the marked and
+$\bar D,\bar d$ for the unmarked densities below.

@@ -6,8 +6,10 @@ A single gauge-invariant signal has squared energy equal,
 up to normalisation, to the change in action. The drift
 of its observation is the unknown integrand in a backward
 stochastic equation. We construct the terminal function
-from finite Wilson integrals, solve the system for a given
-Brownian innovation and recover the orbit from the solution.
+from finite Wilson integrals. Driven by the same Brownian
+innovation, the finite systems converge with a summable
+error along the doubles. We recover the orbit from the
+limiting solution.
 For the short-time estimates we transport integration by
 parts in continuous heat time on the original links.
 Instability excludes concentration at stationary fields.
@@ -49,13 +51,16 @@ scalar $H$ and a noise-space valued process $\beta$ with
                     \ip{\beta_t}{\dd I_t},
   \qquad Y_0=0,\quad H_0=0,\quad H_T=\log D_T(Y).
 \]
-Here $D_T$ is a scalar function on paths. To compute it,
-project the continuous measurement on finitely many
-deterministic test functions. For its vector $x$ of signal
-coordinates average $\exp(z\cdot x-|x|^2/2)$ over the
-ordinary Wilson integral. Pass to the mesh
-limit at fixed $z$ and then remove the projection on
-Wiener space. Both limits are part of the proof. Only this
+Here $D_T$ is a scalar function on paths. One way to
+compute it is to project the continuous measurement on
+finitely many deterministic test functions. For its vector
+$x$ of signal coordinates average $\exp(z\cdot x-|x|^2/2)$
+over the ordinary Wilson integral. Pass to the mesh
+limit at fixed $z$ and remove the projection on Wiener
+space. There is also a direct formula~\eqref{eq:fullseries}
+on the whole observation interval. We prove convergence
+in this stronger form, without projecting the noise.
+Only this
 terminal value involves the Wilson integral in the system
 above. The same $\beta$ determines how the path is driven
 and how its log likelihood fluctuates.
@@ -84,6 +89,12 @@ for the observation, conditional law and log likelihood
 have a unique adapted solution for a given Brownian
 innovation in the class of Theorem~\ref{th:orbit}.
 The initial law is determined by the equations.
+For a common innovation the drift and log likelihood
+are given by the absolutely convergent series
+\eqref{eq:strongseries}. In every finite $L^p$ of
+the uniform norm on a bounded observation interval,
+the error at mesh $L/n$ is $O_A((1+\log n)^{-A})$
+for every $A>0$.
 
 The terminal forecasts determine a smooth Yang--Mills
 heat trajectory on $s>0$ up to one time-independent gauge.
@@ -196,11 +207,17 @@ values at different times are measured in a common frame.
 \paragraph{The backward condition}
 Sections~\ref{sec:regularity} and~\ref{sec:sharp} derive
 spatial regularity and sharp local sizes on cubic grids.
-Section~\ref{sec:limit} constructs $D_T$ on a common
-Wiener space. Section~\ref{sec:boundary} uses the scalar
-backward equation to identify the observation law and
-then constructs the field as a limit of estimators on that
-path. The loops are all measured at $s_0$. Every finer
+Section~\ref{sec:limit} compares the full observation
+densities on Wiener space. In Section~\ref{sec:boundary}
+we use two different comparisons of the finite backward
+equations. The product of the square roots of the two
+likelihoods bounds the difference of the integrands on
+one path. The entropy of two conditional distributions
+bounds the effect of using two paths driven by one
+innovation. This gives a Cauchy estimate for the actual
+solutions and proves that the limit solves the boundary
+problem. Only then do we reconstruct the hidden field.
+The loops are all measured at $s_0$. Every finer
 connection is obtained by time integration of the force.
 Section~\ref{sec:coefficients} identifies the forecasts
 and Section~\ref{sec:filter} proves uniqueness and convergence
@@ -219,11 +236,11 @@ Sections~\ref{sec:trace} and~\ref{sec:restart} give the
 trace and the inverse construction, including a continuous
 approximation using the evolving forecasts.
 
-For the unmarked observation, Section~\ref{sec:quotient}
-gives a direct proof from the same estimates. Its input
-for the terminal function consists of the finite comparison
-in Section~\ref{sec:responses} and the compactness in
-Section~\ref{sec:limit}. To recover the orbit at infinite
+For the unmarked observation the scalar construction
+in Sections~\ref{sec:limit}--\ref{sec:boundary} already
+gives the observation driven by the prescribed innovation.
+Section~\ref{sec:quotient} derives the entire conditional
+law on orbits. To recover the orbit at infinite
 observation time it uses the finite-grid fluctuation
 estimate of Section~\ref{sec:fluctuations}. In particular
 one can solve this system without generating a marked

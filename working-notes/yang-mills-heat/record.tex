@@ -18,7 +18,11 @@ The edge measures are normalised Haar. A tangent has
 right component $a^{-1}(\delta U_e)U_e^{-1}$. Its
 squared norm is the sum of the squares of its components
 times $a^3$. Write $G$ for the gradient of $S$ in this
-metric, in right components. The heat equation is
+metric, in right components. To translate conventions,
+dividing both the trace and the action by $N$ leaves
+$G$ unchanged. The same probability then has coupling
+$g/\sqrt N$ in the normalised convention. The heat
+equation is
 \begin{equation}\label{eq:heatoriginal}
   a^{-1}(\partial_s V_e)V_e^{-1}=-G_e(V),\qquad V(0)=U.
 \end{equation}
@@ -144,7 +148,9 @@ ensure this bound.
 Take a countable sequence $\phi_j$ of smooth real test
 fields, compactly supported in $(0,\infty)\times D^\circ$,
 dense in $L^2((0,T);\cH_1)$ using those supported in
-$(0,T)$, for every positive integer $T$. Choose $T_j\ge1$
+$(0,T)$, for every positive integer $T$. Arrange
+$\norm{\phi_j}_{L^2}\le j$ by inserting zero tests as
+necessary. Choose $T_j\ge1$
 larger than the last time in the support of $\phi_j$.
 Complete the list of coordinates of the marked record by
 \begin{equation}\label{eq:forceprobes}
@@ -334,11 +340,11 @@ Equivalently $e^{-H_t}$ starts at one, has differential
 $-e^{-H_t}\ip{\beta_t}{\dd I_t}$ and ends at $1/D_T(Y)$.
 
 For the limit we shall specify only the scalar terminal
-function, by a convergent calculation at deterministic
-finite-dimensional arguments. Even the law of the latent
-variable will be an output. Section~\ref{sec:filter}
-proves uniqueness for this boundary condition and derives
-the forecast equations. It is important to normalise at
+function, by the calculation in Section~\ref{sec:limit}.
+Even the law of the latent variable will be an output.
+Section~\ref{sec:boundary} constructs the unique solution
+for this boundary condition. Section~\ref{sec:filter}
+derives the forecast equations. It is important to normalise at
 zero. Adding a constant to the logarithm of a likelihood
 would otherwise change the backward value without changing
 the drift.
@@ -431,9 +437,10 @@ differentiating~\eqref{eq:likelihood}. Indeed the Gaussian
 exponential has all finite moments at bounded deterministic
 energy and the linear integral is continuous in the
 integrand in each such norm. We use this calculation for
-finite projections in time and space of all three channels,
-with smooth spatial tests in the force projections and
-fixed link labels in the loop projections. During changes
+the whole observation with a smoothed force signal and a
+finite list of loops with fixed link labels. In the orbit
+version we smooth the norm at zero for this calculation.
+The error estimates are in Lemma~\ref{lem:whole}. During changes
 of lengths we interpolate the scalar pairings, avoiding
 differentiation of a moving cell indicator in $L^2$.
 In both forms the centring or divergence is essential. The
