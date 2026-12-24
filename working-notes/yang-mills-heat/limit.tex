@@ -1,0 +1,376 @@
+\section{The terminal functions}\label{sec:limit}
+
+We construct the scalar function in~\eqref{eq:logFBSDE}
+on each finite interval. We first give its value for
+every deterministic argument in finitely many noise
+coordinates. The only probabilities used to compute these
+functions are the finite Wilson integrals with a Haar mark.
+The variable of integration in observation time remains
+continuous.
+
+\subsection{Deterministic arguments}
+
+Fix $T>0$. Choose a real orthonormal basis $(\xi_i)$ of
+$L^2((0,T);\cH)$ as follows. In the first component use
+smooth functions of compact support in $(0,T)\times
+D^\circ$. In the second use smooth functions of compact
+support in either $0<u<v<T$ or $0<v<T$, $u>v$, and
+in $D^\circ$ in space. Here $v$ is observation time.
+In the last component use finite lists with smooth compact
+support in time. Orthogonalise countable dense families
+separately in these orthogonal spaces. For a different
+memory weight $w$ as in Section~\ref{sec:record}, divide
+the test functions on $0<u<v<T$ by $w(u)$ before
+orthogonalisation. Boundedness of $w$ and $1/w$ there
+preserves density and keeps the resulting force tests
+smooth. Put
+\[
+  x_i=\int_0^T\ip{\xi_i(v)}{h_v}\dd v,
+       \qquad y_i^\circ=\int_0^T\ip{\xi_i(v)}{\dd y_v}.
+\]
+The latter are Wiener integrals with deterministic
+integrands. Write $x^{(m)}=(x_1,\ldots,x_m)$ and use the same
+superscript on $y^\circ$. The density for this projected
+experiment, relative to standard Gaussian measure
+$\gamma_m$ on $\R^m$, is
+\begin{equation}\label{eq:finitechannel}
+        d_{n,T}^{m}(z)=\mu_n\left[
+             \exp\left(z\cdot x^{(m)}-\tfrac12|x^{(m)}|^2\right)
+                              \right].
+\end{equation}
+The expectation includes the mark. The coordinates $x_i$
+are linear combinations of~\eqref{eq:forcedata} and finitely
+many loop entries at $s_0$. Indeed the contribution of the
+second component is the force tested against
+$e^{-u}\int_u^T \xi_i^2(v,u)\dd v$ for the weight in
+\eqref{eq:record}, with superscript $2$ denoting that
+component. In general the prefactor is $w(u)$.
+
+\begin{proposition}[Finite-dimensional backward data]\label{prop:partial}
+For every $T,m$ the functions~\eqref{eq:finitechannel}
+converge as $n\to\infty$ through all integers to a strictly
+positive function $d_T^m$. Convergence holds in
+$L^1(\gamma_m)$ and locally uniformly with all derivatives
+in $z$. In each of these norms one can use the absolutely
+convergent series
+\begin{equation}\label{eq:series}
+       d_T^m=d_{n,T}^{m}
+           +\sum_{j=0}^\infty
+              (d_{2^{j+1}n,T}^{m}-d_{2^j n,T}^{m}).
+\end{equation}
+For every $A>1$ the tail starting at $j=k$ costs at most
+$C_A(1+\log n+k)^{1-A}$. Each term uses two ordinary
+Wilson integrals. There is no density or interaction
+carried from one term to the next.
+\end{proposition}
+
+\begin{proof}
+For $z$ in a compact set the exponential and any fixed
+number of its derivatives in both $x^{(m)}$ and $z$ are
+bounded, by completing the square. For the $L^1$ norm
+test against an arbitrary measurable $f$ of modulus at
+most one. Integrating out $z$ gives the test on the signal
+\[
+              x\longmapsto\int f(x+z)\,\gamma_m(\dd z).
+\]
+Its derivatives of every fixed order are bounded uniformly
+in $f$ by integrating derivatives of the Gaussian density.
+Apply Theorem~\ref{th:responses} in both cases. This use
+of~\eqref{eq:comparisoncov} is the first identity
+in~\eqref{eq:weakscore} for a projected likelihood, with
+the early cutoff derivative and the last part of the
+velocity integral separated as in its proof.
+
+Here is why these comparisons give a single limit along
+\emph{all} grids. Write $x_n$ for one of the terminal
+values in $L^1(\gamma_m)$ or a fixed $C^j$ norm on a
+closed ball. Changing three axes
+in succession gives, for $p=2,3$ and any $A>1$,
+\[
+ \norm{x_{pn}-x_n}+\norm{x_{n+1}-x_n}
+                   \le C_A(1+\log n)^{-A}.
+\]
+Thus $x_{\lfloor 2^k u\rfloor}$ converges locally uniformly
+for $u>0$ to a function $x(u)$, by summing the differences
+between consecutive $k$. The additional rounding costs
+at most one unit step. The limit is continuous by linear
+interpolation on the intervals of length $2^{-k}$ since the
+jumps tend uniformly to zero on compact sets. It satisfies
+$x(2u)=x(3u)=x(u)$, allowing at most two unit steps for the
+second equality. Integer combinations of $\log 2,\log 3$
+are dense in $\R$. Indeed their ratio is irrational by
+unique factorisation, and taking differences among the
+first $m+1$ multiples modulo one gives a nonzero step of
+size at most $1/m$. Continuity gives a constant limit.
+Uniformity on $[1,2]$ proves convergence of $x_n$.
+Summing the estimate with $p=2$ proves~\eqref{eq:series}
+and its tail bound. All limits agree by uniqueness in
+local $L^1$. Jensen's inequality gives
+\[
+    \log d_{n,T}^m(z)\ge z\cdot\mu_n x^{(m)}
+                                  -\tfrac12\mu_n |x^{(m)}|^2 .
+\]
+The right side is bounded below uniformly on compact sets
+by~\eqref{eq:W}, proving positivity.
+\end{proof}
+
+\subsection{A compactness statement for the signal}
+
+To remove the projection we need a uniform approximation
+of deterministic signals in their energy norm. We record
+the compactness argument in a topology strong enough for
+the eventual terminal value. Here we return to ordinary
+cubic grids.
+
+Use the frame~\eqref{eq:freezeQ} on the whole cover and
+keep the transitions for translation by each period. In
+coordinates they are
+$Q_x^{-1}Q_{x+L e_i}$, independent of heat time. Record
+on bounded boxes the link potentials in this frame, the
+curvatures and the forces, for heat times bounded away
+from zero and infinity. To put the arrays in a common
+space use multilinear interpolation in space of their
+components. For a potential include the full $(U_i-I)/a$
+of the preceding section and its projection
+in~\eqref{eq:observables}, and for a face use the conjugated
+$(V_p-I)/a^2$. Include the transition matrices. For each
+of these arrays and the force include \emph{all} fixed
+orders of ordinary spatial differences and time derivatives,
+taking them before interpolation. On continuum records
+use their corresponding derivatives. Include also the
+coordinates $C_j$ and the signals on compact time
+intervals. Use uniform convergence on compact sets for
+the arrays, coordinate convergence for $C_j$ and the norm
+of $C([0,T];\cH)$ on signals. The ambient product is a
+complete separable metric space, using countable sums of
+truncated metrics on an increasing sequence of compact
+boxes and time intervals. For a
+continuum connection use the corresponding smooth
+representative in this same frame.
+
+\begin{lemma}\label{lem:trajectories}
+For each $\epsilon>0$ the finite experiments give mass at
+least $1-\epsilon$ to sets whose union has compact closure
+in these coordinates. Every limit along $a\to0$ in this
+closure is the record of a smooth marked heat orbit.
+On each such compact set of continuum limits, the
+coordinates $C_j$ of Section~\ref{sec:record} determine
+the entire marked record at all positive heat times.
+This determination is continuous on the compact image
+in the product cube.
+\end{lemma}
+
+\begin{proof}
+For $m=2,3,\ldots$, impose a bound on the weighted
+supremum in~\eqref{eq:W} over $0\le s\le 2m$, with one
+fixed $\kappa>0$. By Theorem~\ref{th:heat} the bound can
+be chosen so large that failure costs at most
+$2^{-m}\epsilon$ uniformly in $n$. Use all the bounds
+together. Write
+$\mathcal K_n$ for the resulting sets of good grid records
+and $\mathcal K=\bigcap_{m\ge1}\overline{\bigcup_{n\ge m}
+\mathcal K_n}$ for their set of subsequential limits.
+Section~\ref{sec:regularity} bounds all derivatives and
+differences on every smaller cylinder, with an enlargement
+that includes $s_0$. Ordinary first differences and first
+time derivatives of each array give equicontinuity of the
+interpolations. Fixed grids have compact record sets by
+smooth dependence. Arzelà--Ascoli and a diagonal
+subsequence give convergence on every box. Along grids
+with $a\to0$, sum each difference along a coordinate run
+and integrate each time derivative to see that the limits
+are the derivatives of the limiting arrays. These arrays
+are therefore smooth. The boundedness of $(U_i-I)/a$
+and unitarity show that its limit is skew, and
+$\det U_i=1$ makes it traceless, so it equals the limit
+of the projection. The square density has the same
+property.
+
+The equations now pass to the limit pointwise.
+By~\eqref{eq:orderedcurl}, $K^a_{ij}$ tends to
+$F_{ij}=\partial_i A_j-\partial_j A_i+[A_i,A_j]$.
+For a converging colour array $Z^a$ in this frame,
+\[
+ \nabla_i^- Z^a
+    =\partial_i^- Z^a+
+       S_i^{-1}\big(U_i^{-1}[A_i^a,Z^a]\big)
+         \longrightarrow D_i Z .
+\]
+Apply~\eqref{eq:cubicforce} to the projected square
+densities and pass to the limit in
+$\partial_s A_i^a=-G_i^a U_i$. This gives
+$G_j=-\sum_i D_i F_{ij}$ and $\partial_s A=-G$.
+For $k\in\Z^3$, compose the recorded period transitions
+to obtain $T_k(x)=Q_x^{-1}Q_{x+L k}$ on the grids.
+Their difference identity in Section~\ref{sec:regularity}
+gives in the limit
+\[
+   \partial_i T_k(x)
+        =T_k(x)A_i(x+L k)-A_i(x)T_k(x).
+\]
+A polygon lifted from $o$ to $o+Lk$ has product in
+the ordered frame
+\[
+           (q^{-1}V_\gamma q) T_k(o).
+\]
+Thus one multiplies on the right by $T_k(o)^{-1}$ to
+recover its marked matrix, including for nonzero winding.
+Products along fixed polygons converge. Indeed the links
+on a positive run equal $I+a A_i+o(a)$ uniformly on
+compact sets, and on a negative run the first coefficient
+changes sign. Unitarity bounds the error in an Euler
+product for the transport ODE by the sum of the one-step
+errors. Rounding finitely many vertices moves each run
+by $O(a)$ and changes its length by $O(a)$. Continuity of
+transport gives the same limit on these displaced runs.
+
+On each compact observation interval the step functions
+for $\mathsf G$ converge uniformly on the fundamental cube,
+by convergence of the interpolations and the first
+difference bounds. Hence $h^1$ converges uniformly in
+$\cH_1$. For $h^2$ the error on $[0,T]$ is bounded by this
+supremum times $\norm{e^{-u}}_{L^2(0,T)}$.
+For $h^3$ use the polygon convergence and the summable
+tail of $(w_j^2)$. This proves convergence of the signals
+in $C([0,T];\cH)$ and of the odd coordinates
+by~\eqref{eq:forceprobes}. The use of unfolded endpoints
+in~\eqref{eq:observables} matters here.
+
+In particular the smooth period transitions obey the
+cocycle identity of the finite arrays. Ordered transports
+from the origin at $s_0$ in the limiting frame are
+identities since this holds at every mesh.
+
+The period transitions also give a global smooth
+periodic representative, as proved by the explicit
+frame construction in Section~\ref{sec:restart}.
+
+\paragraph{Determination from the starting slice and the force}
+Suppose two marked solutions have the same even coordinates
+$C_{2j}$. At $s_0$ continuity of transport gives agreement
+on all based rectilinear polygons. This determines the
+ordered frame data explicitly. Let $\eta_x$ be the ordered
+path to $x$ on the cover, and let $M(\gamma)$ denote the
+marked matrix of a loop projected to the torus. Then
+\[
+ \begin{aligned}
+   T_k(x)&=M(\eta_x\eta_{x+L k}^{-1}),\\
+   A_i(s_0,x)&=\left.\frac{\de}{\de h}\right|_{h=0}
+             M\big(\eta_x[x,x+h e_i]\eta_{x+h e_i}^{-1}\big).
+ \end{aligned}
+\]
+Indeed the first product is $Q_x^{-1}Q_{x+L k}$, and the
+second before differentiation is the short segment in
+the ordered frame, by~\eqref{eq:freezeQ}. Thus the two
+connections have the same transitions and the same
+potential at $s_0$. Keep this identification fixed in
+heat time. If the odd coordinates
+agree as well, the two forces in these frames agree for
+$0<s\le s_0$ by density, continuity and the fixed period
+transitions. Thus~\eqref{eq:recoverA} gives equality of
+the connections on this whole interval.
+
+For forward uniqueness take $b=A'-A$ in this common
+bundle. On a compact interval the difference of the
+forces paired with $b$ equals
+\[
+  \ip{F'-F}{\de_A b}+\ip{F'}{(\,[b_i,b_j]-[b_j,b_i]\,)_{i<j}},
+ \qquad
+       F'-F=\de_A b+([b_i,b_j])_{i<j}.
+\]
+All pairings here include spatial integration. Uniform
+boundedness on the interval and Cauchy--Schwarz give a
+lower bound $\frac12\norm{\de_A b}_2^2-C\norm b_2^2$.
+Hence $\partial_s\norm b_2^2\le C'\norm b_2^2$ and $b=0$.
+This also proves that the based loops at any single heat
+time identify the trajectory from then onwards up to one
+time-independent change of frame. On a compact
+set the asserted continuity of the inverse to the complete
+list $C$ follows from continuity and injectivity into a
+Hausdorff space.
+This proves Lemma~\ref{lem:trajectories}.
+\end{proof}
+
+The polynomial estimates in Section~\ref{sec:regularity}
+pass to these continuum limits on each compact interval.
+For any weak limit of the record laws the indicated
+derivative suprema have all finite moments, by testing
+bounded truncations of their powers and then using
+monotone convergence.
+
+\subsection{The scalar function on the observation space}
+
+We now have all the ingredients for the boundary data.
+In~\eqref{eq:finitechannel} and~\eqref{eq:series} the
+finite-dimensional argument was deterministic. Evaluate
+the result on the corresponding noise coordinates.
+
+\begin{theorem}[Terminal likelihood]\label{th:terminal}
+The prescription
+\begin{equation}\label{eq:boundary}
+         D_T(y)=\lim_{m\to\infty}
+                        d_T^m((y^\circ)^{(m)})
+                      \qquad\text{in }L^1(\W)
+\end{equation}
+is independent of the chosen basis. It is the limit
+in the same norm of the full terminal likelihoods $D_T^n$.
+Its conditional expectations give a strictly positive
+continuous martingale $(D_t)_{0\le t\le T}$ starting at one,
+consistent as $T$ varies. In particular~\eqref{eq:boundary}
+can be used as terminal data without first constructing
+a probability on the continuum fields.
+\end{theorem}
+
+\begin{proof}
+Write $\Pi_m$ for the orthogonal projection onto the
+first $m$ test functions on the whole time interval.
+On the reference space the projected terminal likelihood
+is precisely $\mu_n E_T(\Pi_m h,y)$. By~\eqref{eq:hellinger}
+and Cauchy--Schwarz,
+\[
+ \E_{\W}|D_T^n-d_{n,T}^m((y^\circ)^{(m)})|
+       \le\mu_n\min(2,\norm{h-\Pi_m h}_{L^2(0,T;\cH)}).
+\]
+The right side tends to zero uniformly in $n$. Indeed the
+finite signals lie with uniformly high probability in a
+compact set by Lemma~\ref{lem:trajectories}. Strong convergence
+of contractions is uniform on a compact set by a finite net.
+Proposition~\ref{prop:partial} now proves both assertions
+about $L^1$ limits. Projection on the whole interval need
+not commute with restriction to an earlier time. For this
+reason only the terminal function is projected. At earlier
+times take conditional expectations. These agree in the
+limit with $D_t$ obtained by~\eqref{eq:boundary} at time $t$,
+by the martingale property at finite mesh. The finite
+martingales converge uniformly in probability on $[0,T]$
+by the maximal inequality applied to their differences.
+This gives a continuous version.
+
+At a fixed terminal time Jensen gives
+\[
+  \log D^n_T\ge\int_0^T\ip{\mu_n h_v}{\dd y_v}
+                        -\tfrac12\mu_n\int_0^T\norm{h_v}^2\dd v .
+\]
+The negative tails of the right side tend to zero uniformly
+since the deterministic energies are bounded in mean by
+\eqref{eq:W} and~\eqref{eq:record}. Thus $D_T>0$ almost
+surely. A continuous nonnegative martingale cannot hit
+zero before a strictly positive terminal value, by optional
+sampling.
+\end{proof}
+
+All terminal functions may be taken Borel measurable on
+the countable product of real continuous path spaces. For
+example take pointwise limits along almost surely converging
+subsequences, first for the Wiener integrals against
+deterministic test functions, then in~\eqref{eq:boundary}.
+Set the terminal value to one in case of failure or a
+nonpositive answer. To obtain non-anticipating versions of
+the processes, take pointwise limits of the finite continuous
+martingales along a subsequence converging uniformly almost
+surely on each integer interval. Exceptional sets through
+any finite time are contained in null events of that
+interval, by the uniform Cauchy criterion on rational
+times. We always use the local completions. No assumption
+about equivalence with Wiener measure on an infinite
+interval will be made.

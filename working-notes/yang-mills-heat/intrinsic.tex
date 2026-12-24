@@ -1,0 +1,192 @@
+\section{An observation on the orbit itself}\label{sec:intrinsic}
+
+The mark in Section~\ref{sec:record} permits vector
+measurements and forecasts in a common colour space.
+We now give the version in which even the observation
+is a function of the \emph{unmarked} orbit. The main
+idea is to use the size of the force to set the size
+of the drift and its direction to record the field up
+to a simultaneous colour rotation. Repeated readings
+of the past use this same drift energy.
+
+\subsection{The direction of the measurement}
+
+Use the real Hilbert space $\cV=\cH_1\oplus\ell^2$. For
+the functions in Section~\ref{sec:record} write $q$ as
+an argument. In the following formulae it is a variable
+of deterministic Haar integration. Set
+\[
+  \lambda_t=\norm{h_t^1(q)}_{\cH_1},\qquad
+  \tau_{2j}=0,\quad \tau_{2j-1}=T_j,\qquad
+  \begin{aligned}
+     z_t(q)=\bigg(&\frac{h^1_t(q)}{\sqrt{1+\lambda_t^2}},\\[-2pt]
+              &\big(2^{-i}\zeta(t-\tau_i)C_i(q)\big)_{i\ge1}\bigg).
+  \end{aligned}
+\]
+The norm $\lambda_t$ is independent of $q$, and
+$\norm{z_t(q)}^2\le4/3$. The delay $\tau_i$ means that
+no test of the past force is included before the whole
+interval of its definition has been reached. Use the
+full Hilbert tensor powers with ordered factors and put
+\[
+  \bar{\cH}=\bigoplus_{m=0}^\infty \cV^{\otimes m},
+        \qquad
+  \mathcal U_t=\left(2^{-m}\int_K z_t(q)^{\otimes m}\dd q\right)_{m\ge0}.
+\]
+The zeroth tensor power is the real line. Its component
+is one, and $1\le\norm{\mathcal U_t}^2\le3/2$ by a geometric
+series.
+
+Define the new signal by
+\begin{equation}\label{eq:orbitobservation}
+    \bar h_t=b_t^{\rm obs}\,
+                 \frac{\mathcal U_t}{\norm{\mathcal U_t}},
+     \qquad
+    b_t^{\rm obs}=
+      \begin{cases}
+       \lambda_t & \text{in the continuum},\\
+       \sqrt{\lambda_t^2+\zeta(t-t_a)^2} & \text{on a grid},
+      \end{cases}
+\end{equation}
+where $t_a=\max(0,\log(\sqrt{s_0}/a))$. A gauge change
+only changes the Haar variable of integration.
+All the tensors are continuous in $t$, and so is
+$\bar h_t$, including at zero force. At any positive
+amplitude the direction determines the law of $z_t(q)$
+under a common rotation of the root. Indeed divide by
+the zeroth component and read all the moments. Products
+of real coordinates determine the distribution of any
+finite list by polynomial approximation on a bounded
+cube, and a countable orthonormal basis suffices.
+The support of this distribution is the whole compact
+image of $K$ since Haar measure gives positive mass to
+every nonempty open set. Thus the current force and
+available earlier measurements are retained in a
+common frame up to a single rotation, even when there
+is a stabiliser. No frame has to be chosen from this
+image to define the observation.
+
+In the continuum the \emph{whole} signal satisfies
+\begin{equation}\label{eq:fullenergy}
+    \frac12\int_v^t\norm{\bar h_l}^2\dd l
+             =g^{-2}\big(S(A(s(t)))-S(A(s(v)))\big).
+\end{equation}
+On the grid add $\frac12\int_v^t\zeta(l-t_a)^2\dd l$
+on the right with the lattice action. This deterministic
+addition beyond the mesh has a specific purpose. At fixed
+mesh the total variation of the action is finite.
+A Gaussian shift of that finite energy has law equivalent
+to Wiener measure even on the half line, by the Gaussian
+exponential for a deterministic shift. Consequently such
+an observation alone could not distinguish two possible
+signals perfectly. Here, beyond the mesh, the extra
+amplitude permits indefinitely accurate readings on a
+fixed grid. It vanishes on each fixed time interval
+once $a$ is small enough. We will prove directly that
+the force supplies sufficient energy in the limit.
+
+\subsection{Coordinates and a terminal datum}
+
+For a nonempty word $w=(i_1,\ldots,i_m)$ of positive
+integers put
+\[
+  B_w=\int_K \prod_{\nu=1}^m C_{i_\nu}(q)\dd q,\qquad
+  c_w=2^{-m-\sum_{\nu=1}^m i_\nu},\qquad
+  u_w=1+\max_{\nu}\tau_{i_\nu}.
+\]
+Let $e_w$ denote the corresponding tensor of unit vectors
+in the second summand of $\cV$, and $e_0$ the unit
+vector in degree zero. Choose the basis of $\bar{\cH}$
+for the cylindrical path to contain $e_0$ and all $e_w$.
+Distinct words give orthogonal vectors even if they
+differ only by a permutation. We have
+\begin{equation}\label{eq:orbitratio}
+   \ip{\bar h_t}{e_w}
+       = c_w B_w \ip{\bar h_t}{e_0},\qquad
+   \ip{\bar h_t}{e_0}\ge\sqrt{2/3}\ b_t^{\rm obs},
+                                   \qquad t\ge u_w .
+\end{equation}
+The list $(B_w)$ determines the unmarked orbit. Indeed
+it determines the distribution of the whole list
+$(C_i(q))$ under Haar, by the bounded moment argument.
+Two equal distributions have the same compact support.
+Taking a common element there gives a marking of each
+orbit with identical coordinates. Use the determination
+of marked orbits proved in Section~\ref{sec:record}
+on a grid and in Lemma~\ref{lem:trajectories} in the
+continuum. This argument also treats commuting holonomies.
+
+For $T>0$ take any real orthonormal basis of
+$L^2((0,T);\bar{\cH})$. Write $x^{(m)}$ for the first
+$m$ coordinates of $\bar h$, and $y^{(m)}$ for the first
+$m$ integrals of the basis functions against a cylindrical
+Wiener path in $\bar{\cH}$. Prescribe
+\begin{equation}\label{eq:orbitboundary}
+ \begin{aligned}
+   \bar d_T^m(z)&=\lim_{n\to\infty}
+      \mu_n\left[\exp\left(z\cdot x^{(m)}
+                                    -\tfrac12|x^{(m)}|^2\right)\right],\\
+   \bar D_T(y)&=\lim_{m\to\infty}\bar d_T^m(y^{(m)}).
+ \end{aligned}
+\end{equation}
+The first line uses only the ordinary Wilson integral,
+with the deterministic Haar integration internal to
+\eqref{eq:orbitobservation}. The second limit is taken in
+$L^1$ of Wiener measure. Choose measurable versions,
+taking the value one on exceptional sets.
+
+\begin{theorem}[Intrinsic forward--backward system]\label{th:orbit}
+Both limits in~\eqref{eq:orbitboundary} exist, the first
+locally uniformly with every derivative and in $L^1$
+of standard Gaussian measure. The terminal datum is
+positive almost surely and independent of the chosen
+basis. With a cylindrical Brownian innovation $I$ in
+$\bar{\cH}$ the system
+\begin{equation}\label{eq:orbitFBSDE}
+ \begin{aligned}
+    Y_t&=I_t+\int_0^t\beta_v\dd v,\qquad
+                   \beta_t=\pi_t\bar h_t,\\
+    \pi_t f&=\pi_T f-\int_t^T
+           \ip{\pi_v(f\bar h_v)-(\pi_v f)\beta_v}{\dd I_v},\\
+    H_t&=\log\bar D_T(Y)
+             -\frac12\int_t^T\norm{\beta_v}^2\dd v
+             -\int_t^T\ip{\beta_v}{\dd I_v},\qquad H_0=0
+ \end{aligned}
+\end{equation}
+has a unique adapted solution on the half line, with the
+equations imposed jointly for $0\le t\le T<\infty$.
+Here $\pi$ is an unknown adapted, jointly measurable
+probability kernel on unmarked smooth heat orbits.
+Take as tests all bounded continuous real functions $f$
+of these orbits, with local smooth convergence modulo the
+constant root action in the ordered frame, as made precise
+in Section~\ref{sec:quotient}. Require continuous
+forecasts, continuous $H$, coordinatewise continuous $Y$,
+predictable integrands and
+$\int_0^T \pi_t\norm{\bar h_t}^2\dd t<\infty$
+almost surely. Identify stochastic integrands up to
+equality almost everywhere in time and probability.
+Integer horizons suffice for the last line. No initial
+law for $\pi_0$ is given.
+
+Almost surely the limits of $\pi_t B_w$ as $t\to\infty$
+specify a single unmarked heat orbit. Its law is $\pi_0$,
+a deterministic probability and the limit of the Wilson
+orbit laws through all integer $n\to\infty$. For a common
+innovation the analogous grid systems with the grid
+terminal functions converge on compact observation
+intervals in the norms of Theorem~\ref{th:filter} for
+admissible invariant queries. Their terminal orbits
+converge in probability in the record topology,
+also including the trace of Theorem~\ref{th:trace}
+modulo the constant root action. In particular the
+resulting orbit and its distributional connection at
+zero are functions of this innovation alone.
+\end{theorem}
+
+Section~\ref{sec:quotient} proves the theorem.
+The deterministic estimates apply directly to its
+scalar boundary data. The marked equations provide both
+a simpler first instance of the construction and a way of
+making forecasts of vectors. They need no compatibility
+choice of Brownian motions with~\eqref{eq:orbitFBSDE}.

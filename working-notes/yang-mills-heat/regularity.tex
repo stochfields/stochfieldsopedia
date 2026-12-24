@@ -1,0 +1,341 @@
+\section{Regularity on the cubic grid}\label{sec:regularity}
+
+The terminal orbit will be recovered in a fixed frame on
+the cover. We strengthen the compactness in that frame to
+include every fixed number of spatial differences. From here
+on we work with ordinary cubic grids. We use a
+pointwise heat estimate available for this choice of metric.
+
+\subsection{The curvature equation on links}
+
+Write $T_i Z(x)=\Ad(V_i(x))Z(x+a e_i)$,
+$T_{-i}=T_i^{-1}$ and
+\[
+  \nabla_i^+=(T_i-I)/a,\qquad
+  \nabla_i^-=(I-T_{-i})/a,\qquad
+  \Delta_V=\sum_i\nabla_i^-\nabla_i^+ .
+\]
+This notation also applies to an array of colour matrices
+indexed by edge or face directions, based at the first
+corner. Denote the collection of all strings of $m$ such
+differences by $\nabla^m$. They are ordered strings, with
+no commutation convention. For the positively directed
+$i,j$ square $P_{ij}$ starting at $x$, put
+\[
+        K_{ij}=a^{-2}(P_{ij}-I),\qquad
+        B_{ij}=\operatorname{pr}_{\mathfrak k}K_{ij}.
+\]
+Set $K_{ii}=B_{ii}=0$. Then $P_{ji}=P_{ij}^{-1}$ and
+$B_{ji}=-B_{ij}$. Here $B$ denotes only this projected
+curvature, and the metric is
+the identity. On the chart $|P_{ij}-I|<c$ with $c$
+sufficiently small, $K_{ij}$ is a smooth equivariant
+function of $B_{ij}$. Indeed $P\mapsto
+\operatorname{pr}_{\mathfrak k}(P-I)$ has derivative the
+identity at the identity. Its local inverse, applied to
+$a^2 B$, has the form $I+a^2 B+O(a^4|B|^2)$ with a
+convergent power series. In units in which $a\le1$ and
+$|K|\le1$ the derivatives of the function giving $K$ from
+$B$ are bounded to any fixed order if $a$ is small enough.
+
+There is an exact formula
+\begin{equation}\label{eq:cubicforce}
+                      G_i=\sum_j\nabla_j^- B_{ij}.
+\end{equation}
+Vary the link by $\delta V_i(x)=a Y V_i(x)$,
+$Y\in\mathfrak k$. For $j\ne i$ orient the incident squares
+with $i$ first, reversing the original orientation if
+necessary. The incidence at $x$ contributes
+$-\ReTr(YP_{ij}(x))=a^2\ip{Y}{B_{ij}(x)}$ to the variation
+of the action. On the preceding square the insertion is
+negative and is carried to its starting point by the
+$j$ link. Its contribution is
+$-a^2\ip{Y}{(T_{-j}B_{ij})(x)}$. Dividing their sum by
+the edge mass $a^3$ proves~\eqref{eq:cubicforce}.
+
+We claim that
+\begin{equation}\label{eq:cubicF}
+               (\partial_s-\Delta_V)B=\mathcal R_0 ,
+\end{equation}
+where $\mathcal R_0$ is a smooth expression of bounded
+range in transported values of $B$, vanishing to second
+order. Its fixed derivatives in these entries are uniformly
+bounded on the chart in the units just described.
+We give details of the cancellations. For three distinct
+directions compare the two orders of sorting the path
+$i,j,k$ to $k,j,i$. Interchanging adjacent steps multiplies
+a transport on the left by the square carried back along
+the preceding steps. Consequently
+\[
+     P_{ij}(T_j P_{ik})P_{jk}
+                 =(T_i P_{jk})P_{ik}(T_k P_{ij}).
+\]
+Put $H(X,Y,Z)=XY+XZ+YZ+a^2XYZ$. Inserting $P=I+a^2 K$,
+subtracting the two products and projecting gives
+\[
+  \nabla_i^+ B_{jk}-\nabla_j^+ B_{ik}
+                  +\nabla_k^+ B_{ij}=a\,\mathcal B_{ijk},
+\]
+where
+\[
+  \mathcal B_{ijk}
+   =\operatorname{pr}_{\mathfrak k}
+      \big(H(K_{ij},T_j K_{ik},K_{jk})
+        -H(T_i K_{jk},K_{ik},T_k K_{ij})\big).
+\]
+For repeated indices the left side vanishes and we set
+$\mathcal B_{ijk}=0$.
+Next, differentiating the two paths around a square gives
+\[
+ (\partial_s P_{ij})P_{ij}^{-1}=
+   -a\left(G_i+T_iG_j-\Ad(P_{ij})(G_j+T_jG_i)\right).
+\]
+Multiply on the right by $P_{ij}=I+a^2 K_{ij}$, divide
+by $a^2$ and project. Writing $X_{ij}=a(G_i+T_iG_j)$ gives
+\[
+ \partial_s B_{ij}=-\nabla_i^+G_j+\nabla_j^+G_i+
+       \operatorname{pr}_{\mathfrak k}
+          (K_{ij}X_{ji}-X_{ij}K_{ij}).
+\]
+Insert~\eqref{eq:cubicforce} and commute $\nabla_k^-$
+past $\nabla_i^+,\nabla_j^+$. The cube identity gives
+\[
+ \begin{aligned}
+  (\mathcal R_0)_{ij}
+   &=\operatorname{pr}_{\mathfrak k}(K_{ij}X_{ji}-X_{ij}K_{ij})
+                       -a\sum_k\nabla_k^-\mathcal B_{ijk}\\
+   &\quad+\sum_k\big(
+       [\nabla_j^+,\nabla_k^-]B_{ik}
+                   -[\nabla_i^+,\nabla_k^-]B_{jk}\big).
+ \end{aligned}
+\]
+Both $X_{ij}$ and $a\nabla_k^-\mathcal B_{ijk}$ use
+differences of transported values without inverse lengths.
+
+For the commutators let $p,q$ stand for signed directions.
+The two ways round the square give
+\[
+  T_pT_q-T_qT_p=(\Ad(P_{pq})-I)T_qT_p .
+\]
+On parallel steps this is zero. On the others $P_{pq}$
+is a transported positive square or its inverse. Since
+\[
+  a^{-2}(\Ad(P_{pq})-I)Z
+            =[a^{-2}(P_{pq}-I),Z]\,P_{pq}^{-1},
+\]
+the commutator of two differences is a bounded smooth
+coefficient vanishing at $B=0$ times a translated entry.
+This proves~\eqref{eq:cubicF}.
+
+\subsection{An interior gradient bound}
+
+Here is a precise consequence. For $r$ with $s\ge r^2$,
+assume on $[s-r^2,s]$ that $r^2\norm K_\infty\le b\le1$
+and that $a/r$ is sufficiently small. For every integer
+$m\ge0$,
+\begin{equation}\label{eq:cubicgain}
+        r^{2+m}\norm{\nabla^m B(s)}_\infty+
+        r^{3+m}\norm{\nabla^m G(s)}_\infty\le C_m b .
+\end{equation}
+Constants do not depend on the number of grid points.
+Use units $r=1$, translate the initial time to zero, and
+write $U_m=\nabla^m B$. In addition to
+\eqref{eq:cubicF} we have
+\[
+     (\partial_s-\Delta_V)U_m=\mathcal R_m .
+\]
+Assuming $\norm{U_j}_\infty\le C_j b$ for $j<m$, the
+right side satisfies, for $m\ge1$,
+\begin{equation}\label{eq:cubicright}
+             \norm{\mathcal R_m}_\infty
+                      \le C_m(b^2+b\norm{U_m}_\infty).
+\end{equation}
+
+To check the count, append any signed difference $D$
+on the left of a string. Its new source is
+\[
+     D\mathcal R_m+[\partial_s,D]U_m+[D,\Delta_V]U_m .
+\]
+A difference on an equivariant smooth function of entries
+uses the ordinary fundamental theorem along the segment
+from the current list to the transported neighbouring list.
+This gives a sum of differences of the entries multiplied
+by bounded smooth functions on the lists. For higher
+differences use this rule and the product rule with one
+shifted factor. It is enough to work on a fixed ball of
+the entries, since the functions of $a^2 B$ are defined on
+a larger ball for small $a$. A difference crossing a
+translation creates a term with a factor $a$ times a
+smooth coefficient vanishing at $B=0$, by the square
+commutator. Crossing a difference creates the same kind
+of term without $a$. The commutator with $\Delta_V$ is
+therefore a sum of one difference on such a term and
+such a term on one difference. Finally
+\[
+    [\partial_s,\nabla_i^+]Z=-[G_i,T_i Z],\qquad
+    [\partial_s,\nabla_i^-]Z=-T_{-i}[G_i,Z].
+\]
+Both cost one derivative of $B$ by~\eqref{eq:cubicforce}.
+A vanishing coefficient can be written as a sum of its
+entries times smooth coefficients by radial integration.
+Thus every source of order zero contains at least two
+transported $B$ factors. In passing from $m$ to $m+1$,
+$D\mathcal R_m$ preserves the number of such factors or
+adds factors, and increases the sum of their derivative
+orders by at most one. Each commutator term has at least
+two factors with total order at most $m+1$. Hence
+$\mathcal R_m$ consists of bounded smooth multilinear
+contractions of at least two transported entries
+$\nabla^j B$, with total order at most $m$ and coefficients
+depending smoothly on transported $B$'s. All transports have
+bounded length in lattice steps for fixed $m$. For $m\ge1$
+at most one factor can have order $m$. The others are
+$O(b)$ by hypothesis, proving~\eqref{eq:cubicright}.
+
+
+Let $\Delta_a$ denote the ordinary scalar difference
+Laplacian. Unitarity gives the exact pointwise identity
+\[
+  (\partial_s-\Delta_a)|U_j|^2
+       =2\ip{U_j}{\mathcal R_j}-|U_{j+1}|^2 .
+\]
+Indeed expanding the squared difference across each signed
+edge leaves the two squared endpoint norms and their
+transported inner product. Norms here sum the components
+and all strings. Starting with $U_0$ bounded by $C b$,
+induct on $m$ on successive interior intervals. Suppose
+the lower orders are bounded on $[s',1]$. Apply the
+identity to
+\[
+                 E=|U_{m-1}|^2+(s-s')|U_m|^2 .
+\]
+The term from differentiating $s-s'$ cancels the negative
+term for $U_{m-1}$. Put $e(s)=\max_x E(s,x)$.
+We have $\norm{\mathcal R_{m-1}}_\infty\le C_m b^2$
+also when $m=1$. The last source term is bounded by
+\[
+  2(s-s')\norm{U_m}_\infty\norm{\mathcal R_m}_\infty
+     \le C_m\big(b^2\sqrt{e(s)}+b\,e(s)\big).
+\]
+Hence $(\partial_s-\Delta_a)E\le C_m(b^2+e(s))$.
+At a maximum the scalar Laplacian is nonpositive. Taking
+the upper right derivative of the maximum over the finite
+grid, then integrating, gives $\max E\le C'_m b^2$
+through the interval. This bounds $U_m$ on a shorter
+interval, for example $[1-2^{-m},1]$ in the induction
+starting at zero. One more order gives $G$ by
+\eqref{eq:cubicforce}. This proves~\eqref{eq:cubicgain}.
+
+\subsection{The fixed frame on the cover}
+
+Fix a bounded box of the cover and a closed interval of
+positive heat times. Enlarge the box to contain the
+ordered paths, neighbouring sites and any fixed period
+translates used below. Enlarge the time interval to
+include $s_0$ and a strictly earlier positive time than
+both $s_0$ and the original interval. In the frame
+of~\eqref{eq:freezeQ} write $U_i$ for the link matrix at
+the running time and $A_i^a=(U_i-I)/a$. Write $K^a,G^a$
+for the full square defect density and the force in this
+frame. For every fixed number of ordinary spatial differences, divided by
+the appropriate powers of $a$, and time derivatives,
+the suprema of these three arrays on the original box and
+interval are bounded by polynomials in
+\[
+               M=1+\sup(\norm K_\infty+\norm G_\infty)
+\]
+on the enlarged interval. The constants can depend on the
+box, intervals and orders. The same is true for the period
+transitions $Q_x^{-1}Q_{x+L e_i}$ and for the projected
+potential~\eqref{eq:observables}.
+
+Here is the proof. Choose $r=c M^{-1/2}$ with $c$ small
+enough to fit preceding intervals. If $a/r$ exceeds a
+fixed constant, $a^{-1}\le C M^{1/2}$ and crude powers
+of $1/a$ suffice, by the bounded link formulas and the
+ODE. Otherwise~\eqref{eq:cubicgain} gives the assertion
+for covariant differences of $B,G$ at all the needed
+times. The same holds for $K$ by its expression in $B$.
+At $s_0$ comparison of the ordered paths to the ends of a
+link uses at most $C/a$ squares on a bounded box, by
+moving the last step past the later coordinate runs.
+Unitarity gives $|U_i-I|\le C a M$. Integrating
+$\partial_s A_i^a=-G_i^a U_i$ then bounds $A_i^a$
+throughout the interval. Suppose the ordinary
+spatial differences of $A^a$ up to order $m-1$ have been
+estimated. Then the ordinary differences of order $m$ of
+$K^a,G^a$ have polynomial bounds. Indeed a forward
+covariant difference minus the ordinary difference is a
+translated entry multiplied by the operator
+\[
+        \frac{\Ad(U_i)-I}{a}\,Z
+                     =[A_i^a,Z]\,U_i^{-1}.
+\]
+Backwards use the corresponding shifted inverse. Applying
+the product rule repeatedly uses only the preceding
+differences of $A^a$.
+
+At $s_0$ the third-direction links in this frame are
+identity. Write $S_j$ for ordinary translation by $a e_j$.
+For $i=1,2$ their squares give the exact recurrence
+\[
+    U_i(x+a e_3)=(I+a^2 K_{3i}^a(x))U_i(x),\qquad
+                   \partial_3^+ A_i^a=K_{3i}^a U_i ,
+\]
+where $\partial_3^+$ is the ordinary forward difference.
+The second-direction links are identity on $x_3=0$,
+and on that plane there is the same formula in direction
+two for the first links. The first-direction links on
+the first axis are identity. Any difference of order $m$
+involving the integration direction uses only orders
+through $m-1$ of $A^a$ on the right. For the other
+differences $\partial^\alpha$, $|\alpha|=m\ge1$, apply
+the product rule to $S_3 U_i=P_{3i}^a U_i$ with
+$P_{3i}^a=I+a^2 K_{3i}^a$. Dividing by $a$ gives
+\[
+ S_3\partial^\alpha A_i^a
+    = (S^\alpha P_{3i}^a)\partial^\alpha A_i^a
+                         +a\,R_\alpha .
+\]
+Here we use forward differences, since backward differences
+are translates, and $S^\alpha$ is the corresponding product
+of shifts. Every term in $R_\alpha$ contains a difference
+of $K_{3i}^a$ and at most $m-1$ differences of $U_i$,
+so is polynomially bounded. The leading multiplier is
+unitary. The same holds for the second direction on the
+plane and for reverse runs by solving these identities
+using the inverse multiplier.
+Summation along bounded runs, first on the plane and then
+off it, proves the spatial assertion at $s_0$. To extend
+in time, apply the differences to $-G_i^a U_i$. The term
+of highest order on $A_i^a$ has coefficient $-a$ times a
+shifted skew matrix $G_i^a$, preserving the norm in the
+homogeneous equation. Integration forward or backward on
+the fixed interval therefore costs only polynomial terms.
+This closes the induction.
+
+For time derivatives use $\partial_s A_i^a=-G_i^a U_i$,
+\eqref{eq:cubicforce} and the exact identity
+\begin{equation}\label{eq:orderedcurl}
+ K_{ij}^a
+    =\big(\partial_i^+ A_j^a-\partial_j^+ A_i^a+
+           A_i^a (S_i A_j^a)-A_j^a (S_j A_i^a)\big)
+                                   \big(U_j (S_j U_i)\big)^{-1}.
+\end{equation}
+Indeed, subtract $U_j (S_j U_i)$ from $U_i (S_i U_j)$ and
+multiply on the right by the inverse of the former.
+This inverse is an adjoint. Conversion of covariant
+differences to ordinary ones as above introduces no
+inverse powers of $a$ outside differences. Thus each
+time differentiation costs only finitely many already
+bounded spatial differences of $A^a$.
+For a period translate by $L k$ write
+$T(x)=Q_x^{-1}Q_{x+L k}$. Its difference satisfies
+\[
+       \partial_i^+ T(x)=U_i(x)^{-1}
+            \big(T(x) A_i^a(x+L k)-A_i^a(x)T(x)\big).
+\]
+Its norm is bounded initially by unitarity, so induction
+gives all difference estimates. This proves the claimed
+polynomial bounds. In particular Theorem~\ref{th:heat}
+gives moments of every finite order for these suprema.

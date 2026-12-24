@@ -1,0 +1,118 @@
+\section{Forecasts and their integrands}\label{sec:coefficients}
+
+For a bounded observation interval $[0,T]$ call a query
+admissible if it is continuous on the compact records of
+Lemma~\ref{lem:trajectories}, depends only on heat times
+bounded away from zero, and its values on grids have
+uniform moments of every finite order. Here and below
+continuity includes convergence along grids to the
+continuum values. Use separable real Hilbert values,
+allowing also continuous families indexed by a compact
+metric space with the supremum norm. The moment condition
+then applies to the supremum of the family. For families
+the tensor notation means pointwise Hilbert tensors with
+the supremum of their Hilbert--Schmidt norms. Stochastic
+equations for such families are interpreted at each
+parameter, using the jointly continuous versions of their
+values. Only separable Hilbert valued stochastic integrals
+are needed. Examples are bounded continuous
+functions of a finite list of loops, the signal on
+$[0,T]$, the displayed fields on compact heat intervals,
+their products and tensor products of any fixed degree.
+For the signal the moment bound follows from~\eqref{eq:W},
+\eqref{eq:record} and $|C_{2j}|\le1$. For the potentials,
+on a fixed bounded lifted box the strip estimate at $s_0$
+bounds $\mathsf A(s_0)$ by $C\max_p|V_p(s_0)-I|/a^2$.
+Integrating the force bounds its later observed values.
+The unitary norm bounds and the same strip estimate
+suffice even outside a logarithm chart.
+
+\begin{theorem}[Coefficient limit]\label{th:coeff}
+For every such $B$ the functions~\eqref{eq:likelihood}
+computed on the grids satisfy
+\begin{equation}\label{eq:Nlimit}
+ \begin{aligned}
+ N^n_\cdot(B)&\longrightarrow N_\cdot(B),\\
+ N^n_\cdot(B\otimes h_\cdot)&\longrightarrow
+                                   \Lambda_\cdot(B)
+ \end{aligned}
+ \qquad\text{in }L^1(\W;C[0,T])
+\end{equation}
+in the corresponding value spaces. For Hilbert valued $B$
+one has
+\[
+           N_t(B)=N_0(B)+\int_0^t\Lambda_v(B)\dd y_v .
+\]
+One has $D=N(1)$ and
+\begin{equation}\label{eq:outputlaw}
+  \mu_n B\longrightarrow\int B\dd\nu,\qquad
+  N_t(B;y)=\int B(x) E_t(h(x),y)\,\nu(\dd x).
+\end{equation}
+In particular the drift in Theorem~\ref{th:weak} has
+the continuous version $b_t=\Lambda_t(1)/D_t$.
+\end{theorem}
+
+\begin{proof}
+For deterministic $h$, $E_\cdot(h)$ is continuous as
+a function of $h\in L^2(0,T;\cH)$ into $L^1(\W;C[0,T])$.
+In fact the terminal squared distance in $L^2(\W)$ is
+$e^{\norm h^2}+e^{\norm k^2}-2e^{\ip h k}$, and one can
+apply Doob on bounded energy sets. Globally
+\begin{equation}\label{eq:maxexp}
+  \E_{\W}\sup_{v\le T} E_v(h)\le
+                       C(1+\norm h_{L^2(0,T;\cH)}^2).
+\end{equation}
+To verify this let $Z=E_T(h)$. Stopping at the first
+crossing of $\lambda\ge1$ gives
+$\lambda\,\W(\sup E_v\ge\lambda)
+\le 2\E_\W[Z{\bf1}_{Z\ge\lambda/2}]$ by splitting $Z$
+there. Integrate in $\lambda$ and use
+$\E_\W Z\log Z=\norm h^2/2$ and $z\log z\ge-1/e$.
+This proves~\eqref{eq:maxexp}. Consequently both
+integrands before averaging over the latent variable
+in~\eqref{eq:Nlimit} are continuous functions of the
+record into the indicated Banach spaces with polynomial
+bounds in $|B|$ and $\sup_t\norm{h_t}$.
+
+We detail the approximation of such a function $J$.
+First truncate its norm continuously at $M$ by radial
+projection. Choose a compact set of records as in
+Lemma~\ref{lem:trajectories} with complement of probability
+less than $\epsilon/M$ both on the grids and in the limit.
+On its compact set of limits as $n\to\infty$ the truncated
+$J$ factors continuously through the list $C$. It can therefore be
+approximated there, uniformly to $\epsilon$, by a finite
+sum of fixed vectors times continuous functions of finitely
+many of these coordinates, with norm bounded by $M$
+everywhere. Indeed cover the image in the product cube
+by finitely many cylinder neighbourhoods of oscillation
+less than $\epsilon$. Use nonnegative continuous functions
+of the finitely many coordinates supported in these sets
+and summing to at least one on the image. Divide by the
+maximum of one and their sum and interpolate the values
+at the centres. The approximation works with error
+$2\epsilon$ on the good grid records for all large $n$.
+Otherwise take a converging subsequence there. The complement
+costs at most $2\epsilon$ in mean for the truncated function.
+Equation~\eqref{eq:jointcoordinates} gives convergence of
+the mean of each finite sum in norm. The same argument
+for continuous truncations of the powers of $\norm B$ and
+of the signal supremum gives the corresponding moment bounds
+under $\nu$. Thus the truncation at $M$ can be removed by
+the uniform moment bounds of higher order, both before and
+after the limit. This proves~\eqref{eq:Nlimit} and
+\eqref{eq:outputlaw}, as well as the analogous formula for
+$\Lambda_t(B)$ with the extra factor $h_t$ in the integral.
+
+The martingale property passes by $L^1$ convergence.
+For the stochastic integral, uniform convergence in
+probability of the integrands implies convergence of
+their integrals uniformly in probability. Stop the
+difference when its integrated squared norm reaches
+$\epsilon$ and apply the isometry and Doob's inequality
+before the stop. This proves the claimed differential.
+The density is the same as in Theorem~\ref{th:terminal}
+by uniqueness of the terminal limits. Uniqueness of
+the integrand identifies the version of the drift.
+This proves the theorem.
+\end{proof}

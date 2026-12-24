@@ -1,0 +1,469 @@
+\section{Solving the unmarked system}\label{sec:quotient}
+
+We prove Theorem~\ref{th:orbit}. In this proof the Brownian
+motion takes its scalar coordinates in $\bar{\cH}$.
+There is just one forward path. In particular we give
+a direct construction of its backward data and a direct
+argument for recovery from that path. The earlier analysis
+on the links applies before solving either of the
+observation problems.
+
+\subsection{The space of orbits}
+
+Use the arrays and period transitions of
+Lemma~\ref{lem:trajectories} including all their indicated
+derivatives. Keep $h^1$ and the whole list of marked
+matrices at $s_0$. The other coordinates and the memory
+are continuous functions of these entries on the
+record sets. Include the mesh $a$ as a scalar coordinate,
+with $a=0$ in the continuum, so the extra amplitude in
+\eqref{eq:orbitobservation} is unambiguous even for
+identical arrays. Right multiplication of the mark by
+$k\in K$ conjugates all matrices and fields by the same
+constant $k$. Use a sum of bounded multiples of truncated
+uniform distances as in that lemma, taking invariant matrix
+norms so that $K$ acts by isometries. Denote the resulting
+metric by $d$. Take
+\[
+           d_{\rm orb}([x],[x'])=\min_{k\in K}d(x,x'k)
+\]
+on the quotient. Compactness gives a minimum and implies
+that zero distance identifies exactly the same orbit.
+For completeness of the ambient product quotient, take
+a summably Cauchy subsequence and align successive
+representatives to realise these distances. They are
+Cauchy in the product. Separability follows from the
+image of a countable dense set. The continuum records
+are characterised by $a=0$, the derivative identities,
+skew traceless potentials, the heat and curvature
+equations, the period and ordered frame conditions and
+the values of the continuous observables. These are
+closed conditions in the smooth record topology, by the
+transport and transition formulae of
+Lemma~\ref{lem:trajectories}. An invariant closed subset
+has closed image for this metric. In particular these
+spaces admit countable separating families of bounded
+continuous functions. The grid spaces are compact.
+The image of each compact set used in that lemma is
+compact in the quotient. The coordinates $B_w$ are
+continuous there and have a continuous inverse on the
+image of any compact set of continuum orbits. This follows
+from their separating property in
+Section~\ref{sec:intrinsic}. For the same reason the
+inverses agree on intersections.
+
+\subsection{Computation of the scalar terminal data}
+
+Here are the details of the first line
+of~\eqref{eq:orbitboundary}. They allow arbitrary
+deterministic projections, including projections which
+are nonlinear functions of the original force. On
+$[0,T]$ the finite signals $\bar h$ lie in compact subsets
+of $C([0,T];\bar{\cH})$ with uniformly high probability
+and their supremum norms have all finite moments uniformly.
+Indeed for each fixed $T$ the extra amplitude in
+\eqref{eq:orbitobservation} is absent for large $n$.
+The construction is continuous on the compact records
+used above. For finitely many $C_i(q)$ this follows
+from~\eqref{eq:forceprobes} and simultaneous conjugation
+of the full anchor matrices and the force. The other
+entries have summably small tails. Convergence of $z_t$
+is uniform in $q,t$, and convergence of the tensors
+follows by their geometric bound. Use
+\eqref{eq:orbitobservation} and~\eqref{eq:W} for the
+moments. The remaining finitely many grids cause no
+change in these assertions.
+
+At a fixed $m$, the vector of the $m$ signal projections
+can be approximated arbitrarily well in mean, uniformly
+for all sufficiently large $n$, by a bounded smooth
+function with bounded derivatives of a finite list
+as in Theorem~\ref{th:responses}. To prove this, project
+$h^1$ in space and time on a finite orthonormal list of
+smooth compact tests dense in $L^2((0,T);\cH_1)$ as
+the list increases. The projection error tends to zero
+uniformly on the compact sets of marked forces in this
+norm. First fix $J$ and retain only the first $J$
+weighted coordinates in $z_t$. The discarded part has
+squared norm at most $\sum_{i>J}4^{-i}$ uniformly in
+$t,q$. Keep all matrix entries for each anchor loop used.
+To recompute the Haar integral, conjugate the projected
+field and these matrices by the same $k\in K$, starting
+from the given mark. The projection need not commute
+with conjugation, since rotating its error preserves
+its norm. To extend this formula to arbitrary matrix
+inputs, clip each real and imaginary entry to $[-1,1]$
+after conjugation. This leaves the actual data unchanged.
+For the retained odd entries one only needs the part
+of the field up to $T$, since an entry with $T_j>T$
+never occurs. Each active odd entry changes by at most
+$\norm{\phi_j}_{L^2}$ times the projection error by
+\eqref{eq:forceprobes}. Choose $J$ large first and then
+the rank of the projection. The map
+$x\mapsto x/\sqrt{1+\norm x^2}$ is one-Lipschitz.
+On the ball of radius $\sqrt{4/3}$
+the tensor map is Lipschitz since
+\[
+  \sum_{j\ge1}4^{-j}j^2(4/3)^{j-1}<\infty .
+\]
+Normalisation is Lipschitz on vectors of norm at least
+one. Hence the error of the directions in the time
+$L^2$ norm tends to zero uniformly on the compact sets.
+For the product with the amplitude, use the true
+supremum there times the error of directions, plus
+the $L^2$ error of the amplitudes. Off those sets
+the time $L^2$ norms of the true and approximating
+products are bounded by that of $h^1$ for large $n$.
+This proves the assertion with a continuous function of
+the finite data. Cut off the inputs at large fixed norm
+and convolve in the finite-dimensional data space.
+The tail of the inputs is controlled by their uniform
+moments. This proves the claimed smooth approximation.
+It is used only to compute a terminal likelihood, so
+the projections need not be adapted.
+
+For bounded $z$ each derivative in $z$ of
+$\exp(z\cdot x-|x|^2/2)$ is uniformly bounded and
+Lipschitz in $x$. For $L^1(\gamma_m)$ the cost of
+changing $x$ to $x'$ is at most $|x-x'|$ by
+\eqref{eq:hellinger}. For a fixed smooth approximation
+the argument of Proposition~\ref{prop:partial} now
+applies verbatim to its Gaussian shift. In particular
+one can sum~\eqref{eq:series} for the approximation,
+by applying the comparison to functions of the finite
+inputs. The initial mark can be averaged here since
+the exact vector is independent of it. Taking the
+approximation error to zero proves the all-integer
+claim in~\eqref{eq:orbitboundary}. Jensen gives a strictly
+positive lower bound on each bounded set of arguments,
+as in Proposition~\ref{prop:partial}, since the projected
+vectors have uniformly bounded second moments.
+No lower bound on the instantaneous force was required.
+
+The proof of Theorem~\ref{th:terminal} uses just this
+convergence, compactness of the signals in time $L^2$
+and the moment bound. It gives the second line of
+\eqref{eq:orbitboundary}, independence of basis,
+convergence of the full likelihoods in $L^1$ of Wiener
+measure, and a consistent strictly positive martingale.
+By Theorem~\ref{th:weak} the scalar equations for $Y,H$
+with unknown $\beta$ therefore have a unique law.
+We denote the observation law on the half line by
+$\bar P$. Its restriction to every $[0,T]$ is a limit
+in total variation of the finite experiments
+$\dd Y=\bar h\dd t+\dd W$ with independent Brownian
+noise $W$. This constructs the law of the driving
+observation before identifying an orbit.
+
+\subsection{How to read the terminal orbit}
+
+We establish the late-time estimate
+\begin{equation}\label{eq:massread}
+   \lim_{\epsilon\downarrow0}\limsup_{t\to\infty}
+       \limsup_{n\to\infty}
+        \mu_n\left\{r_t^{3/2}\int_{t-1}^t b_v^{\rm obs}\dd v
+                                        \le\epsilon\right\}=0 .
+\end{equation}
+Only the grid calculation of
+Section~\ref{sec:fluctuations} is needed here. In
+particular we do not use convergence to the law of a
+previously constructed mark. Choose a smooth compact test
+$b^0$ of strictly positive variance~\eqref{eq:gaussiancov}.
+At observation time $v$ put $\rho=\sqrt{r_v^2+a^2}$.
+Use the grid variable $X^a_\rho$ in the proof of
+Theorem~\ref{th:gaussian}, with root at any vertex $x$
+and identity mark. Denote it by $X^a_\rho(x)$.
+For small $\rho$, Cauchy--Schwarz on the support of
+$b^0$ gives
+\[
+  |X^a_\rho(x)|^2\le
+         C\rho^2\!\!\!\sum_{|z-x|\le C\rho}
+                               a^3|G[\rho](z)|^2 .
+\]
+This follows because the support has volume $O(\rho^3)$
+and the squared prefactor is $1/\rho$. For each $z$ at
+most $C(\rho/a)^3$ roots occur. Average over $x$ and
+use $n=L/a$, $\lambda_v^2=4g^{-2}r_v^2\norm{G[\rho]}_2^2$
+and $\rho\le\sqrt 2\,r_v$ when $a\le r_v$. This gives
+\begin{equation}\label{eq:massprobe}
+       n^{-3}\sum_x |X^a_\rho(x)|^2
+           \le C_L\rho^5\norm{G[\rho]}_2^2
+           \le C_{L,g} r_v^3(b_v^{\rm obs})^2 .
+\end{equation}
+
+If $r_v^{3/2}b_v^{\rm obs}\le\epsilon$, at least
+half the vertices therefore satisfy
+$|X_\rho^a(x)|\le C'\epsilon$. By translation invariance
+the probability of the first event is at most twice
+the probability of the second at the origin. As
+$v\to\infty$ and $a/r_v\to0$, the latter tends to the
+small-interval probability for a non-degenerate centred
+normal. This is precisely the finite-grid limit proved
+in Section~\ref{sec:fluctuations} by the variation.
+The distribution at fixed mark is the same as at a
+Haar mark by constant conjugation of the links.
+The estimate is uniform for $t-1\le v\le t$ in the
+iterated upper limit of~\eqref{eq:massread}. Otherwise
+choose $t$ tending to infinity and $n$ sufficiently
+large at each such $t$ that $a/r_t\to0$, and choose a
+violating $v$ on each interval. The same normal limit
+applies along this sequence. On the event in
+\eqref{eq:massread} a subset of length at least $1/2$
+has $r_v^{3/2}b_v^{\rm obs}\le2e^{3/2}\epsilon$.
+By Fubini, the two inner upper limits in~\eqref{eq:massread}
+are bounded by $4\Prob\{|Z|\le 2e^{3/2}C'\epsilon\}$,
+where $Z$ is the limiting normal. This proves~\eqref{eq:massread}.
+
+For each word $w$, at $t>u_w+1$ form the estimate
+\begin{equation}\label{eq:ratioest}
+   F_{w,t}(Y)=\operatorname{clip}_{[-1,1]}
+      \left(\frac{\ip{Y_t-Y_{t-1}}{e_w}}
+                         {c_w\ip{Y_t-Y_{t-1}}{e_0}}\right).
+\end{equation}
+Use zero if the denominator vanishes. By
+\eqref{eq:orbitratio} the drift contributions have
+exactly this ratio before clipping. If the integrated
+zeroth drift is at least $M$ and its noise has modulus
+below $M/2$, the absolute error is at most
+$2(c_w^{-1}|W_w|+|W_0|)/M$, where the $W$'s are standard
+normal increments. Insufficient drift implies that the
+scaled integral in~\eqref{eq:massread} is at most
+$\sqrt{3/2}\,M r_t^{3/2}$, which tends to zero at fixed
+$M$. Thus this event has vanishing probability in the
+iterated upper limit. Send $M$ to infinity and use the
+boundedness of the clipped estimates.
+Thus
+\begin{equation}\label{eq:ratioerror}
+      \lim_{t\to\infty}\limsup_{n\to\infty}
+        \E_n |F_{w,t}(Y)-B_w|^2=0 ,
+\end{equation}
+where $\E_n$ refers to the unmarked grid experiment.
+At fixed $n$, replace the left endpoint $t-1$ by
+$u_w+t_a+2$ and let $t$ increase. The drift is bounded
+below by a positive constant times the interval length
+and the noises divided by length tend to zero in mean
+square. Thus at fixed mesh all $B_w$ are terminally
+measurable as well.
+
+We give the limiting argument since the order of the
+two limits in~\eqref{eq:ratioerror} is relevant. For fixed
+$t,v$ the squared $L^2(\bar P)$ distance of the two
+estimators is the limit of their squared distances in
+the finite experiments by total variation. Hence the
+distance is at most the sum of the two upper limits of
+their root mean square errors. By~\eqref{eq:ratioerror}
+they are Cauchy. Use their limits to form a random list
+$B^\infty$ on the observation space. In testing a bounded
+Lipschitz function of finitely many $B_w$ and the path on
+a fixed interval, replace each word by its estimator at
+a common later time. The errors in the limit and in the
+upper limit over grids tend to zero. At fixed estimator
+time use total variation again. This proves convergence of
+the joint laws of the lists and the bounded observation
+intervals. As in Theorem~\ref{th:recover} the compactness
+of the quotient records and the continuous inverse on
+each compact image give a unique smooth unmarked orbit
+$\bar{\mathsf X}$ from this list, almost surely.
+All joint subsequential limits of the records and the
+observations are supported on this graph when the
+whole half line is taken. In particular with
+$\bar\nu=\Law_{\bar P}(\bar{\mathsf X})$,
+\begin{equation}\label{eq:orbitexperiment}
+     x\sim\bar\nu,\qquad
+     Y_t=\int_0^t\bar h_v(x)\dd v+W_t,
+              \qquad W\text{ independent of }x
+\end{equation}
+gives the joint law of $\bar{\mathsf X},Y$. Indeed the
+finite experiments have this independence and the
+map subtracting the integrated signal is continuous
+on the converging records on every bounded interval.
+These steps determine the orbit law from the backward
+boundary. Its agreement with the law obtained by
+forgetting the mark in Theorem~\ref{th:filter} follows
+also from convergence of the same sequence of Wilson
+orbits.
+
+\subsection{Existence for a given innovation}
+
+We indicate precisely which arguments for the marked
+case now apply. The limit~\eqref{eq:orbitexperiment}
+gives Bayes' formula on every finite interval.
+The proof of Theorem~\ref{th:coeff} uses continuity on
+compact record sets, uniform moments and the coordinate
+inverse. Use $B_w$ in place of $C_i$, and $\bar h$
+in place of $h$. This gives the continuous posterior
+coefficients and convergence~\eqref{eq:Nlimit}. The
+covariance martingale equation follows by the quotient
+rule for polynomials of finitely many $B_w$. The compact
+inverse gives approximation of every bounded continuous
+test in $L^4(\bar\nu)$ by these polynomials, as in
+Proposition~\ref{prop:coupled}. For an error $e$ the
+expected squared norm of the integrand error is at most
+\[
+  4(\bar\nu |e|^4)^{1/2}
+              (\bar\nu\norm{\bar h_v}^4)^{1/2}.
+\]
+Thus the isometry gives the equation for all the stated
+tests. The probability kernels are given by
+this common likelihood times $\bar\nu$ divided by
+$\bar D_t$, with continuous forecasts on each compact
+time interval by~\eqref{eq:maxexp}. For the given
+path, outside one null event, the integrable supremum
+in the formula also gives continuity of the densities
+in $L^1(\bar\nu)$. The pathwise uniqueness and
+conditional-copy construction of Theorem~\ref{th:filter}
+for the scalar equations use just the independent-signal
+experiment, the signal moments, and the scalar
+law~\eqref{eq:pathlaw}. They provide the unique
+$(Y,H,\beta)$ driven by $I$, and the stated posterior
+satisfies $\beta_t=\pi_t\bar h_t$. This proves existence
+in~\eqref{eq:orbitFBSDE}.
+
+For common innovations the argument
+of~\eqref{eq:twopath} gives convergence in all finite
+$L^p$ on compact observation intervals for $H,\beta$
+in time supremum and for $Y$ in the norm of the
+difference with square integrable time derivative.
+It gives the time supremum conclusion also for
+forecasts and covariance integrands of continuous
+invariant queries satisfying the moment and compact
+continuity requirements of Section~\ref{sec:coefficients},
+including each $B_w$. The terminal forecasts of these
+words coincide with the words themselves in the
+corresponding experiments. By optimality of conditional
+expectation their squared errors at time $t$ obey
+\eqref{eq:ratioerror} in the iterated limit. The limit
+experiment has the same vanishing errors by the
+construction of $B^\infty$. Consequently each terminal
+word converges in probability with the common innovation.
+Joint tightness of the terminal orbits now gives convergence
+in probability, since each limit of pairs has equal
+coordinate lists and hence equal orbits.
+
+The same coupling includes the trace. In the orbit
+metric add a summably weighted list of truncated
+seminorms~\eqref{eq:negtest} of $\iota_a\mathsf A^a(0)$
+and its continuum counterpart on increasing boxes with
+exponents decreasing to $1/2$. Use invariant matrix
+norms before taking the minimum over the single root
+rotation for the whole list.
+
+The grid bounds~\eqref{eq:tracebounds} pass to $\bar\nu$
+at every fixed $s>0$ by positive-time convergence, testing
+bounded truncations of these invariant norms. With
+$0<\sigma<\eta$ and $0<\lambda<\min(\eta-1/2,\theta)$
+their time integrals up to $\delta$ cost
+$O(\delta^{\lambda/2})$ in $L^p$ as in
+Section~\ref{sec:trace}. Thus the trace exists by
+\eqref{eq:trace} under this law as well. On any finite
+part of the list we may replace initial fields by the
+fields at $\delta$ with an error tending to zero in
+probability, uniformly in the grids and for the limit.
+For fixed $\delta$, convergence in probability with a
+common rotation for the entire list
+follows from positive-time convergence. The cell
+extensions and multilinear interpolations at this
+time differ by a quantity tending to zero in the
+indicated norms by the first difference bounds.
+The triangle inequality and then the summable tail
+give convergence in probability for the enlarged
+metric.
+
+\subsection{Uniqueness of the unknown kernel}
+
+It remains to show that an arbitrary solution of
+\eqref{eq:orbitFBSDE} has the posterior just constructed.
+The observation and drift are already determined by
+the scalar equations, using each integer horizon. The
+direction in~\eqref{eq:orbitratio} has random amplitude,
+so the argument for the constant readings in
+\eqref{eq:replaycharacteristic} requires a modification.
+
+Fix $0\le r<T$ in observation time, and take a
+deterministic step function $\psi$ on $[r,T]$ with
+values in a finite span of basis vectors in $\bar{\cH}$.
+For $r\le v\le T$ put
+\[
+ \begin{aligned}
+   \cE_v&=\exp\left(i\int_r^v\ip{\psi_l}{\dd Y_l}
+                         +\tfrac12\int_r^v\norm{\psi_l}^2\dd l\right),\\
+   f_v(x)&=\chi_M(x)\exp\left(i\int_v^T
+                             \ip{\psi_l}{\bar h_l(x)}\dd l\right).
+ \end{aligned}
+\]
+Here $0\le\chi_M\le1$ is a continuous cutoff in
+$\sup_{l\le T}\norm{\bar h_l(x)}$, equal to one up to
+$M$ and zero beyond $2M$. Each $f_v$ is continuous
+on the orbit space. Use its bounded real and imaginary
+parts as tests.
+
+The product $\cE_v\pi_v f_v$ is a bounded martingale.
+In fact the drift given by the product rule is
+\[
+       \cE_v\pi_v\left(\partial_v f_v+
+                    i f_v\ip{\psi_v}{\bar h_v}\right)\dd v=0.
+\]
+To justify the rule, interpolate $f_v$ linearly in time
+on partitions containing the jumps of $\psi$ with mesh
+tending to zero. Each interpolant is a sum of time
+coefficients times static tests, so the rule applies.
+The derivatives are bounded by $2M\sup_l\norm{\psi_l}$
+and converge pointwise away from the jumps for every
+record. The tests vanish where the signal supremum
+exceeds $2M$. Thus the integrated drifts are bounded
+and tend to zero by dominated convergence in time and
+against the kernels. The products minus those drifts
+are bounded local martingales. This proves the claimed
+identity by taking limits at each pair of times.
+
+Condition at $r$ in the given filtration $\cF_r$ and
+remove the cutoff by bounded convergence. We obtain
+\begin{equation}\label{eq:futurelaw}
+ \E\left[\exp\left(i\int_r^T\ip{\psi_l}{\dd Y_l}\right)
+              \ \middle|\ \cF_r\right]
+    =e^{-\frac12\int_r^T\norm{\psi_l}^2\dd l}
+              \pi_r\exp\left(i\int_r^T\ip{\psi_l}{\bar h_l}\dd l\right).
+\end{equation}
+The posterior constructed above also satisfies this
+formula in the given filtration, since its equations
+hold for the same innovation and it is a
+non-anticipating function thereof. Division by the
+strictly positive Gaussian factor gives equality of the
+laws under the two kernels of all the indicated signal
+integrals. Take integer $T>r$, rational step endpoints
+apart from $r$, and rational coefficients first. A
+countable intersection and continuity of characteristic
+functions give equality of the laws of the entire future
+signal. In detail the integrals of each coordinate over
+a countable dense list of intervals determine a continuous
+coordinate by local averaging and then the path by
+continuity. Finite lists are tested jointly by linear
+combinations.
+
+Almost surely under $\bar\nu$ the signal is nonzero
+at arbitrarily late times. For example, on any fixed
+finite interval the law of the signal is the limit of
+the grid signal laws by~\eqref{eq:orbitexperiment}
+and joint convergence. Apply~\eqref{eq:massread} first
+with the open condition that the scaled integral is
+strictly below $\epsilon$. It follows that the probability
+of a zero signal on $[t-1,t]$ tends to zero as
+$t\to\infty$. This excludes a permanently zero tail.
+The same is true under the constructed posterior almost
+surely by absolute continuity, and hence under the
+other kernel by the future signal law. On such paths
+the signal after $r$ determines
+$B_w$ for every word. Use~\eqref{eq:orbitratio} at the
+first rational time in a fixed enumeration beyond
+$\max(r,u_w)$ where the zeroth component is positive.
+This is a measurable operation. The two kernels therefore
+agree on the entire list of words. The continuous inverse
+on a countable union of compact images of full measure,
+and injectivity on smooth records, give equality of
+the two kernels. Apply this at rational $r$ and use
+continuity of the forecasts of the countable family
+of word monomials to obtain indistinguishability.
+In particular $\pi_0=\bar\nu$ almost surely. On a
+fixed grid the same argument applies, with positive
+amplitude at every time beyond $t_a+1$.
+This proves Theorem~\ref{th:orbit}.

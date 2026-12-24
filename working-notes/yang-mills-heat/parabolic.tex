@@ -1,0 +1,703 @@
+\section{Variations of the measurement}\label{sec:parabolic}
+
+Use right components, including for the derivatives of vector
+fields. In particular write
+\[
+ L(V)Y=\D G(V)[Y]+(h_e[G_e,Y_e])_e+
+                     d_V d_V^* B(V)Y .
+\]
+Let $J_{s,u}$ solve $\partial_s J_{s,u}=-L(V(s))J_{s,u}$,
+$J_{u,u}=I$. On a true heat trajectory we have
+\begin{equation}\label{eq:jg}
+                     J_{s,u}G(V(u))=G(V(s)).
+\end{equation}
+This follows by the chain rule and~\eqref{eq:ward}. The
+undamped tangent applied to $Y$ differs from $J_{s,u}Y$ by
+$d_{V(s)} p_s$ with
+$\partial_s p_s=d_{V(s)}^*B(V(s))J_{s,u}Y$, $p_u=0$.
+Indeed a fixed infinitesimal gauge is transported by the
+undamped tangent. Our estimates use damping on the variations,
+leaving the trajectory in temporal gauge.
+
+\subsection{Local norms}
+
+Spatial units $r$ mean that cell lengths are divided by $r$,
+heat times by $r^2$, and the densities of degrees $j$ multiplied
+by $r^j$. In these units $G$ is multiplied by $r^3$. We give
+bounds first in unit boxes with mesh parameter $h=a/r$.
+Fix $0<\gamma<1/4$. A Hölder comparison of covariant entries
+at distance at most one transports them along a shortest ordered
+coordinate path in the current links. Denote the seminorm
+by $[\,\cdot\,]_{\gamma,V}$. On an open box with
+$\max |V_e-I|/h_e\le C$ it differs from the ordinary one by at
+most a constant times the supremum norm. The same holds for
+any other coordinate order. We use the following norm for
+variations in unit coordinates:
+\begin{equation}\label{eq:probe}
+ |b|_V=\norm b_\infty+[b]_{\gamma,V}
+           +\norm{C_V b}_\infty+[C_V b]_{\gamma,V}
+           +\norm{d_V^* B(V)b}_\infty .
+\end{equation}
+A local version takes the output sites in a specified box, with
+a fixed enlargement for stencils. Write $|b|_{V,r}$ for
+\eqref{eq:probe} in units $r$. Multiplication by a scalar cutoff
+smooth on this scale is bounded. In the curl commutator this
+follows by writing the difference of the cutoff times the
+neighbouring entry. Transporting that entry one step changes
+its Hölder comparison by a loop of area at most $C h$ times
+the comparison distance, up to $O(h^2)$ at the first step.
+The other commutator is bounded by the range of $B$ and the
+first differences of the cutoff.
+
+Here and below the smallness of curvature means smallness
+in the physical units of the box. In a box of fixed side $D$
+with $\norm F_\infty\le e$, a gauge with
+$\max |V_e-I|/h_e\le C D e$ is obtained by products along
+the paths from a corner going through the coordinate directions
+in order. Two paths to adjacent endpoints differ by strips of
+squares of total area at most $C D h_e$. The same proof gives
+a Hölder bound $C_D(\norm F_\infty+[F]_{\gamma,V})$ for the
+link logarithms divided by lengths in this gauge. Indeed each
+strip is an ordered product of conjugated squares. For parallel
+strips offset by $b$ the shared lengths cost
+$C_D h_e(b^\gamma [F]_{\gamma,V}+b\norm F_\infty^2)$ by
+transport around intervening rectangles. End pieces cost
+$C_D h_e b\norm F_\infty$. When the widths $h_e$ are unequal,
+compare the sums divided by their widths. The difference
+between a logarithm of the product and the sum divided in
+this way is $O_D(h\norm F_\infty^2)$, absorbed since distinct
+sites are at distance at least $c h$.
+We use this gauge only on local boxes, and keep it fixed in
+time when estimating a segment.
+
+\subsection{An equation for finite variations}\label{sec:finitevar}
+
+The formula for differentiating a composite observation must
+also make sense when part of the background path has been
+held fixed. We give the formula explicitly. For a prescribed
+history $V(v)$ put $W=V^b$, $z=d_V^*B(V)b$ and solve
+\begin{equation}\label{eq:bvar}
+  \operatorname{dexp}_{h_e b_e}\partial_v b_e
+    =-G_e(W)+\Ad(e^{h_e b_e})G_e(V)-(d_W z)_e .
+\end{equation}
+Here $\operatorname{dexp}_A H=\int_0^1 e^{t\ad A}H\dd t$.
+Two further equations, when required, are
+\begin{equation}\label{eq:slots}
+       \partial_v Z=-L(W)Z+[z,Z],\qquad
+       \partial_v q=z(o)q .
+\end{equation}
+The bracket acts at the base vertex. The last coordinate is
+a frame at a specified root $o$. If $V$ is a true heat
+trajectory, $W$ evolves by $-G(W)-d_W z$. With
+$\dot k k^{-1}=z$ at every vertex, $k=I$ initially, $W^k$
+is the true perturbed trajectory. Equivariance rotates the
+transported tangent $Z$ back by $k$, giving precisely the
+bracket in~\eqref{eq:slots}. A mark $q$ transforming by
+$q\mapsto k(o)^{-1}q$ is then read as $k(o)q$ in the moving
+frame. These formulae prove the chain rule for invariant
+functions of a connection, a tangent and a mark. At $b=0$
+the linearised equation for $b$ is $-L(V)b$.
+
+For arbitrary prescribed histories use
+\eqref{eq:bvar}--\eqref{eq:slots} as written, even on an
+interval where $V$ is constant. The equations compose at a
+common end and depend on the values of $V$ without its time
+derivative. Under time-dependent changes of coordinates add
+the infinitesimal rotation to $b,Z$ and the mark. For instance
+in a frame rotated by $k(v)$ on the left the extra term on
+an adjoint entry is $[\dot k k^{-1},\cdot]$. If a piece of
+history is replaced by its final value, the frame there is
+also replaced by its final value, so the additional generator
+is zero there. This convention permits differentiation in
+moving coordinates without ever differentiating a rapidly
+varying spatial gauge.
+
+\subsection{Uniform bounds on a heat interval}
+
+We give details of the estimates for these equations. They
+will be needed both for propagating the integration by parts
+and for concentrating the heat forecasts. In the following
+statements a bounded number of pieces and any fixed upper
+bound for the length of the interval are allowed, with
+constants depending on these choices.
+
+\begin{lemma}[One interval]\label{lem:interval}
+In unit coordinates suppose that $F$ is bounded in supremum
+and the right velocity of the background is bounded on
+each piece. Work inside the small plaquette charts, with
+a fixed margin also within the unblended chart in each
+column. These chart conditions follow from a bound on $F$
+as soon as $h$ is sufficiently small. Use boxes small
+enough to have a bounded link potential in a fixed frame.
+For the actual history and the frozen histories, with
+continuous joins, the following bounds are uniform in
+the mesh.
+\begin{enumerate}
+\item From bounded initial $Y$ the evolution $J$ gives
+$\norm{Y(t)}_\infty\le C\norm{Y(0)}_\infty$ and
+\[
+ \norm{C_{V(t)}Y(t)}_\infty+
+ \norm{d_{V(t)}^* B(V(t))Y(t)}_\infty
+        \le C(t+h^2)^{-1/2}\norm{Y(0)}_\infty .
+\]
+The output $Y$ and the two displayed quantities have
+$\gamma$-Hölder bounds with the additional factor
+$C(t+h^2)^{-\gamma/2}$ at positive time.
+The evolution is bounded in~\eqref{eq:probe} up to both ends.
+\item On a time interval of length comparable to one its kernel
+is bounded by $C\exp(-c\dist(x,y))$ relative to cell mass, with
+the same estimate in the output norm~\eqref{eq:probe}.
+At the input the Hölder estimate holds after removal of
+$B(V(0))$ on the right. The kernel estimates for short times
+have the powers in Lemma~\ref{lem:kernel} for zero or one
+exterior derivative in the output.
+\item For $V$ with bounded Hölder curvature the Taylor
+coefficients of~\eqref{eq:bvar}--\eqref{eq:slots} of each
+fixed order are bounded on inputs of norm~\eqref{eq:probe}.
+These are forward bounds. They hold also for the coefficients
+as functions of the background under small analytic changes
+of the link potential, bounded in spatial Hölder norm with
+bounded Hölder curl, and in time Hölder norm of exponent
+$1/2$ in spatial supremum. The weaker time bounds given
+below also suffice. We allow a fixed finite number of jumps
+from $V_-$ to $V_-^c$, with $c$ bounded in spatial
+$C^\gamma$ in the common local frame and with the preceding
+bounds on each piece. The estimates are local with exponential
+tails at unit scale. With $b$ still started in a small ball of
+\eqref{eq:probe}, the linear slot $Z$ on these histories maps
+bounded initial data into~\eqref{eq:probe} over a time
+bounded below, with the same locality.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+We use the flat operators separately in each box. First take
+the box large and the interval of length at most one.
+Here is the algebra of the lower order terms. Let $A$ bound
+the potential in the box. Entries denoted by $O(\cdot)$ in
+the following local estimates can use neighbouring entries
+within a fixed number of steps or their averages with a
+kernel $C e^{-c\,\dist/h}$ in counting measure. These averages
+are bounded in every cell norm. In the chart,
+\begin{align}
+  d_V-d&=O(A),&
+  C_V-C&=O(A),&
+  B(V)-B_*&=O(h A),\label{eq:basic1}\\
+  E F(V)&=O((A+h|F|)|F|),&
+  G(V)&=\delta_1 F(V)+O((A+h|F|)|F|).\label{eq:basic2}
+\end{align}
+The notation for a matrix difference in~\eqref{eq:basic1}
+means an order zero estimate on its argument. The first
+two follow by differentiating an edge and a four-factor
+product. Derivatives of the logarithm about the identity
+give $O(h|F|)$, bounded by $C A$. For the third, every
+transport or group coefficient changes by $O(h A)$.
+The identity on the boundary of a cube gives the first
+formula of~\eqref{eq:basic2} by expanding the six transported
+logarithms, with pair products divided by the volume.
+
+For the force in~\eqref{eq:basic2}, express
+$X_{j+1}X_j^{-1}$ by its transported square, and $D$ by
+the product of those squares. The normal part of the action
+is an analytic function of at most three such logarithms.
+Its quadratic part in the transported entries is the sum
+of their squares by~\eqref{eq:flatenergy}. Differentiating
+the remaining terms in curvature gives $O(h^2|F|^2)$ in
+cell coordinates. Each normal transport differentiated in
+a physical tangent supplies $O(h)$. The quadratic part is
+independent of these transports by orthogonality. Finally
+$C_V^*-C^*=O(A)$ and $M-M_*=O(h A)$, with $C^*$ costing
+at most $C/h$. This proves the formula including its
+differentiated version. Variation in $b$ replaces a factor
+$F$ by $C_V b$ or a factor $A$ by $O(b)$.
+For noninfinitesimal $W=V^b$, take
+$X=F(W)-F(V)$. Direct expansion gives
+\begin{align}
+ X-C b&=O((A+|b|)|b|),\qquad
+ z-\delta_0 b=O(A|b|),\label{eq:diff}\\
+ |E X|&\le C\big((A+|b|)|X|+|F(V)||b|\big).
+\end{align}
+For the second bound in~\eqref{eq:diff} one uses
+$\norm{d^*}\le C/h$ on the difference of the metrics.
+
+Let $T=(z,X)=\cD b+U$. From~\eqref{eq:bvar},
+\begin{equation}\label{eq:diffsys}
+ \partial_t b=-\cD^\dagger T+R,\qquad
+ |R|\le C\big((A+|b|)|T|+|F(V)||b|\big).
+\end{equation}
+In multiplying out the inverse differential of the
+exponential, $O(h|b|)$ absorbs a first difference.
+The linearised problem uses $X=C_V b$ and drops the
+quadratic terms. The $Z$ equation has the same linear
+bounds in background $W$, with the additional potential
+$O(|z|)$. Bounded changes of time frame and arbitrary
+bounded time-dependent order zero potentials with exponential
+tails in mesh units enter only through $R$. No time
+regularity of these potentials is needed.
+
+For use in localising, multiply $b$ by a scalar cutoff
+$\chi$ in the box. In~\eqref{eq:diffsys} take
+$T^\chi=\chi T$, $U^\chi=\chi U-[\cD,\chi]b$ and add
+$[\cD^\dagger,\chi]T$ to the right hand side. In estimating
+$E U^\chi_2=E(\chi X)$ only a first difference of $\chi$
+occurs. All commutators here have order zero with bounds
+$C\norm{\partial\chi}_\infty$, including for the inverses by
+their exponential kernel. For boxes use cutoffs equal to
+one on the inner half, take suprema over centres, and extend
+the equations by zero outside the larger box. When an inverse
+uses values across the outer boundary, place the cutoff in
+the middle three quarters. The error there is bounded by
+$C h^{-1} e^{-c D/h}$ times the global norm for separation
+$D$. This is bounded by $C/D$. Equivalently first commute
+the cutoff past the inverse using
+$[M,\chi]=-M[B,\chi]M$. The local gauge extends arbitrarily
+outside the box. These observations apply also to exponentially
+weighted norms, by taking a smaller fixed rate.
+
+
+Here are the time estimates. Set $l_t=\sqrt{t+h^2}$. For a
+linear equation let $N$ be the supremum so far of
+$\norm b_\infty+l_t\norm T_\infty$ and $N_0$ the initial
+supremum of $b$. On a rescaled short interval the constants
+in~\eqref{eq:diff}--\eqref{eq:diffsys} multiplying $b,T$
+can be taken small, including the first differences of the
+cutoffs. Indeed use boxes of a large fixed multiple of the
+time radius and then take that radius small. In these units
+a bounded potential scales as the first power of the radius,
+curvature and the generator of a time rotation as the
+second, and $(\partial_t V_e)V_e^{-1}/h_e$ as the third.
+The constants in the two weaker increment bounds below
+scale by the radius to the power $1+\gamma$. If the mesh
+exceeds this radius, use the bounded matrix equations in
+mesh units instead. Write $\eta$ for a bound
+on these small coefficients. For~\eqref{eq:diffsys} itself
+take small input and use the argument up to the first exit of
+a small ball for $b$.
+
+The mild equation for $b$ has sources $-\cD^\dagger U$ and
+$R$. Their contributions up to time $t$ are bounded by
+\[
+ C\eta N\int_0^t(l_{t-v}^{-1}+l_v^{-1}+1)\dd v
+                       \le C\eta N\sqrt t .
+\]
+All such estimates include the cutoff terms. On $t/2\le w\le t$
+subtract the equations for $b(t)$ and $b(w)$. For the initial
+term use the time derivative kernel. On the common part
+of the integrals a kernel of order $j=0,1$ costs
+\[
+ C l_{w-v}^{-j}\min(1,(t-w)/l_{w-v}^2).
+\]
+Splitting at $w/2$ and $w-(t-w)$ gives
+\begin{equation}\label{eq:timeinc}
+ \norm{b(t)-b(w)}_\infty
+ \le C N_0 (t-w)/l_t^2+C\eta N\sqrt{t-w}.
+\end{equation}
+For $j=0$ the extra factor $l_v^{-1}$ is used and
+$x\log(1+1/x)\le C\sqrt{x}$. If the initial data have
+Hölder norm $N_0'$ one can use
+$C N_0' (t-w)l_t^{\gamma-2}$ for the first term by subtraction
+of constants. Indeed the differentiated heat kernel annihilates
+constants and its absolute $\gamma$-moment is bounded by
+$C l_t^{\gamma-2}$. Integrating from zero gives
+$\norm{(P_1(t)-I)b(0)}_\infty\le C N_0' t^{\gamma/2}$,
+including $t<h^2$.
+
+For the time differences of $U$, let $A_v$ now denote the
+array of link potentials $h_e^{-1}\log V_e(v)$ in the
+local frame, and use $\Delta$ to denote a time increment.
+In the above local convention,
+\[
+ |\Delta U|\le C\big((A+\sup |b|)|\Delta b|
+                              +\sup|b|\,|\Delta A_v|\big).
+\]
+Indeed the coefficients of $z-\delta_0 b$ are smooth
+functions of links vanishing at identity, divided by at
+most one mesh length. The same holds for
+$(C_V-C)b$. For $X-C_V b$ there are at least two
+differentiations of link exponentials, compensating the
+area in the denominator. The cutoff adds
+$C\norm{\partial\chi}_\infty|\Delta b|$.
+Now apply $\cD$ and add $U(t)$, using~\eqref{eq:upper}.
+The initial term is $P(t)(\cD b(0)+U(t))$. For the rough
+initial bound it costs $C(l_t^{-1}N_0+\eta N)$.
+The $E U_2(t)$ term costs at most $C\eta N$ since
+$\norm{E U_2(t)}_\infty\le C\eta N/l_t$.
+For the difference integral use $C\eta N$ before $t/2$
+and~\eqref{eq:timeinc} and time regularity of the coefficients
+afterwards. This costs $C\eta(N+N_0)$.
+Finally
+$\int_0^t l_{t-v}^{-1}l_v^{-1}\dd v\le\pi$
+bounds the $R$ term. Absorb the small multiple of $N$.
+The same estimates with the additional output exponent
+$\gamma$ follow by inserting $l_{t-v}^{-\gamma}$ in the
+integrands, or $l_t^{-\gamma}$ on the initial term.
+They cost at most $C l_t^{-1-\gamma}N_0$ for $T$.
+All the weighted versions here place the weight on the
+size of a local difference after taking that difference.
+The kernel estimates with a smaller exponential rate absorb
+the ratio of weights. In particular no derivative of a
+distance function is needed for a Hölder estimate.
+
+With initial norm~\eqref{eq:probe}, take the supremum of
+$\norm b_\infty+\norm T_\infty$ without a time weight.
+Use $P(t)T(0)+P(t)(U(t)-U(0))$ for the initial term.
+The second difference in this expression is $O(l_t^\gamma)$
+times the input and the small multiple of the supremum,
+by the mild equation. In~\eqref{eq:timeinc} use the improved
+initial term. After inserting the additional Hölder factor the
+difference integral is bounded without a power of $l_t$.
+For example on the later half, with $\sigma=t-w$, the
+initial-data contribution uses
+\[
+  l_t^{\gamma-2}\int_0^{t/2}
+                  \frac{\sigma\dd\sigma}
+                       {(\sigma+h^2)^{1+\gamma/2}}\le C .
+\]
+This proves the assertion for the two-form, and for $z$ in
+supremum. The same proof works when the time increments of
+the background in the link potential norm are bounded by
+\[
+  C|t-w|^{\gamma/2},\qquad
+  C\sqrt{t-w}\,l_t^{\gamma-1}\quad(t/2\le w\le t)
+\]
+on a piece starting at zero. For the latter bound replace
+$l_t^{\gamma-2}\sigma$ in the preceding integral by
+$l_t^{\gamma-1}\sqrt{\sigma}$, which still gives a uniform
+bound. These are precisely the two bounds on the new potential
+from the mild equation with Hölder initial data. For increments
+across the early half of an interval, compare both terms
+with the initial condition using the integrated estimate
+for $P_1(v)-I$ and the $O(\sqrt v)$ source bound.
+
+We verify that the finite two-form $X$ can replace the
+linear one and that one may restart at a join. Use local
+Hölder norms in the common chart. There,
+\begin{align*}
+ \norm{F(V^b)-F(V)-C_V b}_{C^\gamma}
+                     &\le C\norm b_{C^\gamma}^2 ,\\
+ \norm{(C_{V^c}-C_V)b}_{C^\gamma}
+                     &\le C\norm c_{C^\gamma}\norm b_{C^\gamma}.
+\end{align*}
+Indeed expand the four links. Every coefficient of order at
+least two is bounded in supremum, as two lengths compensate
+the area. For the second estimate take the coefficient linear
+in $t$ in $F((V^c)^{t b})$. In a quadratic coefficient
+replace the undifferentiated links by identities and the
+shifted entries by their values at the common base point.
+The error costs $O(h^\gamma)$ times the displayed products,
+using the bounded potential. The surviving coefficient is
+$[b_i,b_j]$ in the first case and
+$[c_i,b_j]+[b_i,c_j]$ in the second, by expanding a group
+commutator. In particular it is independent of aspect ratios.
+Terms of higher order have an extra $O(h)$ in supremum
+for bounded small inputs. Errors of size $O(h^\gamma)$
+have bounded $\gamma$-seminorm by the minimum separation.
+Finally the change in $z$ is bounded in supremum by the
+change in the potential times the variation. This suffices
+since $P_0\oplus P_2$ preserves the two degrees separately.
+We use no Hölder bound on the new divergence at a jump.
+In particular, for a linear slot with rough data one can
+propagate the supremum up to a longest piece, smooth into
+\eqref{eq:probe} on that piece, and propagate this norm over
+the remaining pieces. If the total time is bounded below
+and there are at most $m$ pieces, the smoothing time is
+at least the total time divided by $m$. This argument
+works with the exponential weights as well.
+
+All smallness arguments just used are valid in the
+complexified algebra, using matrix inverse in place of
+adjoint on group entries and the bilinear extension of the
+real metric. In a complex tube about a real configuration use
+the real local gauges. The inverse series and the power
+series at the identity give the same bounds. The estimates
+on $b,T$ on a sufficiently small ball imply that the
+finite-dimensional analytic ODE extends over the whole
+interval for data in that ball. For a fixed number of
+pieces take a smaller ball. For the $Z$ equation apply the
+linear bound with $W$ as background, using the time estimates
+just proved. Integration of $z(o)$ controls the frame.
+Cauchy's integral formula in the finitely many variation
+parameters proves the Taylor estimates. In particular these
+bounds also apply to continuous pieces joined after some
+subintervals have been replaced by a single value and to
+their one-sided variation derivatives. When the starting
+variation is in~\eqref{eq:probe}, its compensating generator
+$z$ is bounded, which is why the same argument applies after
+a further differentiation.
+
+We justify the kernel assertion. The linear equation has the
+energy bound
+\begin{equation}\label{eq:energyJ}
+ \sup_{0\le v\le t}\norm{Y(v)}_2^2+
+ \int_0^t\norm{\cD Y(v)}_2^2\dd v\le C\norm{Y(0)}_2^2
+\end{equation}
+on the piece, using local gauges for the derivative term.
+Indeed pair with $B_*Y$ in~\eqref{eq:diffsys}, integrate
+the divergence once, and use $2xy\le\eta x^2+y^2/\eta$.
+More explicitly, take cutoffs $\chi_i$ of bounded overlap
+with squares summing to one, and put $f_i=w\chi_i Y$
+in their local frames, with $w=1$ or a positive weight whose
+logarithm has small bounded Lipschitz constant. In the
+equation for $f_i$ write $U_i=w\chi_i T-\cD f_i$ and
+$R_i=w\chi_i R+[\cD^\dagger,w\chi_i]T$. The commutator
+bounds and the summable inverse tails give
+\[
+  \sum_i\norm{U_i}_2^2\le C\norm{wY}_2^2,\qquad
+  \sum_i\norm{R_i}_2^2\le C(\norm{wT}_2^2+\norm{wY}_2^2).
+\]
+For the commutators one can sum first in the cutoff index,
+using $\big(\sum_i|\chi_i(x)-\chi_i(y)|^2\big)^{1/2}
+\le C\min(1,\dist(x,y))$ before summing the exponential
+kernels. Also $\norm{wT}_2^2\le C\sum_i\norm{\cD f_i}_2^2+
+C\norm{wY}_2^2$. Pairing the local equations with $B_*f_i$
+and summing therefore absorbs the derivative terms and
+leaves a multiple of $\sum_i\norm{f_i}_2^2$. Gronwall's
+inequality gives~\eqref{eq:energyJ}.
+On a real background one may equivalently use $B(V)$ for
+the energy. Its difference from $B_*$ in a local frame is
+$O(h A)$, absorbing one derivative, and its time derivative
+is bounded for a true or frozen background. For complex
+perturbations use the fixed Hermitian energy of $B_*$ in
+the local estimates. On an interval of length
+one the $2$ to supremum bound at its right end follows from
+the mild equation as follows. In rescaled units take the
+supremum of $l_t^{3/2}\norm{Y(t)}_\infty$ on a short interval.
+For the sources before $t/2$ use the $2$ to supremum flat
+kernel bounds and~\eqref{eq:energyJ}. After multiplication
+by $l_t^{3/2}$ the bound is
+$C(t/l_t+\sqrt t)\norm{Y(0)}_2$.
+On the later part use the supremum estimate for $T$ started
+at $t/4$, giving $C\sqrt t$ times the chosen supremum.
+Absorb on a short interval. The case $t<h^2$ follows directly
+from the cell masses. This proves the claimed $2$ to supremum
+bound.
+
+For the adjoint, write a covector as $B(V)Y$. The reverse
+equation for $Y$ has the same leading terms. Indeed
+$B(V)L(V)$ is symmetric apart from an operator of order zero
+bounded by $C h\norm{G}_\infty$ with exponential tails.
+The Hessian of $S$ in the exponential chart is symmetric,
+the difference from the right derivative is a bracket times
+$h_e$, and the derivative of $B$ has a factor $h$.
+The damping term is symmetric after multiplication by $B$.
+For example the equation for a covector carried backwards,
+parametrised by the original increasing time $v$, is
+$\partial_v(BY)=L(V)^* B Y$. Thus in reverse time the
+generator on $Y$ is
+\[
+  -L(V)+B^{-1}\big(BL(V)-L(V)^*B+\partial_v B\big).
+\]
+Here $*$ is the cell adjoint with its bilinear extension.
+The derivative of the identification by $B$ is bounded by
+$C h\sup_e (|\partial_v V_e V_e^{-1}|/h_e)$.
+Thus the reverse bounds are the
+same on the continuous histories of the lemma. For varied
+or discontinuous histories this argument requires separate
+bounds on the metric derivative and the changes at joins,
+as in Lemma~\ref{lem:lag}. Split the time into three parts,
+use duality on the first, the $2$ to supremum bound on
+the second and smoothing on the third. Weights of slope
+$c/l_t$ are allowed after scaling to the time radius.
+This proves the kernel assertion and its input version.
+The same proof on a single varied piece gives the weighted
+$1$ to supremum bound over a time bounded below if
+$h$ times the velocity is bounded. Indeed the adjoint
+then has bounded extra order zero terms. Its supremum
+estimate uses only $C|t-w|^{\gamma/2}$ for the potential
+increments, since the last integral in~\eqref{eq:upper}
+in supremum costs at most a constant times
+$\int_0^t \sigma^{-1+\gamma/2}\dd\sigma$ for this part.
+One can therefore apply the weighted energy and $2$ to
+supremum arguments in both directions. The additional
+adjoint regularity used for an insertion is proved below
+in Lemma~\ref{lem:lag}.
+
+For precision about locality in the Taylor estimates, a
+derivative with a direction supported in a remote box has a
+factor $C\exp(-c D)$ at distance $D$. Apply the same mild
+inequalities with increasing exponential weight to the
+difference equation, using the product of the other bounded
+directions. For backgrounds agreeing in a box of radius $D$
+cut off the difference inside the box. Take the cutoff equal
+to one up to radius $3D/4$ and supported up to $7D/8$.
+Use a weight increasing towards the centre, equal to one
+on the margin, for example
+$\exp(c(2D/3-\dist(x,x_0))_+)$ with $x_0$ the centre.
+The initial difference vanishes there for matching data.
+In the interior the sources are those of the difference
+equation, with the same small multiples of the unknowns.
+The extra terms come from the commutators on the margin
+and inverse tails. In comparing different grids extend the
+cutoff equation on one grid. The inverse series agrees
+until the first path leaving the common region, with a
+remaining error $O(h^{-1}e^{-c' D/h})$ times global norms.
+A smaller weight rate absorbs this error. On the margin the
+bounds on $T$ are integrable even for rough data.
+For rough linear data and several pieces, apply the
+weighted supremum comparison up to a longest piece, the
+smoothing comparison there and the probe comparison on
+the rest. This yields $C e^{-c D}$ on the inner half,
+also for different grids. For a fixed number of inputs one
+can use the largest distance to the output, or their sum
+with a smaller exponent.
+
+One variant will be used for held histories. On a time
+interval of length comparable to one, changing the coefficients
+outside a ball of radius $D$ changes the kernel on the
+inner third by $O(\exp(-cD))$, with the output bounds
+above, still relative to cell mass. To retain this
+normalisation, split each evolution at half time. Restrict
+the intermediate sites to the inner half, with exponential
+error by the kernel estimates. Subtract the products,
+changing one half at a time. When the second half changes,
+its input from the first half is bounded even for an
+original unit mass. Use the forward comparison with data
+agreeing on the inner half. When the first half changes,
+apply the reverse comparison to the row from the second
+half. This row is bounded also for evaluation of the
+scaled output differences by the kernel estimates. In both
+comparisons the cutoff argument applies, since the reverse
+equation has the same structure and a change of $B^{-1}$
+outside the agreement region has an exponentially small
+effect in its interior. This argument permits bounded
+time-dependent multiplication terms on the two histories,
+provided their values agree in the same box or have the
+same exponentially small interior differences.
+\end{proof}
+
+
+\subsection{Two consequences for trajectories}
+
+Here are the scale estimates in the form in which they will
+be used. A bound on a component at scale $r$ in the following
+formulae includes its Hölder seminorm after scaling space by
+$r$, when a subscript $\gamma$ is used. On any window of
+radii $[\rho,2\rho]$ with
+$\rho^2\norm F_\infty+\rho^3\norm G_\infty$ bounded by a
+small constant, the last half of the heat interval satisfies
+\begin{align}
+  \rho^2\norm F_{\gamma}
+       &\le C\sup(\rho^2\norm F_\infty+\rho^3\norm G_\infty),
+                   \label{eq:freg}\\
+  \rho^3\norm G_{\gamma}+\rho^4\norm{C_V G}_\gamma
+       &\le C\rho^3\sup\norm G_\infty .\label{eq:greg}
+\end{align}
+In~\eqref{eq:greg} use~\eqref{eq:jg} and Lemma~\ref{lem:interval}.
+A fixed gauge throughout the window is available by integration
+of $G$ from its last time and the strip bound. For~\eqref{eq:freg}
+take a cutoff times $F$ at a single time. Both its exterior
+difference and its weighted codifferential are bounded in
+rescaled units by the right side, by~\eqref{eq:basic2}.
+Use
+\[
+ f=P_2(1)f+
+    \int_0^1\big(C P_1(v)\delta_1 f+
+                          \delta_2 P_3(v)E f\big)\dd v
+\]
+and Lemma~\ref{lem:kernel}. The derivative bound
+$v^{-(1+\gamma)/2}$ is integrable. At radii comparable
+with $a$ the same conclusions use only bounded stencils
+and the inverse series.
+
+In particular suppose, up to radius $R$, that
+\begin{equation}\label{eq:admissible}
+      \rho^2\norm{F(V[\rho])}_\infty\le e,\qquad
+      \rho^3\norm{G(V[\rho])}_\infty\le A_0\rho^\alpha,
+                       \qquad 0<\alpha<1/2 .
+\end{equation}
+All subsequent uses take $e+A_0 R^\alpha$ small. The equation
+$\partial_s F=-C_V G$ and~\eqref{eq:greg} show that
+\begin{equation}\label{eq:sumF}
+ \rho^2\norm{F(V[\rho])}_\infty
+      \le e(\rho/R)^2+C A_0\rho^\alpha .
+\end{equation}
+The same bound with a fixed factor holds for the scaled
+Hölder norm by~\eqref{eq:freg}. In the frame of a fixed
+box of side $D R$ at $R$, the link potential at $\rho$ is at
+most $C_D e/R+C A_0\rho^{\alpha-1}$ by integration of $G$.
+These estimates are summable on successive intervals in the
+units of the interval. We will also use them with an additional
+$e'(\rho/R)^\lambda$, $\lambda>0$, in the force bound, with
+$e'$ sufficiently small. In~\eqref{eq:sumF} one can decrease
+$\lambda$ to be less than two.
+
+\begin{lemma}[Propagation up to a first exit]\label{lem:long}
+Under these last bounds, on any forward subinterval
+$[u,s]$ put $l=\sqrt{s-u+a^2}$. The evolution has the
+forward size and output smoothing bounds of the first
+two parts of Lemma~\ref{lem:interval} on scale $l$.
+In particular its kernel relative to cell mass satisfies
+\[
+  \big|J_{s,u}(\cdot,y)\big|_{V(s),l;\,B(x,l)}
+                   \le C l^{-2} e^{-c\dist(x,y)/l},
+\]
+where the extra subscript restricts the output norm to
+the displayed ball.
+The adjoint has the same size bound. Its output smoothing
+after removal of $B(V(u))$ uses the smaller scale
+$\min(l,\sqrt{u+a^2})$. In particular for a perturbation
+$Y$ at zero, a change of
+the trajectory in moving coordinates at $\rho$ has norm
+\begin{equation}\label{eq:motion}
+       |J_{\rho^2-a^2,0} Y|_{V[\rho],\rho}
+                   \le C\rho\norm Y_\infty .
+\end{equation}
+The accumulated infinitesimal rotation at any vertex through
+that time is at most $C\rho\norm Y_\infty$.
+\end{lemma}
+
+\begin{proof}
+We detail how to avoid a fixed loss on each interval.
+Use final units $R=1$ and local frames fixed at time one.
+Take cutoffs of a large fixed radius $D$. With $l_v$ as in
+the proof above, the order zero errors in the differential
+$\cD$ are bounded by $c_v/l_v$, and the errors in
+\eqref{eq:diffsys} for the linear equation are bounded by
+\[
+ C c_v\big(l_v^{-1}|T|+l_v^{-2}|b|\big),\qquad
+ c_v=C_D e\, l_v+C A_0 R^\alpha l_v^\alpha+
+             C e' l_v^{\min(\lambda,1)/2}+C l_v/D .
+\]
+This follows from~\eqref{eq:sumF} and the potential bound
+following it, with $h|G|$ included. Thus
+$\sup c_v+\int c_v l_v^{-2}\dd v$ is as small as desired
+by choosing $D$ first. For an interval starting later, use
+its own time radius and the same bounds with $l_v$ measured
+from the new start. The old upper bounds decrease when the
+older radius in a negative power is increased.
+
+For the forward supremum estimate let $N$ be the running
+supremum of the solution. On a window starting at $v/4$,
+the one-interval estimate gives $|T(v)|\le C N/l_v$.
+The mild equation for $b$ therefore costs at most
+\[
+ C N \int_0^t c_v(l_{t-v}^{-1}l_v^{-1}+l_v^{-2})\dd v .
+\]
+This is absorbed, including with a unit exponential weight.
+For the reverse equation in covector coordinates use the
+same computation, with
+$|T(v)|\le C N/\min(l_v,l_{t-v})$ obtained on a window
+immediately to the right of $v$. In the integrals starting
+at $w$ the derivative kernel is now $l_{v-w}^{-1}$.
+On $v\ge 2w$ it is bounded by $C/l_v$, and on
+$w<v<2w$ use
+$\int_w^{2w} l_{v-w}^{-1}\dd v\le C l_w$ and the convolution
+of two inverse square roots at a terminal end. This gives
+the same absorption. The time derivative of $B$ has size
+$O(h |G|)$ and is included. These estimates give the weighted
+$1$ to $1$ bound by duality, since the changes between
+vectors and covectors by $B$ and $M$ are bounded in the
+same weights. On the last half of the forward interval
+use Lemma~\ref{lem:interval} for smoothing and the kernel
+bound. In the reverse direction, for regularity at $u$ use
+the last part of the reverse interval, of length
+$\frac14\min(s-u,u+a^2)$. On this part all coefficients
+are bounded in the corresponding units by the hypotheses.
+Use the reverse size bound up to the start of this part,
+then the one-interval estimate. For kernel input regularity,
+start the final part with the pointwise kernel size bound,
+already available by the forward argument since at least
+three quarters of the interval remain towards $s$.
+Integrating the bound for $T$ in the forward direction gives
+the assertion on rotations.
+\end{proof}

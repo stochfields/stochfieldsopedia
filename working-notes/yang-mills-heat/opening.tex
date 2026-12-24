@@ -1,0 +1,257 @@
+\begin{abstract}
+We propose a construction of the three-dimensional
+$\mathrm{SU}(N)$ Yang--Mills measure on a fixed torus
+by continuous observation of the Yang--Mills heat flow.
+A single gauge-invariant signal has squared energy equal,
+up to normalisation, to the change in action. The drift
+of its observation is the unknown integrand in a backward
+stochastic equation. We construct the terminal function
+from finite Wilson integrals, solve the system for a given
+Brownian innovation and recover the orbit from the solution.
+For the short-time estimates we transport integration by
+parts in continuous heat time on the original links.
+Instability excludes concentration at stationary fields.
+A cancellation in the variation of a colour bracket gives
+a distributional initial connection which determines the
+heat orbit. We also obtain a local Gaussian limit.
+\end{abstract}
+
+\tableofcontents
+
+\section{The construction}\label{sec:opening}
+
+At a fixed positive time, Yang--Mills heat flow makes
+transport around a smooth curve meaningful. The problem
+is to construct a law on all these positive-time fields
+from the Wilson weights as the lattice spacing vanishes.
+The heat equation provides a possible observation of the
+unknown field. More precisely, if $A$ denotes a heat
+trajectory and $G=-\partial_s A$ its force, then
+\[
+     \frac{\de}{\de t}\,g^{-2} S(A(s(t)))
+         =\frac12\norm{\frac{2\sqrt{s(t)}}g\,G(A(s(t)))}_2^2,
+                     \qquad s(t)=s_0 e^{-2t}.
+\]
+Thus there is a continuous clock on which the quadratic
+term in a Gaussian likelihood is exactly the change in
+Wilson action. This suggests observing the right-hand
+field with white noise. The unobserved gauge and the
+possible stationary fields require some care in turning
+this suggestion into a construction.
+
+The central equation can be written down before defining
+any continuum probability on connections. Let $I$ be
+cylindrical Brownian motion. Seek an observation $Y$, a
+scalar $H$ and a noise-space valued process $\beta$ with
+\[
+  \dd Y_t=\beta_t\dd t+\dd I_t,\qquad
+  \dd H_t=\tfrac12\norm{\beta_t}^2\dd t+
+                    \ip{\beta_t}{\dd I_t},
+  \qquad Y_0=0,\quad H_0=0,\quad H_T=\log D_T(Y).
+\]
+Here $D_T$ is a scalar function on paths. To compute it,
+project the continuous measurement on finitely many
+deterministic test functions. For its vector $x$ of signal
+coordinates average $\exp(z\cdot x-|x|^2/2)$ over the
+ordinary Wilson integral. Pass to the mesh
+limit at fixed $z$ and then remove the projection on
+Wiener space. Both limits are part of the proof. Only this
+terminal value involves the Wilson integral in the system
+above. The same $\beta$ determines how the path is driven
+and how its log likelihood fluctuates.
+
+There are two ways to organise the measurements. We first
+describe one in a frame at a marked point. This makes
+the vector equations particularly simple. For the
+intrinsic construction on unmarked orbits we integrate
+over all choices of this frame \emph{inside} the signal.
+We integrate tensor powers so that a single choice of
+frame is used throughout each product. The resulting
+direction records the force and its past up to a common
+rotation. Multiplication by the norm of the current
+force, in observation units, restores the action identity.
+For this observation $D_T$ in the preceding display is
+the function $\bar D_T$ of~\eqref{eq:orbitboundary}.
+
+\begin{theorem}[Proposed Wilson limit]\label{th:main}
+Fix $L,g>0$, $N\ge2$ and $s_0>0$. Take the Wilson law
+\eqref{eq:wilson} of mesh $L/n$ on the cubic three-torus.
+The orbit observation~\eqref{eq:orbitobservation} gives
+a well-defined terminal function~\eqref{eq:orbitboundary}
+in $L^1$ of Wiener measure. The forward--backward
+stochastic differential equations~\eqref{eq:orbitFBSDE}
+for the observation, conditional law and log likelihood
+have a unique adapted solution for a given Brownian
+innovation in the class of Theorem~\ref{th:orbit}.
+The initial law is determined by the equations.
+
+The terminal forecasts determine a smooth Yang--Mills
+heat trajectory on $s>0$ up to one time-independent gauge.
+The heat orbits of the finite Wilson fields converge in
+law to this terminal orbit through all integers $n\to\infty$.
+For a common innovation convergence holds in probability
+with all fixed spatial differences and time derivatives
+on compact positive-time intervals in the orbit topology.
+The connection has a temporal trace at zero in
+$\mathcal C^{-1/2-\delta}_{\rm loc}$ for every
+$0<\delta<1/2$. This distributional connection determines
+the trajectory up to smooth gauge. The marked filter
+\eqref{eq:coupled} gives the same orbit law and also
+gives convergence in the fixed frames of
+Section~\ref{sec:record}.
+
+The limiting law obeys~\eqref{eq:continuumW} and the
+sharp local bounds~\eqref{eq:freemom}. On shrinking heat
+balls the rescaled fields have the conditional Gaussian
+limit~\eqref{eq:freeprofile}. The action and the force
+energy have the asymptotics~\eqref{eq:energylimit}.
+\end{theorem}
+
+\paragraph{Scope}
+This is a research draft of a proposed proof. All specialised
+arguments, including the small-time estimates and the
+identification of the cutoff limit, are given below.
+We use standard foundations of real and complex analysis,
+finite-dimensional Lie groups, probability on separable
+metric spaces and Brownian stochastic calculus. The
+conclusion concerns fixed volume. The trace is taken
+in a distribution space. We use no line integral of
+this distribution along a curve. The choice of frame and memory affects the
+coupling to the innovation. After forgetting the mark
+the limiting law is fixed by the Wilson integrals.
+
+The term intrinsic has two precise meanings here. The
+signal in~\eqref{eq:orbitobservation} is defined on a
+gauge orbit, with the point, paths and observation clock
+fixed once and for all. The stochastic
+equation is specified by finite, explicit integrals with a
+proved limiting prescription, without supplying a continuum
+probability law, a posterior formula or a drift functional
+as data. In particular the backward terminal condition
+selects a law. It retains the Wilson prescription at small
+scales. Characterising the same law solely by a continuum
+Dyson--Schwinger identity with no cutoff prescription
+would be a further result.
+
+\subsection{How the argument works}
+
+There are two time variables. The noiseless heat flow goes
+forward in $s$. The observation and its innovation go
+forward in $t$, from coarse to fine. At a fixed mesh the
+conditional means of all static queries solve backward
+martingale equations. Differentiating the likelihood
+gives a further equation in which a derivative of the
+Wilson action and a divergence occur together. Their
+combination is the score in a direction on the links.
+This selection of the prior is indispensable. The
+conditional covariance equation alone accepts every prior.
+
+\paragraph{The force estimate}
+A test of the force at radius $r$ can be pulled back to
+the initial links by a damped heat tangent. A direct
+differentiation of this tangent all the way to mesh size
+creates a trace with many uncontrolled terms. We replace
+a segment of the background by its last value, moving the
+point up to which it is held continuously along the
+segment. Differentiating the held background inserts the
+force once more. Applying the same integration by parts
+to this insertion yields a finite hierarchy of derivatives
+of the terminal test. The additional factor at each such
+application is $g^2 r$. Section~\ref{sec:calculus} gives
+the algebra and Section~\ref{sec:bounds} gives the estimates.
+In particular the terms linear in an earlier coefficient
+are summed on a single held background. The cancellation
+in their vector part uses reflection as well as gauge
+covariance.
+
+A large force now admits a local deformation with an
+estimated Jacobian. A large curvature with small force
+is harder. On magnification such a first failure would
+produce a bounded stationary field on $\R^3$. We give
+an instability proof in Section~\ref{sec:stable} and use
+a finite variation in a negative direction in
+Section~\ref{sec:stop}. This gives an exponentially small
+probability of a first exit, then moments at every positive
+time. The deterministic estimates needed for the argument
+are collected in Sections~\ref{sec:meshes}--\ref{sec:parabolic}.
+
+\paragraph{The likelihood estimate}
+A second application of the transport compares the
+backward terminal functions. On a common compact link
+manifold we differentiate between two ordinary Wilson
+integrals. At one endpoint products of neighbouring
+links give the links of the other grid and the auxiliary
+variables integrate out exactly. There is no block-spin
+recursion, including in the estimates. Each comparison
+starts with two ordinary Wilson actions. The estimates
+transport derivatives by integrals over earlier heat
+times on a fixed set of links. We use discrete meshes
+for the initial prescription and ordinary summation of
+bounds for differences of scalar integrals. Scalar constants cancel upon
+normalisation. Section~\ref{sec:comparison} proves the
+basic comparison. Section~\ref{sec:responses} treats the
+time-dependent change of gauge that occurs when force
+values at different times are measured in a common frame.
+
+\paragraph{The backward condition}
+Sections~\ref{sec:regularity} and~\ref{sec:sharp} derive
+spatial regularity and sharp local sizes on cubic grids.
+Section~\ref{sec:limit} constructs $D_T$ on a common
+Wiener space. Section~\ref{sec:boundary} uses the scalar
+backward equation to identify the observation law and
+then constructs the field as a limit of estimators on that
+path. The loops are all measured at $s_0$. Every finer
+connection is obtained by time integration of the force.
+Section~\ref{sec:coefficients} identifies the forecasts
+and Section~\ref{sec:filter} proves uniqueness and convergence
+for a common innovation. Section~\ref{sec:fluctuations}
+proves a small-scale limit which excludes a deterministic
+unmarked orbit. Section~\ref{sec:profile} identifies the
+space-time limit of all three fields and computes the energy
+of the force measurement.
+
+\paragraph{The two endpoints}
+At heat time zero a product of the potential with the
+curvature is borderline for integration in time.
+Section~\ref{sec:pair} estimates the product by varying
+one force reading in a two-point function.
+Sections~\ref{sec:trace} and~\ref{sec:restart} give the
+trace and the inverse construction, including a continuous
+approximation using the evolving forecasts.
+
+For the unmarked observation, Section~\ref{sec:quotient}
+gives a direct proof from the same estimates. Its input
+for the terminal function consists of the finite comparison
+in Section~\ref{sec:responses} and the compactness in
+Section~\ref{sec:limit}. To recover the orbit at infinite
+observation time it uses the finite-grid fluctuation
+estimate of Section~\ref{sec:fluctuations}. In particular
+one can solve this system without generating a marked
+trajectory. On each fixed grid a deterministic addition
+to the squared amplitude starts only beyond the mesh
+resolution. In the continuum all readings share exactly
+the energy in~\eqref{eq:fullenergy}.
+
+\paragraph{Relation to the other constructions}
+Using a positive-time heat trajectory as the state is in
+the spirit of Cao and Chatterjee~\cite{CC}. The earlier
+draft~\cite{CF} uses successive eliminations of fine links
+in its ultraviolet estimates and also has a continuous
+observation of a connection. We adapt its microscopic
+surface argument and the use of gauge symmetry in local
+estimates. The decomposition of the temporal velocity
+and the problem of restarting from the trace also come
+from~\cite{CF}. Here the bracket estimate uses the
+transported integration by parts. The restart compares
+two solutions by damping only their difference.
+The force channel and the persistent memory
+come from~\cite{HF} and the four-dimensional notes~\cite{HI}.
+Here a single marked root and ordered paths replace the
+random polar frames. The score equation, the two-point
+estimate for the innovation and the question of closing
+the equations at deterministic data originate in~\cite{DS}.
+The finite-dimensional innovations problem for an
+independent signal and noise was treated by Allinger
+and Mitter~\cite{AM}. We give the argument in the
+cylindrical setting used here. No continuum convergence or
+parabolic moment theorem from these references is assumed.

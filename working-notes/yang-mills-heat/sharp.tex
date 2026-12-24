@@ -1,0 +1,272 @@
+\section{Sharp local sizes}\label{sec:sharp}
+
+We return to the ordinary cubic grid. At a fixed location
+the loss $\kappa$ in~\eqref{eq:W} can be removed. This
+will also allow a calculation of the leading energy in the
+force channel.
+
+For an array $D$ write $[D]_{x,r}$ for the supremum of
+its component norms over starting vertices in the ball of
+radius $r$ about a vertex $x$. We use the full square
+defect density $K$ of Section~\ref{sec:regularity}. This
+avoids choosing a logarithm on a rare event. Let $K[r],G[r]$
+denote the arrays at heat time $r^2-a^2$, and use the
+covariant differences in the current field.
+The norms $L^p$ in this section are probability norms.
+The suprema inside them are spatial at a fixed heat time.
+
+\begin{theorem}[Size in one heat ball]\label{th:sharp}
+For $1\le p<\infty$ and integers $j\ge0$, uniformly for
+$a\le r\le r_0$ with $r_0$ sufficiently small,
+\begin{equation}\label{eq:sharp}
+ \sup_x\norm{
+       r^{3/2+j}[\nabla^j K[r]]_{x,r}
+       +r^{5/2+j}[\nabla^j G[r]]_{x,r}}_{L^p}
+                          \le C_{p,j}.
+\end{equation}
+For a spatial supremum over the entire torus the same
+bound holds with the extra factor
+$\sqrt{1+\log(r_0/r)}$. All constants here may depend
+on the fixed coupling and volume.
+\end{theorem}
+
+\subsection{Local averages and the force}
+
+Fix $\alpha=1/4$ and let $E_r$ be the event of
+\eqref{eq:stopping} through $r$. We can use fixed
+multiples of the heat radius in the spatial boxes below.
+Without restricting to $E_r$ the cost of each quantity in
+\eqref{eq:sharp} in a fixed moment is bounded by a fixed
+power of $1/r$. Indeed for $r\ge 2a$ take the supremum
+of $K,G$ over the preceding interval of length $r^2/2$.
+Its moments cost fixed powers of $1/r$ by~\eqref{eq:W}.
+Denote this random supremum by $M$ and use the space unit
+$l=c\min(r,(1+M)^{-1/2})$. Its inverse has moments
+bounded by powers of $1/r$ and $l^2 M\le c^2$.
+If $a/l$ is small,
+\eqref{eq:cubicgain} and the smooth expression for $K$
+in the projected curvature bound the differences by
+powers of $1/l$. The four-link calculation gives the
+same conclusion for $\partial_s K$, using one difference
+of $G$ in its leading term. Otherwise $a^{-1}\le C/l$
+and crude stencils and the link equation suffice, even
+off the chart. For $r<2a$ use crude bounds directly.
+By Hölder's inequality and Theorem~\ref{th:heat}, the
+$L^p$ norm after multiplication by $\mathbf{1}_{E_r^c}$ is
+$O_{p,A}(r^A)$ for every fixed $A$. This applies to
+spatial suprema.
+
+Consider $H$ in~\eqref{eq:localtest} at radius $r$ with
+$p=r$ there and a fixed sampled smooth profile on a box
+of side $C r$. For both signs,~\eqref{eq:jacobian},
+\eqref{eq:cost} and~\eqref{eq:lipH} imply
+\begin{equation}\label{eq:movingtail}
+ \E_{\mu_n}\left[{\bf1}_{E_r}
+            \exp\left(t\,H/\sqrt r\right)\right]
+       \le \exp\left(C(t^2+\sqrt r\,|t|)\right),
+                     \qquad |t|\le c/\sqrt r .
+\end{equation}
+In fact take $\lambda=q_* t\sqrt r$. Along this segment
+the error $O(1)$ in~\eqref{eq:cost} contributes
+$O(|\lambda|)$ to the logarithm in~\eqref{eq:jacobian}.
+Replacing the moving $H$ by its initial value costs
+$O(\lambda^2/r)$ by~\eqref{eq:lipH}. Hence the logarithm
+is at least $t H/\sqrt r-C(t^2+\sqrt r\,|t|)$, and
+the image of $E_r$ has probability at most one. This
+works conditionally on the mark, with constants uniform
+in the mark by compactness and the bounds on the test.
+On $E_r$, $|H|\le C r^\alpha$. Taking $t$ a sufficiently
+small fixed multiple of the desired threshold for
+$H/\sqrt r$, with either sign, gives
+\[
+      \Prob(E_r,\ |H|/\sqrt r>u)\le C e^{-c u^2},
+                              \qquad u\ge0 .
+\]
+Indeed thresholds above $C r^{\alpha-1/2}$ have zero
+probability there, and smaller ones fit the permitted
+range of $t$. Thus the $L^p$ norm on $E_r$ is bounded,
+and that of the maximum over $O(r^{-3})$ such tests is
+at most $C_p\sqrt{1+\log(r_0/r)}$ by integration of the
+union bound. A rescaling of a profile by a bounded constant
+is harmless.
+
+At $r=a$ take a single link, a fixed colour component
+and its negative, using its initial vertex as root and
+mark $I$. For $H$ this gives $a^3$ times that component
+of $G$. No restriction to $E_a$ is needed for
+\eqref{eq:movingtail}. The change is left multiplication
+of the link by $\exp(-\lambda b)$, with $b$ the chosen unit
+colour. It preserves Haar volume, and the derivative of
+$a S$ at zero is $-H$ with uniformly bounded second
+derivative along the segment. The same tail proof uses
+$|H|\le C$ in this case.
+The bounds for $a\le r\le J_0 a$ follow, for any
+fixed $J_0$, by propagating $G$ on an interval of bounded
+length in mesh units. The differentiated link equation
+in these units has coefficients of uniformly bounded
+range and size on the compact groups. Its propagator has
+row entries at most $C_{J_0}\exp(-c\,\dist/a)$ by the
+exponential series with absolute values, since a product
+of length $m$ reaches at most $C m$ steps. Sum the local
+$L^p$ bounds, or use the global maximum in the initial
+bound.
+
+We pass from averages to point values. Put
+\[
+ A(r)=\sup_x\norm{r^{5/2}[G[r]]_{x,r}}_{L^p},\qquad
+ A_*=\sup_{a\le v\le r_0}A(v) .
+\]
+This is finite on a fixed grid. In a ball of radius $3r$
+use an ordered frame based at a central vertex, at the
+time of evaluation. In units $r$, on $E_r$, both the
+supremum and the ordinary $\gamma$-Hölder seminorm of
+$r^3 G[r]$ in this frame are bounded by
+\begin{equation}\label{eq:prevwindow}
+       C\sum_y e^{-c\dist(x,y)/r}\,v^3[G[v]]_{y,v},
+                    \qquad r/2\le v\le 3r/4 ,
+\end{equation}
+provided $r\ge2a$. Here $y$ runs over centres in a
+bounded-overlap cover by balls of radius $v$. Indeed
+$G[r]=J_{r:v}G[v]$ by~\eqref{eq:jg}. In units $r$ the
+time difference is in $[7/16,3/4]$. Each input ball has
+bounded cell volume in these units and $(r/v)^3\le8$.
+Apply the kernel estimate of Lemma~\ref{lem:interval}
+in the output norm, using the strip estimate to pass
+to the ordinary Hölder seminorm. The expression in
+\eqref{eq:prevwindow} divided by $\sqrt r$ has $L^p$ norm
+at most $C A_*$ since $\sqrt{v/r}\le1$ and the exponential
+is summable on this cover. The same bound follows by
+averaging the right side over the whole indicated range
+of $v$.
+
+Take a fixed $\epsilon>0$ small. Cover the unit ball by
+a finite $\epsilon$-net, and at each centre use a smooth
+nonnegative bump supported within $2\epsilon$ and equal
+to one within $\epsilon$. For $r/a\ge J_0(\epsilon)$
+normalise each sampled bump to sum to one in cell masses
+in units $r$. The normalising factors are bounded in
+terms of $\epsilon$. Use it times each colour vector in
+each component, always in the same ordered frame. The
+resulting $H$'s are precisely the sampled averages of
+$r^3 G[r]$ in these components. Testing a point against
+one of them costs at most $C\epsilon^\gamma$ times the
+Hölder seminorm, with $C$ independent of $\epsilon$.
+Take the maximum of the averages before adding the
+error, since a single seminorm controls all comparisons
+in the ball. Consequently
+\[
+                  A(r)\le C_{\epsilon,p}
+                              + C\epsilon^\gamma A_* .
+\]
+This includes the cost on $E_r^c$.
+
+For the whole torus set $w(r)=\sqrt{1+\log(r_0/r)}$ and
+\[
+ A^{\mathrm{all}}(r)=r^{5/2}w(r)^{-1}
+                    \norm{\sup_e|G_e[r]|}_{L^p}.
+\]
+Cover the torus by $O(r^{-3})$ balls and repeat the test
+inside each. The maximum over all $C_\epsilon r^{-3}$
+averages divided by $\sqrt r$ costs $C_{\epsilon,p}w(r)$.
+For the errors bound every $[G[v]]_{y,v}$ by the same
+global maximum before summing the exponential in
+\eqref{eq:prevwindow}. Since $w(v)/w(r)$ is bounded
+there, this yields
+\[
+     A^{\mathrm{all}}(r)\le C_{\epsilon,p}+
+             C\epsilon^\gamma \sup_{a\le v\le r_0}A^{\mathrm{all}}(v).
+\]
+Choose $\epsilon$ so both coefficients of the suprema
+are at most $1/2$, and then fix $J_0(\epsilon)$. The
+mesh estimate covers $r/a\le J_0(\epsilon)$, since
+$w(a)/w(r)\le\sqrt{1+\log J_0(\epsilon)}$ there. Taking
+the suprema and absorbing proves both force bounds.
+
+\subsection{The curvature and its differences}
+
+On $E_v$, the same argument as~\eqref{eq:prevwindow}
+with one output curl gives
+\[
+  \sup_x\norm{{\bf1}_{E_v}[\partial_s K(v^2-a^2)]_{x,v}}_{L^p}
+                                                 \le C_p v^{-7/2}.
+\]
+Indeed $\partial_s F=-C_V G$ for the logarithmic curvature
+and differentiating its exponential to obtain $\partial_s K$
+costs a bounded factor. The kernel estimate costs one more
+power of $1/v$. Near the mesh use the direct first
+difference of $G$ or the differentiated square formula,
+costing $C/a$ on its entries. The global version costs
+the extra logarithmic factor as before. Remove $E_v$ by the
+complement estimate. Integrate in the original temporal
+frame from $r$ up to $r_0$, using $\dd s=2v\dd v$ and
+$B(x,r)\subset B(x,v)$, where $B(x,v)$ is the spatial
+ball. The terminal term at $r_0$ is bounded by
+\eqref{eq:W} and
+\[
+               \int_r^{r_0}2 v^{-5/2}\dd v\le C r^{-3/2}.
+\]
+This proves the assertion for the curvature itself.
+
+To keep the local bounds when taking differences, use
+the pointwise calculation of Section~\ref{sec:regularity}
+in units $r$ on $E_r$. If $r/a$ is bounded use the
+stencils directly on a bounded enlargement. Otherwise
+take $0<\delta<1/8$ fixed and consider the last interval
+of length $\delta$ in units $r$, starting at heat radius
+$v_0=r\sqrt{1-\delta}$. For each of its times use a
+preceding interval of physical length $(r/2)^2$ in
+\eqref{eq:cubicgain}. On the enlarged interval the heat
+radius is at least $r/2$, so $r^2\norm K_\infty\le4e$
+by~\eqref{eq:stopping} and $|P-I|\le|\log P|$ in the
+chart. Thus all covariant differences up to any fixed
+order $m$ are bounded by constants in units $r$ on the
+last interval. Write $u$ for time from its start and put
+\[
+             D(u,x)=\sum_{j=0}^m \frac{u^j}{j!}|U_j(u,x)|^2
+\]
+with $U_j$ in units $r$. The source formulae used in
+\eqref{eq:cubicright} and the pointwise squared norm
+identity give
+\begin{equation}\label{eq:Bernsteinlocal}
+     (\partial_u-\Delta_{a/r})D(u,x)
+                 \le C_m\sum_{\ell}D(u,x+(a/r)\ell)
+\end{equation}
+in rescaled coordinates. The sum uses a fixed finite set
+of integer shifts including zero. Indeed each product in
+the order $j$ source has a factor of order $k\le j$ at
+one of those sites and the other factors are bounded.
+Use $u^j\le u^k$ for $u\le1$ and the squared product
+inequality. As before all positive contributions from
+the weight derivatives cancel.
+
+The scalar generator on the right after moving the
+Laplacian there preserves positivity. Its time-$\delta$
+kernel in cell masses is bounded by
+$C\exp(-c\,\dist(x,y))$ in these units. Indeed the
+finite sum of shifts commutes with the scalar heat
+kernel. Its own exponential has uniformly bounded row
+sums even after weighting by an exponential of the
+distance, by the power series. Use Lemma~\ref{lem:kernel}
+for the other factor. Variation of constants bounds $D$
+by this evolution from $|B|^2$ at the initial time.
+Group into balls of radius $v_0$ in physical units and
+bound the square root of a sum by the sum of the square
+roots. In terms of the centres $y$ of
+a bounded-overlap cover, for a ball centred at $x$ this
+gives
+\[
+ \sup_{\dist(z,x)\le r}\sqrt{D(\delta,z/r)}
+       \le C_m\sum_y e^{-c\dist(x,y)/r}
+                    r^2 [K[v_0]]_{y,v_0}.
+\]
+The vertex $z$ is given in physical units. Each input
+ball has bounded mass in units $r$. On $E_r$ the right
+side has $L^p$ norm at most $C_{p,m}\sqrt r$ by the
+curvature estimate. For the global bound use the row sum
+and the global curvature bound. This proves~\eqref{eq:sharp} on
+$E_r$ by the formula for $G$ and the smooth expression
+for $K$ in $B$, taking $m=j+1$. The product rule for
+the latter always leaves at least one factor carrying
+the small bound, with other factors bounded on $E_r$.
+Removal of the exceptional event proves
+Theorem~\ref{th:sharp}.

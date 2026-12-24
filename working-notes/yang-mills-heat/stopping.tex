@@ -1,0 +1,274 @@
+\section{Concentration of the force and curvature}\label{sec:stop}
+
+Here we use the integration by parts \emph{before} passing
+to a limit. The averaging in a measurement of the force
+is essential. We will apply the identity pointwise to a
+smooth local average and integrate the resulting vector
+field for a short time. This gives a probability estimate
+without differentiating a stopping rule.
+
+\begin{theorem}[Uniform heat bounds]\label{th:heat}
+Take any ordinary grid, smooth slab interpolation or length
+deformation of Section~\ref{sec:meshes}, with its corresponding
+heat equation and probability. Fix $0<\alpha<1/2$. For a
+sufficiently small fixed $e>0$
+there is $r_*>0$ such that, if $a\le R\le r_*$, the following
+bounds hold simultaneously with probability at least
+$1-C\exp(-c R^{-(1-2\alpha)})$.
+\begin{equation}\label{eq:stopping}
+ \rho^2\norm{F(V[\rho])}_\infty\le e,\qquad
+ \rho^3\norm{G(V[\rho])}_\infty\le \rho^\alpha,
+                       \qquad a\le\rho\le R .
+\end{equation}
+The statement includes existence of the short logarithms.
+For each $\kappa>0$, $m<\infty$ positive and $s_1<\infty$
+the random variables
+\begin{equation}\label{eq:W}
+ \sup_{0\le s\le s_1}\left\{
+ (s+a^2)^{3/4+\kappa/2}\max_p
+              \frac{|V_p(s)-I|}{|p|}
+ +(s+a^2)^{5/4+\kappa/2}\norm{G(V(s))}_\infty\right\}
+\end{equation}
+have uniformly bounded $m$th moments.
+\end{theorem}
+
+\subsection{Testing a velocity}
+
+We first establish the deterministic implication
+\begin{equation}\label{eq:gfromF}
+ \rho^2\norm{F(V[\rho])}_\infty\le b(\rho)
+ \quad\Longrightarrow\quad
+ \rho^3\norm{G(V[\rho])}_\infty\le C b(\rho).
+\end{equation}
+Both bounds refer to the full initial interval of radii.
+Here $b$ is continuous, nondecreasing, nonnegative and sufficiently
+small. We may suppose $b>0$ by adding a constant and passing
+to a limit. The constant in~\eqref{eq:gfromF} is uniform.
+At $\rho\le J_0 a$ for any fixed $J_0$ the first variation
+and the inverse bound for $B$ give
+$\norm G_\infty\le C a^{-1}\norm F_\infty$ and hence
+$\rho^3\norm G_\infty\le C J_0 b(\rho)$.
+Otherwise suppose there is a first contact with the right
+side, writing $K>C J_0$ in place of $C$ and taking $K b$
+small. On the preceding window $[\rho/2,\rho]$ use the
+monotonicity of $b$. Equation~\eqref{eq:greg} gives a
+spatial Hölder norm at
+most $C_0 K b(\rho)$ for the force in units $\rho$.
+The constant $C_0$ is independent of $K$. In the local ordered
+frame a colour component in one direction has size at least
+$c K b(\rho)$ with constant sign on a ball of fixed radius
+about the contact. This uses the strip bound and a fixed
+orthonormal basis of the Lie algebra.
+
+Test the scaled first variation against that component times
+a nonnegative smooth bump on this ball, equal to one on the
+half ball. The result is at least $c'K b(\rho)$ in modulus.
+Indeed the test is paired with $B G$. Acting on the bump in
+the local frame, $B$ multiplies it by $w_j^\theta$ in a
+transverse component and by one in the normal component,
+up to an $O(a/\rho)$ error on the enlarged support. This
+uses~\eqref{eq:meanmetric}, the bounded stencil and the
+first differences of the bump. The weights are nonnegative
+and have total cell mass bounded below on the half ball once
+$J_0$ is large. The pairing error is at most
+$C(a/\rho)K b(\rho)$. On the other hand
+differentiating the action gives an upper bound $C b(\rho)$
+since the covariant first differences of the test are bounded.
+For example a normal plaquette contributes its defect times
+the variation of its boundary product, and these two factors
+are bounded by $C(a/\rho)^2 b(\rho)$ and $C(a/\rho)^2$
+in the scaled units. The same estimate follows by telescoping
+for a column and from~\eqref{eq:bridge} for a pin.
+Choose the bump first, then $J_0$, then $K$, and last the
+smallness bound on $b$. This proves~\eqref{eq:gfromF}.
+The same argument at a fixed spatial scale $u$ works up to
+a first contact if the two bounds are already known through
+a preceding interval of length $c u^2$. Translate the
+origin of heat time to apply~\eqref{eq:greg} on that interval,
+with constants depending on $c$. The case of $u/a$ bounded
+uses the direct estimate as before.
+
+\subsection{A finite change of variables}
+
+Fix a centre $o$, a radius $r$, and $p=\delta r\ge a$ for
+a fixed $0<\delta\le1$. In this subsection $p$ denotes a
+radius. In a box of fixed side in units $r$ choose a smooth
+one-form $b^0$ of compact support. On links of $V=V[p]$
+use the sampled profile in the ordered frame from $o$ with
+mark $q$. More explicitly, for the transport $P_{ox}$ along
+the ordered path from $o$ to $x$ put
+\[
+ b_{x,i}=\Ad(P_{ox}^{-1} q)b^0_i((x-o)/r).
+\]
+Use boxes in the cover, with $r$ small so that the specified
+paths fit in a single non-wrapping chart about $o$.
+The profile has dimensionless height. Define
+\begin{equation}\label{eq:localtest}
+ f(V,q;Z)=\ip{B(V)b}{Z}_a,\qquad
+ H=f(V[p],q;G(V[p])),\qquad X=r^{-1}T_p f .
+\end{equation}
+With $\bar S=r S$, the first variation in radius-$r$ units
+is $\D\bar S[b]=r\D S[b/r]=H$. A variation with respect to a
+parameter independent of heat time has velocity multiplied by
+$r$ in these units. The force, which also involves the change
+of time, is multiplied by $r^3$.
+
+Gauge covariance makes $f$ an admissible test. Its analytic
+norm at $p$ is bounded by $C_\delta p^2$ since the paths
+have length $O_\delta(p)$, the support has volume
+$O_\delta(p^3)$ and a unit direction has height at most $1/p$.
+Indeed a complex perturbation of height $\tau/p$ multiplies
+the norm of a transport or its inverse by at most
+$\exp(C_\delta\tau)$. The colour dependence is linear in
+$\Ad(q)$. Theorem~\ref{th:stein} gives
+\begin{align}
+  \mathfrak d X &=r^{-1} H+O_\delta(1),
+                                \label{eq:cost}\\
+  \norm{X-r^{-1}M(U)J_{p:a}^* B(V[p]) b}_\infty
+            &\le C_\delta,\qquad \norm X_\infty\le C_\delta/r .
+                                \label{eq:leadingX}
+\end{align}
+Here a degree $j$ correction to $H$ costs $C_\delta p^j$
+and the error costs $C_\delta p^{K-3}$. A single fixed
+$K\ge7$ suffices throughout this section. All constants for
+the variation may depend on the fixed profile. The smallness
+conditions on the real trajectory in Theorem~\ref{th:stein}
+are independent of the test. Its support and path lengths
+affect the norm and the number of boxes used to bound the
+corrections.
+
+Let $U(\lambda)$ solve the equation with right velocity $-X$
+in the link coordinates, the mark kept fixed. Write
+$\Xi_\lambda$ for this map. The logarithm of its volume
+factor relative to the probability, at a point $U$, is
+\begin{equation}\label{eq:jacobian}
+ \log\frac{\exp(-S(\Xi_\lambda U)/q_*)\,
+                      |\det \D\Xi_\lambda(U)|}
+                    {\exp(-S(U)/q_*)}
+             =q_*^{-1}\int_0^\lambda
+                     \mathfrak d X(U(v))\dd v .
+\end{equation}
+Use the Haar volume for the determinant. Differentiate the
+left side, using the divergence of $-X$, to obtain this
+formula. On the open set where the flow exists through
+$\lambda$ the map is injective by ODE uniqueness. Hence if
+the right side is at least $l$ on a set, its probability
+is at most $\exp(-l)$. We can also integrate the density
+ratio against any nonnegative test of the image.
+
+Here is the domain of this computation. Assume the
+bounds~\eqref{eq:stopping} through $r$, allowing a fixed
+factor in the force bound. For $|\lambda|\le c_\delta$
+on the perturbed trajectory we have, for $a\le\rho\le p$,
+\begin{equation}\label{eq:displacement}
+ \rho^2\norm{F}_\infty+\rho^3\norm{G}_\infty
+ \le C e(\rho/r)^2+C\rho^\alpha+
+                         C_\delta|\lambda|\rho/r .
+\end{equation}
+First impose the larger bound
+\[
+  C_1 e(\rho/r)^2+C_2\rho^\alpha+\epsilon_1\rho/r .
+\]
+On $\rho\le p$ its first and last terms together are at
+most $(C_1 e+\epsilon_1)\rho/p$. Thus the envelope is
+admissible for Lemma~\ref{lem:long} and
+Theorem~\ref{th:stein} if $C_1 e+\epsilon_1$ and
+$C_2 r_*^\alpha$ are small.
+
+To exhibit the moving frame, fix $\rho$ and write $s=\rho^2-a^2$.
+The undamped variation with initial velocity $-X$ equals
+$-J_{s,0}X+d_{V(s)}\xi_s$, where by Section~\ref{sec:parabolic}
+\[
+  \xi_s=-\int_0^s d_{V(v)}^*B(V(v))J_{v,0}X\dd v .
+\]
+Solve $(\partial_\lambda k)k^{-1}=-\xi_s$ at the vertices.
+In the frame $V(s)^k$ the vertical term cancels, leaving
+$-J_{s,0}X$ in that frame. The mark is now $k(o)^{-1}q$.
+One may prescribe $k(0)$ independently at each vertex.
+By~\eqref{eq:motion} and~\eqref{eq:leadingX} the moving
+velocity has probe norm in units $\rho$ at most
+$C_\delta\rho/r$ and $\norm{\xi_s}_\infty\le C_\delta\rho/r$.
+In particular the curvature derivative in these units is
+bounded by $C_\delta\rho/r$.
+
+Integrate this last bound starting from~\eqref{eq:sumF}
+at $\lambda=0$ and use~\eqref{eq:gfromF} for $G$.
+This gives~\eqref{eq:displacement} with constants on the
+first two terms independent of $\delta$ and the profile.
+Choose $C_1,C_2$ larger than these constants, then $e$,
+$\epsilon_1$ and $r_*$ small enough for the envelope, and
+finally $c_\delta$ with $C_\delta c_\delta<\epsilon_1/2$.
+The strict margin prevents exit. At fixed mesh all
+operations are smooth on an open neighbourhood and the
+ODE extends through this interval by compactness.
+
+For use below,
+\begin{equation}\label{eq:lipH}
+                       |\partial_\lambda H|\le C_\delta .
+\end{equation}
+Indeed differentiate the rescaled first variation. At $p$
+the moving velocity has bounded potential and first curl in
+units $r$, and the profile has the same bounds by the strip
+estimate. Differentiating a square once costs $O((a/r)^2)$
+on either direction. A mixed second derivative costs the
+same by the product rule, since it differentiates two
+edge factors or differentiates one exponential twice.
+The energy Hessian is consequently bounded on these tests
+after summing over the box. In a right derivative the
+additional bracket term is bounded by the first variation
+and the velocity bound. The derivative of the profile in
+the moving frame is bounded by the lengths of its paths
+times the velocity, plus the infinitesimal rotation at
+the root. Its pairing with the force is bounded. These
+computations also apply through the fixed range of $B$.
+
+\subsection{The force threshold}
+
+At the initial radius, reaching the curvature threshold
+in~\eqref{eq:stopping}, exceeding it or leaving the logarithm
+chart costs at most $C a^{-3}\exp(-c/a)$ by
+Proposition~\ref{prop:micro}. To test the first failure
+thereafter use geometric radii starting at $a$ with fixed
+ratio $1+\epsilon_0$ close to one. In case of contact with
+one of the two thresholds, the preceding radius $r$ has
+either
+\[
+ r^3\norm{G(V[r])}_\infty\ge c_1 r^\alpha
+ \quad\text{or}\quad
+ r^2\norm{F(V[r])}_\infty\ge c_1 e
+\]
+for a fixed $c_1>0$. Indeed use~\eqref{eq:timeinc} on $G$
+via~\eqref{eq:jg}, on a window starting a fixed fraction
+earlier, in units of the contact radius. The increment
+costs at most $C\sqrt{\epsilon_0}$ times the force threshold.
+For the curvature use $\partial_s F=-C_V G$ and
+\eqref{eq:greg}, taking $r_*^\alpha$ small compared
+with $e$. Near $a$ use the same equations with bounded
+operators in mesh units. If already at $a$ the force
+reaches or exceeds the threshold, retain this case separately
+with $r=p=a$. In this case only the small fixed curvature
+bound is needed.
+
+For a force contact take $p=r$. As in~\eqref{eq:gfromF},
+the Hölder bound from~\eqref{eq:greg} and a bump of fixed
+radius, component and sign give $H\ge c_2 r^\alpha$
+for one of at most $C r^{-3}$ fixed choices. Use a net
+with sufficiently small fixed spacing in units $r$ and the
+ordered frame of each centre, $q=I$. If $r/a$ is bounded,
+use a single link in place of a bump. In fact
+$\norm{B G}_\infty\ge c\norm G_\infty$ by the inverse
+bound, and one cell has mass at least $c r^3$ in this
+case. The single link is a sampled bump on a sufficiently
+small fixed box with root its starting vertex. In the
+separate case $p=r=a$,~\eqref{eq:seedstein} gives
+$X=a^{-1}M B b=a^{-1}b$. This single entry is constant in
+right coordinates and $\Div X=0$. Hence $\mathfrak d X=H/a$
+exactly. Only a fixed number of local terms of $a S$ vary
+under this flow. Their second derivatives are bounded
+uniformly, giving~\eqref{eq:lipH} directly.
+
+For each choice take $\lambda=c_3 r^\alpha$ with $c_3$
+small. By~\eqref{eq:lipH}, $H\ge c_2 r^\alpha/2$ throughout.
+Equations~\eqref{eq:cost} and~\eqref{eq:jacobian} thus give
+a probability at most $\exp(-c_4 r^{2\alpha-1})$ per choice
+for small $r$. It remains to treat the curvature contact.

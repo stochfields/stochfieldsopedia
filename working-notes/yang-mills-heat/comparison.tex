@@ -1,0 +1,898 @@
+\section{Cutoff differentiation on a heat interval}\label{sec:comparison}
+
+The estimates up to this point give compactness. To identify
+a single law we need estimates on the variation of a
+likelihood under changes of mesh. We first give the scalar
+calculation for holonomy tests at one positive heat time.
+One such time, $s_0$, is used in the observation. In
+Section~\ref{sec:responses} we extend the calculation to
+the continuous force channel. For the single-time test
+the damped tangent suffices because vertical variations
+drop out of the scalar.
+
+Fix $\sigma>0$ and finitely many closed rectilinear polygons
+based at the same point. Use a smooth bounded function of
+their matrices invariant under simultaneous conjugation.
+On a grid take the nearest vertices by rounding each
+coordinate consistently and follow the corresponding
+coordinate runs with the indicated windings. The resulting
+test of $V(\sigma)$ is denoted by $P$. The number of runs,
+their lengths and the function are fixed.
+
+\begin{theorem}[Change of cutoff]\label{th:comparison}
+For every $A>0$ the difference of the expectations of $P$
+on the two ordinary grids obtained by doubling, tripling
+or increasing by one the number of intervals in one
+direction is at most
+\begin{equation}\label{eq:compare}
+                    C_{P,A}(1+|\log a|)^{-A}.
+\end{equation}
+The other two directions have bounded aspect ratios as
+in Section~\ref{sec:meshes}.
+\end{theorem}
+
+We first prove the estimate for a differentiable family
+as in~\eqref{eq:interpolate} or the subsequent change of
+lengths, with the polygon labels fixed. Use one reference
+length $a$ throughout the deformation, for instance the
+length of an original normal interval. All cut times in
+the proof are then independent of the parameter. When
+convenient we select labels at the retained vertices. The
+choice at the ends is discussed below.
+
+\subsection{The gain in the differentiated action}
+
+For the proof use $\omega=\gamma/16$. Decreasing it only
+weakens the bounds. All scale estimates in this section
+are uniform in the interpolation parameter.
+
+\begin{lemma}[Smooth tests of the deformation]\label{lem:classical}
+In units $r$, put $h=a/r$. On backgrounds as in
+Section~\ref{sec:jets} the scalar $\dot S$ can be written
+as a sum over boxes of side $r$ with analytic charge at most
+\begin{equation}\label{eq:dotS}
+                     C r^{-1} h^{4\omega}
+\end{equation}
+per box. For a scalar this means a bound on the absolute
+value on the background tube. It includes derivatives along local
+directions whose potential and curl have Hölder exponent
+at least $\gamma/2$ in these units. For the first derivative
+on such a direction the bound gains a factor $b$ if the
+scaled curvature norm of the background is at most $b\le1$.
+For the undifferentiated scalar the gain is $b^2$.
+These last two gains refer to the curvature at the
+argument where the scalar or its derivative is evaluated.
+The uniform charge on a fixed tube uses $b=1$. In
+particular, centring the tube at the trivial field
+does not give a vanishing charge on the tube.
+\end{lemma}
+
+\begin{proof}
+Use complete columns including their two end layers with
+half weights at each end. In the normal part the quadratic
+energies in the transported logarithms agree. The higher
+terms in the normalised action density cost $C h^2|F|^3$,
+with the same bound on a complex tube in the sense of
+analytic estimates. Indeed the normal plaquettes have
+logarithms of size $O(h^2|F|)$ and the correction starts
+at degree three. Transverse energies are two quadratures
+of the same density. On each column their weights sum to
+the same physical length. Comparison by transport to one
+of the end layers costs $C h^{\gamma/2} b^2$ in the density.
+For a first variation the same comparison costs
+$C h^{\gamma/2} b$ by the bounds on $C_V Y$ and the
+derivatives of the short transports. Higher derivatives
+follow either by expanding the four factors or by Cauchy's
+formula. Terms with two differentiated edge factors
+divided by area have uniform Hölder bounds for the same
+reason as the products in~\eqref{eq:diff}. The total
+density in a physical box of side $r$ has the factor
+$r^3 r^{-4}$. In the length interpolation the link
+matrices stay fixed while the energy coefficients change. The exceptional layers occupy an $O(h)$ fraction
+of a box, and off them the relative change is $O(a)$.
+This proves~\eqref{eq:dotS}. The partition into columns
+can be localised with smooth weights on their starting
+positions. It is important to keep the whole signed
+column when doing so.
+\end{proof}
+
+A force from~\eqref{eq:dotS} can be large in supremum.
+The following form of its bound avoids differentiating a
+varying layer weight.
+
+\begin{lemma}[Smoothing the insertion]\label{lem:lag}
+Use a segment as in Lemma~\ref{lem:interval} with bounded
+scaled Hölder curvature, of length in units $r$ between two
+fixed positive constants. Propagate $M(V)\nabla\dot S(V)$ from
+the left to the right by $J$. Then the physical output
+in supremum, and with the scaled first curl, divergence and
+Hölder bounds in~\eqref{eq:probe}, is at most
+\begin{equation}\label{eq:lagsize}
+                    C r^{-3}(a/r)^{2\omega} .
+\end{equation}
+For a source localised to a box as above there is exponential
+decay away from the box. The same estimate applies on the
+held and varied histories in a fixed finite number of
+operations of Section~\ref{sec:freeze}, including derivatives
+of the propagated expression. For a true segment with
+scaled curvature norm at most $b$ at its left end, the
+undifferentiated estimate gains a factor $b$.
+\end{lemma}
+
+\begin{proof}
+Take $r=1$. At an intermediate time separated from both
+ends, pair a point mass with the propagated vector.
+Move the propagator onto the point mass. In covector
+coordinates the input of $\D\dot S$ is
+$Y=M(V)J^* e_x$ with $e_x$ of unit mass. By
+Lemma~\ref{lem:interval} and its adjoint proof this has
+bounded local direction norms and exponential tails.
+Lemma~\ref{lem:classical} gives the assertion there.
+Propagation over the remaining part gives the output
+norm. With units restored the functional on a direction
+of height $1/r$ has size $r^{-1}$ in a box of volume
+$r^3$, hence the force has height $r^{-3}$.
+
+We detail the use of this argument under the partial
+derivatives in~\eqref{eq:floor}. The backgrounds then
+have a bounded number of pieces. In moving coordinates
+their potentials have the increments proved after
+\eqref{eq:timeinc}. In each open piece $h$ times the
+velocity is bounded. For the original history this follows
+from the hypothesis. On passing from $V$ to $W=V^b$, the
+new bound is at most the old one times a constant plus
+$C h\norm{\partial_v b}_\infty$. This last quantity is
+bounded by~\eqref{eq:diffsys} since the first differences
+cost $C/h$, the two-form and divergence are bounded and
+the extra rotation is bounded. A held part has zero
+velocity. Thus the metric derivative in the reverse
+equation is bounded throughout each open piece.
+
+Put $\beta=\gamma/2$. In reverse time use just the
+increment $C|t-w|^{\gamma/2}$ for the potential throughout
+the piece. The contribution of this increment to the
+$C^\beta$ estimate of the last integral in~\eqref{eq:upper}
+is integrable, bounded near zero by
+$C\sigma^{-1-\beta/2+\gamma/2}$, $\sigma=t-w$.
+This gives the required adjoint smoothing on a piece of
+length bounded below. To continue with data in
+\eqref{eq:probe} of exponent $\beta$, use
+$O(l_t^\beta)$ for $U(t)-U(0)$ after normalising the input
+norm. Indeed the initial heat term changes by $O(t^{\beta/2})$
+and the mild sources by $O(\sqrt t)$. For $w\ge t/2$ the
+increment from the initial data costs
+$C(t-w)l_t^{\beta-2}$ by~\eqref{eq:timeinc}. In the
+difference integral this gives at most
+\[
+ C l_t^{\beta-2}\int_0^{t/2}
+     \sigma(\sigma+h^2)^{-1-\beta/2}\dd\sigma\le C.
+\]
+The remaining terms are bounded as in the forward proof.
+The constants are independent of the intervening short
+lengths.
+
+Across a jump, in reverse order, continuity of the
+covector replaces $Y$ by
+\[
+   B_-^{-1}B_+Y=Y+B_-^{-1}(B_+-B_-)Y.
+\]
+The last operator is $O(h)$ on weighted suprema by
+\eqref{eq:basic1} in a common frame. This applies also
+if a source uses the other one-sided value at its initial
+endpoint. In propagating from a point mass first control
+weighted mass by duality with the forward supremum bound.
+Choose a longest piece in the part being reversed. On
+that piece use the $1$ to supremum bound of
+Lemma~\ref{lem:interval} on one half and the preceding
+smoothing on the other. At later jumps propagate the first
+summand in the probe norm with exponent $\beta$ by the
+join estimate. Propagate the second in weighted supremum,
+including all further changes of coordinates. The number
+of jumps is bounded, so the final error is $O(h)$ in this
+norm. In forward propagation from the intermediate time
+one also uses a longest piece for smoothing, which gives
+the stated output exponent $\gamma$.
+For the slab deformation the crude $L^1$ norm of the
+differentiated action gradient on a unit box is
+$C(1+h^{\gamma-1})$. Indeed the varying quadratic
+transverse weight in the curl adjoint is differenced only
+transversely, where the curvature increment is
+$O(h^\gamma)$, and the differentiated cubic remainder
+costs $O(h)$. For the length change the corresponding bound is
+$O(1)$ by the fraction $O(h)$ of exceptional sites.
+Localising by smooth column weights adds $O(1)$.
+Thus the split-off error costs at most $C h^\gamma$.
+The estimates are uniform on the smaller complex tubes
+since changes of the held direction are constant in time
+on the held piece and moving rotations have bounded
+generators. Exponential decay for a remote source follows
+by using the weighted estimates above. For two histories
+agreeing on a ball of radius $D$, the crude comparison
+for a source inside the inner third is $C h^{-1}e^{-cD}$
+in the output probe norm there. The stencil bounds the
+source in supremum by $C/h$ and only the inverse tails
+can cross the margin. Apply the forward comparison of
+Lemma~\ref{lem:interval} to these rough data. Cauchy's
+formula on the full propagated expression
+gives the differentiated estimates for a fixed number of
+operations.
+\end{proof}
+
+\subsection{A scalar expansion on the original manifold}
+
+We give the bookkeeping with cutoffs postponed. Fix a final
+radius $R$ and a smooth scalar $P_R$ at that radius, gauge
+invariant. It may be the result of subsequent heat evolution.
+Write $P_v=P_R\circ\Phi_{s_R-v}$ for $0\le v\le s_R$,
+$s_R=R^2-a^2$, and write $P_{[r]}=P_{s_r}$.
+For any radius $p$ set $p_-=\max(a,p/D_0)$. We work
+with an insertion stopping a little short of the test time.
+All the divergences below act on a single Wilson integral
+on the original links. Define
+\begin{equation}\label{eq:insertion}
+ \mathcal I(P_R)=\dot S(U)P_0(U)
+       +q_*\int_0^{s_{R_-}}\D P_v(V(v))[\dot G(V(v))]\dd v .
+\end{equation}
+The upper limit leaves a positive heat interval for
+smoothing when $R>a$. The
+positive sign comes from differentiating the negative
+velocity in~\eqref{eq:phimesh} and multiplying the derivative
+of the expectation by $-q_*$. Since the terminal scalar is
+invariant, its differential after a heat interval can be
+evaluated on $J$ because the discarded variation is vertical.
+
+For a scalar $P$ let $[P]_{r,m}$ be the maximum of the
+operator norms of its jets through order $m$ at $V[r]$
+on directions in the unit ball of the sum norm, including
+the value. The following identity is a finite order one.
+As in~\eqref{eq:coefficient} use the temperature as a formal
+variable in the operators, with the actual coefficients of
+$P_R$ kept fixed.
+
+\begin{proposition}[Scalar transport]\label{prop:scalar}
+Take $a\le R\le R_0$ with the smallness and trajectory
+hypotheses of Theorem~\ref{th:stein} through $R$. At any
+fixed order $k\ge1$ there are numbers $c_i$
+independent of $P_R$, scalar differential operators $A_{R,i}$
+and vector fields $U_{R,i}$ linear in the test such that,
+coefficient by coefficient through degree $k$,
+\begin{equation}\label{eq:scalar}
+    \mathcal I(P_R)=
+        \mathfrak d\left(\sum_{i=0}^k q_*^i U_{R,i}P_R\right)
+       +\sum_{i=0}^k q_*^i
+                    \big(c_i P_0(U)+(A_{R,i}P_R)(V[R])\big) .
+\end{equation}
+The charge of the terms in $A_{R,i}$ per box of side $R$
+is bounded by
+\begin{equation}\label{eq:scalarbound}
+                C_i R^{i-1}(a/R)^\omega ,
+\end{equation}
+on jets through order $i$. More precisely one can use
+centres at vertices $x$ with the additional factor
+$\kappa_R(x)$ in the bound at $x$. These held coefficients
+satisfy the analytic estimates and exponential locality
+of Section~\ref{sec:jets} on the background tubes. It
+suffices here to compare fields on the same grid at fixed
+parameter. In particular the bound on the
+whole volume is $C_i R^{i-4}(a/R)^\omega[P_R]_{R,i}$.
+For $i\ge1$ we have
+\begin{equation}\label{eq:ubound}
+           \norm{U_{R,i}P_R}_\infty
+                    \le C_i R^{i-1}(1+|\log a|)[P_R]_{R,i}.
+\end{equation}
+At degree zero a bound by $C a^{-1}(1+|\log a|)[P_R]_{R,0}$
+suffices. The construction is consistent as $k$ increases
+for the same kernel~\eqref{eq:delay}. The statement concerns an open
+neighbourhood of the trajectories in question, with $R_0$
+sufficiently small for the fixed orders used.
+\end{proposition}
+
+\begin{proof}
+We give the integral equation underlying this identity.
+Write $\mathcal I_R$ for~\eqref{eq:insertion} with its
+upper radius indicated. For any earlier radius $\rho$
+in~\eqref{eq:delay},
+\begin{equation}\label{eq:cutint}
+ \mathcal I_R(P_R)=\mathcal I_\rho(P_{[\rho]})
+        +q_*\int_{s_{\rho_-}}^{s_{R_-}}
+              \D P_v(V(v))[\dot G(V(v))]\dd v .
+\end{equation}
+Use $\mathcal K_R$ on the right after making the
+substitutions below. Start at the mesh with $\dot S P_0$.
+In the first term take the formula at $\rho$ and retain
+the divergence fields evaluated on $P_{[\rho]}$ and all
+the constants. In the remaining scalar terms write
+$r=\rho$, $R'=R$ and expand $A_{r,i}P_{[r]}$ in jets
+at $R'$ using $P_{[r]}=P_{[R']}\circ\Phi_{s_{R'}-s_r}$.
+Apply~\eqref{eq:raise}. Its second term is evaluated by
+the force identity at $r$. Continue exactly as in the
+finite recursion~\eqref{eq:Trec} to the requested degree.
+More precisely, for a contribution $A$ of degree $i$
+on the segment, write $f=\Psi A$. Record $\#A$ at its
+output and $T_r^{[j]} f$ in the vector at degree $i+j$
+for $0\le j\le k-i$. The scalar contributions still to
+process on this segment are $M_{r,j} f$ of degrees $i+j$
+for $1\le j\le k-i$. Indeed put $T_j=T_r^{[j]} f$
+for this calculation. We have $\D S[T_0]=f(V[r];G(V[r]))$
+and $\Div T_{j-1}=\D S[T_j]+M_{r,j}f$ by
+\eqref{eq:coefficient}. Thus, modulo terms of degree $>k$,
+\[
+ q_*^i A=q_*^i\#A
+ +\mathfrak d\left(\sum_{j=0}^{k-i}q_*^{i+j}T_r^{[j]}f\right)
+ +\sum_{j=1}^{k-i}q_*^{i+j}M_{r,j}f .
+\]
+This recursion terminates at the stated degree on each
+segment. A later segment acts only on its incoming scalar
+terms. We keep the terminal jets as formal slots, so the
+coefficients do not depend on the terminal test. In
+particular, $\Psi$ holds the last jets fixed when taking
+the derivative in~\eqref{eq:floor}. The subsequent
+$M_{r,j}$ and $T_r^{[j]}$ differentiate the whole test,
+adding at most $j$ derivatives of the terminal scalar.
+These are the fixed jet identities of
+Section~\ref{sec:finiteorder}. Smoothness of the terminal
+scalar suffices.
+
+We specify the centres. At scale $p$ use the partition of
+Section~\ref{sec:jets}, writing its weight at a column
+base $z$ as $w_{p,x}(z)$. It is supported within $C p$
+of $x$, with derivatives of each fixed order in units $p$
+bounded by $C\kappa_p(x)$. Set
+\[
+  \dot S_{p,x}=\sum_{\mathcal C}
+       w_{p,x}(z_{\mathcal C})\dot S_{\mathcal C},
+  \qquad \sum_x\dot S_{p,x}=\dot S,
+\]
+where $\dot S_{\mathcal C}$ is the derivative of a
+\emph{complete} column as in Lemma~\ref{lem:classical}.
+The partition is applied after parameter differentiation.
+At degree zero the sum of the held coefficients is
+$\dot S(V[R'])$ at every output. Regroup it there as
+$\sum_x\dot S_{R',x}(V[R'])$, so~\eqref{eq:dotS} applies
+at the new scale. Each such coefficient vanishes at the
+identity.
+
+At positive degree subtract in the zeroth jet at each
+centre the value of its scalar coefficient at the
+identity, adding it to $c_i$. The undifferentiated
+terminal test always evaluates to $P_0(U)$ on the true
+trajectory. A subtracted constant therefore has no
+descendants. The subtraction preserves locality, and
+its repetition on a previously subtracted coefficient
+leaves it unchanged. Keep all colour contractions together,
+including the complete orthonormal colour sum at a link
+in the mesh divergence. By covariance of the operations
+in Section~\ref{sec:freeze}, each zeroth jet coefficient
+is then invariant separately and each one-slot coefficient
+is covariant. The partition depends only on the grid.
+
+For the second term of~\eqref{eq:cutint} use
+\eqref{eq:velocitydot}. Here take $r=\rho_-$, $r'=R_-$
+and $R'=R$. If $r=r'$ there is no integral to handle.
+Otherwise $D_0\le R'/r\le D_0^3$,
+$s_{R'}-s_{r'}\ge (1-D_0^{-2})(R')^2$ and the
+integration interval has length at most $C_{D_0}r^2$.
+For the $M\nabla\dot S$
+term the coefficient of $\D P_{[R']}$ before freezing is
+\begin{equation}\label{eq:sourceJ}
+    \int_{s_r}^{s_{r'}} J_{s_{R'},v} M(V(v))\nabla\dot S(V(v))\dd v .
+\end{equation}
+Use $\dot S_{r,x}$ in~\eqref{eq:sourceJ} and sum over $x$.
+For each centre, in the norm of directions about $x$,
+Lemma~\ref{lem:lag} gives the bound
+\[
+       C\kappa_r(x)\, r\cdot r^2\cdot r^{-3}
+                        (a/r)^{2\omega}.
+\]
+The three factors of $r$ come from the units of the
+direction, the integration time and the height in
+\eqref{eq:lagsize}. The last propagation has a fixed
+positive duration in these units even at $v=s_{r'}$.
+The bound holds on the variation circles for the
+substitutions, including the holds, and hence for the
+differentiated coefficients. This gives a degree one
+source on the whole segment from $r$ to $R'$. Use
+\eqref{eq:raise} and the same recursion on this segment.
+
+For the other term use
+$G(V(v))=J_{v,s_r}G(V[r])$. Thus at $r$ we have a
+linear force test
+\begin{equation}\label{eq:metricterm}
+  Y\longmapsto
+     \int_{s_r}^{s_{r'}}\D P_{[R']}
+       [J_{s_{R'},v} H(V(v))J_{v,s_r}Y]\dd v .
+\end{equation}
+It costs $C r^2$ on a unit direction, apart from the
+terminal jet. The possibly oscillating matrix $H$ is
+bounded with exponential tails and the last propagation
+smooths over a fixed interval. To estimate derivatives,
+start after $H$ with bounded data in the linear slot and
+use the output estimates away from the start. The primary
+chart variation still has bounded probe norm.
+Apply the force identity at $r$ \emph{before} holding any
+history. Both insertions transform covariantly under
+time-dependent changes of frame in~\eqref{eq:nestedframe}.
+At time $v$ the two adjacent propagators use the same
+frame. The matrix $H$ intertwines its action and
+$M\nabla\dot S$ transforms as a tangent. For the test $f$
+in~\eqref{eq:metricterm}, enter
+$T_r^{[j]}f$ in the vector at degree $1+j$, $j\ge0$, and
+apply the segment recursion to $M_{r,j}f$ at degree $1+j$,
+$j\ge1$. The first scalar coefficient has degree two and
+charge $C r$ before any use of cancellation. In this
+calculation the test starts with one terminal derivative,
+and $M_{r,j}$ can add at most $j$ more. Thus the jet order
+never exceeds the degree, as for the other sources.
+
+In fact~\eqref{eq:metricterm} gains a factor
+$(a/r)^{2\omega}$. Work in units $r$, put $h=a/r$ and
+take a unit input about $y$. Write $X=J_{v,s_r}Y$,
+and let $e_z$ be a point mass at a link $z$ at the
+midpoint $w$ of the last propagation. Then
+\[
+   \ip{e_z}{J_{w,v} H X}_a
+       =\ip{D}{B H X}_a,\qquad
+   D=M(V(v))J_{w,v}^*e_z .
+\]
+Here the pairing and mass use scaled units. The first
+entry $D$ has the $\gamma/2$-Hölder bound of the adjoint
+proof of Lemma~\ref{lem:lag}, up to an $O(h)$ error in
+supremum. The other input $X$ is Hölder up to its starting
+time. These bounds carry exponentials about $z$ and $y$,
+respectively.
+
+In the slab interpolation $B H=-\dot B$. In a local
+frame $\dot B-\dot B_*=O(h)$. Replace both entries on each
+period, enlarged by the stencil, by constants for each
+component. The remaining pairing with $-\dot B_*$ is
+zero by the mass-weighted mean in~\eqref{eq:meanmetric}.
+In the sum of the errors the density is bounded by
+$C h^{\gamma/2}$ times the two local exponentials.
+An exceptional slab enlarged by the stencil
+occupies an $O(h)$ fraction of a unit box. In the length
+change the matrix is $O(a)$ away from the same layers.
+Summing gives $C h^{2\omega}e^{-c\dist(z,y)}$ in these
+units, and the remaining propagation gives the output
+direction norm. This proof uses cancellation only after
+inserting the metric of the adjoint.
+
+The argument applies on the variation circles as well.
+After contraction with the order $j$ force tensor at $y$,
+all added terminal directions are centred at $y$ by
+Lemma~\ref{lem:ops}. Thus the charge there at degree $1+j$
+is bounded by $C\kappa_r(y) r^{j-2} r^2 h^{2\omega}$.
+On a true trajectory one can also use $G(V(v))$ directly
+in place of $X$, omitting the input exponential. The
+physical output then has height at most $C r^{-3}h^{2\omega}$
+times the scaled Hölder norm of $G$ at $v$.
+
+We first check locality for the two new sources. In
+units $r$, two histories agreeing up to distance $d$
+from the centre give a crude difference estimate
+$C h^{-1}e^{-c d}$ on the inner box, in addition to the
+centre weight and the dimensional factors. For
+\eqref{eq:sourceJ} use the localised gradient estimate
+of Lemma~\ref{lem:lag}. For~\eqref{eq:metricterm} compare
+the two propagations and the intervening bounded matrix
+by Lemma~\ref{lem:interval} and the inverse tails.
+The same comparisons apply to the finite variations
+by the last part of the proof of Lemma~\ref{lem:ops}.
+Using both size bounds gives
+\[
+  \min(h^{2\omega},h^{-1}e^{-c d})
+       \le h^\omega e^{-c\omega d/(1+2\omega)} .
+\]
+This retains $h^\omega$ in the locality estimate before
+further substitutions.
+
+Induct in positive degree and at each degree in decreasing
+jet order $n$. Choose $0<\xi<1-\omega$ in
+\eqref{eq:scalarpower}. In a substitution involving an
+old scalar of degree $i$ and a force coefficient of
+degree $j\ge1$, Lemma~\ref{lem:ops} gives at the new
+centre $y$ the bound
+\[
+   C\kappa_r(y)\, r^{i-1}(a/r)^\omega\, r^2 r^{j-2}
+       =C\kappa_r(y)\,r^{i+j-1}(a/r)^\omega .
+\]
+Indeed the held derivative on the old tensor at $x$
+retains its $\kappa_r(x)$ and gains
+$e^{-c\dist(x,y)/r}$, summable in $x$ with this weight.
+This also applies at $i=0$ by~\eqref{eq:dotS}.
+A contribution from a higher jet of the same degree is
+bounded on this one segment by the inner induction.
+All scale ratios here are bounded, so the two new
+sources and these contributions have the asserted
+bound at their output scale, uniformly under $\mathcal K_R$.
+
+Expand the remaining diagonal by~\eqref{eq:listsum}.
+All the intermediate held arguments are the same final
+field. For a source at $p$ and $\lambda=p/R$, there are
+$n$ propagated directions. Relative to the target weight
+without the mesh gain the factor in~\eqref{eq:diag} is now
+\[
+ \frac{\kappa_p(x)p^{i-1}\lambda^{2n}}
+      {\kappa_R(x) R^{i-1}}=\lambda^{i-4+2n}.
+\]
+This uses the kernel estimate for a separated interval.
+For bounded $R/p$ use the one-interval bound with a
+fixed constant. At $n=0$, $i\ge1$, the subtraction and
+\eqref{eq:scalarpower} increase the exponent to $i-\xi$.
+At $n=1$ the ordinary vector bound gives $i-\xi$ also.
+Here one adds the complete one-slot density before taking
+its norm. At scale $p$ its height for a per-box charge $B_p$
+is at most $C B_p/p$. At $R$ one may first use the factor
+$(p/R)^{2-\xi}$ on the held field, then apply the smoothing
+bound and cut the resulting vector into $R$-boxes, for
+a charge $C R (B_p/p)(p/R)^{2-\xi}$ per box.
+For $n\ge2$ the exponent is already at least $i$. Thus it
+exceeds $\omega$ in all three cases. This sums the factor
+$(a/p)^\omega$ at the source radius $p$ to
+$C(a/R)^\omega$. The proof of locality after summation
+is the one following~\eqref{eq:diag}. In retaining
+locality one interpolates with the crude bound retaining
+the source factor $(a/p)^\omega$. The worst crude exponent at
+$i\ge 1$ is $-3$, while the improved one is at least
+$1-\xi$. Thus an interpolation weight
+$0<\zeta<(1-\xi-\omega)/(4-\xi)$ on the crude estimate
+still leaves an exponent greater than $\omega$.
+This proves~\eqref{eq:scalarbound}. It also bounds
+the constants. At radius $p$ only the new sources in
+the zeroth jet contribute to the subtraction. Summing
+their values at the identity over the volume costs at
+most $C_i p^{i-4}(a/p)^\omega$. Thus $c_0=0$ and
+$|c_i|\le C_i(1+|\log a|)\max(1,a^{i-4})$ for $i\ge1$
+by the length bound for each list.
+
+For the vectors, a degree $i$ scalar of charge $C r^{i-1}$
+produces a test of charge $C r^{i+1}$ on a unit direction
+after summing the centres against its exponential.
+In estimating $T_r^{[j]}$ use the fixed jet form of
+\eqref{eq:finiteT}. The cost in supremum is bounded by
+$C r^{i+j-1}$ times the norm of the terminal jets through
+order $i+j$. The same calculation for~\eqref{eq:metricterm}
+uses $i=1$. At degree zero no derivative falls on the test.
+In these estimates one can bound the pulled-back jet of
+any fixed order $m$ at a smaller radius by
+$C_m[P_R]_{R,m}$. To see this,
+compose the successive moving chart maps about the fixed
+true trajectory. The new input is the previous relative
+logarithm, with all earlier rotations already applied
+to the perturbed trajectory. For real data one can do
+this by equivariance under a time-independent rotation
+at each restart. The ball inclusion proved
+for~\eqref{eq:Gammabound} maps a fixed input ball into the
+fixed terminal ball, independently of the number of intervals.
+For a short first interval from $a$ use the smaller input
+radius there. For an arbitrary pair of radii one may
+split the duration into segments with radius ratios in
+$[D_0,D_0^2]$, with a single bounded-ratio estimate when
+the whole ratio is less than $D_0$.
+For real perturbations, gauge invariance gives equality
+of the pulled-back test with the test of this last chart
+map. Differentiate this equality at zero. Cauchy's formula
+bounds all fixed derivatives of the composed chart map,
+so the ordinary chain rule gives the asserted jet bound.
+At degree $l\ge1$ use $r^{l-1}\le R^{l-1}$, and at
+degree zero use $r^{-1}\le a^{-1}$. Each list has
+$O(1+|\log a|)$ entries with a bounded number of
+substitutions per entry at the chosen order. Summing
+under the probability weights gives~\eqref{eq:ubound}.
+The recursions within one segment increase degree at
+strict descendants and substitution of the earlier
+$\mathcal I_\rho$ in~\eqref{eq:cutint} reaches the mesh
+after finitely many integrations. The old coefficients of
+a given degree do not change as $k$ increases. This proves the
+proposition.
+\end{proof}
+
+The two polynomials in~\eqref{eq:scalar} can differ
+only at degree $k+1$.
+Indeed the left side has degree at most one, and on the
+right the term of degree $k+1$ is
+$-q_*^{k+1}\Div(U_{R,k}P_R)$. Add its opposite to the
+right side to get an equality. Since $k\ge1$, comparing
+coefficients one order further gives
+\begin{equation}\label{eq:lastdiv}
+       \Div(U_{R,k}P_R)=
+       \D S[U_{R,k+1}P_R]+c_{k+1}P_0+
+                              A_{R,k+1}P_R .
+\end{equation}
+A constant times $P_0$ will cancel exactly
+in a normalised comparison. This device permits using
+only finitely many derivatives of smooth cutoffs.
+
+
+\subsection{Cutoffs for the differentiable comparison}
+
+We now specify the scalar in~\eqref{eq:insertion}. The
+cutoffs in this argument concern only the proof of the
+comparison. They are removed at the two ends of the
+deformation. Write
+\[
+ \begin{aligned}
+  \alpha&=1/4,\quad \eta=1/16,\quad m=32,\quad
+                d_0=\eta+3/(2m)<1/4,\\
+  R&=a^\beta,\qquad b_0=(1+|\log a|)^{-1/32}.
+ \end{aligned}
+\]
+Take $0<\beta<\omega/40$, with a fixed choice of physical
+length unit. All assertions below are for sufficiently small
+$a$, so $a\ll R\ll b_0$ and $b_0^2\ll\sigma$.
+Choose $k$ with $\beta((1-d_0)(k+1)-1)>5$ and take
+$K>k+1$ in the force identities. With this finite list
+of orders fixed, choose $D_0$ sufficiently large in the
+linear estimates, then take the tube radii, $\tau$ and
+$R_0$ sufficiently small. The same averaging kernel is
+used for all the coefficients, including the last
+divergence. Factors bounded by any fixed power of
+$1+|\log a|$ times
+$\exp(C b_0^{-8})$ are $a^{-o(1)}$. Constants in such
+factors may depend on the fixed number of derivatives.
+
+First use a smooth factor $\chi$ on the original manifold
+requiring
+\begin{equation}\label{eq:early}
+        u^2\norm{F(V[u])}_\infty\le c_0' u^\eta,\qquad a\le u\le R ,
+\end{equation}
+where $c_0'$ is a small fixed constant. Take a smooth
+function $\vartheta$ with values in $[0,1]$, equal to one
+near zero, positive on $[0,1)$ and zero on $[1,\infty)$.
+Divide $[0,s_R]$ into $\lceil s_R a^{-10}\rceil$ equal
+intervals. At their endpoints $s=s_u$, including zero, use
+the product over all faces $p$ of
+\[
+  \vartheta\left(
+     \frac{|V_p(s)-I|^2}{(c_2 |p| u^{\eta-2})^2}\right)
+\]
+and multiply over the times. This gives~\eqref{eq:early}
+on the support of $\chi$ for small enough $c_2$,
+with $\chi=1$ on a smaller such set. Indeed
+$|\partial_s V_p|\le C a^{-2}$ and the smallest allowed
+defect is at least $c a^2$. The relative variation of
+$|p|u^{\eta-2}$ on one time step is $O(a^{10}/a^2)$.
+The constant $c_2$ allows also for the comparison of
+the defect and the logarithm. The bound
+\eqref{eq:gfromF} gives $u^3\norm{G(V[u])}_\infty\le
+C c_0'u^\eta$ through $R$. Hence the hypothesis of
+Proposition~\ref{prop:scalar} holds with exponent $\eta$
+in~\eqref{eq:admissible} for all sufficiently small $a$.
+The exponent $\alpha=1/4$ will be used in the probability
+estimate. On the support all first derivatives of $\chi$ in the links
+and the parameter are bounded by a fixed power of $1/a$.
+For the link derivative use Lemma~\ref{lem:long} since
+each factor is invariant. For the parameter derivative
+use~\eqref{eq:velocitydot}, the crude differentiated
+velocity bound $C a^{-3}$, and the same damped propagation.
+The area in the denominator has bounded relative derivative,
+and the numbers of times and faces grow only polynomially.
+Outside the support the derivatives vanish.
+For any sufficiently small $b$ with $a\le b$, the good
+event of~\eqref{eq:stopping} through $\sqrt b$ gives
+\[
+  u^2\norm{F(V[u])}_\infty
+      \le e\,u^2/b+C u^\alpha\le C' u^\alpha,
+                        \qquad a\le u\le b ,
+\]
+by~\eqref{eq:sumF}. Taking $b=R$ gives a strict margin
+for the region where $\chi=1$ since $\alpha>\eta$.
+Consequently the probability that $\chi\ne1$, or that a
+derivative is nonzero, is at most
+$C\exp(-c R^{-1/4})$, uniformly in the parameter.
+
+The next factor is a smooth function of $V[R]$.
+Use geometrically spaced radii $u$ including $R$ and $b_0$,
+with ratio close to one. At each such time take a net of centres
+with spacing $\epsilon' u$ and squares of side $\epsilon'' u$
+in the three coordinate planes at these centres. The
+positive constants are sufficiently small, fixed below.
+Use the same vertex labels for the entire deformation.
+This is possible since every vertex moves by at most
+$C a$ in physical space. At each radius multiply by
+$\vartheta(Z_u)$, where
+\begin{equation}\label{eq:late}
+             Z_u=\sum_{\rm squares}
+                   \left(\frac{|V_{\rm square}-I|}{b_1 u^\eta}
+                                                          \right)^{2m}.
+\end{equation}
+Here $b_1>0$ is fixed. Denote the product by $\psi$.
+It is enough to use rectangles with the prescribed lengths
+up to $O(a)$. On the support of $\chi\psi$ we can ensure
+$u^2\norm F_\infty\le u^\eta$ for $R\le u\le b_0$.
+Indeed up to a first contact,~\eqref{eq:gfromF},
+\eqref{eq:freg} and~\eqref{eq:greg} give
+\[
+  u^2 \norm{F}_{\gamma}+u^4\norm{C_V G}_\infty
+                                      \le C u^\eta
+\]
+on the final part of the preceding window, using units
+$u$ for the Hölder seminorm. By $\partial_s F=-C_V G$,
+going back to the preceding test radius with ratio at most
+$1+\delta$
+costs $C\delta u^\eta$ in scaled supremum. Moving to a
+nearby centre costs $C(\epsilon')^\gamma u^\eta$.
+For small fixed $\delta,\epsilon'$ the norm in the
+contact plane there is still at least half its value
+at contact. At that time the face density changes by
+at most $C(\epsilon'')^\gamma u^\eta$ in the
+local frame in units $u$. Conjugate the faces of the test
+square by coordinate paths and multiply, cancelling the
+interior links row by row. The total quadratic error in
+the product is $O((\epsilon'')^4 u^{2\eta})$. Thus one
+square has defect at least $c(\epsilon'')^2 u^\eta$.
+Choose $\epsilon''$ small, then $b_1$ smaller. Use the
+margin in~\eqref{eq:early} for the first time.
+The argument applies also on the supports of the derivatives
+of the product. On the other hand on the good event up to
+$b_0^{1/2}$ from~\eqref{eq:stopping} each $Z_u$ is at
+most $C u^{2m(\alpha-\eta)-3}$ by~\eqref{eq:sumF}.
+Consequently removal of $\psi$ in a bounded expectation
+costs less than any inverse power of $1+|\log a|$.
+
+Put $P_R=\psi P$, interpreting $P$ by evolving from $V[R]$.
+On $\supp\chi$ its jets satisfy, for every fixed $j$,
+\begin{equation}\label{eq:jetcost}
+              [P_R]_{R,j}\le a^{-o(1)} R^{-d_0 j}.
+\end{equation}
+Here are details. On the support already described use the
+sum-norm chart propagation of~\eqref{eq:Gammabound} up to
+$b_0$, truncating the last interval at any specified test
+time. A bounded ratio at the end costs a bounded constant.
+At a fixed time one change of frame conjugates all loop
+matrices at a common root by the same matrix. Both the
+test of their tuple and each squared defect in~\eqref{eq:late}
+are invariant. Thus for real perturbations we may evaluate
+the grouped tests in moving coordinates at their respective
+times. A bounded chart variation in the units of a square
+changes its product analytically with a uniform bound, by
+its scaled length.
+From $s_{b_0}$ to $\sigma$ use~\eqref{eq:continuation} at
+$b_0$. Indeed the deterministic hypotheses through $b_0$
+hold with exponent $\eta/2$ in~\eqref{eq:stopping} since
+$u^3\norm G_\infty\le C u^\eta$ there. Taking a small
+fixed multiple of $b_0^4$ as spatial unit, the number
+of intervals of the corresponding heat length is
+$O_\sigma(b_0^{-8})$.
+On each, by Lemma~\ref{lem:interval}, a chart variation on
+a small ball increases by at most a fixed factor in the
+supremum of the local probe norms. Here the norms for
+the difference of the two curvatures can equivalently be
+used in place of the first curl in~\eqref{eq:probe}, by
+\eqref{eq:diff} and the Hölder product bound. At each
+restart use the current relative logarithm and the current
+frame, so there is no derivative of a transition gauge.
+An initial radius $\exp(-C b_0^{-8})$ therefore suffices,
+including the change of spatial units. The fixed polygon
+products cost at most $\exp(C_P b_0^{-4})$ on the resulting
+tube. This gives bounds $a^{-o(1)}$ on their fixed jets
+by Cauchy's formula, or by applying it first to the
+matrices and then differentiating the smooth test.
+
+For~\eqref{eq:late} a term in the $j$th derivative with
+$k\le\min(j,2m)$ differentiated factors costs, by Hölder
+on the sum of at most $C u^{-3}$ squares,
+\[
+           C_j u^{-\eta k} (C u^{-3})^{k/(2m)}
+                                     Z_u^{1-k/(2m)}
+\]
+on $Z_u\le1$. The colour components are finite in number.
+The chain and product rules introduce at most a fixed power
+of the number of radii. These estimates prove~\eqref{eq:jetcost}
+including the case where some factor vanishes identically
+near the argument.
+
+\subsection{The end of the differentiated time integral}
+
+We check explicitly that the part left out of
+\eqref{eq:insertion} tends to zero. At each time $t$ of a
+loop in $\psi P$ the contribution to the differentiated
+field from times $v\ge s_{R_-}$, modulo a vertical
+variation, is
+\begin{equation}\label{eq:delayed}
+                  -\int_{s_{R_-}}^t J_{t,v}\dot G(V(v))\dd v .
+\end{equation}
+On the support in question, at every such $v$ the fields
+have bounded scaled curvature, force and Hölder bounds
+on scale $R_-$, by~\eqref{eq:freg}, \eqref{eq:greg} and
+\eqref{eq:continuation}. Here we apply the window estimates
+after a time translation, on a preceding interval of length
+$c R_-^2$. The support bounds give the needed smallness up
+to $b_0$, and $R_-\ll b_0^4$ supplies it thereafter.
+For $l=\sqrt{t-v+a^2}\le R_-$,
+Lemma~\ref{lem:lag} gives the bound
+$C l^{-3}(l/R_-)^2(a/l)^{2\omega}$ for the first term
+of~\eqref{eq:velocitydot}. The estimate following
+\eqref{eq:metricterm} gives at most the same bound for the
+second, with $(l/R_-)^3$ instead of $(l/R_-)^2$.
+For $l$ comparable to $a$ the crude stencil bound
+$C a^{-1} R_-^{-2}$ suffices. If $l>R_-$ use the first
+interval of length comparable with $R_-^2$ for the gain
+and propagate in supremum to $t$, costing at most
+$a^{-o(1)}$ by Lemma~\ref{lem:long} followed by the
+continuation intervals. The integral on the short part
+is bounded, using $\dd v=-2l\dd l$, by
+\[
+  C R_-^{-2}a^{2\omega}\int_a^{R_-} l^{-2\omega}\dd l
+             \le C R_-^{-1}(a/R_-)^{2\omega}.
+\]
+Here $2\omega<1$. Since the long part has bounded
+duration, the entire expression~\eqref{eq:delayed}
+is at most $a^{-o(1)}C R^{-3}(a/R)^{2\omega}$.
+Differentiating a loop costs only its length times this
+supremum. Even charging $C R^{-3-\eta}$ for all the squares
+at a radius, the omitted part is
+$O(a^{-o(1)} R^{-7}(a/R)^{2\omega})$. All the tests
+used fixed link labels. In particular there is no term
+from differentiating a rounding operation.
+
+\subsection{Normalisation and the endpoints}
+
+Differentiate $\E_\mu[\chi P_0]$ at fixed mesh and multiply
+by $-q_*$. Differentiation under the finite integral is
+justified by smoothness and compactness. Up to the negligible
+terms estimated above, the result is
+\begin{equation}\label{eq:comparisoncov}
+          \E_\mu[\chi\,\mathcal I(P_R)]
+                   -\E_\mu[\dot S]\E_\mu[\chi P_0] .
+\end{equation}
+Indeed differentiating a future heat test gives the
+variation-of-constants formula~\eqref{eq:delayed} with
+lower endpoint zero, with the appropriate differential at
+the test. Grouping the earlier terms gives exactly
+\eqref{eq:insertion}. The derivative of $\chi$ has
+stretched exponentially small expectation.
+
+Use~\eqref{eq:scalar} through the chosen degree $k$.
+For a divergence use
+\eqref{eq:ibp} on $\chi$. This only costs a polynomial in
+$1/a$ times the probability of the early transition, by
+\eqref{eq:ubound}, \eqref{eq:jetcost} and the cutoff
+derivative bound. One may extend the vector fields smoothly
+from a neighbourhood of the support of $\chi$, as all
+statements concern a fixed finite grid. The last term
+\eqref{eq:lastdiv} other than the constant has bound
+\[
+ C_k a^{-o(1)}
+       \big(a^{-3} R^{k-d_0(k+1)}
+             +(a/R)^\omega R^{k+1-4-d_0(k+1)}\big) .
+\]
+This tends to zero at a power rate. The scalar corrections
+of lower degrees together are bounded by
+$C_k a^{-o(1)}(a/R)^\omega R^{-4}$.
+Indeed $R^{(1-d_0)i}\le1$ at every degree $i\ge0$.
+The two powers of $a$ controlling this last bound and
+the omitted time integral are respectively
+$\omega(1-\beta)-4\beta$ and
+$2\omega(1-\beta)-7\beta$, both positive.
+All remaining terms in $\E_\mu[\chi\,\mathcal I(P_R)]$
+give $c\,\E_\mu[\chi P_0]$, where
+$c=\sum_{i=0}^{k+1}q_*^i c_i$ includes the constant
+from~\eqref{eq:lastdiv}. Apply the same formula to the
+terminal test one, retaining just $\chi$.
+It gives $c\,\E_\mu\chi=\E_\mu[\chi\dot S]+O(a^{c'})$
+for a $c'>0$. Since $\dot S=O(a^{-4})$ globally and
+$\E_\mu(1-\chi)$ is stretched exponentially small, this
+identifies $c=\E_\mu\dot S+O(a^{c'})$, decreasing $c'$
+if necessary. This cancels the last term of
+\eqref{eq:comparisoncov}. The bound is uniform on the
+parameter interval. Integrate and remove $\chi,\psi$ at the
+two ends.
+
+At the blended end the projected heat equation agrees
+exactly with the coarse one as long as all columns stay
+in the chart. The probability of leaving before $\sigma$
+is $O_A((1+|\log a|)^{-A})$ for each $A>0$. On the good
+event up to $b_0$ use~\eqref{eq:sumF} for
+radii up to $b_0$, and~\eqref{eq:continuation} thereafter.
+The maximum plaquette defect for the early part is
+$O(a^2/b_0^2+a^\alpha)$ and for the later part
+$O(a^2 b_0^{-8})$. Telescoping controls the column products.
+The marginal comparison after Proposition~\ref{prop:micro}
+therefore permits using the ordinary coarse law. A polygon
+on retained links is exactly the product on the subdivided
+runs. Rounding the polygon differently at any end moves
+each run through a strip of area $O_P(a)$, with the
+connecting paths cancelling at consecutive endpoints.
+The base point changes by simultaneous conjugation. The
+expectation of the resulting error is $O_P(a)$ by
+\eqref{eq:W}. This proves Theorem~\ref{th:comparison}.

@@ -1,0 +1,593 @@
+\section{Solving from the trace}\label{sec:restart}
+
+For the trajectories constructed here, the trace loses
+no information about the orbit. We prove this with a
+gauge correction applied to the difference from a known
+trajectory. In a periodic frame we compare the potential
+at time $s$ with the ordinary heat smoothing of its trace
+at that same time. Their difference tends to zero in
+a stronger norm than is available for the trace itself.
+
+\begin{theorem}[Recovery at the initial boundary]\label{th:restart}
+There is a class of smooth temporal heat trajectories,
+invariant under fixed smooth changes of spatial frame,
+which contains almost every trajectory of
+Theorem~\ref{th:filter}. In this class two trajectories
+with the same trace in the same frame agree. Thus the
+trace orbit under smooth gauges determines the heat
+orbit. On the cover the trace data include the smooth
+period transitions.
+
+In a smooth periodic frame let $P_v=e^{v\Delta}$ be the
+componentwise ordinary heat semigroup. Starting with the
+smooth connections $P_\epsilon\mathfrak A$, solve the
+ordinary temporal Yang--Mills heat equation. For each
+fixed finite time bound these solutions exist up to that
+time for all sufficiently small $\epsilon>0$. They
+converge to the original trajectory smoothly on compact
+positive-time intervals up to one time-independent smooth
+gauge for each $\epsilon$. These gauges can be chosen
+to converge uniformly to identity, and to fix the
+original mark at $o$ if desired.
+For some deterministic $\delta>0$ the two errors are
+$O(\epsilon^\delta)$. We measure the fields in each fixed
+$C^m$ norm on a compact positive-time cylinder and
+the gauges in supremum norm. The constants may
+depend on the trajectory and the chosen smooth frame.
+\end{theorem}
+
+\subsection{Periodic representatives and heat norms}
+
+By Lemma~\ref{lem:trajectories} the smooth transitions
+give a Hermitian bundle with trivialised determinant.
+Write $T_k$ for the matrix of translation by $L k$ on
+the cover. To trivialise these transitions we seek a
+frame $h$ satisfying
+\[
+                        h(x+Lk)=T_k(x)^{-1}h(x)
+\]
+for all $k$. Then $A(x+Lk)=(A^{T_k})(x)$ makes $A^h$
+periodic for the whole path and its trace. We give a construction that
+also supplies a measurable choice.
+In a rank $m\ge2$ subbundle take a finite
+list of smooth sections spanning every fibre, by local
+frames and bump functions on a finite cover. Take a
+linear combination with independent complex standard
+Gaussian coefficients. At any point its covariance has
+a uniform positive lower bound by compactness, so the
+probability of norm below $b$ is at most $C b^{2m}$.
+In the local frames the supremum of the first derivatives
+is almost surely finite. On the event this supremum is
+at most $M$, a zero gives a value of size at most $C M b$
+on a $b$-net of at most $C b^{-3}$ points. Use a smaller
+cover within the frame domains. The union bound tends
+to zero at fixed $M$, and then one increases $M$.
+This proves existence of a smooth unit section, by
+normalising a nowhere vanishing section. Apply this to
+its orthogonal complement until one dimension remains.
+The prescribed determinant fixes the last section.
+For measurability, fix a finite cover with prescribed
+local lifts to the covering space. Use bump sections of
+the coordinate frames on the lifts, transported on overlaps
+by the given transitions. At each subsequent step project
+them onto the complement of the chosen unit sections.
+Take the first list in an enumeration of rational complex
+coefficients giving a strictly positive minimum of the
+norm, which exists by approximation on the compact base.
+This test is measurable since the infimum can be taken
+over a fixed countable dense set. Normalising and taking
+orthogonal complements are smooth operations on each
+such branch. One may multiply $h$ on the right by
+$h(o)^{-1}$ to keep the original frame at $o$.
+
+We work in such a periodic frame. For any fixed smooth
+change of frame $h$, write $\omega=h^{-1}\de h$ and
+$F^h=h^{-1}F h$. The two terms in~\eqref{eq:NL} obey
+\[
+ \begin{aligned}
+   L_i^h&=h^{-1}L_i h-\sum_j[\omega_j,F^h_{ji}],\\
+   N_i^h&=h^{-1}N_i h+\sum_j[\omega_j,F^h_{ji}].
+ \end{aligned}
+\]
+The extra terms have integrable suprema near zero by
+\eqref{eq:continuumW}. Multiplication by smooth matrices
+is locally bounded in~\eqref{eq:negtest}. Thus the
+integrability bounds used below persist in the new frame
+path by path. For a periodic field its lift on one period
+with a unit margin suffices to evaluate the periodic
+norms.
+
+For $0<\sigma<1$, the periodic version of
+\eqref{eq:negtest} on the torus is equivalent to
+\begin{equation}\label{eq:heatnorm}
+             \sup_{0<v\le1} v^{\sigma/2}\norm{P_v f}_\infty .
+\end{equation}
+We use periodic lifts in testing. Partition the Gaussian
+kernel on the cover into smooth pieces supported in
+balls of radius $\sqrt v$, by translating and rescaling
+a fixed smooth partition of unity of bounded overlap.
+On each piece, the size and $\sqrt v$ times the gradient
+are at most $C v^{-3/2}\exp(-c d^2/v)$, where $d$ is
+the distance of the ball centre from the centre of the
+Gaussian. Each pairing therefore costs at most the test
+norm times $C v^{-\sigma/2}\exp(-c d^2/v)$. The sum
+of the exponentials is bounded uniformly in $v$.
+This bounds~\eqref{eq:heatnorm}. Conversely test
+$f=P_{l^2}f-\int_0^{l^2}\Delta P_v f\dd v$ on a test
+of size $l$. With~\eqref{eq:heatnorm} at most one,
+the first term costs $C l^{-\sigma}$. In the second
+move one derivative onto the test and estimate
+$\norm{\nabla P_v f}_\infty\le C v^{-(1+\sigma)/2}$
+by splitting the heat time in half. The cost is at most
+\[
+           C l^{-1}\int_0^{l^2} v^{-(1+\sigma)/2}\dd v
+                                      \le C_\sigma l^{-\sigma}.
+\]
+These estimates hold first on smooth fields and then
+on their completion. Since translations preserve the
+periodic test norm, averaging them gives a contraction
+$P_v$ in this norm. Strong continuity at zero follows
+by density of smooth functions in the completion.
+We write $\norm{\cdot}_{-\sigma}$ for this periodic
+norm.
+
+Let $\mathsf P$ be the orthogonal projection onto
+gradients of functions on the torus. It kills constants
+and co-closed forms. At each nonzero frequency its
+symbol is $k k^\top/|k|^2$. The formula
+\[
+           \mathsf P P_v f
+             =\int_v^\infty \de\de^* P_w f\dd w
+\]
+shows that $\mathsf P$ is bounded in this same negative
+norm. Up to time one the integrand is bounded by
+$C w^{-1-\sigma/2}\norm f_{-\sigma}$ using the two
+derivatives of the Gaussian kernel. For larger times
+use $P_{1/2}f$ as input and the absolutely convergent
+Fourier series of the differentiated heat kernel,
+exponentially decaying because its constant mode vanishes.
+
+\subsection{Approximation in a stronger norm}
+
+In this section put $\alpha=17/32$ and $\sigma=1/8$.
+On every finite interval $(0,S]$ we have the following
+bounds with a finite path-dependent constant,
+\begin{equation}\label{eq:pathrestart}
+   \norm{A(s)}_\infty\le C s^{-\alpha/2},\qquad
+   \norm{\partial A(s)}_\infty+\norm{F(s)}_\infty
+                              \le C s^{-(1+\alpha)/2}.
+\end{equation}
+The first estimate follows by integration of
+\eqref{eq:continuumW}, which gives also the curvature
+bound. For the derivative, first observe
+\[
+                       \norm{D G(s)}_\infty
+                               \le C s^{-(3+\alpha)/2}
+\]
+with $D$ the covariant derivative. Use the compact sets
+in Lemma~\ref{lem:trajectories} constructed with
+$\kappa=1/32$. The grid bound~\eqref{eq:W} at this
+exponent holds uniformly on each defining family up
+to a time greater than $S$. On the interval $[s/2,s]$
+it gives $s\norm K_\infty\le C s^{(1-\alpha)/2}$.
+For small $s$ apply~\eqref{eq:cubicgain} with space
+unit $\sqrt{s/2}$ when $a$ is small enough relative to
+$\sqrt s$. Taking $m=1$ gives
+\[
+           (s/2)^2\norm{\nabla G(s)}_\infty
+                                  \le C s^{(1-\alpha)/2}.
+\]
+On each such compact set of continuum limits the bound
+passes to every positive $s$ along the sequence giving
+the record. Its constant is independent of $s$ near
+zero, and away from zero use smoothness. These compact
+sets exhaust the law up to null sets. In a periodic frame
+$\partial G$ differs from $D G$ by a bracket of $A$
+with $G$, which costs at most $C s^{-1-\alpha}$.
+Since $\alpha<1$, integration of $\partial_s A=-G$
+from a fixed positive time gives~\eqref{eq:pathrestart}.
+
+Take $\theta=\theta(1,1/16)>0$ from
+\eqref{eq:tracebounds} and put
+$\delta=\min(1/32,\theta/4)$. On every bounded box
+$D_1$ we have almost surely
+\begin{equation}\label{eq:weightrestart}
+   J_{D_1}=\int_0^1 s^{-\delta}
+      \big(\norm{L(s)}_{-3/4;D_1}
+          +\norm{N(s)}_{-1/16;D_1}\big)\dd s<\infty .
+\end{equation}
+Indeed, in the original frame the expected norms near
+zero are bounded by $C s^{-7/8}\ell(\sqrt s)^C$ and
+$C s^{-1+\theta/2}$ by~\eqref{eq:tracebounds} with
+$r=\sqrt s$. Both are integrable with this extra weight.
+After a fixed smooth change of frame use the transformation
+formulae above and~\eqref{eq:pathrestart}, since
+$(1+\alpha)/2+\delta<1$. These arguments hold on a
+single event by taking a countable exhaustion in boxes.
+Only finiteness of the integral is used after changing
+frame.
+
+We claim the stronger approximation
+\begin{equation}\label{eq:discrepancy}
+            \norm{A(s)-P_s\mathfrak A}_{-\sigma}
+                                       \le C s^\delta
+                            \qquad(0<s\le1).
+\end{equation}
+For the longitudinal part apply $\mathsf P$ to
+\eqref{eq:trace}. Since $\mathsf P L=0$ we have
+\[
+              \mathsf P A(s)
+                 =\mathsf P A(t)-\int_s^t\mathsf P N(v)\dd v,
+                              \qquad 0<s<t .
+\]
+By~\eqref{eq:weightrestart} this has a limit in
+$\mathcal C^{-\sigma/2}$ and the error there is at most
+$C s^\delta$. The limit is $\mathsf P\mathfrak A$ by
+convergence in $\mathcal C^{-3/4}$ and boundedness of
+the projection in this weaker space. To compare it
+with its smoothing use
+\[
+     \norm{(I-P_s)f}_{-\sigma}\le
+            C s^{\sigma/4}\norm f_{-\sigma/2} .
+\]
+Indeed, in~\eqref{eq:heatnorm} at $v\le s$ use
+$\norm{P_v(I-P_s)f}_\infty\le
+C v^{-\sigma/4}\norm f_{-\sigma/2}$. At $v>s$ use
+$\int_0^s\norm{\Delta P_{v+w}f}_\infty\dd w\le
+C s v^{-1-\sigma/4}\norm f_{-\sigma/2}$. As
+$\sigma/4=1/32\ge\delta$, the longitudinal part of
+\eqref{eq:discrepancy} follows.
+
+For the remaining part, expand the ordinary derivative
+of the curvature in \eqref{eq:NL}. With
+$\mathcal B(A)_{ji}=[A_j,A_i]$, we have
+\[
+   \partial_s A=-\de^*\de A-\de^*\mathcal B(A)+N .
+\]
+On the complement of the gradients $-\de^*\de=\Delta$.
+Consequently
+\[
+ (I-\mathsf P)(A(s)-P_s\mathfrak A)=
+       \int_0^s P_{s-v}
+             \big(-\de^*\mathcal B(A(v))+(I-\mathsf P)N(v)\big)
+                                      \dd v .
+\]
+Use the smooth equation first with a positive lower
+endpoint. Its initial term tends to the one stated
+by convergence of the trace in $\mathcal C^{-3/4}$
+and positive-time smoothing. The $N$ term is bounded
+in $\mathcal C^{-\sigma}$ by $C s^\delta$ using
+\eqref{eq:weightrestart}, boundedness of the projection
+and contraction of the heat semigroup. The other
+term costs at most
+\[
+   C\int_0^s (s-v)^{-(1-\sigma)/2} v^{-\alpha}\dd v
+                       \le C' s^{(1+\sigma)/2-\alpha} .
+\]
+Indeed, splitting off the heat test at $v$ gives
+\[
+ v^{\sigma/2}\norm{P_v\de^*P_t f}_\infty\le
+    C v^{\sigma/2}(v+t)^{-1/2}\norm f_\infty
+         \le C t^{-(1-\sigma)/2}\norm f_\infty .
+\]
+The remaining scalar integral converges at both ends
+and $(1+\sigma)/2-\alpha=1/32$.
+This proves~\eqref{eq:discrepancy}.
+
+\subsection{Damping only the difference}
+
+Here $t$ denotes elapsed heat time. Write
+$A_\epsilon(t)=A(t+\epsilon)$ for a shift of the
+known solution. For any smooth initial perturbation
+$b_0$ consider
+\begin{equation}\label{eq:relativedamp}
+ \begin{aligned}
+ \partial_t b&=-G(A_\epsilon+b)+G(A_\epsilon)
+                         -\de_{A_\epsilon+b}\de^* b,\\
+ b(0)&=b_0 .
+ \end{aligned}
+\end{equation}
+The divergence in the last term is the ordinary one
+with the sign of the adjoint. We prove that on $[0,S]$,
+uniformly for $0<\epsilon<1$ and sufficiently small
+$\norm{b_0}_{-\sigma}$, there is a smooth solution
+satisfying
+\begin{equation}\label{eq:dampbound}
+       \sup_{0<t\le S} t^{\sigma/2}
+          \big(\norm{b(t)}_\infty+\sqrt t\,\norm{\partial b(t)}_\infty\big)
+                          \le C_S\norm{b_0}_{-\sigma}.
+\end{equation}
+For each derivative order, on each compact interval of
+positive times the corresponding norm of the solution
+is at most a constant times $\norm{b_0}_{-\sigma}$,
+again uniformly in $\epsilon$.
+
+For the proof put $B=A_\epsilon+b$,
+$C_{ji}=[(A_\epsilon)_j,b_i]+[b_j,(A_\epsilon)_i]+[b_j,b_i]$
+and
+$E_{ji}=\partial_j b_i-\partial_i b_j+C_{ji}$.
+Then $E_{ji}=F_{ji}(B)-F_{ji}(A_\epsilon)$. The
+ordinary divergence of $E$ has second-order part
+$\Delta b_i-\partial_i\sum_j\partial_j b_j$.
+Since $\de^* b=-\sum_j\partial_j b_j$, the added term
+in~\eqref{eq:relativedamp} cancels the last derivatives.
+We obtain $\partial_t b=\Delta b+\mathcal R(t,b)$ with
+\[
+ \mathcal R_i(t,b)=\sum_j\big(
+       \partial_j C_{ji}+[b_j,F_{ji}(A_\epsilon)]
+                       +[B_j,E_{ji}]+[B_i,\partial_j b_j]\big).
+\]
+In particular only first derivatives appear here.
+For $T\le\min(1,S)$ denote the left side of
+\eqref{eq:dampbound} on $(0,T]$ by $\norm b_T$.
+On the unit ball,
+\[
+   \norm{\mathcal R(t,b)-\mathcal R(t,b')}_\infty
+        \le C t^{-(1+\alpha+\sigma)/2}\norm{b-b'}_T .
+\]
+Indeed a differentiated background costs
+$C t^{-(1+\alpha)/2}$ and a differentiated difference
+costs $t^{-(1+\sigma)/2}\norm{b-b'}_T$. A product of
+three undifferentiated factors with one difference
+costs at most $C t^{-(2\alpha+\sigma)/2}\norm{b-b'}_T$,
+which suffices since $\sigma<\alpha<1$. The constants
+in~\eqref{eq:pathrestart} apply also to $A_\epsilon$
+with $t$ in place of $t+\epsilon$ and an enlarged time
+bound.
+
+Use the mild equation
+\[
+             b(t)=P_t b_0+\int_0^t P_{t-v}\mathcal R(v,b(v))\dd v
+\]
+on the Banach space of functions continuous in $C^1$
+for positive times with finite weighted norm. The
+linear part costs $C\norm{b_0}_{-\sigma}$ by
+\eqref{eq:heatnorm} and one kernel derivative after
+splitting the time in half. The integral has Lipschitz
+bound $C T^{(1-\alpha)/2}$ on the unit ball since
+\[
+ \sup_{t\le T}t^{\sigma/2}
+ \int_0^t\big(1+\sqrt{t/(t-v)}\big)v^{-(1+\alpha+\sigma)/2}\dd v
+                            \le C T^{(1-\alpha)/2}
+\]
+by $(1+\alpha+\sigma)/2=53/64<1$. Choose $T>0$ to
+make the Lipschitz bound less than $1/2$. As
+$\mathcal R(t,0)=0$, for $C\norm{b_0}_{-\sigma}\le1/2$
+the map preserves the unit ball and contraction
+gives~\eqref{eq:dampbound} on this interval.
+On $[T/2,S]$ the background has bounded derivatives
+of all orders uniformly in $\epsilon$. Continue the same
+mild equation from $T$ in the ordinary supremum $C^1$
+norm on intervals of fixed short length $l$, with
+Lipschitz constant $C(l+\sqrt l)$ on the unit ball.
+A finite number suffices. Decrease the allowed initial
+norm to cover the finite product of the bounds.
+This gives~\eqref{eq:dampbound}.
+
+We detail the regularity argument. For each fixed
+$\epsilon,b_0$ the data are smooth up to zero. At each
+order $m\ge1$ the integral equation is locally contractive
+on a ball in the supremum $C^m$ norm containing the linear
+solution, using $m-1$ derivatives on the source and one
+on the kernel. Its solution belongs to the weighted unit
+ball on a sufficiently short interval and therefore
+agrees with the one above.
+
+For higher derivatives at positive times take an interior
+interval $[u,u+l]$ of length at most one. Set
+\[
+  M_m=\sup_{u\le t\le u+l}\norm{b(t)}_{C^m},\qquad
+  H_{m+1}=\sup_{u<t\le u+l}\sqrt{t-u}\,\norm{b(t)}_{C^{m+1}} .
+\]
+If $M_m$ is bounded, the product rule and $m\ge1$ give
+\[
+  \norm{\mathcal R(t,b)}_{C^m}
+              \le C_m(\norm{b(t)}_{C^m}+\norm{b(t)}_{C^{m+1}})
+\]
+with constant depending on the bound and the smooth
+background on the interior interval. Apply the mild
+estimate from $u$ with $m$ derivatives on the data
+and source and one on the kernel. Multiplication by
+$\sqrt{t-u}$ gives
+\[
+       H_{m+1}\le C_m(1+l) M_m+C_m\pi\sqrt l\, H_{m+1}
+\]
+by convolution of inverse square roots. Absorb for small
+$l$, first on the smooth existence interval. This bounds
+the top norm up to any putative interior endpoint by
+choosing $u$ strictly earlier. The local contraction at
+order $m+1$ can then be started just before that endpoint
+with a common positive existence time, so continuation
+holds. On any smaller interior interval, choose $l$ fixed
+and $u$ far enough to the left of the evaluation point
+to remove its weight. Induction from the $C^1$ estimate
+gives the claimed linear bound for every spatial order.
+Differentiating the equation then gives all time derivatives,
+since each term of $\mathcal R$ contains $b$ or a derivative
+of $b$.
+
+\subsection{Identification of the orbit}
+
+The connection $B=A_\epsilon+b$ solves the heat equation
+with the added term $-\de_B\de^* b$. With
+$\partial_t k\,k^{-1}=\de^* b$, $k(0)=I$, its transform
+$B^k$ solves the ordinary temporal equation. In fact
+\[
+   \partial_t(B^k)=k^{-1}
+            \big(\partial_t B+\de_B(\partial_t k\,k^{-1})\big)k .
+\]
+The ODE stays in $\mathrm{SU}(N)$ since its generator
+is skew Hermitian and traceless. By~\eqref{eq:dampbound}
+\[
+  \sup_{0\le t\le S}\norm{k(t)-I}_\infty
+      \le C_S\norm{b_0}_{-\sigma}\int_0^S t^{-(1+\sigma)/2}\dd t
+                                  \le C'_S\norm{b_0}_{-\sigma}.
+\]
+This estimate concerns the values of $k$ alone.
+
+First let $A'$ be a second temporal trajectory with the
+same trace and the same regularity and integrability
+properties in this frame. Take
+$b_0=A'(\epsilon)-A(\epsilon)$, which tends to zero in
+$\mathcal C^{-\sigma}$ by~\eqref{eq:discrepancy} for
+the two trajectories. By smooth forward uniqueness in
+Lemma~\ref{lem:trajectories}, $B^k(t)=A'(t+\epsilon)$.
+At each $t>0$ the identity
+\[
+            \partial_i k(t)= k(t) A'_i(t+\epsilon)-B_i(t)k(t)
+\]
+has left side tending to zero in distributions, and
+right side converging uniformly to $A'_i(t)-A_i(t)$.
+Thus the two solutions agree. A fixed smooth change
+identifying their traces can be made before this argument.
+This proves the first assertion of Theorem~\ref{th:restart}.
+
+Now take $b_0=P_\epsilon\mathfrak A-A(\epsilon)$.
+Again~\eqref{eq:discrepancy} gives the required smallness.
+The temporal solution from the smoothed trace is $B^k$,
+by smooth forward uniqueness. The reference trajectory
+enters only the proof of existence and convergence.
+Fix one positive time $t_*$, increasing $S$ to include
+it if necessary, and apply to this solution the single
+gauge $k(t_*)^{-1}$. The resulting field is $B$ in the
+frame $k(t)k(t_*)^{-1}$. This frame solves the same ODE
+with identity data at $t_*$, also backwards in time.
+On an interval containing $t_*$ and any fixed compact
+positive-time interval, the generator $\de^* b$ is
+$O(\norm{b_0}_{-\sigma})$ in each smooth norm. Differentiating
+the integral equation and applying Gronwall's inequality
+at each order gives the same bound on the difference of
+the relative frame from identity. Meanwhile $B-A$ costs
+$O(\epsilon+\norm{b_0}_{-\sigma})$ in these norms by
+smoothness at positive times and the bounds on $b$.
+To preserve the marked frame at $o$ one can instead
+use the single gauge $k(t_*)^{-1}k(t_*,o)$, since the
+extra spatially constant factor differs from identity
+by $O(\norm{b_0}_{-\sigma})$. These estimates prove
+the asserted convergence by~\eqref{eq:discrepancy}.
+The choices agree on common intervals by uniqueness.
+This completes Theorem~\ref{th:restart}.
+
+We finish by making the full-measure and measurability
+statements explicit. Take the class of smooth temporal
+trajectories satisfying~\eqref{eq:pathrestart} locally
+on the cover together with~\eqref{eq:weightrestart}
+on every bounded box. These conditions persist under
+all fixed smooth changes of spatial frame. They imply
+existence of the trace in $\mathcal C^{-3/4}_{\rm loc}$
+by integration and suffice for the deterministic
+argument above. The whole class contains almost every
+trajectory by the preceding estimates.
+
+In the fixed ordered frame on the cover, use the
+compact sets of Lemma~\ref{lem:trajectories} constructed
+with $\kappa=1/32$. On each, additionally impose
+$J_{D_m}\le M_m$ on a countable exhaustion by boxes
+$D_m$. These conditions are closed since $J_{D_m}$ is
+an increasing limit of continuous integrals obtained
+by restricting to times bounded away from zero.
+Choose the constants so that the sum of the failure
+probabilities is as small as desired. On the resulting
+compact sets the trace map, retaining the smooth period
+transitions, is continuous. Indeed $A(s)$ converges
+to the trace uniformly there in each
+$\norm{\cdot}_{-3/4;D_m}$ with error at most $M_m s^\delta$
+by integration. This map is injective by the uniqueness
+just proved. Hence it has a continuous inverse on each
+compact image. Take a countable union of these images with
+probabilities tending to one. The inverses agree on
+overlaps, giving a measurable inverse almost surely.
+Equivariance and uniqueness make the recovered orbit
+independent of the periodic representative.
+
+\subsection{Starting from the evolving forecasts}
+
+There is also a continuous approximation using only
+information available to the filter at the current
+observation time. Here $t$ again denotes observation
+time and $s$ denotes heat time. In the measurable
+periodic frame fixed at $o$ put $a_*=\mathfrak A$ and
+$E=\mathcal C^{-3/4}(\T_L^3)$ for the space of
+distributional one-forms. Set
+\[
+  w=(1+\norm{a_*}_E)^{-1},\qquad
+  \widehat a_t=\frac{M_t(w a_*)}{M_t(w)} .
+\]
+The two terminal queries are bounded even if the
+measurable choice of frame has no moment bound.
+The numerator is an $E$-valued conditional mean.
+For every smooth test, its pairing and the denominator
+are scalar forecasts of~\eqref{eq:fbsde}.
+
+Indeed the space $E$ is separable by its definition
+as a completion. Approximate $w a_*$ in mean square by
+finite-valued functions of the terminal record. For
+their scalar coefficients use the approximation by
+polynomials in $C$ after~\eqref{eq:weightedprofile}.
+By conditional Jensen and Doob's inequality,
+\[
+   \E\sup_{t\ge0}\norm{M_t(X)-M_t(X')}_E^2
+                         \le 4\E\norm{X-X'}_E^2
+\]
+for the finite sums, as after~\eqref{eq:mult}. Hence
+the conditional means have continuous versions and
+converge almost surely to their terminal queries,
+by using approximants with summable root mean square
+errors. The denominator is strictly positive throughout
+each finite interval almost surely. A hit of zero would
+give zero conditional mean of $w$ at that stopping time,
+contradicting $w>0$. Thus $\widehat a_t\to a_*$
+almost surely in $E$.
+
+We can smooth these forecasts on a continuous
+deterministic schedule tending sufficiently slowly
+to zero. To exhibit a choice, put
+\[
+ \begin{aligned}
+      D(t)&=\min\left(1,\sup_{u,v\ge t}
+                            \norm{\widehat a_u-\widehat a_v}_E\right),\\
+      \omega(t)&=e^{-t}+\E D(t),\qquad
+      \epsilon(t)=\omega(t)/(1+\omega(t)).
+ \end{aligned}
+\]
+The schedule uses only the law of the forecast process.
+Continuity of its paths and convergence at infinity
+give continuity of $D$ and thus of $\omega$, which
+decreases strictly to zero. We have
+\[
+    \E\int_0^\infty
+        \frac{D(t)}{\omega(t)^{3/2}}\,(-\dd\omega(t))
+                                  \le 2\sqrt{\omega(0)} .
+\]
+This follows by integrating $\omega^{-1/2}$ against
+$-\dd\omega$. For all sufficiently large $t$, start
+the integral at the time with value $2\omega(t)$ and
+end it at $t$. This part is at least
+$c D(t)/\sqrt{\omega(t)}$ by monotonicity of $D$ and
+tends to zero almost surely. Taking one time in
+the diameter to infinity yields
+$\norm{\widehat a_t-a_*}_E=o(\sqrt{\epsilon(t)})$.
+
+The adapted smooth initial connections
+$P_{\epsilon(t)}\widehat a_t$ now give the same
+recovery as in Theorem~\ref{th:restart}, almost surely
+as $t\to\infty$. Indeed~\eqref{eq:heatnorm} gives
+\[
+   \norm{P_\epsilon f}_{-1/8}
+      \le C\epsilon^{-5/16}\norm f_E
+                       \qquad(0<\epsilon<1)
+\]
+by bounding $v^{1/16}(v+\epsilon)^{-3/8}$.
+With $\epsilon=\epsilon(t)$ the additional initial
+error is therefore $o(\epsilon^{3/16})$ in the norm
+of~\eqref{eq:dampbound}. Use
+$b_0=P_\epsilon\widehat a_t-A(\epsilon)$ in the
+same proof. The initial connections depend continuously
+on $t$ in each smooth norm on finite observation
+intervals. For every fixed finite heat interval the
+resulting solutions exist for all sufficiently late
+observation times and converge on compact positive
+heat intervals up to one spatial gauge per solution.
+The auxiliary gauges used to prove convergence are
+unnecessary for evaluating the marked based transports,
+as they can be chosen to fix $o$.

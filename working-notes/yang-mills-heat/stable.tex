@@ -1,0 +1,182 @@
+\section{A stationary field in a magnified box}\label{sec:stable}
+
+A force measurement has a blind spot. A covariantly constant
+magnetic field can have zero force at every heat time. In a box
+whose size tends to infinity we can detect such a field by
+varying the force. We give the argument in continuum units first.
+It uses no decay assumption.
+
+For matrices the real scalar product is $\ReTr(X^*Y)$. Write
+$D_i=\partial_i+[A_i,\cdot]$,
+$F_{ij}=\partial_i A_j-\partial_j A_i+[A_i,A_j]$ and
+$B=(F_{23},F_{31},F_{12})$. We use one term for each $i<j$
+in the squared norm of a two-form. For a smooth compactly
+supported direction $b$, compute the second derivative of
+$\frac12\int |F|^2$ on any bounded open set containing
+its support. This gives
+\begin{equation}\label{eq:hessian}
+ Q_A(b)=\int\left\{|\de_A b|^2+
+        2\sum_{i<j}\ip{F_{ij}}{[b_i,b_j]}\right\},
+ \qquad (\de_A b)_{ij}=D_i b_j-D_j b_i .
+\end{equation}
+
+\begin{theorem}[Instability on Euclidean space]\label{th:stable}
+Let $A$ be a smooth $\mathrm{SU}(N)$ connection on $\R^3$
+with bounded curvature and $\sum_i D_i F_{ij}=0$. If
+$Q_A(b)\ge0$ for every smooth compactly supported one-form,
+then $F=0$.
+\end{theorem}
+
+The use of $*F$ in a stability test is classical, see
+Stern~\cite{Stern}. The point here is to handle a field for which
+even the integral of $|F|^4$ over space may be infinite.
+
+\subsection{Local compactness}
+
+The Bianchi identity follows by summing the three cyclic
+commutators of covariant derivatives. Together with stationarity
+it gives $\sum_i D_i B_i=0$ and $D_iB_j=D_jB_i$. Hence
+\begin{equation}\label{eq:bochner}
+       \sum_i D_iD_i B_j=\sum_i[F_{ij},B_i],
+       \qquad \Delta |B|^2\ge-C |B|^3 .
+\end{equation}
+We record the local compactness argument, also for use on
+expanding tori. On a ball, bounded $L^2$ norm of the curvature
+bounds its maximum on every smaller concentric ball. Indeed,
+work on an intermediate closed ball and maximise
+$d(x)^2|F(x)|$ with $d$ the distance to its boundary.
+If the asserted estimate fails, these maxima become
+unbounded along a sequence. At a maximiser $x$ put
+$M=|F(x)|$. On the ball
+of half the distance we have $|F|\le4M$. In units $M^{-1/2}$
+about $x$ the new curvature is $F/M$, equals one in norm at
+zero and is bounded by four on the unit ball for all sufficiently
+large maxima. By~\eqref{eq:bochner} its squared norm plus
+$C|y|^2$ is subharmonic there. Averaging on a sufficiently small
+fixed ball gives a positive lower bound on the integral of its
+squared norm. But this integral is at most
+$M^{-1/2}\int |F|^2$ in terms of the old field.
+
+In radial gauge at the origin,
+\begin{equation}\label{eq:radial}
+        A_j(x)=\int_0^1 t x_i F_{ij}(tx)\dd t ,
+\end{equation}
+with summation in $i$. Parallel transport along each ray gives
+the gauge, and $x_i A_i=0$ gives the formula by differentiation.
+In this gauge $\operatorname{curl} B$ and
+$\operatorname{div} B$ are bounded when $F$ is bounded.
+For clarity, multiply $B$ by a cutoff in a larger ball and
+use $-\Delta=\operatorname{curl}\operatorname{curl}
+-\nabla\operatorname{div}$. The kernels expressing the result
+in terms of its curl and divergence are first derivatives of
+$(4\pi |x|)^{-1}$. On bounded sets a translation through $h$
+changes these kernels in $L^1$ by at most
+$C|h|(1+|\log |h||)$, by splitting at $2|h|$. This gives
+local Hölder bounds for $B$ and then for $A$ by~\eqref{eq:radial}.
+A further derivative of the kernel off zero has mean zero on
+spheres and size $C|x|^{-3}$. Its distributional extension adds
+a constant times the value at the centre, as follows by
+integration on the complement of a small ball. Subtracting the
+central value in the integral gives one derivative with any
+slightly smaller positive Hölder exponent. Indeed the region
+$|x|\le2|h|$ costs $C|h|^\gamma$ for exponent $\gamma$, and
+outside it one integrates $C|h|\,|x|^{\gamma-4}$, allowing
+$C|h|^\gamma|\log|h||$ for the subtracted value. Iterate on
+smaller balls. This argument also upgrades a continuous radial
+potential and curvature satisfying the equations weakly.
+Indeed $\de A$ is continuous by the curvature equation,
+so spatial mollifications of $A$ have curvatures converging
+locally uniformly to $F$. Passing to the limit in their Bianchi
+identities gives the required divergence equation. The radial
+formula follows by integrating the weak identity
+$(x\cdot\nabla+1)A_j=\sum_i x_i F_{ij}$ along rays, first
+away from the origin and then using continuity.
+These estimates give smooth subsequential convergence on
+compact sets by a diagonal choice of subsequence. Stability
+passes to the limit
+on each fixed test.
+
+\subsection{The parallel case}
+
+Suppose that $\nabla_A B=0$ and $B\ne0$. In radial gauge $B$ is
+constant, the three components commute by
+$[D_i,D_j]B=0$ and~\eqref{eq:radial} is a linear potential.
+Simultaneous diagonalisation and tracelessness give two diagonal
+indices with nonzero difference of their real magnetic vectors
+after division by $i=\sqrt{-1}$. Rotate space so that this
+difference is $(0,0,H)$ with $H>0$. On a complex off-diagonal
+entry between these indices the derivatives are
+\[
+ D_1=\partial_1-i H x_2/2,\qquad
+ D_2=\partial_2+i H x_1/2,\qquad D_3=\partial_3 .
+\]
+Let $b_1,b_2,b_3$ have these entries $f,-if,0$ respectively,
+with the opposite entries fixed by skew adjointness and all other
+entries zero. With $f=\exp(-H(x_1^2+x_2^2)/4)$ one has
+$(D_1-iD_2)f=0$. Thus the curl term vanishes and
+$2\ip{F_{12}}{[b_1,b_2]}=-4H |f|^2$.
+Cut off first in the transverse disk so that the added squared
+curl per unit length is less than half the negative contribution
+in modulus. Then multiply by $\chi(x_3/L')$ for a fixed nonzero
+smooth compactly supported $\chi$. This adds $O(1/L')$
+and multiplies the strictly negative transverse integral by
+$L'\int\chi^2$. Stability fails.
+
+\subsection{Removing growth at infinity}
+
+For every smooth compactly supported real $\eta$, test
+stability with $\eta B$ and integrate~\eqref{eq:bochner}
+against $\eta^2 B$. By invariance of the scalar product,
+\[
+ \sum_{i,j}\ip{[F_{ij},B_i]}{B_j}
+                 =2\sum_{i<j}\ip{F_{ij}}{[B_i,B_j]} .
+\]
+Consequently the commutator contribution in the integrated
+identity is exactly the second term in~\eqref{eq:hessian} for
+this test. Hence
+\begin{equation}\label{eq:cacc}
+ \int \eta^2 |\nabla_A B|^2
+       \le 6\int |\nabla\eta|^2 |B|^2 .
+\end{equation}
+Indeed $\de_A(\eta B)=\de\eta\wedge B$ and the cross term
+$2|\eta||\nabla\eta||B||\nabla_A B|$ is absorbed with
+coefficient $1/2$.
+
+We claim that on any cube $C_l$ of side $l$ on whose double
+the equation and stability hold,
+\begin{equation}\label{eq:localstable}
+ \int_{C_l}|B|^2\le C l^{-1}
+                  + C l^2\int_{2C_l}|\nabla_A B|^2 .
+\end{equation}
+Scale to $l=1$. If the estimate fails along a sequence, write
+$m^2=\int_{C_1}|B|^2$. Then $m\to\infty$ and
+$\int_{2C_1}|\nabla_A B|^2=o(m^2)$. The inequality
+$|\nabla |B||\le|\nabla_A B|$ follows by differentiating the
+norm with a positive regularisation at zero. Poincaré's
+inequality on $2C_1$ gives $|B|/m\to1$ in $L^2$ there,
+using the normalisation on $C_1$ and nonnegativity.
+Here one can bound the squared distance to the average
+by the average of squared pair differences, joining each
+pair along the coordinate lines and using Cauchy--Schwarz
+on each run. Choose a centre uniformly in $C_1$ and use
+units $m^{-1/2}$.
+For every fixed radius $J$, the expected integral on the new
+ball of $(|B_{\rm new}|-1)^2$ is $o(1)$ by translation and
+Fubini. That of $|\nabla_{A_{\rm new}} B_{\rm new}|^2$ is at
+most $C J^3 m^{-3}\int_{2C_1}|\nabla_A B|^2=o(1)$.
+A diagonal choice gives centres and balls with radii tending to
+infinity on which both integrals tend to zero. Local compactness
+gives a stable parallel limit with norm one, contrary to the
+preceding computation. This proves~\eqref{eq:localstable}.
+
+Tile a cube of side $R$ by cubes of side $R/m_0$ with $m_0\ge4$
+an integer. The doubles have bounded overlap and lie in the cube
+of side $3R/2$. Apply~\eqref{eq:localstable} and then
+\eqref{eq:cacc} with a cutoff in the cube of side $2R$. With
+$E(R)=\int_{C_R}|B|^2$ this gives
+\[
+       E(R)\le C m_0^4/R+C m_0^{-2} E(2R).
+\]
+Choose $C m_0^{-2}<1/8$. Iterate towards infinity using
+$E(R)=O(R^3)$. We obtain $E(R)\le C'/R$, which proves
+Theorem~\ref{th:stable}.

@@ -1,0 +1,196 @@
+\section{Heat kernels on the comparison grids}\label{sec:linear}
+
+This section gives the estimates for the linear part with the
+layer weights still present. Replacing these weights by their
+averages inside a derivative could introduce a factor $1/a$.
+
+\subsection{The four degrees}
+
+Set
+\[
+  W=W_0+a^2 E^* E,\qquad
+  B_0=I,\quad B_1=B_*,\quad B_2=W,\quad B_3=I .
+\]
+These four weights and their inverses are uniformly bounded
+and positive. To check the only new lower bound, write
+$f=(f_{z1},f_{z2},b)$, $b=f_{12}$. At a missing layer compare
+$b$ to the nearest retained layer by summing at most two
+normal differences. The normal difference of $b$ is $E f$
+up to transverse differences of the two other entries. Hence
+\[
+ \norm{b}_2^2\le C\big(\norm{\sqrt{w^\theta}\,b}_2^2+
+       a^2\norm{E f}_2^2+\norm{f_{z1}}_2^2+\norm{f_{z2}}_2^2\big).
+\]
+Here and below $\norm{\cdot}_p$ without a probability label
+on a grid uses cell masses. We have $C^*W=C^* W_0$. Write
+$d_j^\dagger=B_j^{-1}d_j^* B_{j+1}$ and
+\begin{equation}\label{eq:hodge}
+        L_j=d_{j-1}d_{j-1}^\dagger+d_j^\dagger d_j,
+                  \qquad P_j(t)=e^{-t L_j},
+\end{equation}
+taking missing terms equal to zero. The $d_j,d_j^\dagger$
+intertwine the heat operators in the adjacent degrees by
+$d_{j+1}d_j=0$. We use $\delta_j=d_j^\dagger$ when there
+is a long expression. In particular $L_1=M_* C^* W_0 C+d d^* B_*$.
+All four heat operators preserve constant components on
+the infinite grid and on the torus. This uses the constancy
+of the normal weight of $B_*$ and the transverse constancy of
+the possibly oscillating entries in~\eqref{eq:meanmetric}
+and~\eqref{eq:flatenergy}.
+
+For estimates we can repeat the grid on the infinite cover.
+The same proofs allow a single changed slab in an otherwise
+uniform infinite grid. On each component use any of the
+forward or backward first differences, denoted collectively
+by $\partial$. Then
+\begin{equation}\label{eq:h1}
+ \norm{\partial u}_2\le C
+       \big(\norm{d_j u}_2+\norm{d_{j-1}^\dagger u}_2\big).
+\end{equation}
+To see this take transverse Fourier transforms. At nonzero
+transverse frequency write $\lambda$ for the Euclidean length
+of the two transverse difference multipliers. Contraction by
+the conjugate transverse multipliers divided by $\lambda^2$
+is a homotopy $K$, i.e. $d K+K d=I$ in the complex, with
+norm at most $C/\lambda$. Pair with $u$ in its weighted norm
+to bound $\lambda\norm{u}_2$. For the normal differences, in
+degree one the two normal curls and $d^*B_*u$ give respectively
+the derivatives of the transverse and normal components up
+to bounded layer matrices times transverse differences.
+In degree two use $E u$ and $C^* W_0 u$ in the same way.
+Degrees zero and three follow directly from $d$ and $E^*$.
+This works at $\lambda=0$ as well.
+
+\begin{lemma}[Kernel bounds]\label{lem:kernel}
+Let $l=\sqrt{t+a^2}$ with $0\le t\le L^2$. A composition of
+$m$ successive differentials or weighted adjoints after the
+heat kernel (any fixed $m$) has kernel relative to cell mass
+bounded by
+\begin{equation}\label{eq:hk}
+      C_m l^{-3-m}\exp(-c\,\dist(x,y)/l).
+\end{equation}
+Time derivatives count twice. The output difference between
+points in the same component at distance $b\le l$ has the
+additional factor $C(b/l)^{1/2}$. For a map from degree $i$
+with matrix $K$, the input difference estimate applies to
+$K B_i^{-1}$ in cell masses. In other words, it uses the
+kernel relative to the \emph{weighted} scalar product.
+One can take either difference or both together, with the
+corresponding factors and a smaller exponential rate.
+\end{lemma}
+
+\begin{proof}
+Here are details proving the off-diagonal and difference
+estimates simultaneously. On the infinite cover conjugate
+by the exponential of a linear function with slope $\xi$ of
+norm $\le c/l$, using the physical starting points of the
+cells. A differential or its weighted adjoint changes by an
+operator of norm at most $C|\xi|$. For the adjoints use the
+range bound, the inverse series of Section~\ref{sec:meshes}
+and $|e^u-1|\le |u|e^{|u|}$. In particular the change of a
+weight or inverse is $O(a|\xi|)$ and a first difference costs
+at most $C/a$. Work first with the conjugated matrix entries,
+so no unbounded change of an $\ell^2$ space is necessary.
+Products give the conjugates of the products by absolute
+summability. Write $L^\xi$ for the new Laplacian. In the
+weighted product,
+\[
+ |\ip{u}{(L^\xi-L)u}|
+       \le C|\xi|\,\norm{u}_2\ip{u}{L u}^{1/2}
+                        +C|\xi|^2\norm{u}_2^2 .
+\]
+For complex vectors take the Hermitian product. Along any ray
+of angle $\le\pi/4$ in absolute value the energy inequality
+for $\exp(-z L^\xi)$ gives a norm bound
+$C\exp(C |z||\xi|^2)$. Cauchy's formula on a disk of radius
+$t/4$ gives the same bound times $C_m t^{-m}$ for $m$ time
+derivatives. For $t<a^2$ use the operator bound $C/a^2$.
+The quadratic form inequality now bounds each conjugated
+differential after a heat interval by $C/l$ in operator norm.
+Split the interval into a fixed number of pieces and use
+intertwining for any fixed product. The conjugated operators
+still commute with transverse translations. Estimate
+\eqref{eq:h1} on their outputs therefore bounds also any fixed
+number of transverse differences, each costing $C/l$, by
+splitting the time and commuting the differences. One further
+normal difference in $L^2$ costs $C/l$ by~\eqref{eq:h1}.
+
+For the passage to point values, in the normal variable use
+the piecewise linear interpolation. Its supremum is bounded
+by $C l^{-1/2}(\norm{v}_2+l\norm{\partial_z v}_2)$, and
+its oscillation on an interval of length $b$ by
+$\sqrt b\,\norm{\partial_z v}_2$. In the transverse Fourier
+integral use Cauchy--Schwarz with weight
+$(1+l^2\lambda^2)^{-2}$, whose integral is $O(l^{-2})$ since
+$\lambda$ is comparable to frequency in the first Brillouin
+zone. One more transverse difference gives the transverse
+oscillation. This proves the conjugated $2$ to $\infty$
+bound with factor $l^{-3/2}$ and the stated difference gain.
+For the other half of the interval use the adjoint, reversing
+the slope. The weighted adjoint of the multiplication by an
+exponential has extra factors $B_j^{-1}$ and $B_j$ if the
+weight mixes sites. Equivalently, sandwich the symmetric
+kernel $P_j(t) B_j^{-1}$ between exponentials of opposite
+sign. In this expression the conjugated $B_j^{-1}$ is bounded,
+and the transpose has exactly the opposite slope. Splitting
+the time and using
+$P_j(t) B_j^{-1}=P_j(t/2) B_j^{-1}P_j(t/2)^*$ gives both
+endpoint estimates. A product of differentials can remain
+on the output half, leaving the input half unchanged. For
+differences of the unconjugated kernels use also
+$|e^{\xi\cdot(x-x')}-1|\le C b/l$ when $|x-x'|\le b\le l$.
+Choose the slope along $x-y$ and sum periodic images.
+Multiplying back by the input weight preserves the size and
+output estimates by its bounded range.
+\end{proof}
+
+We give some consequences used in the nonlinear estimates.
+Let $[\,\cdot\,]_\gamma$ be the Hölder seminorm using site
+distance in each component and let $0<\gamma<1/2$. For initial
+data bounded by one, the output at time $t$ has seminorm
+at most $C l^{-\gamma}$. The kernels with one spatial
+differential have absolute integrals $O(l^{-1})$. For data
+of Hölder seminorm one, subtract the value at the output
+point from each component. The identities on constants show
+that $P_j(t)$ preserves the Hölder bound up to a constant
+and that $P_j(t)-I$ is bounded from this seminorm to supremum
+by $C l^\gamma$. For the Hölder estimate at distances below
+$l$ use the difference in Lemma~\ref{lem:kernel}, and above
+$l$ use the original data. These arguments also prove the
+following locality statement. On intervals $0\le t\le R^2$,
+one may put weights $\exp(c\,\dist(x,x_0)/R)$ or their
+reciprocals on the norms, decreasing $c$ once. A source
+supported at distance $D$ therefore has an extra
+$\exp(-c D/R)$ in a ball about $x_0$ of radius $R$.
+For products of kernels allow a polynomial in $D/R$ by
+decreasing $c$ again.
+
+\subsection{A bound at the upper end of a time integral}\label{sec:upper}
+
+It is useful to isolate a cancellation at a first derivative.
+Let $U=(U_0,U_2)$, write $P=P_0\oplus P_2$, and put
+\[
+          \cD b=(\delta_0 b,C b),\qquad
+          \cD^\dagger U=d U_0+\delta_1 U_2 .
+\]
+Thus $\cD^\dagger\cD=L_1$ and
+$\cD\cD^\dagger=L_0\oplus L_2-(0,\delta_2 E)$,
+where the last operator acts only on the two-form.
+For $0\le t\le1$ in rescaled units,
+\begin{align}
+ U(t)-\int_0^t\cD P_1(t-v)\cD^\dagger U(v)\dd v
+    &=P(t)U(t)+\int_0^t\delta_2 P_3(t-v) E U_2(t)\dd v
+       \label{eq:upper}\\
+    &\quad+\int_0^t\cD P_1(t-v)\cD^\dagger
+                                      (U(t)-U(v))\dd v .\nonumber
+\end{align}
+The middle term on the right is placed in degree two.
+This is obtained by adding and subtracting the final value.
+In particular one needs a bound on $E U_2$ and no spatial
+derivatives of $U_0$. If
+$\norm{U(t)-U(v)}_\infty\le A |t-v|^\lambda$
+near the last time, the last integrand in the supremum norm
+is bounded by $C A(t-v+a^2)^{-1}|t-v|^\lambda$.
+A $\gamma$-Hölder output costs the additional factor
+$(t-v+a^2)^{-\gamma/2}$, harmless for $2\lambda>\gamma$.
+There is no logarithm of the mesh in this estimate.

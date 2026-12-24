@@ -1,0 +1,202 @@
+\section{A local fluctuation and non-degeneracy}\label{sec:fluctuations}
+
+We now detect a local fluctuation using the first
+channel. It also checks the normalisation of the observation.
+For a smooth compactly supported $\mathfrak k$-valued
+one-form $b^0$ on $\R^3$ use the root $o=0$ and at heat
+time $r^2$ take the ordered frame from this root with
+mark $q$. Write $G^{o,q}$ for the force in this frame.
+In the terminal record let $P_{ox}^{s,Q}$ be the
+ordered transport at heat time $s$ in the fixed frame
+$Q$ of~\eqref{eq:freezeQ}. Since $Q_o=q$, we have
+\[
+        G^{o,q}(s,x)=\Ad(P_{ox}^{s,Q})\mathsf G(s,x).
+\]
+Thus the change to the frame at $s$ uses the connection
+in the record. Set
+\begin{equation}\label{eq:localF}
+       X_r(b^0)=r^{-1/2}\int_{\R^3}
+              \ip{b^0(x/r)}{G^{o,q}(r^2,x)}\dd x .
+\end{equation}
+Only a small lifted box is used as $r\to0$.
+Here $\Delta$ is the Euclidean scalar Laplacian acting on
+components.
+
+\begin{theorem}\label{th:gaussian}
+As $r\downarrow0$, these variables converge jointly for
+any finite list of profiles to a centred Gaussian family
+with covariance
+\begin{equation}\label{eq:gaussiancov}
+         g^2\ip{\de e^\Delta b^0}{\de e^\Delta c^0}_{L^2(\R^3)} .
+\end{equation}
+All joint polynomial moments converge as well.
+In particular the unmarked orbit law is not a point mass.
+\end{theorem}
+
+\begin{proof}
+First work on ordinary grids with $r\downarrow0$ and
+$a/r\to0$. Use $p=r$ in~\eqref{eq:localtest}, writing
+$X_r^a=H/\sqrt r$ and using the shifted heat time
+$r^2-a^2$ there. Use the event $E$ in~\eqref{eq:stopping}
+through $R=\sqrt r$, in fixed units. Its probability tends
+to one. The flow $\Xi_\lambda$ of~\eqref{eq:jacobian}
+exists on $E$ for $|\lambda|\le c$ uniformly for the
+fixed test. We claim that, uniformly there for
+$\lambda=o(1)$,
+\begin{equation}\label{eq:slope}
+       \partial_\lambda H(\Xi_\lambda U)=-v+o(1),
+             \qquad v=\norm{\de e^\Delta b^0}_2^2 .
+\end{equation}
+
+Here are details of the flat limit in this computation.
+Work in units $r$, put $h=a/r$ and fix the parameter at
+which the derivative is evaluated. At this parameter use
+the ordered frame at heat radius $r$ with mark absorbed,
+and use the same spatial frame at every earlier heat time.
+Thus $b$ is sampled from $b^0$. To differentiate, extend
+the frame in $\lambda$ by the rotation cancelling the
+vertical component as in~\eqref{eq:displacement}. It is
+only at the parameter of evaluation that this frame is
+required to be ordered.
+
+At a radius $ur$, $h\le u\le1$, we have
+\[
+  (ur)^2\norm F_\infty+(ur)^3\norm G_\infty
+      \le C\big(e r u^2 + r^\alpha u^\alpha + |\lambda|u\big).
+\]
+Indeed at zero displacement use~\eqref{eq:sumF} through
+$R=\sqrt r$. The curvature derivative bound in the proof
+of~\eqref{eq:displacement} then costs $C u$. Integrate it
+and apply~\eqref{eq:gfromF} to the resulting nondecreasing
+envelope. In particular at the final time both curvature
+and force tend uniformly to zero in units $r$. In these
+units the link potential $A_u$ on a box of radius $D$
+about the root satisfies
+\[
+ u\norm{A_u}_\infty\le c(u),\qquad
+ c(u)=C_D\big(e r u+r^\alpha u^\alpha+
+                   |\lambda|u(1+|\log u|)\big) .
+\]
+Use the strip estimate at $u=1$ and integrate the force
+with time element $2u\dd u$. Since $h\le u$, this bound
+also applies to the link logarithms divided by $h$.
+By~\eqref{eq:covmotion}, $Y=J_{r:a}J_{r:a}^* b+O(r)$,
+with the ordinary identity metric at both ends.
+
+To compare each propagation with the flat one, put
+$v=u^2-h^2$, $w=\sqrt{1-v}$, so $0\le v\le1-h^2$.
+Use a cutoff on the box equal to one on the inner half,
+with derivative bounded by $C/D$. Lemma~\ref{lem:long}
+bounds both propagated fields in supremum, and their
+first-derivative pair in~\eqref{eq:diffsys} by
+$C/\min(u,w)$. The flat derivative kernel at the output
+end costs $C/w$ forward or $C/u$ backward. Writing
+$l(u)=c(u)+C u/D$, the error against flat evolution
+of the cutoff data on the inner half is bounded by
+\[
+ C\int_0^{1-h^2}
+       l(u)\big(u^{-2}+(uw)^{-1}\big)\dd v
+       \le C_D(e r+r^\alpha+|\lambda|)+C/D .
+\]
+Indeed the error in the first-order operator and the
+cutoff commutator cost $l(u)/u$, and the curvature and
+$h$ times the force cost $C l(u)/u^2$. The latter also
+controls the extra term in the reverse equation.
+For $u\le1/2$ use $w\ge1/2$ and $\dd v=2u\dd u$.
+For $u>1/2$ use $\int w^{-1}\dd v\le2$. The bounds
+on both covariant propagators are independent of $D$.
+For the composition use the uniform size
+bound and the exponential tails at fixed distance in the
+scaled units, first on a larger box, then on the test box.
+Let $D\to\infty$ last. The flat cubic operator is the
+componentwise sum of the three second differences with
+the heat sign. Its evolution on samples of a smooth compact
+profile converges uniformly on bounded time intervals to
+the samples of the Euclidean heat evolution. Taylor's
+formula gives truncation error $O((a/r)^2)$ from the
+fourth derivatives and the scalar semigroup preserves
+the supremum bound. For periodisation the other copies
+of the profile give vanishing Gaussian tails on compact
+sets as $L/r\to\infty$. We obtain $Y\to e^{2\Delta}b^0$
+locally uniformly.
+
+Differentiate $H$ as in the calculation after~\eqref{eq:covapprox}.
+The term pairing the force with the varying test and the
+bracket tends to zero since the test, its derivative and
+the moving rotation at the root are bounded. The mixed
+second variation of each square density is bounded and
+is multiplied by a vanishing curvature. It remains to
+treat the curl pairing with its negative sign. The bound
+\eqref{eq:motion} controls $C_V Y$ uniformly. On the
+support of $b^0$, $C_V-C=o(1)$ as an order zero operator
+by~\eqref{eq:basic1}. Thus we may replace $C_V b$ by
+samples of $\de b^0$ and $C_V Y$ by $C Y$ with $o(1)$
+error. Move the flat curl onto the smooth test by
+summation by parts. The backward differences tend to the
+continuum derivatives, so local uniform convergence of
+$Y$ suffices. The resulting limit is
+$-\ip{\de b^0}{\de e^{2\Delta} b^0}=-v$ by symmetry and
+commutation with $\de$. This proves~\eqref{eq:slope}
+uniformly since the argument applies to every sequence
+in $E$.
+
+Fix $t\in\R$ and take $\lambda=t\sqrt r$. On $E$ the
+transformed variable and the log density factor are
+respectively
+\[
+  X_r^a-tv+o(1),\qquad
+       q_*^{-1}(t X_r^a-t^2 v/2)+o(1)
+\]
+by~\eqref{eq:cost}, \eqref{eq:jacobian} and~\eqref{eq:slope}.
+In particular the quadratic term comes from integrating
+$-v\lambda/r$ and the $O(1)$ error in~\eqref{eq:cost}
+contributes only $O_t(\sqrt r)$. These change-of-variable
+estimates hold at each mark and hence also after Haar
+averaging. The image of $E$ has probability at most one.
+Taking both signs and arbitrarily large fixed $|t|$ bounds
+every fixed exponential moment on $E$ uniformly in the
+sequence. This proves tightness since the complement
+has vanishing probability. For any subsequential limit
+$X$ and bounded nonnegative continuous $\phi$ the same
+comparison, with $\phi$ evaluated at the image, gives
+\[
+ \E\left[\exp\big((t X-t^2 v/2)/q_*\big)\phi(X-tv)\right]
+                                      \le \E\phi(X).
+\]
+The bound with $2t$ justifies passage under the integral
+on $E$. Define
+\[
+  (\mathcal T_t\phi)(x)=
+   \exp\big((t x-t^2 v/2)/q_*\big)\phi(x-tv).
+\]
+These operators on nonnegative functions compose by
+addition of $t$. The expectation inequality extends to
+nonnegative continuous functions by monotone truncation.
+Applying it at $-t$ to $\mathcal T_t\phi$ gives
+$\E \phi(X)\le \E(\mathcal T_t\phi)(X)$, hence equality.
+With $\phi=1$ we obtain the moment generating function of
+a centred normal of variance $q_* v$, including the case
+$v=0$. Linear combinations give the joint law.
+
+For each fixed $r$ the grid variable tends in law to
+\eqref{eq:localF} by Theorem~\ref{th:filter}, the continuous
+ordered transport and Riemann sums. In particular along
+any sequence $r\to0$ one may choose grid sizes so that
+$a/r\to0$ and the expectations of any prescribed bounded
+continuous test differ from the continuum ones by $o(1)$.
+This proves the assertion for the continuum law.
+By Theorem~\ref{th:sharp}, $X_r^a$ has moments of every
+fixed order bounded uniformly for $a\le r$ sufficiently
+small. Indeed the support is covered by a fixed number of
+balls of radius $r$, the cell masses there sum to $O(r^3)$,
+and $r^{-1/2}r^3 r^{-5/2}=1$. The same bounds pass to
+$X_r$ by truncation, so all joint polynomial moments
+converge by uniform integrability.
+Finally take a real one-form $\phi$ with $\de\phi\ne0$
+and multiply by the elements of an orthonormal colour
+basis. The Euclidean length of the resulting vector
+of measurements is independent of the mark. Its limiting
+law is the length of a non-degenerate Gaussian vector
+since heat convolution is injective by Fourier transform.
+A sequence of point masses cannot have this weak limit.
+\end{proof}

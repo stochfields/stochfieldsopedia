@@ -1,0 +1,228 @@
+\section{Starting the heat equation}\label{sec:micro}
+
+We need a bound at a \emph{fixed} plaquette threshold. The
+smaller, scale-dependent threshold will come from the force
+equation. Here and below $\mu$ denotes the probability with
+density proportional to $\exp(-S/g^2)$ relative to product Haar
+measure for the action under consideration.
+
+\begin{proposition}\label{prop:micro}
+For every $\delta>0$ the ordinary and interpolating laws satisfy
+\[
+        \mu\{\max_p |U_p-I|\ge\delta\}
+             \le C_\delta a^{-3}\exp(-c_\delta/a).
+\]
+The constants are uniform in the deformations of
+Section~\ref{sec:meshes}.
+\end{proposition}
+
+We give the local filling proof in some detail. The surface
+construction and the choice of thickness are adapted from
+the finite-grid comparison in~\cite{CF}. They involve the
+original plaquette energy only.
+
+\subsection{A frame on the boundary of a cube}
+
+Write $f_p=|U_p-I|$ and measure distances now in integer
+coordinates. On the boundary of a cube of radius $R$ in
+maximum norm, put $s=\sum_{p\subset\partial C_R} f_p^2$
+and $l_R=1+\log(2+R)$. There is a vertex gauge on that
+surface with
+\begin{equation}\label{eq:surface}
+             \sum_{e\subset\partial C_R}|U_e-I|^4
+                      \le C l_R^3(s+R^{-2}).
+\end{equation}
+
+Here are two details about extending frames. Every element of
+$\mathrm{SU}(N)$ has a traceless skew logarithm with norm
+at most $C|U-I|$. Diagonalise it, use principal angles and
+adjust their sum by changing a bounded number by multiples
+of $2\pi$. No adjustment is needed near the identity. Next,
+prescribed vertex frames on the perimeter of a rectangle of
+comparable sides $l$ with neighbouring differences $\le b$
+extend across it with differences at most $C(b+1/l)$.
+The case $b=0$ uses a constant extension. Otherwise join the
+boundary values by shortest arcs, unless $b$ is already bounded
+below, in which case arbitrary values suffice. Mesh the
+rectangle into comparable squares or triangles of side
+comparable to $\min(l,1/b)$. Keep the given perimeter,
+choose arbitrary interior vertex values and interpolate the
+interior edges by arcs. Each boundary map of a cell scaled to
+unit size has a fixed Lipschitz bound. Its first column omits a
+ball of fixed radius on the unit sphere in $\C^N$ for $N\ge2$,
+since the image of $O(1/\eta)$ arcs of length $\eta$ has
+$\eta$-neighbourhood of volume $O(\eta^{2N-2})$.
+Rotate the omitted point to $-e_1$ and contract the column to
+$e_1$ by normalised straight interpolation. Lift this contraction
+in $\mathrm{SU}(N)$ by solving $\dot R=K R$ with a bounded smooth
+choice of traceless skew $K$ taking the column $u$ to its
+velocity $v$. For instance use
+\[
+       K=v u^*-u v^*-(u^*v)u u^*
+                 -\frac{u^*v}{N-1}(I-u u^*) .
+\]
+This choice has the asserted properties since $u^*v$ is
+imaginary. The ODE preserves Lipschitz bounds up to a fixed
+factor by subtraction and integration. The remaining matrix is
+in $\mathrm{SU}(N-1)$ and induction fills the loop. Use an
+annulus for each contraction and the constant value on the
+last disk. Undo the initial rotation on the whole cell.
+These fillings agree on shared edges and their rescaled
+Lipschitz constants are uniformly bounded. Restriction to
+lattice points gives the claimed extension.
+
+On a planar rectangle of comparable sides $l$, with
+$s_Q=\sum_{p\subset Q} f_p^2$ and $l^2s_Q$ sufficiently small,
+there is a local frame with
+\begin{equation}\label{eq:rectangle}
+           \max_e |U_e-I|\le C\sqrt{\log(2+l)}\sqrt{s_Q}.
+\end{equation}
+Let $M_x$ be the average, over all vertices $y$, of the
+transports from one corner to $y$ in coordinate order and
+then from $y$ to $x$ by a monotone staircase within two steps
+of the straight line. The latter can be obtained by rounding
+the transverse height at successive cuts along the larger
+displacement. All these transports are within
+$C\sum f_p\le C l\sqrt{s_Q}$ of the ordered transport to $x$.
+This follows by sorting the steps, then commuting two straight
+runs. Each square is charged at most twice. Project the average
+back by polar decomposition followed by the near-identity
+determinant correction. The projection commutes with right
+multiplication by the group and is Lipschitz on this tube.
+Using the inverse of the projected $M_x$ as vertex gauge, the
+new defect of an edge $(x,x')$ is bounded by
+$C|M_x U_{xx'}-M_{x'}|$.
+
+For each common $y$ compare the two staircases. Use the
+axis of largest displacement from $y$ to $x$. Append the
+joining edge to the shorter run along that axis, or to either
+path if their axial lengths agree. Apart from bounded
+displacements both paths now cross each successive axial cut
+once, with transverse heights a bounded distance apart.
+Insert transverse connectors and fill between the two
+heights at each cut. Transverse runs on the cuts cancel by
+backtracking. Each square occurs with bounded multiplicity
+in a strip of bounded width about the segment from $y$ to
+$x$. Bounded displacements use a bounded rectangle. A square
+at distance $b$ from $x$ belongs to such a strip for at most
+$C l^2/(1+b)$ choices of $y$, by counting lattice points in
+a cone of angle $C/(1+b)$ enlarged by a constant. Thus a link
+in the projected gauge costs at most
+$C\sum f_p/(1+\dist(p,x))$, which gives~\eqref{eq:rectangle}
+by Cauchy--Schwarz on the plane.
+
+For the surface, let $\rho(x)$ be the supremum of $b\le R$
+such that $b^2\sum_{\dist(p,x)\le b} f_p^2\le\eps^2$,
+using surface squares, ambient maximum distance and small
+fixed $\eps$. This function is one-Lipschitz by inclusion of
+balls. Bisect each face dyadically until the side $l$ satisfies
+$l\le c\inf_Q\max(\rho,R_0)$, with $c$ small and $cR_0>100$.
+Bounded $R$ can be absorbed in the constant. The failed
+parent test and the Lipschitz bound give, throughout the
+terminal square,
+\[
+             l/c\le\max(\rho,R_0)\le 2l/c+2l .
+\]
+Thus two touching dyadic squares differ by a factor at most
+two, also across a cube edge. Round the common dyadic
+coordinates to the nearest integer, using the same rule
+on shared sides. The minimum length before rounding
+is bounded below by $cR_0/2$, and the segments between
+successive subdivision vertices on a rectangle have lengths
+comparable to its side. Assign frames arbitrarily at these
+vertices and spread the intervening products equally by
+taking roots. For $l>cR_0$,~\eqref{eq:rectangle} applies
+since $\rho\ge l/c$ at the centre, so a ball of radius
+$2l$ containing the rounded rectangle satisfies the test
+for $\rho$. The change from that local frame to the
+prescribed perimeter frame has differences bounded by
+$C\sqrt{l_R}/l$ and extends with this bound. Bounded rectangles
+are harmless. Thus the fourth powers cost $C l_R^2/l^2$
+on a rectangle. For $l$ below a small fixed fraction of $R$,
+the failed test at radius $C_1 l<R$ bounds $l^{-2}$ by the
+energy in that larger ball. The balls at any one dyadic size
+have bounded overlap. The remaining rectangles contribute
+$O(l_R^2/R^2)$. This proves~\eqref{eq:surface}.
+
+\subsection{The cost of filling}
+
+Let $E(R)$ be the sum of the $f_p^2$ in $C_R$. Select an integer
+$t$ between $5R/4$ and $7R/4$ such that the energy within a
+fixed number of layers of $\partial C_t$ is at most
+$C E(2R)/R$. Such a $t$ exists by summation. The width here
+is larger than twice the range of the local action. Use
+\eqref{eq:surface} there and set $s'=s+R^{-2}$. Pull this
+surface connection into an inner band of thickness $h\le R/8$
+by mapping $x$ to the nearest vertex to $t x/|x|_\infty$.
+Adjacent images are connected by a surface path of bounded
+length, taking the edge itself on the original surface and
+reversing paths for reversed edges. In a layer every projected
+vertex has bounded multiplicity, since the source differs from
+the corresponding radial rescaling by a bounded amount.
+Every projected square fills with a bounded number of surface
+squares. Indeed on a face use coordinate interchanges, near
+an edge unfold the two faces, and at a corner insert paths to
+the corner on the common axes and fill on the three faces.
+Denote the lifted links by $P_e$. The sum per layer of
+$|P_p-I|^2$ and $|\log P_e|^4$ is at most $C l_R^3 s'$.
+The squared logarithms sum to at most $C R l_R^{3/2}\sqrt{s'}$.
+
+Choose opposite logarithms on reversed links. Replace
+$P_e$ by $\exp(\theta_e\log P_e)$ where $\theta_e$ is the
+average at the ends of the piecewise linear cutoff from
+one to zero across the band. Fill the rest by identities and
+undo the frame change, extending the gauges arbitrarily inside.
+For a common $\theta$ the new square defect is at most
+$C(|P_p-I|+\sum_{e\in p}|\log P_e|^2)$, by the first-order
+expansion with bounded logarithms. Differences of $\theta$
+cost $C h^{-1}\sum_{e\in p}|\log P_e|$. Choosing
+$h=\min(\lfloor R/8\rfloor,\lceil (R^2/s')^{1/4}\rceil)$ gives
+a total interior cost bounded by
+\[
+       C l_R^3(h s'+R\sqrt{s'}/h)
+         \le C l_R^3 R^{1/2}(s')^{3/4}.
+\]
+The rounding only changes the constant because
+$R^{-2}\le s'\le C R^2$. No link on the surface was changed.
+Every square with a vertex outside $C_t$ uses only exterior
+or surface links and therefore stays unchanged.
+
+\begin{proof}[Proof of Proposition~\ref{prop:micro}]
+Keep the exterior fixed. By the local two-sided comparison of
+Lemma~\ref{lem:bridge}, the saving in $a S$ is at least
+\[
+   c E(R)-C l_R^3\big(R^{-1/4} E(2R)^{3/4}+R^{-1}\big)
+                 - C E(2R)/R .
+\]
+The last term covers interactions across the unchanged boundary.
+For any $\eta>0$ the error is bounded by
+$\eta E(2R)+C_\eta l_R^{12}/R$ for sufficiently large $R$,
+by Young's inequality. If a central plaquette has defect
+$\ge\delta$, start with $R$ sufficiently large depending on
+$\delta$ and choose $\eta<c/64$. Failure to save at least
+$c\delta^2/4$ forces $E(2R)\ge16 E(R)$. This cannot persist
+for more than a fixed number of doublings since $E(R)\le C R^3$.
+Thus, for all sufficiently small $a$, the saving is achieved
+inside a fixed maximum cube which fits in the torus.
+Condition on all links except the interior variables of
+this \emph{fixed} cube. Every configuration with the bad
+central plaquette lies at least $c\delta^2/4$ above the
+conditional minimum of $a S$ on these variables, even though
+the smaller cube used to prove the saving may vary with
+the configuration. After constants are discarded the
+conditional action $a S$ has a uniform Lipschitz bound by
+its fixed range and the smooth blend. A product Haar
+neighbourhood of the minimiser of volume $v_\delta>0$
+independent of the exterior costs less than half the saving.
+The conditional probability is thus at most
+$v_\delta^{-1}\exp(-c\delta^2/(8g^2a))$. A union bound proves
+the assertion, enlarging the constant for the remaining
+coarse meshes.
+\end{proof}
+
+In particular the blended endpoint and the exactly factorised
+law differ in total variation by $O(\exp(-c/a))$. They have
+identical unnormalised densities where all $D$ in~\eqref{eq:bridge}
+are close enough to identity. Under the blended law use the
+proposition and telescoping. Under the factorised law apply the
+proposition directly to the coarse plaquettes $D$.

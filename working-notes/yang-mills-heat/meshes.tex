@@ -1,0 +1,285 @@
+\section{Connections and changes of mesh}\label{sec:meshes}
+
+We compare two cutoffs by differentiating a single finite
+integral. It is convenient to have both integrals on the same
+compact manifold. The deformation below will never be iterated
+on an effective density. Its auxiliary variables are integrated
+out exactly at one end. All the intermediate heat equations act
+on the original variables of that integral.
+
+\subsection{Conventions}
+
+Use a rectangular product grid in $\T_L^3$. All lengths are
+between $c a$ and $C a$. Two directions have constant spacings.
+Write $z$ for the remaining coordinate, $h_j$ for the length
+from layer $j$ to $j+1$, and $m_j=(h_{j-1}+h_j)/2$. The
+coordinate lengths can be changed without changing the set of
+labels. A component on a cell of dimension $p$ has mass equal
+to the product of the three lengths, using the interval length
+in a spanning direction and the dual length at the vertex in
+the other directions. Denote the scalar products by
+$\ip{\cdot}{\cdot}_a$, with the degree understood. Components
+are densities. Thus the exterior differences $d_0,d_1,d_2$,
+also written $d,C,E$, are the alternating forward differences
+divided by the corresponding lengths. Their adjoints have the
+backward differences with a minus sign and the appropriate
+dual denominators. In particular $C d=0$, $E C=0$.
+
+For an edge of length $h_e$ identify a tangent with
+$Y_e=h_e^{-1}(\partial U_e)U_e^{-1}$. Calculations at an
+argument $V$ use the chart
+\[
+           V^b_e=\exp(h_e b_e)V_e .
+\]
+An opposite orientation has coordinate
+$-\Ad(V_e^{-1})b_e$. A change of frame sends $V_e$ to
+$k_x^{-1} V_e k_y$ and $b_e$ to $\Ad(k_x^{-1})b_e$,
+where $e=(x,y)$. Write
+\[
+ (d_V p)_e=h_e^{-1}(\Ad(V_e)p_y-p_x).
+\]
+For a face $p$ with area $|p|$, set
+$F_p(V)=|p|^{-1}\log V_p$ on the small plaquette chart.
+Use the positively ordered boundary starting at its lower
+corner. Write $C_V=\D_b F(V^b)|_{b=0}$. For arbitrary links
+use $|V_p-I|/|p|$ to measure the size of the curvature.
+The action of the ordinary grid is
+\begin{equation}\label{eq:ordinary}
+ S(V)=\frac12\sum_p m(p)\frac{|V_p-I|^2}{|p|^2},
+\end{equation}
+where $m(p)$ denotes the cell mass. Its quadratic term in $b$
+at the identity is $\frac12\norm{C b}_a^2$. Constants in the
+estimates below may depend on $N,L,g$ and on the fixed upper
+and lower bounds for the ratios of lengths.
+
+We also use actions $S$ and positive symmetric matrices $B(V)$
+specified below. Put $M=B^{-1}$ and define $G=M\nabla S$
+using the cell scalar product for $\nabla S$. Write
+$\Phi_s U=V(s)$ for the solution of
+\begin{equation}\label{eq:phimesh}
+ h_e^{-1}\partial_s V_e V_e^{-1}=-G_e(V),\qquad V(0)=U.
+\end{equation}
+It exists in both directions at any fixed mesh by compactness.
+All our choices are gauge covariant. The motion need only be
+followed forward in $s$. We abbreviate $V(r^2-a^2)$ to $V[r]$
+for $r\ge a$. The shift by $a^2$ is for estimates. The
+observation always uses physical heat time $s$. We will use
+the two identities
+\begin{equation}\label{eq:ward}
+      d_V^* B(V)G(V)=0,\qquad
+      \partial_s S(V(s))=-\ip{G}{B G}_a .
+\end{equation}
+The first follows by differentiating along the vertex group.
+
+\subsection{Subdividing an interval}
+
+Start from a regular grid and subdivide either every interval
+in the $z$ direction into $p=2$ or $3$ equal parts, or just
+one interval into two equal parts. Intervals left unchanged
+have $p=1$. The transverse mesh lengths are denoted by $h_i$.
+The new grid carries the original compact variables of this
+comparison. Denote its ordinary action by $S_f$. The coarse
+links $c$ are the products of the $p$ normal links and the
+transverse links on the old layers. Use $S_c$ for their
+ordinary action. The letter $p$ will also denote a face when
+there is no risk of confusion.
+
+Here is a local formula for the extra action in a slab of
+thickness $H$. For one transverse edge let $X_j$, $0\le j\le p$,
+be the transverse link on layer $j$, transported to the first
+layer by the products of the normal links at its ends. Thus
+$X_j=T_j(x)U_j(x,i)T_j(x+h_i e_i)^{-1}$. Put
+\begin{align}
+  D&=X_p X_0^{-1},&
+  q_j&=D^{-j/(2p)}X_j X_0^{-1}D^{-j/(2p)},
+                       &q_0=q_p&=I .\label{eq:bridge}
+\end{align}
+Here the powers use the short logarithm. Take the additional
+energy of this column to be
+\begin{equation}\label{eq:pin}
+ \frac{h_1 h_2}{2(H/p)h_i^2}\sum_{j=0}^{p-1}|q_{j+1}-q_j|^2 ,
+\end{equation}
+where $1,2$ label the transverse directions. The normal part
+of $S_c$ for this column is
+$h_1h_2|D-I|^2/(2H h_i^2)$.
+On reversing the transverse orientation the $q_j$ are conjugates
+of $q_j^{-1}$ by the same matrix. On reversal of the slab they
+are the $q_{p-j}$ conjugated by one matrix. For the second
+assertion first transport the new first layer back to the old
+one. In the old frame the new endpoint difference is
+$D^{-1}$ and the new entry of index $j$ is
+$D^{1/2}q_{p-j}D^{-1/2}$. These identities explain the two
+half powers.
+
+Use the sum of the coarse normal energy and~\eqref{eq:pin}
+when $|D-I|\le c_0$, the ordinary fine normal energy when
+$|D-I|\ge 2c_0$ and a smooth convex blend depending on
+$|D-I|^2$ between them. Here $c_0$ is fixed inside the
+logarithm chart. Use the transverse terms of $S_c$ throughout.
+Call the resulting action $S_b$. All local terms are nonnegative.
+We interpolate by
+\begin{equation}\label{eq:interpolate}
+                S_\theta=(1-\theta) S_f+\theta S_b,
+                   \qquad 0\le\theta\le1 .
+\end{equation}
+
+\begin{lemma}[The two ends]\label{lem:bridge}
+Uniformly in $\theta$, the sum of the squared defects of the
+fine plaquettes divided by $a$ and $S_\theta$ bound each other
+up to constants. Both comparisons hold locally on enlarging
+the tested set by a fixed number of lattice spacings. If the
+unblended formula is used everywhere with fractional powers
+from a single measurable traceless skew logarithm of each
+$D$, the marginal at $\theta=1$ is exactly the coarse Wilson
+measure. The extension off the chart is used only for
+computing this marginal.
+\end{lemma}
+\begin{proof}
+A normal plaquette has defect $|X_{j+1}-X_j|$. Telescoping
+bounds $|D-I|$ and the differences in~\eqref{eq:pin} by a
+constant times the sum of these defects on the chart.
+The inverse formula gives the converse. The bounds survive the
+blend. An intermediate transverse plaquette can be moved to
+the first layer by at most $4p$ normal plaquettes, with a
+conjugation of the starting point. Use the triangle inequality,
+square and count multiplicities. This also proves the local
+statements. To compute the marginal keep the first $p-1$
+normal links and replace the last by their full product with
+it. At fixed coarse links and these transports, each change
+of an intermediate transverse link in~\eqref{eq:bridge} is by
+two fixed translations. Product Haar measure is unchanged and
+the integrals of~\eqref{eq:pin} are constants. The transports
+themselves integrate to one.
+\end{proof}
+
+\subsection{The velocity at the coarse end}
+
+A metric is needed since we compare the heat measurements as
+well as the probabilities. Denote the differential of the
+coarse link map by $Q$. Construct a right inverse $P$ of $Q$
+as follows. Spread the normal tangent of the coarse product
+equally over its factors after transport to its starting point,
+using physical tangent coordinates. Thus each transported
+component has the prescribed coarse value. On a coarse
+transverse edge use the given tangent. Determine the intermediate
+transverse tangents by keeping the $q_j$ fixed in the starting
+frame in~\eqref{eq:bridge}. Average such lifts over reflections
+of the slab and the transverse axes to remove conventions on
+orientations. On the chart
+\begin{equation}\label{eq:liftproperty}
+                    QP=I,\qquad
+          \D S_b[P v]=\D S_c[v].
+\end{equation}
+Indeed each reflected lift preserves the extra energy. The
+identities are linear in the lift. The second requires that
+every column be in the unblended chart. Extend $P$ by
+multiplying the intermediate transverse components in each
+column by a smooth cutoff of that column's $|D-I|^2$,
+equal to one up to $c_0^2$ and zero beyond $4c_0^2$. The
+factor preserves covariance, the reflection symmetries
+and $QP=I$. Define, with adjoints
+in the appropriate cell masses,
+\begin{equation}\label{eq:metric}
+ B_b=Q^*Q+(I-PQ)^*(I-PQ),\qquad
+ B_\theta=(1-\theta)I+\theta B_b .
+\end{equation}
+All matrices here have bounded range in mesh units and
+bounded coefficients. In a differentiated product along a
+path there are at most a fixed number of terms, and in
+physical coordinates all length ratios are bounded. The
+inequality $|v|\le |P Q v|+|(I-PQ)v|$ in the cell norm
+gives uniform positive lower bounds. Since $B_b P=Q^*$,
+\[
+                 QG_b=P^*\nabla S_b=\nabla S_c
+\]
+on the chart. The projected trajectory therefore solves the
+ordinary coarse heat equation for as long as it stays there.
+
+The following elementary observation about inverses will be
+used repeatedly. If $b I\le B\le b' I$, then
+\[
+ B^{-1}=(b')^{-1}\sum_{m\ge0}(I-B/b')^m .
+\]
+Each term has range at most $C m$ in mesh units and operator
+norm at most $(1-b/b')^m$. Converting this into an absolute
+row or column sum costs at most $C(1+m)^{3/2}$ by
+Cauchy--Schwarz, since the cell masses are comparable.
+There is consequently exponential decay, also for the
+dependence on the coefficients outside a given ball. The same
+bounds, with a smaller exponent, hold for sufficiently small
+complex perturbations by the resolvent series.
+
+\subsection{Flat operators and variation of the lengths}
+
+A subscript $*$ designates evaluation at the trivial connection.
+At this connection $P$ on the normal components is repetition
+and on the transverse components it is linear interpolation.
+Indeed the contribution of the two transports at level $j$
+in the linearisation of $X_j$ is $j/p$ times their contribution
+at level $p$ when the normal variation is equally spread.
+It cancels in $q_j$. It follows that $B_*$ acts as identity
+on the normal component. In each transverse component it acts
+only on the layer index. It commutes with transverse translations.
+For a constant transverse component $v$ we have
+\begin{equation}\label{eq:meanmetric}
+        (B_* v)_j=((1-\theta)+\theta w_j)v,\qquad
+        w_j=m_j^{\rm old}/m_j
+\end{equation}
+with zero old mass at an inserted vertex. In particular the
+weighted mean is $v$ on a period. The same identity holds for
+the mean over a whole torus in the one-slab comparison.
+
+Write $w_j^\theta=1-\theta+\theta w_j$.
+The quadratic form of the action is
+\begin{equation}\label{eq:flatenergy}
+        \frac12\ip{C b}{W_0 C b}_a,\qquad
+        W_0=\operatorname{diag}(1,1,w_j^\theta)
+\end{equation}
+in the order of the two normal faces followed by the transverse
+one. In fact for $x_j$ the first variation of $X_j$,
+\[
+ \sum_j |x_{j+1}-x_j|^2
+  =p^{-1}|x_p-x_0|^2+
+      \sum_j|x_{j+1}-x_j-(x_p-x_0)/p|^2 .
+\]
+This is the reason for the coefficient in~\eqref{eq:pin}.
+
+After subdividing just one interval, deform the new lengths
+linearly to the equal spacing of the same total length. Here
+use~\eqref{eq:ordinary} and $B=I$, so $W_0=I$. Outside the
+two new intervals and their immediate neighbours all relative
+length derivatives are $O(a)$, with $L$ fixed. The same holds
+for the relative derivatives of the masses. All families in
+this section have a periodic bulk with a uniformly bounded
+number of layers in its period and simultaneous reflection
+symmetry in the three axes. In the case of one changed slab
+we mean the bulk obtained by extending the unchanged part.
+The actual coefficients agree with it outside a fixed number
+of layers. The ordinary families include rectangular grids
+with bounded aspect ratios.
+
+We use a dot for differentiation at fixed link matrices, with
+all components of an output tangent identified in the units at
+the parameter of differentiation. In particular, if $G$ is
+the right velocity, the differentiated velocity in a varying
+grid has components $\partial_\theta(h_e G_e)/h_e$.
+Thus
+\begin{equation}\label{eq:velocitydot}
+         \dot G=M\nabla\dot S+H G ,
+\end{equation}
+where $H$ is a bounded matrix with exponential decay in mesh
+units. Indeed let $D_h$ and $D_m$ denote the diagonal
+matrices of edge lengths and edge masses and let $\partial S$
+be the array of unscaled derivatives in left translations.
+Then
+\[
+  D_h G=\mathcal M\partial S,\qquad
+  \mathcal M=D_h M D_m^{-1} D_h,\qquad
+  H=D_h^{-1}(\partial_\theta\mathcal M)\mathcal M^{-1}D_h .
+\]
+This follows from the definition of the cell gradient.
+The relative derivatives of the lengths and masses are
+bounded. In the slab interpolation $H=-M\partial_\theta B$.
+In the length change $H$ is diagonal with entries
+$\partial_\theta\log(h_e^2/m(e))$. No derivative of a Haar
+measure occurs.

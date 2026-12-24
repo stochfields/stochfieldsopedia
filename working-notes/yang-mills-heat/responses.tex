@@ -1,0 +1,409 @@
+\section{Measuring the force across an interval}\label{sec:responses}
+
+The preceding comparison treats observations at a single
+heat time. The actual likelihood compares colour vectors at
+\emph{different} heat times in the same frame. A vertical
+variation at an intermediate time can therefore contribute.
+We now estimate it. In this section we use the letters $Y$ and
+$z$ for variations of the heat equation, reserving $s$ for
+heat time. No stochastic integral is being varied.
+
+\begin{theorem}[Continuous force tests]\label{th:responses}
+Fix finitely many of the loop entries at $s_0$ and finitely
+many force integrals of the form
+\begin{equation}\label{eq:forcedata}
+           X(\phi)=\int_0^T \ip{\phi(v)}{h_v^1}\dd v,
+       \qquad \phi\in C^\infty_c((0,T)\times D^\circ;\mathfrak k^3).
+\end{equation}
+For any smooth bounded function of these entries and numbers
+with bounded derivatives, its expectation, including the
+Haar mark, satisfies the comparison~\eqref{eq:compare}. The
+constant is uniform when the function and each derivative
+up to a fixed finite order have prescribed bounds. The
+order may depend on the exponents in the proof.
+\end{theorem}
+
+We first describe the interpolation. On every grid make the
+substitution $s=s_0 e^{-2v}$. With increasing limits of
+integration in $s$ the test becomes
+\[
+  \lambda_i(s,x)=\frac{1}{g\sqrt{s}}\,
+           \phi_i\left(\tfrac12\log(s_0/s),x\right).
+\]
+Its support lies strictly inside
+$(\sigma,s_0)\times D^\circ$ for some $\sigma>0$.
+During the deformation use the scalar
+\begin{equation}\label{eq:spatialpair}
+ \int_\sigma^{s_0}\sum_{e=(x,i)}m(e)
+             \ip{\Ad(Q_x)\lambda_i(s,x)}{G_e(V(s))}\dd s .
+\end{equation}
+Here $Q$ uses the connection at $s_0$ and the same ordered
+coordinate runs on every grid. On an ordinary rectangular
+grid the cell embedding gives the same formula with cell
+averages of the test. The expected error of replacing them
+by point values is $O(a)$ by~\eqref{eq:W}. We keep the label
+of the base vertex fixed at the origin. Lengths vary only
+in the last deformation of Section~\ref{sec:meshes}, and
+positions there have derivatives bounded by $C a$. The
+compact spatial support avoids differentiation at a face
+of the fundamental cube.
+
+Average the entire smooth function over the single mark
+$q$ before applying the scalar calculation. This produces a
+gauge-invariant function of the trajectory between $\sigma$
+and $s_0$. Compose it with the flow from radius $R$ and
+multiply by the same $\psi$ as in Section~\ref{sec:comparison}.
+In particular, an infinitesimal gauge at $V[R]$ propagates
+to a single change of frame for all the later heat times.
+It annihilates this scalar. Thus every velocity insertion
+before $s_{R_-}$ gives the corresponding differential in
+\eqref{eq:insertion}, even for this joint test. In the
+derivative holding $V[R_-]$ fixed we include the explicit
+parameter dependence of the force and the quadrature.
+We verify the jet estimate~\eqref{eq:jetcost}, the estimate
+of the missing parameter derivative, and agreement at the
+ends. These are the only places where that calculation
+used the particular terminal test.
+
+\subsection{Jets of the continuous test}\label{sec:forcejet}
+
+We work on the supports of the cutoffs, including their
+derivatives. Throughout this proof $a^{-o(1)}$ denotes
+a bound by a fixed power of $1+|\log a|$ times
+$\exp(C b_0^{-8})$ with constants allowed to depend on the
+test and the fixed order. Recall that $R=a^\beta$ and
+$b_0=(1+|\log a|)^{-1/32}$.
+
+As in the proof of~\eqref{eq:jetcost}, the small moving
+chart through $b_0$ followed by intervals of spatial unit
+$l=c b_0^4$ supplies a holomorphic continuation of the
+perturbed field $W=V^b$ in moving coordinates. One can
+take the input radius at $R$ to be $\exp(-C b_0^{-8})$
+in the sum norm. On the interval $[\sigma/2,s_0]$ the
+curvature, the potential in local frames, and the added
+vertex velocity $z=d_V^* B(V)b$ are bounded in units $l$.
+Indeed use~\eqref{eq:continuation} and restart
+\eqref{eq:bvar} on intervals of length comparable to $l^2$.
+The relative logarithm at the beginning of each interval
+is taken with respect to the same unperturbed trajectory.
+It has the probe bound in these units, including the
+initial divergence. Each interval multiplies the size
+by at most a fixed constant and their number is
+$O(b_0^{-8})$. There is room for a preceding interval
+of length $l^2$ at each time in $[\sigma,s_0]$.
+
+For a time integral we need only the complex estimate
+\begin{equation}\label{eq:forcecomplex}
+             \int_\sigma^{s_0}\norm{G(W(s))}_2^2\dd s
+                                          \le C l^{-6}.
+\end{equation}
+We prove it by a real energy inequality on the complex
+chart. Use physical units and a real orthonormal colour
+basis. Write $\top$ for the bilinear transpose in the cell
+products and $\mathrm H$ for the Hermitian adjoint.
+Put $F=F(W)$ and $G=G(W)$ in this paragraph. The moving
+chart bounds give
+\[
+   \norm b_\infty\le C/l,\qquad
+   \norm F_\infty+\norm z_\infty\le C/l^2 .
+\]
+On this tube the action satisfies
+\[
+       B(W)G=C_W^\top W_0 F+\cR,\qquad
+               \norm{\cR}_2\le C a\norm F_\infty^2 .
+\]
+Indeed the quadratic term in the face logarithms
+in~\eqref{eq:flatenergy} is independent of the short
+transports, also for the complex bilinear product.
+After removing the factor $O(a^{-1})$ per column,
+the analytic remainder has order three in logarithms
+of size $O(a^2\norm F_\infty)$. Its first derivatives in
+these logarithms have order two, uniformly by the chart
+margin since $a/l$ tends to zero. The same bound holds
+for derivatives in the short transports. A variation of
+unit height costs $O(a)$ on each such logarithm or
+transport. Dividing by the edge mass gives the asserted
+remainder by bounded overlap.
+
+We have $\norm{B(W)-B(V)}_{2\to2}\le C a/l$ by the
+bounded stencil, so the Hermitian part of $B(W)$ is
+bounded below by $c I$. Moreover
+$\norm{C_W^{\mathrm H}-C_W^\top}_{2\to2}\le C/l$.
+Indeed $C_V$ is real in the chosen bases and
+$\norm{C_W-C_V}_{2\to2}\le C\norm b_\infty$ by the
+four-link expansion, as two differentiated lengths
+compensate the face area. Consequently
+\[
+          \norm{C_W^{\mathrm H}W_0 F-B(W)G}_2\le C l^{-3}.
+\]
+The motion~\eqref{eq:bvar} gives
+$\partial_s F=-C_W G+[z,F]$ by covariance at the first
+corner. Pair with $W_0 F$ in the Hermitian product and
+take real parts. This yields
+\[
+ \frac12\partial_s\norm{\sqrt{W_0} F}_2^2
+       \le -c\norm G_2^2+C l^{-3}\norm G_2+C l^{-6}
+       \le -\tfrac c2\norm G_2^2+C' l^{-6}.
+\]
+The initial squared norm is $O(l^{-4})$. Integration proves
+\eqref{eq:forcecomplex}. Only nonnegativity of $W_0$ and
+its upper bound are used, so a zero transverse weight is
+permitted.
+
+It remains to put these quantities in a common frame. Write
+$k_s$ for the vertex rotation of the perturbed trajectory
+as in~\eqref{eq:slots}, so that $W(s)=k_s V^{\rm pert}(s)k_s^{-1}$
+in endpoint notation. In the real Haar integral change
+variables to $q'=k_{s_0}(o)q$. The rotation is independent
+of the mark. The frame $Q'_x$ formed from $W(s_0),q'$ is
+$k_{s_0}(x)Q_x^{\rm pert}$. Thus the marked loops at $s_0$
+are unchanged, while in the force integrand we use
+\[
+  \Ad((Q'_x)^{-1})\Ad(k_{s_0}(x)k_s(x)^{-1})G_e(W(s)).
+\]
+The relative rotations and their inverses cost at most
+$\exp(C b_0^{-8})$, since their evolution uses $z$ only
+between $s$ and $s_0$. No estimate on the accumulated
+rotation down to radius $R$ is needed.
+The ordered products in $W(s_0)$ and their inverses cost
+at most $\exp(C l^{-1})$ by comparison to the unitary
+unperturbed links. For complex parameters use these
+formulae at fixed $q'$ in the real group.
+By Cauchy--Schwarz in space and time,~\eqref{eq:forcecomplex}
+bounds each resulting integral~\eqref{eq:spatialpair}
+by $C l^{-3}\exp(C b_0^{-8})$. At fixed new mark the loop
+entries and the force integrals thus have holomorphic
+extensions bounded by $a^{-o(1)}$, uniformly in that mark.
+Use here the complexifications of the real coordinates.
+For instance on the real group one may replace a conjugate
+transpose by the inverse. Cauchy's formula, followed by
+the ordinary chain rule and the cutoff product bound
+in~\eqref{eq:jetcost}, proves the same fixed jet estimate
+for the present test.
+
+
+\subsection{The vertical variation}
+
+Write $s_*=s_{R_-}$. For now hold $V(s_*)$ fixed while
+changing the parameter. For the variation of the links in
+right components use the decomposition
+\begin{equation}\label{eq:splitY}
+ \begin{aligned}
+   h_e^{-1}(\partial_\theta V_e)V_e^{-1}
+                  &=Y_e+(d_V p)_e,\\
+   Y_s&=-\int_{s_*}^s J_{s,v}\dot G(V(v))\dd v,
+       &p_s&=\int_{s_*}^s z_v\dd v,\qquad z=d_V^* B(V)Y .
+ \end{aligned}
+\end{equation}
+Indeed write $X_e=h_e^{-1}(\partial_\theta V_e)V_e^{-1}$
+and $L^0 X=\D G[X]+(h_e[G_e,X_e])_e$. Differentiation
+of~\eqref{eq:phimesh} gives
+\[
+    \partial_s X=-L^0 X-\dot G,\qquad
+    \partial_s Y=-L^0 Y-d_V z-\dot G ,
+\]
+where the second equation follows from the definition of
+$J$. The length derivative belongs to $\dot G$ as
+in~\eqref{eq:velocitydot}. A fixed infinitesimal gauge
+solves the homogeneous undamped equation, so
+$(\partial_s+L^0)d_V p=d_V\partial_s p$. With zero
+initial data this proves~\eqref{eq:splitY}.
+The estimate of~\eqref{eq:delayed} with the same lower
+endpoint gives
+\begin{equation}\label{eq:smallY}
+ \sup_{s_*\le s\le s_0}\norm{Y_s}_\infty
+        \le a^{-o(1)} R^{-3}(a/R)^{2\omega} .
+\end{equation}
+Indeed for $s-s_*\le R_-^2-a^2$ the short part alone
+costs at most $C R_-^{-1}(a/R_-)^{2\omega}$ by the same
+absolute integral. With spacetime norms taken on
+$[s_*,s_0]$ in the cell products we claim
+\begin{equation}\label{eq:smallp}
+    \sup_s\big(\norm{z_s}_2+\norm{p_s}_2\big)
+      +\norm{D_s z}_{L^2}
+               \le a^{-o(1)} R^{-6}(a/R)^{2\omega},
+       \qquad D_s=d_{V(s)} .
+\end{equation}
+
+Write $A_s=D_s^* B(V(s))$ and $K_s=A_s D_s$.
+In this subsection $A_s$ denotes a
+codifferential. Differentiate $z=A_sY$ and use the identity
+$A_s G=0$ differentiated in direction $Y$. We get
+\begin{equation}\label{eq:zward}
+ \begin{aligned}
+    (\partial_s+K_s)z&=E_s-D_s^* B H G,\qquad z_{s_*}=0,\\
+    E_s&=(\D A_s[-G])Y+(\D A_s[Y])G
+                                - A_s(h_e[G_e,Y_e])_e .
+ \end{aligned}
+\end{equation}
+Here $H$ is the metric term of~\eqref{eq:velocitydot}.
+The term $D_s^*\nabla\dot S$ vanishes by gauge invariance.
+Every derivative of $A_s$ in this display has order zero,
+since a variation of $B$ has a factor $a$. The length
+in the last bracket absorbs the one difference. Therefore
+$\norm{E_s}_\infty\le C\norm G_\infty\norm Y_\infty$.
+On the whole interval $\norm G_\infty\le C R^{-3}$ and
+$\norm F_\infty\le C R^{-2}$ as in the proof
+of~\eqref{eq:delayed}. Thus the bound for $E_s$ already
+has the size on the right of~\eqref{eq:smallp}.
+
+We estimate the metric term at a single time. Put
+$\delta=(a/R)^\gamma$. For every vertex array $u$,
+\begin{equation}\label{eq:weakmetric}
+  |\ip{D_s u}{B H G}_a|
+  \le C R^{-3}\big((\delta+\sqrt a)\norm{D_s u}_2
+                            +aR^{-2}\norm u_2\big).
+\end{equation}
+For a single slab or the length change, $BH$ is bounded
+on layers of volume $O(a)$ and $O(a)$ elsewhere. This
+gives the bound by Cauchy--Schwarz.
+
+In the periodic slab change $BH=-\partial_\theta B$.
+Use index $3$ for the normal direction, with layer index
+$j$. All fine cell masses are equal here. In the two
+transverse components $i$ we have
+\[
+        (B H G)_i=-(w_j-1)G_i+O(R^{-3}\delta),
+\]
+and the normal component has only the error term.
+Indeed take a local frame with potential $O(1/R)$ on
+the stencil. Replacing $\partial_\theta B$ by
+$\partial_\theta B_*$ costs $O(a/R)$ in operator norm
+by~\eqref{eq:metric} and~\eqref{eq:basic1}. Replacing
+$G$ by its value at the centre costs $C R^{-3}\delta$
+by~\eqref{eq:greg}. Now use~\eqref{eq:meanmetric} and
+return to the original frame.
+
+The mean of $w_j-1$ on a period is zero. Choose a periodic
+scalar $\xi_j$ with $(\xi_j-\xi_{j-1})/h_3=w_j-1$ and
+$|\xi_j|\le C a$, by summing on one period. In each
+direction let $T_i$ be the forward shift with adjoint
+transport by the current link, $\nabla_i=(T_i-I)/h_i$
+and $v_i=\nabla_i u$. For $i=1,2$ summation by parts
+in the normal coordinate gives
+\[
+ \ip{v_i}{(w_j-1)G_i}_a
+       =-\ip{\nabla_3 v_i}{\xi_j G_i}_a
+        -\ip{T_3 v_i}{\xi_j\nabla_3 G_i}_a .
+\]
+Here $T_3$ transports both entries by the same isometry.
+For the first term use
+\[
+   \nabla_3 v_i=\nabla_i v_3+[\nabla_3,\nabla_i]u,
+   \qquad \norm{[\nabla_3,\nabla_i]u}_2
+                                  \le C R^{-2}\norm u_2 .
+\]
+Indeed the two transports to the opposite corner differ
+by the plaquette, whose defect is at most $C h_3 h_i R^{-2}$.
+Move $\nabla_i$ onto $G_i$ since $\xi_j$ is constant in
+direction $i$. Both $\nabla_i^* G_i$ and $\nabla_3 G_i$
+cost $C R^{-3}\delta/a$ in supremum by~\eqref{eq:greg},
+since $\nabla_i^*=-T_i^{-1}\nabla_i$.
+This proves~\eqref{eq:weakmetric}.
+
+Test~\eqref{eq:zward} with $z$. By positivity of $B$ and
+\eqref{eq:weakmetric} with $u=z$ we obtain
+\[
+ \partial_s\norm z_2^2+c\norm{D_s z}_2^2
+  \le C\norm z_2^2+C\norm{E_s}_2^2
+              +C R^{-6}(\delta^2+a+a^2 R^{-4}).
+\]
+Since $2\omega<\gamma<1/2$ and $a<R<1$, integration
+with an exponential factor gives~\eqref{eq:smallp},
+using $p_s=\int_{s_*}^s z_v\dd v$. No pointwise estimate
+of this infinitesimal gauge at the root is needed.
+
+
+\subsection{The common frame and the two ends}
+
+The differential of the mark-averaged scalar annihilates
+a common infinitesimal gauge. Apply this with vertex
+array $p_{s_0}$, independent of the mark. We can therefore
+evaluate it on $Y_s+D_s(p_s-p_{s_0})$. In particular
+all path products at $s_0$, including those in $Q$, are
+differentiated on $Y_{s_0}$ alone. The bound is their
+length times~\eqref{eq:smallY}. At the intermediate time
+$s$ the derivative of the force in this gauge is
+\begin{equation}\label{eq:forceparam}
+ \partial_\theta G_e(V(s))
+    =-\partial_s Y_e-h_e[G_e,Y_e]-(D_s z)_e
+       +[G_e,(p_s-p_{s_0})_x]
+       -(\partial_\theta\log h_e)G_e .
+\end{equation}
+Indeed the variation of $h_eG_e$ at fixed argument
+divided by $h_e$ is $\dot G_e$. Combine this with
+$\D G[Y]$ using the equation for $Y$, and use
+infinitesimal covariance on $d_V(p_s-p_{s_0})$.
+
+Pair~\eqref{eq:forceparam} as in~\eqref{eq:spatialpair}.
+Integrate $\partial_s Y$ by parts against the smooth
+temporal test, since $Q$ is constant in $s$. There is no
+boundary term. The $D_s z$ and $p_s-p_{s_0}$ terms are
+controlled directly by~\eqref{eq:smallp}, since $\norm G_\infty$
+on this time interval is bounded by a polynomial in $1/b_0$
+by~\eqref{eq:continuation}. In the quadrature the last
+term of~\eqref{eq:forceparam} combines with the mass
+derivative to give the relative factor
+$\partial_\theta\log(m(e)/h_e)$. It vanishes on normal
+edges and is $O(a)$ on transverse edges except on a set
+of volume $O(a)$ where it is bounded. The derivative of
+the spatial test through the vertex positions is $O(a)$.
+Thus the contribution to a force number after removal of
+the common gauge is at most
+\[
+             a^{-o(1)} C\big(R^{-6}(a/R)^{2\omega}+a\big).
+\]
+The bound holds after the smooth outer function and Haar
+average. For the factor $\psi$ use the estimate following
+\eqref{eq:delayed}. Since $2\omega(1-\beta)-7\beta>0$,
+the omitted terms in~\eqref{eq:comparisoncov} are small
+at a power rate.
+
+At the blended end the projected heat trajectory agrees
+with the ordinary coarser one on the event used at the
+end of Section~\ref{sec:comparison}, now taken up to $s_0$.
+This event has complementary probability smaller than any
+fixed inverse power of $1+|\log a|$. At every retained
+vertex the ordered transport at $s_0$ agrees exactly when
+the same runs are used. On transverse retained edges the
+force agrees exactly. On normal edges the projected force
+is the length-weighted average of the fine components
+transported to the start of the run, by the formula for
+$QG_b$ in Section~\ref{sec:meshes}, where $Q$ denotes the
+differential of projection. On the good event, at
+$\sigma\le s\le s_0$ the curvature, the force and its
+spatial Hölder norm in local frames have bounds polynomial
+in $1/b_0$, by continuation and the window estimates.
+Write $\mathcal P$ for such a bound, enlarged as needed. In
+the fixed frame $Q$ the link potential at $s_0$ is bounded
+by $\mathcal P$ using strips, and down to $\sigma$ by
+integrating $G$. Let $x_j$ be the vertices of a subdivided
+normal interval of length $H$ and $T_j(s)$ the transport
+from $x_0$ to $x_j$. Its fixed-frame version
+$Q_{x_0}^{-1}T_j(s)Q_{x_j}$ differs from identity by
+at most $C a \mathcal P$. Thus the coarse normal summand, with
+weight $H$, and the sum of the fine ones, each with
+weight $H/p$, differ by at most $C H a \mathcal P$, suppressing
+the common transverse area. Here we also used smoothness
+of $\lambda$.
+
+For a transverse component split the dual cell masses
+between adjacent intervals. The coarse weights are
+$H/2$ at either end. The fine weights are $H/p$ in the
+interior and $H/(2p)$ at the ends. Both sums are $H$.
+In the fixed frame the integrands in this column differ
+by at most $C a^\gamma \mathcal P$ by the transport bound and
+\eqref{eq:greg}. These comparisons give an error at most
+$C a^\gamma \mathcal P$ after summing and integrating in
+\eqref{eq:spatialpair}. The compact support avoids any
+identification of the two frames across a face of $D$.
+The occasional change in a rounded loop is covered
+by the strip comparison already proved. On the complement
+of the good event use boundedness of the outer test.
+The marginal comparison after Proposition~\ref{prop:micro}
+then permits use of the ordinary coarse law. At the
+ordinary ends use the earlier cell-average estimate.
+At each step the required bounds on the outer
+test are just its supremum and those of its derivatives
+through the fixed jet order $k+1$ of the comparison.
+This completes the proof of Theorem~\ref{th:responses}.

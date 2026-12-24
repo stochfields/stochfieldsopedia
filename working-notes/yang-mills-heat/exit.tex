@@ -1,0 +1,357 @@
+
+\subsection{The curvature threshold}
+
+Consider a sequence of the remaining possible starting
+points at radii $r\downarrow0$, with
+$r^2 |F|\ge c_1 e$ somewhere, and both bounds
+\eqref{eq:stopping} up to $r$. We first consider sequences
+with $a/r\to0$. For $r/a\le J$ a contact of this kind
+requires a fixed initial defect depending on $J,e$.
+Indeed integrate the curvature equation as
+in~\eqref{eq:sumF} from $a$ to $r$. The change in units
+$r$ is at most $C_J r^\alpha$. For small enough $r$ the
+initial defect of one square is then at least $c e/J^2$
+by the lower area bound. Proposition~\ref{prop:micro}
+applies. We fix $J$ after the compactness argument below.
+
+Choose a root within distance $r$ of the large value from
+a net of at most $C r^{-3}$ possible roots. Pass to units
+$r$ about it, use the ordered frame from this root at the
+final time and keep it throughout the history. The boxes
+now exhaust $\R^3$. For fixed $0<\delta<1$ the final
+connection and curvature converge along a subsequence on
+compact sets, and the same limits hold throughout the range
+of radii $[\delta,1]$. Indeed~\eqref{eq:freg} gives the
+Hölder bound and the strip estimates give it for the
+potential. Integrate $G$ and $C_V G$ using~\eqref{eq:greg}
+for the assertion on earlier times. Convergence of arrays
+here means uniform differences from samples of the limit.
+The limits $A,F$ satisfy in distributions
+\begin{equation}\label{eq:blow}
+        F_{ij}=\partial_i A_j-\partial_j A_i+[A_i,A_j],
+               \qquad \sum_i D_i F_{ij}=0 .
+\end{equation}
+Put $h=a/r$. Expand a square to second order in the
+rescaled potential. The linear term is the ordinary
+curl. In each quadratic term replace the shifted entries
+by their values at the base point, with $o(1)$ error by
+uniform convergence. The resulting group commutator gives
+the bracket in~\eqref{eq:blow}. Terms of higher order
+are $O(h)$. For the linear term sum by parts against smooth
+compact tests in cell masses. In a direction of varying
+spacing the dual denominator in the backward difference
+cancels the dual length in the cell mass. The backward
+increment of the smooth test gives its derivative times
+the preceding interval length, up to $O(h^2)$ per increment.
+Thus this term also gives the asserted distributional limit.
+
+For the second identity test $\D\bar S$ with a smooth
+compact direction $b$. It tends to zero by the force bound.
+The first variation in these units is
+\[
+             \ip{F}{W_0 C_V b}+O(h^2),
+\]
+where the cell masses are rescaled as well. In fact the
+quadratic part in the transported face logarithms is
+independent of their transports, and the remaining density
+has the factor $h^2$. The first variation of each face
+density is bounded and differentiating a transport gives
+a factor $O(h)$. Expanding the four links as above gives
+$C_V b\to\de_A b$. The transverse weight has mean one in
+cell masses on its period, or differs from one only in a
+vanishing slab. The resulting limit is
+$\int\ip{F}{\de_A b}=0$.
+
+In this ordered gauge the limit is smooth. Indeed
+$A_3=0$, $A_2(x_1,x_2,0)=0$ and $A_1(x_1,0,0)=0$
+for the indicated coordinate order. We have
+\[
+ \begin{aligned}
+ A_2(x)&=\int_0^{x_3} F_{32}(x_1,x_2,t)\dd t,\\
+ A_1(x)&=\int_0^{x_2} F_{21}(x_1,t,0)\dd t+
+           \int_0^{x_3} F_{31}(x_1,x_2,t)\dd t .
+ \end{aligned}
+\]
+To obtain the planar identity weakly, average the equation
+for $F_{21}$ against an approximate identity in $x_3$ and
+use continuity. The other identities follow by integrating
+$\partial_3 A_i=F_{3i}$. The local curl-divergence argument
+of Section~\ref{sec:stable}, including the weak Bianchi
+identity there, first improves $F$ and then these formulae
+improve $A$. Iterate on boxes containing the coordinate paths.
+The bounds on $F$ hold on the entire space and $F$ is
+nonzero in a fixed
+ball. Theorem~\ref{th:stable} gives a smooth profile $b^0$
+of compact support with
+\[
+                            Q_A(b^0)<-4c_5<0 .
+\]
+
+\paragraph{The sign along a variation}
+Take the test~\eqref{eq:localtest} with this profile at
+$p=\delta r$ and $q=I$. We claim that for $\delta$ small
+enough, the derivative of $H$ along $-X$ is at least $c_5$
+on an interval of fixed positive length for all sufficiently
+late members of the subsequence. We prove this uniformly
+by allowing the parameter of evaluation $\lambda$ to tend
+to zero with the sequence.
+
+At fixed $\delta$, use the moving frame in the proof
+of~\eqref{eq:displacement} at heat radius $p$, with
+$k(0)$ the ordered gauge at $r$ based at $o$ and
+$k(0,o)=I$. The frame changes from this initial choice by
+$O_\delta(|\lambda|)$ at every vertex, and the mark tends
+to $I$. In this frame the changes of the rescaled potential
+and curvature at $p$ are $O_\delta(|\lambda|)$ by
+\eqref{eq:motion}. Thus they still converge to $A,F$.
+The force in units $r$ also tends to zero locally.
+Indeed~\eqref{eq:displacement} on $[p/2,p]$ and
+\eqref{eq:greg} give compactness at fixed $\delta$. If
+$g_0$ is any limit, testing the first variation against
+a sampled smooth field $b'$ gives
+\[
+               \int\ip{g_0}{b'}=\int\ip{F}{\de_A b'}=0.
+\]
+On the left, $B b'$ has the same limit in this pairing
+as $b'$, by the bounded stencil and the cell average
+in~\eqref{eq:meanmetric}. The right side uses the same
+calculation as~\eqref{eq:blow}.
+
+The profile in this frame tends to $b^0$, with
+$C_V b\to\de_A b^0$. To see why the curl converges, make
+the additional ordered gauge change at $p$. It tends to
+identity uniformly on each fixed box, since the limiting
+potential has zero components on the ordered paths.
+In the new gauge the face densities still tend to $F$.
+The link potentials converge to $A$ by the discrete strip
+formulae corresponding to the two integrals above. Indeed
+the links in the third direction are identity, so each
+$3i$ square gives exactly the quotient of successive
+$i$-links. The sum of the norms of the square logarithms along
+a bounded run is $O(h)$, so replacing the logarithm of
+the product by their sum costs $O(h)$ after division by
+the link length. The planar run has the same property.
+Here the profile is the sampled $b^0$ conjugated by the
+mark. Its covariant differences and curl therefore
+converge, and covariance transports these limits back
+to the moving frame.
+
+In the frame of the comparison at $p$, the velocity of the
+field there, modulo the vertical part, in units $r$, is
+$-Y$ with
+\begin{equation}\label{eq:covmotion}
+       Y=J_{p:a} M(U)J_{p:a}^* B(V[p]) b+O_\delta(r).
+\end{equation}
+The error costs $O_\delta(r)$ also in the probe norm on
+the scale $p$, by~\eqref{eq:leadingX} and~\eqref{eq:motion}
+in the rescaled variables. At fixed $\delta$ we have local
+boundedness of $Y,C_VY$, and
+\begin{equation}\label{eq:covapprox}
+ \lim_{\delta\downarrow0}\limsup
+                 \norm{Y-b^0}_\infty=0
+\end{equation}
+on each fixed box, where the inner limit is along the
+sequence including $\lambda\to0$. We justify this approximate
+identity, in particular the metric factors. Use the same
+coordinate frame at all earlier times as at $p$. In units
+$r$ write $h=a/r$, $s_*=\delta^2-h^2$, $v=\sqrt{t+h^2}$
+for $0\le t\le s_*$ and $w=\sqrt{s_*-t+h^2}$. On a fixed
+enlarged box let $A_v$ bound $\max_e |V_e-I|/(h_e/r)$
+in this frame, and let $K_v$ bound the curvature plus $h$
+times the force, all in these units. By~\eqref{eq:displacement}
+and integration of the force from the final time,
+\[
+ \begin{aligned}
+ A_v&\le C+C r^\alpha v^{-1+\alpha}
+              +C_\delta |\lambda|(1+\log(\delta/v)),\\
+ K_v&\le C+C r^\alpha v^{-2+\alpha}+C_\delta|\lambda|/v .
+ \end{aligned}
+\]
+The bound at $p$ for the potential can use a constant
+independent of $\delta$ for all sufficiently late members
+at each fixed $\delta$, by its convergence to $A$. Along
+the interval $h A_v$ is small, since $h\le v$ and
+$v\log(\delta/v)\le\delta$. Thus the same estimates
+hold for the link logarithms divided by the rescaled lengths.
+
+In covector coordinates the reverse evolution starts at $b$
+and ends at $M(U)J_{p:a}^*B(V[p]) b$. It has the same flat
+part as the forward one. A fixed frame change at $p$ acts
+also at the initial end of $J$ and on $M(U)$. By
+Lemma~\ref{lem:long} both evolutions have bounded supremum
+for bounded data. The first-derivative pair $T$ in
+\eqref{eq:diffsys} costs at most $C/v$ for the forward
+evolution from zero and $C/\min(v,w)$ for the reverse one
+from $s_*$. Apply the mild equation on this box, cutting
+off at fixed positive distance from the smaller box. The
+first derivative on its kernel costs $C/w$ forward or
+$C/v$ backward. Thus for either evolution the difference
+at its end from the flat evolution on the same initial
+data is bounded on the smaller box by
+\[
+ C\int_0^{s_*}\Big((1+A_v)(v^{-1}+w^{-1})
+                        +(1+A_v)^2+K_v\Big)\dd t
+       \le C\delta+C_\delta(r^\alpha+|\lambda|).
+\]
+Here the ones cover the cutoff commutators and $K_v$
+includes the extra reverse term. For the integral use
+$\de t=2v\dd v$ and $w^{-1}\le C/v$ on $v\le\delta/2$.
+On $v\ge\delta/2$ use $\int_0^{s_*}w^{-1}\dd t\le2\delta$.
+In particular the early singular powers and the logarithm
+are integrated without a loss at $h=0$.
+
+Apply the reverse estimate on a larger box first. In
+composing with the forward estimate the error outside that
+box costs $C e^{-c/\delta}$ by the flat kernel bound and
+the global size bound. The two flat evolutions in succession
+act on $b$ by $P_1(2(p^2-a^2))$ in physical units. Since
+$b\to b^0$ for fixed $\delta$ and constants are preserved,
+Lemma~\ref{lem:kernel} bounds the resulting difference from
+$b^0$ by $C\delta+o(1)$ on compact boxes. This proves
+\eqref{eq:covapprox}. Omitting $B$ at the last time could
+leave an oscillating input even on a flat background.
+
+Differentiate $H=\D\bar S[b]$. Write
+$\mathcal Q_V(Y,b)$ for the mixed Hessian of $\bar S$ in
+the exponential chart, in units $r$. Then
+\[
+  \partial_\lambda H=-\mathcal Q_V(Y,b)+
+   \D\bar S\left[\partial_\lambda b+
+                     \left(\tfrac{h_e}{2r}[Y_e,b_e]\right)_e\right].
+\]
+This sign follows by expanding the left product of the
+test exponential with the exponential of velocity $-Y$.
+The last term is $o(1)$ for fixed $\delta$, since its
+argument, including the contribution from the varying
+mark, is bounded on a fixed box and the force tends to
+zero there.
+
+In the same chart let $F^{(2)}_V$ denote the mixed second
+derivative of the face density. The energy expansion gives
+\[
+ \mathcal Q_V(Y,b)=
+   \ip{C_V b}{W_0 C_V Y}
+     +\ip{W_0 F(V)}{F^{(2)}_V(Y,b)}+o(1)
+\]
+in rescaled cell masses, for fixed $\delta$. In the second
+term the four edge expansion gives
+$[b_i,Y_j]+[Y_i,b_j]$ up to $o(1)$ by Hölder continuity of
+the directions, as in the join estimate in
+Lemma~\ref{lem:interval}. The transported logarithm
+remainders are $o(1)$ by the same bounds as for
+\eqref{eq:blow}, since both first curls and the mixed
+face variation are bounded. In the first term replace
+$C_V b$ by the sampled smooth curl $\de_A b^0$ first,
+with error $o(1)$ at fixed $\delta$. Now
+$C_V^* W_0\de_A b^0$ is bounded independently of $\delta$
+for all sufficiently late members at each fixed $\delta$.
+Indeed the varying transverse weight is differentiated
+only transversely, where it is constant, and $C_V-C$
+has bounded coefficients on the enlarged box. Thus after
+moving the difference off $Y$, both terms allow replacement
+of $Y$ by the sampled $b^0$ at the cost in
+\eqref{eq:covapprox}. The weights average to one as in
+\eqref{eq:blow}. We obtain
+\[
+   \lim_{\delta\downarrow0}\limsup
+        \left|\partial_\lambda H+Q_A(b^0)\right|=0 .
+\]
+For each fixed $\delta$ the inner bound holds for every
+sequence of evaluation parameters tending to zero. Choose
+$\delta$ small enough to make this bound less than $c_5$.
+If there were no interval of fixed positive length with
+$\partial_\lambda H\ge c_5$ for all sufficiently late
+members, we could choose failure parameters tending to
+zero along a subsequence, a contradiction.
+
+At the starting point $H=o(1)$ for this fixed $\delta$.
+For a fixed sufficiently short length $\lambda_0>0$ the
+integral of $H$ is therefore bounded below by
+$c_5\lambda_0^2/4$ eventually. Equations~\eqref{eq:cost}
+and~\eqref{eq:jacobian} give a probability bound $\exp(-c/r)$
+for the set with this saving.
+
+\paragraph{Uniformity of the choices}
+To spell out the compactness quantifier, enumerate rational
+$\delta$ in $(0,1)$, a countable dense family of compact
+smooth profiles in $C^2$ on successively larger boxes, and
+positive rational variation lengths and lower bounds for
+$r$ times the log density factor in~\eqref{eq:jacobian}.
+Use profiles supported strictly inside the boxes. The strict
+negative direction can be chosen from this family, then
+$\delta$ and the length as above. If no finite initial list
+sufficed for all sufficiently small $r$ and $a/r$, choose
+counterexamples to longer and longer lists with both ratios
+tending to zero. The preceding argument supplies one fixed
+entry working eventually along a subsequence, a contradiction.
+For each fixed entry and root use the set on which its flow
+exists through the chosen length inside the open domain of
+the estimates and achieves the stated log density bound.
+This set is measurable by smooth dependence of the flow
+on its starting point. Thus the probability comparisons
+are for finitely many fixed maps per root, with no
+sample-dependent choice in the Jacobian. Decrease $r_*$
+if necessary so that the finitely many profile boxes fit.
+This also fixes the finite value of $J$ needed at the
+start of the argument.
+
+\subsection{Continuation and moments}
+
+The geometric sum of the two bounds over tested radii up to
+$R$, including the number of roots, is at most
+$C\exp(-c R^{-(1-2\alpha)})$. Indeed absorb each power of
+$r^{-1}$ by decreasing the exponential constant and sum
+from the largest tested radius downwards. The initial estimate
+and the bounded-ratio curvature estimate are absorbed by the
+same bound. This proves~\eqref{eq:stopping}.
+
+Here is a deterministic continuation argument. At a good
+radius $R$ the total action is at most $C_L R^{-4}$
+and cannot increase. At all later times one has
+\begin{equation}\label{eq:continuation}
+        \norm{(V_p-I)/|p|}_\infty\le C_L R^{-8},
+       \qquad \norm G_\infty\le C_L R^{-12}
+\end{equation}
+with enlarged constants for bounded radii. Indeed take
+$u=c_L R^4$ with $c_L$ sufficiently small. If $a$ is
+comparable with or larger than $u$, the crude mesh bounds
+suffice. Otherwise look for the first contact with small
+fixed bounds $b_*,K b_*$ on $u^2 F,u^3 G$, respectively.
+Take $K$ larger than the constant in the fixed-scale
+version of~\eqref{eq:gfromF}, then $b_*$ small enough for
+the window estimates. The preceding interval of length a
+fixed fraction of $u^2$ is available even for a contact
+immediately after radius $R$. On the part up to that radius
+the bounds follow strictly from~\eqref{eq:stopping} with
+the additional factors $O((u/R)^2),O((u/R)^3)$.
+A force contact alone is excluded by the bump proof. A
+curvature contact gives a ball of radius $c u$ with
+$|F|\ge c/u^2$ by~\eqref{eq:freg}, and forces action
+at least $c/u$ by Lemma~\ref{lem:bridge}. The constants in
+this lower bound depend only on the fixed thresholds and
+window estimates. Taking $c_L$ sufficiently small gives
+$c/u>C_L R^{-4}$, a contradiction. This proves
+\eqref{eq:continuation}.
+
+For the moment assertion take the just proved estimate
+with an exponent $\alpha\in(0,1/2)$ satisfying
+$\alpha>1/2-\kappa$. On the good event up to $R$,
+\eqref{eq:sumF} bounds the quantity in~\eqref{eq:W}
+at $\rho\le R$ by
+\[
+          C\big(e R^{-2}\rho^{3/2+\kappa}
+                        +\rho^{\alpha-1/2+\kappa}\big).
+\]
+Above $R$ use~\eqref{eq:continuation}. Thus the supremum
+in~\eqref{eq:W} is bounded by a fixed power of $1/R$.
+Among $R_j=r_*2^{-j}\ge a$, take the \emph{largest}
+good radius. For $j>0$, selecting $R_j$ requires failure
+at $R_{j-1}$, whose probability is at most
+$C\exp(-c R_{j-1}^{-(1-2\alpha)})$. If no radius is good
+use the crude mesh bounds and failure at the smallest
+$R_j\in[a,2a)$. Coarser grids have uniform crude bounds.
+Summing gives every stated moment, completing the proof
+of Theorem~\ref{th:heat}. The scaled spatial Hölder norms of
+$F,G$ and the scaled first curl of the force have the same
+conclusion on small-field windows by~\eqref{eq:freg}
+and~\eqref{eq:greg}.

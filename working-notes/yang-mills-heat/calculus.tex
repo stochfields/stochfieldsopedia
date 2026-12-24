@@ -1,0 +1,516 @@
+\section{Transporting the Wilson integration by parts}\label{sec:calculus}
+
+This is the part of the argument that selects the probability.
+In particular, none of the estimates below can be obtained by
+writing a filtering equation for an unspecified signal law.
+We work with identities of functions on the original finite
+manifold. Their weak form against a likelihood will be used
+in Section~\ref{sec:comparison}.
+
+\subsection{The identity and its size}
+
+Put $q_*=g^2$. For a vector field on the original links write
+\[
+        \mathfrak d X=\D S[X]-q_* \Div X .
+\]
+Divergence uses product Haar volume. Thus for a differentiable
+scalar $H$ we have
+\begin{equation}\label{eq:ibp}
+             \E_\mu H\mathfrak d X=q_*\E_\mu \D H[X] .
+\end{equation}
+This follows by differentiating each left translation under
+Haar measure. A frame $q$ at one root may be an extra
+parameter. Its value is kept fixed when taking divergence.
+
+Consider a test $f(V,q;Z)$ linear in a tangent $Z$ and invariant
+under change of frame in all three arguments. We allow constants
+and entries of $\Ad(q)$ in the mark variable. Write $f^\sharp$
+for the vector representing the linear functional in the cell
+product. For clarity write $J_{R:r}$ for $J_{R^2-a^2,r^2-a^2}$.
+The elementary pullback is
+\begin{equation}\label{eq:gamma}
+    (\Gamma_{R:r} f)(V[r],q;Y)
+                 =f(V[R],q;J_{R:r} Y).
+\end{equation}
+By~\eqref{eq:jg} it takes the value $f(V[R],q;G(V[R]))$
+on the force. At radius $a$ we have the exact identity
+\begin{equation}\label{eq:seedstein}
+ f(U,q;G(U))=\mathfrak d (M f^\sharp)(U)
+                        +q_*\,\Div(M f^\sharp)(U).
+\end{equation}
+Using~\eqref{eq:seedstein} directly on~\eqref{eq:gamma}
+would differentiate $J_{R:a}$ all the way to the mesh and
+then sum over an orthonormal basis there. Instead we will
+transport a finite list of derivatives of the test.
+
+Fix an integer $K\ge 7$. The following identity is used on
+the open set of trajectories with small summable envelopes
+as after~\eqref{eq:sumF}. We take the constants small and
+$R\le R_0$. We always allow a margin in such bounds. The
+formulae are smooth on an open neighbourhood of the paths
+where they are used.
+\begin{theorem}[Transport of the force]\label{th:stein}
+There are linear operators $T_R,M_{R,j},\cE_R$ such that
+\begin{align}
+ f(V[R],q;G(V[R]))
+ &=\mathfrak d(T_R f)
+      +\sum_{j=1}^{K-1} q_*^j (M_{R,j}f)(V[R],q)
+      +\cE_R f .\label{eq:stein}
+\end{align}
+The operators in the sum differentiate $f$ at the current
+field through order at most $j$. Their coefficients are
+local on scale $R$ in the quantitative sense below.
+The first term is a divergence with the Wilson density.
+The vector $T_R f$ and the error may depend on all earlier heat times.
+
+For a test in one box of side $C R$ write $N_R$ for its
+analytic norm defined below. Then
+\begin{align}
+ |M_{R,j} f|&\le C_j R^{j-2} N_R,&
+ |\cE_R f|&\le C R^{K-5} N_R,\label{eq:steinbounds}\\
+ \norm{T_R f-M(U)J_{R:a}^* f^\sharp(V[R],q)}_\infty
+        &\le C R^{-1} N_R .\label{eq:Tbound}
+\end{align}
+The last two bounds allow a test on the whole volume with
+the same norm. In the first bound changing to a test on
+the whole volume costs at most $C R^{-3}$. In particular for
+$f=\ip{b}{Z}_a$ with $b$ of size one supported in one such
+box and bounded analytically there, $N_R\le C R^2$. The
+total error after the divergence in~\eqref{eq:stein} is then
+$O(R)$. The norm of the leading vector in~\eqref{eq:Tbound}
+is $O(1)$.
+\end{theorem}
+
+A box here may include a fixed system of coordinate paths
+to a root in the box. Its constant $C$ is independent of the
+mesh. In the application to a stationary field the box can
+be a large fixed multiple of the heat radius. The explicit
+factor $R^{-3}$ in the error bound avoids any assumption
+about long-range correlations.
+
+\subsection{Norms and jets}\label{sec:jets}
+
+Use units $r$ in~\eqref{eq:probe}. A unit direction about
+$x$ has that norm at most one with an exponential weight
+$\exp(c\,\dist(\cdot,x)/r)$ on its local values and
+differences of range at most $r$. Equivalently require the
+local norms on balls of radius $r$ about $y$ to be at most
+$C\exp(-c\,\dist(x,y)/r)$. The sum norm of an arbitrary
+direction is the infimum of $\sum_i|\lambda_i|$ in its
+representations by sums $\sum_i\lambda_i Y_i$ of such
+directions at arbitrary centres. It is equivalent to the
+sum of the local norms on a covering by $r$-boxes of bounded
+overlap. Indeed one implication follows by summing the
+exponential and the other by a smooth partition of unity
+on these boxes and the cutoff bound for~\eqref{eq:probe}.
+For very short ranges take a partition on the lattice. The
+constants in these equivalences are uniform. We use a fixed
+small positive exponential rate, allowing a smaller one for
+any fixed finite list of operations.
+
+Define $N_r(f)$ as the supremum of
+\[
+                  |f(V[r]^b,q;Y)|
+\]
+for complex $b$ in a ball of fixed small radius $\tau$ in
+the sum norm, $Y$ in its unit ball and $q\in\mathrm{SU}(N)$.
+Use the right tangent identification in this definition.
+Functions must be holomorphic on the ball, with the complex
+linear extension in $Y$. The norm for a scalar omits $Y$.
+An analytic test in a box uses only variables in the box.
+The space of mark functions is finite dimensional. Left
+translation by a small complex rotation, and any fixed number
+of its derivatives, are bounded operators on that space
+with the real supremum norm. No analyticity radius is spent
+on successive rotations of the mark.
+
+For a pullback this norm is taken on the holomorphic
+extension of its germ at the real field. The small
+terminal displacement will always be the one in
+\eqref{eq:bvar}. Only the perturbed trajectory is rotated
+into this chart, while the reference trajectory stays
+fixed. For real data the equality
+\[
+  (\Gamma_{R:r} f)(V[r]^{b_s},q;Y)
+                    = f(W(t),k(t,o)q;Z(t))
+\]
+holds near zero by invariance. Here $s=r^2-a^2$, $t=R^2-a^2$,
+$Z(s)=Y$, $k(s)=I$ and $\dot k k^{-1}=z$.
+For complex data the right side supplies the extension
+whenever the moving terminal chart lies in the prescribed
+ball. Equality of germs follows by uniqueness of analytic
+continuation in the chart variables. This argument also
+applies to the invariant tests produced by the substitutions
+below. No spatial difference of $k$ enters the radius bound.
+Indeed a small pure gauge perturbation of the trivial
+connection remains stationary in temporal gauge and need
+not be small in the units of the last radius.
+
+For a scalar $P$ its $n$-jet below means the $n$th derivative
+in the chart $V^b$ at zero. For $f$ use
+\begin{equation}\label{eq:jet}
+ f^{(n)}(V,q;Y_0;Y_1,\ldots,Y_n)
+   =\D_b^n\big[f(V^b,q;\Pi_b Y_0)\big]_{b=0}
+                                      [Y_1,\ldots,Y_n],
+ \qquad
+ (\Pi_b Y)_e=\Ad(e^{h_e b_e/2})Y_e .
+\end{equation}
+The half transport ensures that reversing an edge acts on
+all slots by its linearisation at $V$. This follows from
+$(e^{h b}V)^{-1}=e^{-h\Ad(V^{-1})b}V^{-1}$.
+The derivatives of the half transport are bounded in
+the probe norm. The linear factor is $h_e[b_e,Y_e]/2$.
+A first difference
+cancels the length, a curl differences it only in a direction
+transverse to $e$, and the product difference of Hölder
+entries at one step is $O(h^\gamma)$ in unit coordinates.
+The same reasoning applies to changing the centre of an
+exponential chart by a small displacement. Jets in this
+convention are coordinate jets and obey the ordinary chain
+rule, including the derivatives of the two half transports.
+For later use the probe norms on the right components
+are uniformly equivalent in a small background tube, with
+the same statement for localised norms. The difference in
+the divergence costs $O(\norm b_\infty)$ times the supremum
+of the direction by~\eqref{eq:basic1}, with $O(h\norm b_\infty)$
+coming from the metric before taking the difference.
+For the curl use the join estimate after~\eqref{eq:timeinc}.
+In particular the displacement of the background itself
+requires no bound on its divergence.
+
+For a multi-linear coefficient we use the following concrete
+notion of size. Decompose a tensor into sums of tensors of
+directions, each direction of unit norm about the indicated
+centre. Charge the sum of absolute coefficients, taking an
+infimum over the decompositions. Equivalently this is the
+projective tensor norm of the indicated normed spaces.
+The tensors have finitely many components at fixed mesh.
+An endomorphism on the mark functions is allowed as coefficient.
+Linearity and Cauchy's formula show that a tensor of size
+$A$ applied to an $n$-jet costs at most $C_{n,\tau} A N_r$.
+For a tensor located about $x$ and a test confined to a
+distant box there is an exponential gain, by cutting the
+directions off on a slightly larger box.
+
+Here are the precise coefficient estimates we prove.
+The order $n$ part of $M_{r,j}$ has $n+1$ slots as in
+\eqref{eq:jet}, $0\le n\le j$. It is a sum over centres
+with
+\begin{equation}\label{eq:massF}
+     \text{size per box of side }r\ \le C r^{j-2}.
+\end{equation}
+We prove this with centres at vertices $x$ and deterministic
+weights $\kappa_r(x)=m(x)/r^3$, where $m(x)$ is the vertex mass.
+For each centre the bound is $C\kappa_r(x)r^{j-2}$. The weights
+sum to at most a constant on any $r$-box. Keep the complete
+colour sum at each centre, including in the mesh divergence.
+A term which differentiates the mark has the extra factor
+$\exp(-c\,\dist(x,o)/r)$, retained in its descendants.
+All bounds hold on a uniform analytic neighbourhood of
+small smooth backgrounds in the following sense. In units
+$r$ require the real field to have curvature of small
+$\gamma$-Hölder norm. Permit changes $V\mapsto V^b$ with
+small \emph{supremum over boxes} of~\eqref{eq:probe}
+without its last, divergence, term. We call this the
+background norm. The divergence is only required of the
+directions used in a jet. Local gauges of Section~\ref{sec:parabolic}
+are used to complexify, always about a real field. A smaller
+tube is allowed at each larger $j$. Bounds on the tensors
+include exponential locality. Namely, changing the coefficients
+of the grid or the field outside a ball of radius $D r$
+about a centre changes its coefficient inside the half ball
+by at most $C e^{-cD}$ times the bound at that centre,
+including $\kappa_r(x)$, in the same tensor norm on restrictions.
+One may equivalently use smooth cutoffs equal to one on the
+inner third. Root data are included in the comparison for
+marked terms. For bounded $D$ use the size bound. The same
+convention applies to other local contractions with given
+weights summing to a bounded amount per box, for instance
+one centre of weight one per box.
+
+The following conventions make estimates of local tensors
+unambiguous. To recenter a tensor from scale $r$ at scale
+$R\ge r$ after smoothing, assign it to the same physical
+centre and sum over centres in $R$-boxes. For a tensor with
+one slot write it as a vector density by adding the entries
+at each site. A bound $A$ per $r$-box implies a supremum
+bound $C A/r$ for this density, since a unit probe has height
+$r^{-1}$. Conversely a vector of height $H$ with bounded
+scaled probe norm after division by $r H$ decomposes by
+cutoffs with charge $C \kappa_r(x) r H$ at $x$. We do this
+separately for the marked and unmarked parts. All locality
+bounds for a one-slot density may be checked before cutting
+it up. Conversely the locality of the density follows
+from that of its summands. For agreement to distance $D r$
+about the output site, discard centres farther than $D r/4$
+using their exponential tails and use coefficient locality
+on the remaining centres. To cut up the density take
+translates of a smooth bump of radius $r$ at every vertex,
+multiply by the vertex mass divided by $r^3$ and divide by
+their sum. Use a sufficiently wide bump with a positive
+plateau. The sum is bounded above and below, its first
+two derivatives in units $r$ are bounded, and the total
+weight of centres in an $r$-box is bounded. This partition
+is determined locally. The aggregate density, independent
+of a partition, will be used in every symmetry argument.
+More generally we label the centres independently of the
+connection. Tensors at those centres are holomorphic.
+Decompositions used to estimate their projective norms
+can be chosen separately at each argument. For a derivative
+take the Cauchy integral of the tensor in the fixed norm
+at the centre of the chart, using the norm equivalence above.
+There is no differentiation of a minimising decomposition.
+
+\subsection{An integral over earlier heat times}\label{sec:freeze}
+
+We use a causal integral equation for the coefficients.
+Choose a large constant $D_0>2$ and a smooth nonnegative
+density $\omega_0$ of integral one supported in
+$(\log D_0,2\log D_0)$. Write
+\begin{equation}\label{eq:delay}
+    \mathcal K_R H
+       =\int \omega_0(v)\,H(\max(a,R e^{-v}))\dd v .
+\end{equation}
+The argument $r$ of $H$ refers to the same links at the
+earlier heat time $r^2-a^2$. This is an ordinary deterministic
+integral. There is a possible atom at the initial time.
+For $r>a$ the ratio $R/r$ lies between $D_0$ and $D_0^2$.
+We also use the operations below over a ratio up to $D_0^3$
+for a source term in the cutoff derivative. Short intervals
+with $R/r<D_0$ occur only from $r=a$. Constants may depend
+on $D_0$ unless stated otherwise.
+
+Every value at $R$ will be expressed in terms of values at
+$r$ by~\eqref{eq:delay}. This form of Volterra equation has
+a finite expansion on a fixed grid. Every branch reaches
+the initial time after at most
+$1+\lfloor\log(R/a)/\log D_0\rfloor$ integrations.
+It defines the coefficients at every real heat time.
+Neither the measure nor the number of fields is changed
+in this integral.
+
+Take a contraction $A$ of derivatives of $\Gamma_{R:r}f$
+against local tensors. Expand by~\eqref{eq:bvar}--\eqref{eq:slots}
+in the jets of $f$ at the last field. In taking these Taylor
+coefficients start with $b=\sum t_i Y_i$ and $Z=\Pi_b Y_0$
+and at the end use $\Pi_{b_{\rm end}}^{-1}Z_{\rm end}$.
+The resulting coefficients depend on the segment $V[r,R]$,
+meaning the history between the two indicated heat times.
+In each coefficient replace the segment by
+\begin{equation}\label{eq:floor}
+                V_v^{[u]}=V(\max(v,u)),
+       \qquad r^2-a^2\le u\le R^2-a^2.
+\end{equation}
+Use the same substitution in all evaluations of the input
+tensors at the first time. At $u=R^2-a^2$ denote the result
+by $\# A$. The test jets at the last field have been left
+unchanged. For intermediate $u$, differentiate the coefficient
+in its common value on $v\le u$ in the direction
+$J_{u,r^2-a^2}Y$. Atoms at the starting time are included.
+Integrate this derivative in $u$ and contract with the same
+last jets. The resulting linear test of $Y$ at $V[r]$ is
+denoted by $\Psi A$. When taking this derivative an input
+direction is a right component, with chart transfers
+differentiated as part of the coefficient. Then
+\begin{equation}\label{eq:raise}
+     A=\# A+(\Psi A)(V[r],q;G(V[r])) .
+\end{equation}
+Indeed, for $Y=G(V[r])$, the direction is $G(V(u))$ by
+\eqref{eq:jg}. It is the negative derivative of the held
+value. The boundary terms between the two pieces of the
+time integral representation of the ODE cancel by continuity
+at the join. This proves~\eqref{eq:raise} by the fundamental
+theorem of calculus. It applies as well to a scalar test
+and to nested time integrals. In a nested expression apply
+the substitution to the underlying history before making
+any of the inner substitutions. The derivative then acts
+on every occurrence of the changed value. The direction
+used at the new differentiation is computed on the true
+segment. It, too, becomes part of the coefficient at the
+next application.
+
+Here is a precise convention for nesting the formula.
+Write $s=r^2-a^2$, $t=R^2-a^2$ in this paragraph.
+Allow a specified angular velocity $\xi(v)$ at the vertices
+in addition to the background $V(v)$. The original calculation
+has $\xi=0$. A change of frame by $k(v)$ on the left sends
+the pair to
+\[
+  \big((k_x V_e k_y^{-1})_{e=(x,y)},\quad
+                   \dot k k^{-1}+\Ad(k)\xi\big).
+\]
+On a linear tangent add $[\xi,Y]$ to its evolution and
+on the root use $\partial_v q=\xi(o)q$. For an initial
+chart variation replace $\partial_v b$ on the left of
+\eqref{eq:bvar} by $\partial_v b-[\xi,b]$ inside
+$\operatorname{dexp}$. This uses the identity
+\[
+ \operatorname{dexp}_{h_e b_e}[\xi_x,b_e]
+      =h_e^{-1}(\xi_x-\Ad(e^{h_e b_e})\xi_x).
+\]
+Pass to the new pair
+\begin{equation}\label{eq:nestedframe}
+       \big(W,\xi+z\big),\qquad W=V^b,\qquad
+                                 z=d_V^* B(V)b .
+\end{equation}
+This convention agrees with varying the initial argument
+on a genuine trajectory. Indeed if the right velocity of
+$V$ is $-G(V)-d_V\xi$, the product rule for $W$ gives
+$-G(W)-d_W(\xi+z)$. On a prescribed history the formula
+is still equivariant, since $b$ and $z$ transform by the
+adjoint action at their base vertex.
+
+A hold at $u$ replaces this pair of background and angular
+velocity by
+\[
+          \big(V(\max(v,u)),\,\mathbf{1}_{v>u}\xi(v)\big).
+\]
+Give the held piece the root frame reached at $u$ on the
+unheld history, so the final root frame is unchanged.
+For the directional derivative of a hold keep the specified
+rotation fixed and perturb just the held background on
+$[s,u]$, with the direction propagated from $s$ to $u$
+on the unheld history. The parameter $u=t$ may be treated
+by a one-sided limit in this integral. In applying a new
+initial variation to a coefficient recompute all operations
+inside it by~\eqref{eq:nestedframe}. In particular a new
+variation on an already held interval has its own $z$ there.
+A subsequent inner hold suppresses the angular velocity
+of its input pair on the part it holds.
+
+Under $k(v)$ the change of frame used on a held history
+is $k(\max(v,u))$. Its two values agree at the join and the
+derivative direction is rotated by $k(u)$. These facts
+and~\eqref{eq:nestedframe} prove covariance inductively
+for every nested coefficient, including each free tangent
+and the root variable. Thus for an invariant test the
+Taylor coefficients obtained by this rule on a genuine
+trajectory are exactly those of $\Psi A$ at its initial
+argument. Spatial derivatives of a time rotation do not
+occur in this calculation. The identity~\eqref{eq:raise}
+is invoked only in the original temporal frame, where the
+angular velocity being held in the outermost operation
+vanishes identically. In particular one need not
+differentiate a moving jump of the angular velocity. For
+each fixed choice of the inner hold times, the outer
+substitution in temporal gauge depends on its time $u$
+only through the background $V(\max(v,u))$. On a fixed grid
+this path is Lipschitz in $u$ in supremum norm. The
+directional derivative at almost every $u$ is obtained
+piecewise under the ODE integrals and at each evaluation
+time. For an evaluation at $v$ it is
+$-\mathbf 1_{v<u}G(V(u))$ in right components. The same
+formula holds in the integrals by dominated convergence at
+fixed mesh. This accounts for nested evaluations, even
+when several of them use a common starting value.
+
+To keep track of the mark, write $P_v$ for the rotation from
+$s$ to $v$ generated by $\xi(o)$, so $q_v=P_v q$. On a hold at
+$u$ the initial mark is $P_u q$ and its further rotation
+is $P_t P_u^{-1}$. In particular an untouched mark is always
+read at $P_t q$. This factor is fixed in the differentiation
+of the held background in~\eqref{eq:raise}. In the Taylor
+expansion one either transports
+it in this way or differentiates a translation on the mark
+functions. The latter operator kills constants. This property
+survives further compositions and differentiations, since
+translations preserve constants. Thus restricting the formal
+coefficients to constant mark functions picks out exactly the
+unmarked tensors. They are independent of the root.
+
+Finally, average the \emph{identity} over the two choices of
+orienting each of the three coordinate axes, carrying all
+entries back by the coordinate change. One may equivalently
+perform the construction in all eight reflected grids and
+pull back. This convention is used at every step. The left
+side of~\eqref{eq:raise} for a transported, equivariant
+input agrees in these coordinates. For the individual terms
+on the right the averaging matters. A right-trivialised ODE
+with a held coefficient need not transform under inversion
+as one following a true trajectory would. The average acts
+on the jet tensors themselves. Reflections preserve each jet
+order by~\eqref{eq:jet} and commute with restriction to constant
+mark functions. At the mesh the tensors transform by the
+chain rule for the divergence on arbitrary tests, since
+inversion preserves Haar volume. At every later insertion a
+grid symmetry permutes the oriented constructions, with
+centres carried as vertices. Thus the complete unmarked
+tensor at each order has the grid symmetries before it is
+paired with any invariant test.
+
+The coordinate changes are bounded on the probe spaces.
+A reversed tangent is shifted by one edge and transported
+back across it, which preserves the Hölder bound up to
+a constant. The divergence transforms by covariance of
+the metric and the vertex differential. Each new face
+logarithm is a signed conjugate of the old one by a product
+of at most two edges. Differentiating gives the transported
+curl and a bracket with $F$ whose other entry has size
+$O(h\norm Y_\infty)$ in unit coordinates. The latter error
+has Hölder seminorm $O(h^{1-\gamma}\norm Y_\infty)$ on
+the bounded backgrounds under consideration. This also
+gives the comparison in the background norm.
+
+\subsection{The transport equations}\label{sec:recursion}
+
+At $a$ take $T_a f=M f^\sharp$, $\cE_a=0$ and only
+$M_{a,1}f=\Div(M f^\sharp)$ in the sum. In a cell
+orthonormal right basis $e_i$ this is
+\[
+       \sum_i \D_{e_i}\big(f(V,q;M(V)e_i)\big).
+\]
+Converting to~\eqref{eq:jet} gives terms of orders one and
+zero. Each $e_i$ is a direction of size $O(a^{-1/2})$ in
+units $a$. Differentiating $M$ in a unit direction costs
+$O(1)$ in these units. The inverse estimate gives
+\eqref{eq:massF} with the asserted locality. The mark is
+untouched.
+
+Suppose the identity is available at radius $r$. Apply it
+to $\Gamma f=\Gamma_{R:r}f$. The following finite list
+specifies all the additional terms, including the error.
+\begin{enumerate}
+\item Begin with $A=M_{r,j}\Gamma f$, of degree $j$, for
+each $j$ in the sum. The degree records the power of $q_*$,
+which is omitted in the list.
+\item At a term $A$ of degree $i<K$, record $\#A$ at degree
+$i$ in the output and record $\Psi A$ at degree $i$ in
+the pullback. For each $1\le j<K$ continue with the term
+$M_{r,j}(\Psi A)$ of degree $i+j$.
+\item A term reaching degree $\ge K$ is recorded unchanged
+as a local error and has no descendants.
+\end{enumerate}
+Every $\Psi A$ above is a linear test at $r$, even when the
+test being transported at $R$ is scalar. In forming
+$M_{r,j}(\Psi A)$ the derivatives apply to the entire test,
+including its argument at the last time. Thus the jet order
+in the output at degree $i$ is at most $i$. Write
+\[
+ \widehat\Gamma f=\Gamma f+\sum_{i<K}q_*^i\sum_{A:\,\deg A=i}\Psi A .
+\]
+Use brackets $[\,\cdot\,]_r$ to denote the integrand as
+a function of $r$ in~\eqref{eq:delay}. The equations are
+\begin{equation}\label{eq:Trec}
+ \begin{aligned}
+ T_R f&=\mathcal K_R [T_r(\widehat\Gamma f)]_r,\\
+ M_{R,j} f&=\mathcal K_R\left[\sum_{A:\,\deg A=j}\# A\right]_r,\\
+ \cE_R f&=\mathcal K_R\left[\cE_r(\widehat\Gamma f)
+              +\sum_{A\ {\rm at\ termination}}q_*^{\deg A} A\right]_r .
+ \end{aligned}
+\end{equation}
+These equations follow by using~\eqref{eq:stein} at $r$
+on the last term of~\eqref{eq:raise}, each time with
+\emph{all} the old coefficients and the old error. For
+each $r$ this gives the same left side. Average first
+over the orientations for the whole identity and then
+apply $\mathcal K_R$. Divergence commutes with these
+averages. At fixed mesh all the expressions use smooth
+operations on a common open neighbourhood of a given
+admissible history, bounded integration domains and
+a bounded number of substitutions. Continuity in $R$
+follows by the same construction. At $R=a$ the segment
+has zero duration, its pullback is the identity and the
+integral defining $\Psi$ vanishes.
+In particular we never discard an unevaluated divergence
+merely because it carries a high power of $q_*$. The actual
+small parameter is $q_* r$.

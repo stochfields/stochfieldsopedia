@@ -1,0 +1,525 @@
+\section{Cancellation in a product of two fields}\label{sec:pair}
+
+We now ask for the connection at the open end of the
+observation clock. This requires an estimate beyond the
+bounds on the fields taken separately. Indeed at heat
+time $s=r^2$ the product of a potential and a curvature
+has size of order $r^{-2}$, which need not be integrable
+against $2r\dd r$. A limiting Gaussian law at one point
+alone would not give a rate of cancellation in this
+integral. We will apply the force identity once more.
+Its leading response in a given colour is in that
+same colour and vanishes in a commutator.
+
+Throughout this section use the ordinary cubic grid.
+We write $K_{ij},B_{ij}$ for the two square densities of
+Section~\ref{sec:regularity}, and $V[u]$ for the links at
+heat time $u^2-a^2$. The frame used for the estimates of
+the following products is the fixed ordered frame at
+$s_0$ on the cover, except where specified. Put
+\[
+  \ell(u)=\sqrt{1+|\log u|},\qquad
+  g_\rho(x)=\rho^{5/2}G_j[\rho](x),\qquad
+  f_r(x)=r^{3/2}B_{kl}[r](x).
+\]
+Here $j,k,l$ are fixed. We also allow $T_{-i}B_{kl}$ in
+place of $B_{kl}$, for one fixed direction $i$ and
+transport at $r$. The force component $g_\rho$ with a
+subscript denotes a field. The bare coupling is still
+$g$. Denote the commutator by
+\[
+                     Z_{r,\rho}(x)=[g_\rho(x),f_r(x)] .
+\]
+Fix a bounded box on the cover, enlarged when necessary
+to include all the paths. For $1\le p<\infty$ the
+$L^p$ norms of the spatial suprema there of $g_\rho,f_r$
+are at most $C_p\ell(\rho),C_p\ell(r)$, respectively, by
+Theorem~\ref{th:sharp}. The corresponding covariant first
+and second differences of the unshifted fields cost the
+additional inverse powers of their radii, since projection
+commutes with unitary conjugation. A single transport
+preserves the size of the shifted entry. For the links
+$U_i[u]$ in the fixed frame we also have
+\begin{equation}\label{eq:tracepotential}
+      \norm{\sup_{x,i} a^{-1}|U_i[u](x)-I|}_{L^p}
+                      \le C_p u^{-1/2}\ell(u)
+\end{equation}
+for small $u\ge a$. At $s_0$ compare paths to adjacent
+vertices by summing the elementary square defects in
+their strips and use Theorem~\ref{th:heat}. Integrate
+$\partial_s U_i=-a G_i U_i$ back from $s_0$. For a
+fixed sufficiently small $u_0<\sqrt{s_0}$ the integral
+in the bound up to radius $u_0$ is at most
+$C_p\int_u^{u_0}2v^{-3/2}\ell(v)\dd v\le
+C'_p u^{-1/2}\ell(u)$, by unitarity and the force estimate.
+Use Theorem~\ref{th:heat} on the remaining interval.
+
+\begin{lemma}[Two separated insertions]\label{lem:pair}
+Suppose $a\le r\le\rho\le r^{63/64}$ and $r$ is small.
+Let $x,y$ be vertices in the fixed box, in a common
+cube of side at most $2r^{3/4}$, with $|x-y|\ge\rho^{7/8}$.
+Then
+\begin{equation}\label{eq:pair}
+            \left|\E\ip{Z_{r,\rho}(x)}{Z_{r,\rho}(y)}\right|
+                                  \le C r^\delta
+\end{equation}
+for some fixed $\delta>0$. Consequently the $L^2$ norm
+of the average of $Z_{r,\rho}$ over a grid cube of side
+between $r^{3/4}/2$ and $2r^{3/4}$ is bounded by
+$C r^{\delta'}$ for some $\delta'>0$. The average uses
+one lower vertex per grid cell in the cube. All constants
+are uniform on the fixed box.
+\end{lemma}
+
+\subsection{Localising the scalar product}
+
+Let $P_{xy}$ be the ordered product from $x$ to $y$ in
+the original links $V[\rho]$. In the fixed frame put
+$P_{xy}^Q=Q_x^{-1}P_{xy}Q_y$, using the lift even if
+the path crosses a face of the fundamental cube.
+Replace $Z_{r,\rho}(y)$ in~\eqref{eq:pair} by
+$\Ad(P_{xy}^Q) Z_{r,\rho}(y)$.
+The distance from $P_{xy}^Q$ to identity costs at most
+$C_p r^{3/4}\rho^{-1/2}\ell(\rho)$ in $L^p$, by
+\eqref{eq:tracepotential} and telescoping along the
+path of length at most $C r^{3/4}$. The error in the
+expectation is therefore at most
+$C r^{3/4}\rho^{-1/2}\ell(r)^5$ by Hölder's inequality.
+In the modified scalar product both entries transform at
+$x$ and the remaining $Q_x$ cancels. We can evaluate
+the product in the original links and differentiate it
+using only heat radii up to $\rho$. We therefore work in
+the original coordinates for all subsequent products.
+For small $r$, distances within the cube and its
+$O(\rho)$ neighbourhood agree with torus distances.
+
+Put $b=\rho^{1/64}$ in this section. We describe three
+local replacements, including the convention when
+$b r<a$. In what follows a length rounded at the mesh is
+\[
+                 [d]_a=a\max(1,\lfloor d/a\rfloor).
+\]
+In particular $[d]_a\ge d/2$. For the force at $x$ use
+\[
+       g_\rho^b(x)=\sum_z p_z \Ad(P_{xz})g_\rho(z)
+\]
+with equal weights of sum one on vertices of a cube
+centred at $x$ of radius $b\rho$ in maximum distance.
+Thus $0\le p_z\le C b^{-3}a^3/\rho^3$.
+Here $P_{xz}$ uses the same coordinate order at $\rho$.
+The error costs $C_p b\ell(\rho)$ in $L^p$ by transport
+and the covariant first differences of $G$. It is zero
+if $b\rho<a$.
+
+For a curvature $B_{kl}[u]$ let $B_{kl}[u;d]$ be the
+orthogonal projection of $(P-I)/d^2$ for the square
+of side $d$ in these two directions, starting at the
+specified vertex, with $P$ its product in $V[u]$.
+For $d=[\epsilon u]_a$, $0<\epsilon\le1$, we have
+\begin{equation}\label{eq:largersquare}
+ \norm{\sup_x u^{3/2}
+        |B_{kl}[u;d](x)-B_{kl}[u](x)|}_{L^p}
+                              \le C_p\epsilon\,\ell(u)^2 .
+\end{equation}
+Indeed when $d>a$ the large square is a product of its
+elementary squares brought to the base vertex by paths of
+length at most $C d$. To see this, split the boundary into
+two monotone paths to the opposite corner and sort the
+steps of one into the order of the other by successive
+adjacent transpositions. This gives $(d/a)^2$ factors.
+Each ratio is an elementary square conjugated by the
+common prefix, which has length at most $2d$.
+For unitaries $P_m$, telescoping twice gives
+\[
+  \left|\prod_m P_m-I-\sum_m(P_m-I)\right|
+     \le\sum_{m<n}|P_m-I|\,|P_n-I|
+     \le\tfrac12\left(\sum_m |P_m-I|\right)^2 .
+\]
+Thus after projection and division by $d^2$ the
+error is bounded by
+\[
+             C d^2\norm{K[u]}_\infty^2+
+                        C d\norm{\nabla B[u]}_\infty .
+\]
+For the second term transport step by step along each
+prefix and use the covariant first difference bound.
+After multiplication by $u^{3/2}$ the $L^p$ cost of these
+two terms is bounded by
+\[
+   C_p\big(d^2 u^{-3/2}\ell(u)^2+(d/u)\ell(u)\big)
+             \le C'_p\epsilon\ell(u)^2
+\]
+by Theorem~\ref{th:sharp}, since $d\le\epsilon u$ in this
+case. For $d=a$ the error is zero. Replace $B$ in $f_r$
+both at $x$ and $y$ using $d=[b r]_a$ and write $f_r^b$
+for the result, keeping any single backward transport.
+
+Finally, at $y$ only, use~\eqref{eq:cubicforce} with a
+longer difference. Write $d=[b\rho]_a$, $d'=[b^2\rho]_a$
+and put
+\[
+  \widetilde g_\rho(y)=\frac{\rho^{5/2}}{d}
+       \sum_i (I-T_{-i}^{d/a})B_{ji}[\rho;d'](y).
+\]
+The formula includes $i=j$ with zero summand. With
+$m=d/a$ we have
+\[
+ d^{-1}(I-T_{-i}^m)B
+    =m^{-1}\sum_{l=0}^{m-1}T_{-i}^l\nabla_i^- B .
+\]
+The error against $\nabla_i^- B$ is at most
+$(d-a)\norm{(\nabla_i^-)^2 B}_\infty/2$. This gives
+cost $C_p b\ell(\rho)$ after scaling by the second
+difference bound, or zero when $d=a$. The change
+from $B[\rho]$ to $B[\rho;d']$ then costs
+$C_p(\rho/d)b^2\ell(\rho)^2\le C'_p b\ell(\rho)^2$
+by~\eqref{eq:largersquare} with $\epsilon=b^2$.
+All the approximants therefore obey the same moment
+bounds up to fixed powers of $\ell(r)$.
+
+For an orthonormal colour basis, expand the new scalar
+product in the force at $x$. We must estimate the
+expectations of
+\begin{equation}\label{eq:otherfactors}
+ \begin{aligned}
+      &\ip{T}{g_\rho^b(x)}\,\Psi_T,\\
+      \Psi_T&=\ip{[T,f_r^b(x)]}
+          {\Ad(P_{xy})[\widetilde g_\rho(y),f_r^b(y)]},
+ \end{aligned}
+\end{equation}
+where $T$ ranges over that basis. All replacement errors
+cost at most $C(b+r^{1/4})\ell(r)^C$ in expectation.
+The two different replacements of the force have different
+purposes. The first is a measurement to which we apply
+integration by parts. The second can be differentiated
+using just products of links.
+
+\subsection{The initial variation and its domain}
+
+For the first factor take the invariant test
+\[
+       f(V,q;Z)=\rho^3\ip{\Ad(q)T}
+                      {\sum_z p_z\Ad(P_{xz}(V)) Z_j(z)}
+\]
+with root $x$. Its analytic norm
+at $\rho$ is at most $C\rho^2$ independently of $b$.
+Indeed a unit $Z$ has height at most $C/\rho$, and
+the products and inverses on paths of length $O(\rho)$
+are uniformly bounded on the complex ball by multiplying
+the bounds on the edge exponentials. Use $\sum_z p_z=1$
+and $p_z\ge0$. This proof requires no spatial regularity
+of the weights. The test is invariant in all three
+arguments, so we may form $X=\rho^{-1}T_\rho f$
+before setting $q=I$. By Theorem~\ref{th:stein},
+on its domain,
+\begin{equation}\label{eq:pairX}
+ \begin{aligned}
+   \mathfrak d X&=\rho^{-1/2}\ip{T}{g_\rho^b(x)}+O(1),\\
+   X&=\rho^{-1}J_{\rho:a}^* B^x+O(1),\qquad
+   B^x_j(z)=\frac{\rho^3 p_z}{a^3}\Ad(P_{xz}^{-1})T .
+ \end{aligned}
+\end{equation}
+The other components of the test array $B^x=f^\sharp$
+vanish. The first line uses
+$f(V[\rho],I;G[\rho])=\sqrt\rho\,\ip{T}{g_\rho^b(x)}$.
+Before division by $\rho$, the sum of corrections in
+\eqref{eq:stein} costs $O(\rho)$ by~\eqref{eq:steinbounds},
+and~\eqref{eq:Tbound} gives $O(\rho)$ in supremum
+for the vector error. All tangent kernels and adjoints
+here use the ordinary cubic metric.
+
+Use $\alpha=1/4$. Form the maximum on the entire
+periodic grid
+\[
+         M_\rho=\sup_{a\le u\le\rho}
+                   u^{2-\alpha}\norm{K[u]}_\infty .
+\]
+Let $\chi$ be a smooth cutoff function of $M_\rho$ with
+values in $[0,1]$, equal to one up to $C_0$ and zero
+from $2C_0$ onwards. For a sufficiently large fixed $C_0$
+the probability of $\chi\ne1$ is at most
+$C\exp(-c \rho^{-1/4})$. Indeed apply Theorem~\ref{th:heat}
+through $\sqrt\rho$ and use~\eqref{eq:sumF}. Since
+$|P-I|\le|\log P|$ on the chart, the bound for $M_\rho$
+on that event is $C+\sup_{u\le\rho}e u^{2-\alpha}/\rho
+\le C+e\rho^{1-\alpha}$.
+On $M_\rho<3C_0$ the short logarithms exist for small
+$\rho$, since $a^2|K[u]|\le 3 C_0 u^\alpha$. Here
+$|\log P|\le C|P-I|$, so~\eqref{eq:gfromF} with the
+nondecreasing bound $C C_0 u^\alpha$ gives
+\begin{equation}\label{eq:pairdomain}
+      u^2\norm{F[u]}_\infty+u^3\norm{G[u]}_\infty
+                    \le C u^\alpha\qquad(a\le u\le\rho).
+\end{equation}
+Hence the test and the estimates in~\eqref{eq:pairX}
+are valid on this open set.
+
+Let $Y_u=J_{u:a} X$. The kernel bounds, with the
+$O(\rho^3)$ cell mass of $B^x$, imply
+\begin{equation}\label{eq:pairY}
+       |Y_u(z)|\le C\rho^{-1}e^{-c\dist(z,x)/\rho}+C,
+                  \qquad a\le u\le\rho .
+\end{equation}
+Indeed the array $B^x$ is supported within $C\rho$ of $x$.
+The kernel of $J_{\rho:a}^*$ relative to cell mass is
+bounded by $C\rho^{-3}$ times its exponential by
+Lemma~\ref{lem:long}. Thus the claim holds for $X=Y_a$.
+Convolving with the forward kernel at $u$ preserves the
+bound with a smaller exponent since $u\le\rho$, including
+$u=a$ when the forward operator is identity.
+By~\eqref{eq:motion} the probe norm of
+$Y_u$ in units $u$ is at most $C u/\rho$. The true
+velocity at $u$ under $X$ is $Y_u+d_{V[u]}p_u$ with
+$\norm{p_u}_\infty\le C u/\rho$. Thus in differentiating
+a product along a path at $u$, the part with $Y_u$ costs
+its length times the largest $|Y_u|$ on the path. The
+vertical part involves just its endpoint rotations, and
+acts on a based square by conjugation.
+
+We obtain almost everywhere
+\[
+                        |\D_X\chi|\le C\rho^{-\alpha}.
+\]
+In fact the derivative of $u^2 K[u]$ modulo conjugation
+is bounded by $C u/\rho$ by the curl estimate and the
+derivative of the exponential. The same bound on the
+change in norm follows along the flow of $X$, also for a
+vanishing entry. Divide by $u^\alpha$ and take a supremum.
+At fixed mesh the cutoff is Lipschitz, as a cutoff of a
+supremum of uniformly Lipschitz functions over a compact
+time interval. One can use~\eqref{eq:ibp} with this
+cutoff by integrating along one-parameter translations
+and using absolute continuity. The derivative estimate
+holds at points of differentiability, which have full
+measure. The field multiplied by the cutoff is extended
+by zero outside $M_\rho<3C_0$. With the mark held fixed,
+the product rule for this field gives
+\[
+ \E[\chi\Psi_T\mathfrak d X]
+   =q_*\E[\chi\D_X\Psi_T]+q_*\E[\Psi_T\D_X\chi] .
+\]
+Multiplying by $\sqrt\rho$ and using~\eqref{eq:pairX}
+now yields
+\begin{equation}\label{eq:pairibp}
+ \E[\ip{T}{g_\rho^b(x)}\Psi_T]
+    =q_*\sqrt\rho\,\E[\chi\D_X\Psi_T]
+                      +O(\rho^{1/2-\alpha}\ell(r)^C).
+\end{equation}
+The term with $\D_X\chi$ costs $C\rho^{1/2-\alpha}$
+times the moment bound on $\Psi_T$. The error of
+deleting the exceptional set in the original product
+is smaller than any power by Hölder's inequality and
+the moment estimates. No spatial derivative of the
+unsmoothed test weights occurs in this calculation.
+
+\subsection{The response in the tested colour}
+
+Here is the quantitative estimate needed near $x$.
+At the point of differentiation take the spatial frame
+$P_{xz}^{-1}$ given by the ordered paths from $x$ at
+$\rho$, with identity at $x$. Keep this frame fixed
+when evaluating both tangent operators, at every
+earlier time as well. In these coordinates
+$B^x_j(z)$ becomes
+$\Ad(P_{xz})B^x_j(z)=(\rho^3p_z/a^3)T$ on its support.
+Extend this frame arbitrarily outside the box used below
+and use the same symbols for the transformed arrays. On a box of radius $4\rho$ about $x$, for
+each component $i$ there are real scalars $a_i(z)$ such
+that
+\begin{equation}\label{eq:colour}
+     |\rho (Y_r)_i(z)-a_i(z)T|
+                    \le C b^{-3}\rho^{1/8},\qquad
+                   |a_i(z)|\le C b^{-3}.
+\end{equation}
+
+We verify this also for $r=a$. Work in units $\rho$ and
+write $h=a/\rho$, $v$ for heat time in these units,
+$u=(v+h^2)^{1/2}$ and $D=\rho^{-1/8}$. The frame is
+used on a box of radius $D$. It exists there without
+winding because $D\rho\to0$. In these units the
+curvature and force at $v$ have sizes at most
+$C\rho^\alpha u^{-2+\alpha}$ and
+$C\rho^\alpha u^{-3+\alpha}$ by~\eqref{eq:pairdomain}.
+The link potential at the final time is bounded by
+$C D\rho^\alpha$, since an edge in this frame uses at
+most $C D/h$ squares of area $h^2$. Integrating back to
+$v$ costs at most
+$C\rho^\alpha\int_u^1 2w^{-2+\alpha}\dd w$. Thus the
+potential at $v$ is bounded by
+\[
+             C\rho^\alpha(D+u^{-1+\alpha}).
+\]
+The bound applies to the logarithms divided by $h$
+since $h\le u$. Only the strip bound in supremum has
+been used here. All these constants are independent
+of the growing $D$. For a cutoff supported in the
+box and equal to one on the half box, take its first
+derivatives bounded by $C/D$. In the local differential
+system~\eqref{eq:diffsys} for a linear direction, including
+the cutoff, the first order errors are bounded by
+$c(u)/u$ and the zeroth order errors by $C c(u)/u^2$,
+where
+\[
+        c(u)=C\big(\rho^\alpha D u+\rho^\alpha u^\alpha+u/D\big).
+\]
+Indeed the potential and the cutoff commutators cost
+$C c(u)/u$, and the curvature and $h$ times the force
+cost $C c(u)/u^2$. In these units on the ordinary
+grid $L-L^*$ is the pointwise multiplier
+$h[G,\cdot]$ on right components. In fact for constant
+right directions the commutator of their derivatives is
+the derivative along $-h$ times their bracket.
+Applied to the action this gives
+$\D G-(\D G)^*=-h[G,\cdot]$. The gauge damping is
+symmetric. Hence the same bounds apply to reverse
+propagation. If $M$ bounds the input supremum, then
+Lemma~\ref{lem:long} bounds the solution by $C M$.
+Write $N(v)$ for the supremum of its first-derivative
+pair in~\eqref{eq:diffsys}. The input to the
+differentiated flat kernel costs at most $C M c(u)/u$,
+and that to the undifferentiated kernel costs at most
+$C c(u)(M/u^2+N(v)/u)$. The cutoff estimates here
+require only the first difference of the cutoff.
+
+In the reverse propagation from $v_*=1-h^2$ use
+$N(v)\le C M/\min(u,\sqrt{v_*-v+h^2})$ and derivative
+kernel cost $C/u$ at the output end $v=0$. The supremum
+error there against flat evolution of the cut-off input
+is bounded by
+\[
+     C M\int_0^{v_*}c(u)
+                \left(u^{-2}+\frac1{u\sqrt{v_*-v+h^2}}\right)\dd v
+                       \le C M\rho^{1/8}.
+\]
+Indeed $\int_h^1 c(u)\dd u/u+\sup c(u)\le C\rho^{1/8}$
+since $\alpha=1/4$ and $D=\rho^{-1/8}$. For the forward
+propagation up to any $w\le v_*$ use
+$N(v)\le C M/u$ and derivative kernel cost
+$C/\sqrt{w-v+h^2}$. The same integral bound holds with
+$w$ in place of $v_*$, since for $w>0$
+\[
+       \int_0^w\frac{\dd v}{\sqrt{v+h^2}\sqrt{w-v+h^2}}
+             \le\int_0^w\frac{\dd v}{\sqrt{v(w-v)}}=\pi .
+\]
+This covers arbitrarily short intervals. The error is
+zero for an interval of zero duration. The constants for the global
+size and derivative estimates of Lemma~\ref{lem:long}
+do not depend on the comparison box.
+
+For precision let $\chi_1$ be the spatial cutoff just
+used and $\chi_2$ one supported inside the half box and
+equal to one on the quarter box. Write $P_1$ for the
+flat one-form heat operator in units $\rho$, and put
+$W=J_{\rho:a}^* B^x$, $w=(r^2-a^2)/\rho^2$.
+The reverse and forward estimates give
+\[
+ \begin{aligned}
+  \chi_2 W
+       &=\chi_2 P_1(v_*)\chi_1 B^x+O(b^{-3}\rho^{1/8}),\\
+  \chi_2 J_{r:a} W
+       &=P_1(w)\chi_2 W+O(b^{-3}\rho^{1/8}).
+ \end{aligned}
+\]
+Indeed $\chi_2\chi_1=\chi_2$ and both $B^x$ and $W$
+are $O(b^{-3})$ in supremum. The first error propagates
+with bounded supremum norm. The flat operators and both
+cutoffs act identically on all colours, so the resulting
+comparison term is a scalar multiple of $T$ in each
+direction. Since $\rho Y_r=J_{r:a} W+O(\rho)$
+by~\eqref{eq:pairX}, this proves~\eqref{eq:colour}
+on the stated box for small $\rho$, including $r=a$.
+
+We can now estimate the derivative in~\eqref{eq:pairibp}.
+On the support of $\chi$ the links of the square at $x$
+and any extra transport in $f_r^b$ are in the box used
+for~\eqref{eq:colour}. Each partial path product in this
+expression differs from identity by at most
+$C\rho^{1/8}$. Indeed its length is at most $C r$ and
+the local potential bound above, multiplied by $r/\rho$,
+gives this error at $u=r/\rho$. In differentiating the
+projected square use the insertion $a(Y_r)_i$ for a
+positive edge and its negative transported version for
+a reversed edge. Replace all partial products in each
+term by identity and $\rho(Y_r)_i$ by $a_i T$.
+The result after projection is a multiple of $T$, so
+its bracket with $T$ vanishes. By~\eqref{eq:colour}
+the error per insertion before projection is bounded
+by $C(a/\rho)b^{-3}\rho^{1/8}$. Put $d=[b r]_a$ again.
+The two extra runs for the possible backward transport
+use at most two edges, so at most $C d/a$ insertions
+occur altogether. Since $d\ge b r/2$ and $r\le\rho$,
+we obtain
+\begin{equation}\label{eq:killed}
+ \begin{aligned}
+  \sqrt\rho\, |[T,\D_X f_r^b(x)]|
+     &\le C\frac{\sqrt\rho\,r^{3/2}}{d\,\rho}
+                          b^{-3}\rho^{1/8}
+                       +C\sqrt\rho\,|f_r^b(x)|\\
+     &\le C b^{-4}\rho^{1/8}
+                       +C\sqrt\rho\,|f_r^b(x)| .
+ \end{aligned}
+\end{equation}
+For an extra transport one can use the whole conjugated
+square before projection. The vertical derivative of
+the result is the bracket with the endpoint rotation,
+giving the last term. The frame used for the calculation
+is fixed at the point of differentiation and is identity
+at $x$, so no derivative of its defining paths is needed.
+
+Within distance $C\rho$ of $y$ the moving velocity
+$Y_u$ is bounded by a constant for all $a\le u\le\rho$.
+Indeed the first term of~\eqref{eq:pairY} there is at
+most $C\rho^{-1}\exp(-c'\rho^{-1/8})$ for small $\rho$.
+Thus, for every fixed $p\ge1$,
+\begin{equation}\label{eq:farresponse}
+ \begin{aligned}
+ \norm{\chi\sqrt\rho\,\D_X f_r^b(y)}_{L^p}
+       &\le C_p\big(\rho/b+\sqrt\rho\,\ell(r)^2\big),\\
+ \norm{\chi\sqrt\rho\,\D_X\widetilde g_\rho(y)}_{L^p}
+       &\le C_p\big(\rho/b^3+\sqrt\rho\,\ell(r)^2\big).
+ \end{aligned}
+\end{equation}
+For the first line the square costs at most
+$C\sqrt\rho\,r^{3/2}/[b r]_a$ for the moving derivative.
+For the second, differentiating a square of side
+$d'=[b^2\rho]_a$ in the long difference of step
+$d=[b\rho]_a$ costs at most
+$C\sqrt\rho\,\rho^{5/2}/(d d')$. Differentiating the
+transport on the difference run costs at most its
+length times the velocity bound, multiplied by
+$C\sqrt\rho\,\rho^{5/2}|B[\rho;d']|/d$. This is
+$O(\rho^{3/2}\ell(r)^2)$ in $L^p$. The vertical terms
+act on the entire covariant expression at $y$, so
+their scaled costs are at most $C\sqrt\rho$ times
+its size.
+
+The remaining path in~\eqref{eq:otherfactors} satisfies
+\[
+           \sqrt\rho\,|\D_X P_{xy}|
+                   \le C\big(\sqrt\rho+r^{3/4}/\sqrt\rho\big)
+\]
+on the same event, by~\eqref{eq:pairY} and the endpoint
+rotations. Combining~\eqref{eq:killed} and
+\eqref{eq:farresponse} in the product rule and using
+Hölder's inequality bounds the right side of
+\eqref{eq:pairibp} by
+\[
+  C\ell(r)^C\left(\rho^{1/2-\alpha}+
+           b^{-4}\rho^{1/8}+\rho/b^3+\sqrt\rho+r^{1/4}\right).
+\]
+Here $b^{-4}\rho^{1/8}=\rho^{1/16}$.
+Including the replacement errors, the slowest power
+is $b=\rho^{1/64}\le r^{63/4096}$. Absorbing the
+logarithms gives, for example, $\delta=1/128$ in
+\eqref{eq:pair}.
+
+For the average in the lemma expand its mean square.
+For any first vertex the fraction of second vertices
+violating the separation condition is at most
+\[
+   C(\rho^{7/8}/r^{3/4})^3\le C r^{171/512},
+\]
+since $a\le\rho$ and $\rho\le r^{63/64}$. On these
+pairs use the logarithmic moment bounds alone. On all
+other pairs use~\eqref{eq:pair}. Taking the square root
+gives $\delta'=1/256$ and proves Lemma~\ref{lem:pair}.

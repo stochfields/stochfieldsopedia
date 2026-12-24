@@ -1,0 +1,440 @@
+\section{The record and the backward equations}\label{sec:record}
+
+\subsection{Heat time and observation time}
+
+Let $K=\mathrm{SU}(N)$, $\mathfrak k=\g$, $N\ge2$.
+Use $|X|^2=\ReTr(X^*X)$ with the unnormalised trace,
+also on real vector spaces of complex matrices.
+Let $\T_L^3=\R^3/(L\Z)^3$, $L>0$, $a=L/n$ and $g>0$.
+There is one $U_e\in K$ on each positive edge of the
+periodic cubic grid. Reverse edges carry inverses. The
+product around a positive square $p$ is $U_p$. Start
+with the finite integral
+\begin{equation}\label{eq:wilson}
+ \mu_n(\dd U)=Z_n^{-1}\exp(-S(U)/g^2)\prod_e\dd U_e,
+ \qquad S(U)=a^{-1}\sum_p(N-\ReTr U_p).
+\end{equation}
+The edge measures are normalised Haar. A tangent has
+right component $a^{-1}(\delta U_e)U_e^{-1}$. Its
+squared norm is the sum of the squares of its components
+times $a^3$. Write $G$ for the gradient of $S$ in this
+metric, in right components. The heat equation is
+\begin{equation}\label{eq:heatoriginal}
+  a^{-1}(\partial_s V_e)V_e^{-1}=-G_e(V),\qquad V(0)=U.
+\end{equation}
+For a smooth connection in a local frame the corresponding
+equations are
+\begin{equation}\label{eq:continuum}
+ \partial_s A_j=-G_j(A),\qquad G_j(A)=-\sum_i D_i F_{ij},
+ \qquad D_i=\partial_i+[A_i,\cdot].
+\end{equation}
+The curvature is $F_{ij}=\partial_i A_j-\partial_j A_i+[A_i,A_j]$.
+Both evolutions use a frame constant in $s$, called a
+temporal frame. A heat orbit is a smooth solution for
+$0<s<\infty$ modulo a \emph{single} smooth change of
+spatial frame for the entire trajectory. No representative
+at $s=0$ is included in this definition.
+
+Fix $s_0>0$ and use a continuous observation clock
+\[
+           r_t=\sqrt{s_0}\,e^{-t},\qquad s(t)=r_t^2,
+                    \qquad 0\le t<\infty .
+\]
+This choice makes the most regular part of the observed
+trajectory available first. A condition at $t=\infty$
+will carry the small-scale information. We never solve a
+parabolic equation backwards from noisy observations.
+
+\subsection{A frame and a memory}
+
+Take the origin $o$ as a base point and choose $q\in K$
+with independent Haar distribution. Work on the covering
+space. Write $P_{ox}$ for transport from $o$ to $x$ along
+the three coordinate runs in order, at heat time $s_0$.
+Use the convention that earlier factors are to the left.
+Set
+\begin{equation}\label{eq:freezeQ}
+                    Q_x=P_{ox}^{-1}q .
+\end{equation}
+For $V_{xy}\mapsto k_x^{-1}V_{xy} k_y$ and
+$q\mapsto k_o^{-1}q$ we have $Q_x\mapsto k_x^{-1}Q_x$.
+A marked heat orbit includes the frame $q$ at $o$ with
+this simultaneous identification. Thus the paths, $s_0$
+and $o$ are fixed choices in the observation design, and
+the observations are functions of this marked orbit.
+The frame is kept fixed at every subsequent observation.
+We use its lift even on edges crossing a face of the
+fundamental cube. It need not be periodic.
+
+Let $D=[0,L)^3$ and $\cH_1=L^2(D;\mathfrak k^3)$.
+Embed arrays by constant values on cells based at their
+lower corners. Define
+\begin{equation}\label{eq:observables}
+ \begin{aligned}
+  \mathsf G_i(s,x)&=\Ad(Q_x^{-1})G_{x,i}(V(s)),\\
+  \mathsf A_i(s,x)&=a^{-1}\operatorname{pr}_{\mathfrak k}
+       (Q_x^{-1}V_{x,i}(s)Q_{x+a e_i}-I).
+ \end{aligned}
+\end{equation}
+The projection is orthogonal. In the continuum these are
+the force in this frame and
+$Q_x^{-1} A_i Q_x+Q_x^{-1}\partial_i Q_x$.
+The ordered paths give a smooth frame on the cover for a
+smooth connection. In particular no random matrix has to
+be divided by its smallest singular value.
+
+At heat time $s_0$ alone take the closed rectilinear
+polygons based at $o$ with vertices rational in units $L$,
+allowing windings. On a grid round the vertices by a fixed
+rule commuting with lattice periods. Enumerate the real
+and imaginary matrix entries
+\[
+           C_{2j}=(q^{-1}V_{\gamma_j}(s_0)q)_{\ell_j},
+                   \qquad j\ge1 ,
+\]
+where the subscript selects a real coordinate.
+These entries record how transport returns to the base
+point. They see flat holonomies, which the force alone
+can miss. They will fix the connection at the initial
+observation time. Write $\zeta(t)=\min(1,\max(0,t))$ and
+$w_j=2^{-j}$.
+
+On the real Hilbert space
+\[
+    \cH=\cH_1\oplus L^2(\R_+,\dd u;\cH_1)\oplus\ell^2
+\]
+take the signal
+\begin{equation}\label{eq:record}
+ \begin{aligned}
+    h^1_t&=(2/g)\sqrt{s(t)}\,\mathsf G(s(t)),\\
+    h^2_t(u)&={\bf1}_{0\le u\le t}\,e^{-u} h^1_u,\\
+    h^3_{t,j}&=w_j\,\zeta(t) C_{2j} .
+ \end{aligned}
+\end{equation}
+Every entry is invariant under the simultaneous change of
+frame above. The second component keeps measuring the force at times
+already reached. In the third component the same loops
+are used throughout. No connection or loop at any finer
+resolution is observed separately. One may replace $e^{-u}$
+in the second component by any positive measurable weight
+$w(u)$ such that $w$ and $1/w$ are bounded on compact
+intervals. In that case the reconstruction test below uses
+$1/w$ in place of the reciprocal $e^u$. For $0\le v\le t$
+one has exactly
+\begin{equation}\label{eq:energy}
+ \frac12\int_v^t\norm{h^1_l}^2\dd l
+       =g^{-2}\big(S(V(s(t)))-S(V(s(v)))\big).
+\end{equation}
+Indeed $\partial_s S=-\norm G^2$ and $\dot s=-2s$.
+In the continuum use $S=\frac12\int\sum_{i<j}|F_{ij}|^2$
+and integrate by parts on the torus. The memory has its
+own noise and is not included in~\eqref{eq:energy}.
+
+For each fixed $n$, $h$ is continuous in the Hilbert space
+and bounded on compact time intervals, uniformly over links
+and marks. In particular the indicator in $h^2$ causes no
+jump. Arbitrarily long polygons in $h^3$ cause no problem
+for this assertion. When differentiating the signal we use
+an enumeration by increasing complexity with at most
+$C(1+j)^2$ total length and runs at index $j$. For instance
+order by a bound on the number, numerators, denominators and
+windings of the vertices. One may include repetitions to
+ensure this bound.
+
+Take a countable sequence $\phi_j$ of smooth real test
+fields, compactly supported in $(0,\infty)\times D^\circ$,
+dense in $L^2((0,T);\cH_1)$ using those supported in
+$(0,T)$, for every positive integer $T$. Choose $T_j\ge1$
+larger than the last time in the support of $\phi_j$.
+Complete the list of coordinates of the marked record by
+\begin{equation}\label{eq:forceprobes}
+  C_{2j-1}=\rho\left(\int_0^{T_j}
+                        \ip{\phi_j(v)}{h^1_v}\dd v\right),
+       \qquad \rho(x)=x(1+x^2)^{-1/2}.
+\end{equation}
+The map $\rho$ is one-to-one and one-Lipschitz. It merely
+puts all the coordinates in the same compact interval.
+In a continuum record the odd coordinates determine the
+force as a space-time distribution, hence as a smooth field
+in the interior. Once the connection and period transitions
+at $s_0$ are known, the finer potentials are given by
+\begin{equation}\label{eq:recoverA}
+    \mathsf A(s(t))=\mathsf A(s_0)+
+                        g\int_0^t r_v h^1_v\dd v .
+\end{equation}
+This is the temporal heat equation in the fixed frame.
+We shall verify the determination at $s_0$ and the
+continuity needed for passage to the limit.
+
+\subsection{Likelihoods and forecasts}
+
+A cylindrical Brownian motion in $\cH$ means a sequence of
+independent real Brownian motions in an orthonormal basis
+containing the standard basis of the last summand.
+Scalar integrals against it are defined by the mean square
+isometry, first for simple predictable sequences, then by
+completion and localisation. We use elementary Itô calculus
+and the usual convergence theorems for martingales. For the
+finite experiment let $W$ be such a motion independent of
+the links and mark. Observe
+\begin{equation}\label{eq:experiment}
+                   \dd Y_t=h_t\dd t+\dd W_t .
+\end{equation}
+Let $\cY_t$ be its filtration. A query $B$ is a real or
+separable Hilbert valued measurable function of the latent
+variable, taken square integrable for the martingale
+identities. Static
+means it is fixed while $t$ varies, even if it asks for
+a value at a future resolution. Denote the expectation
+over the links and mark by $\mu$, and expectation in the
+experiment by $\E$. In expressions with marked variables,
+$\mu_n$ also includes the independent mark.
+
+The following functions are computed on the reference space
+of cylindrical Wiener paths $y$, with measure $\W$.
+\begin{equation}\label{eq:likelihood}
+ \begin{aligned}
+  E_t(h,y)&=\exp\left(\int_0^t\ip{h_v}{\dd y_v}
+                         -\frac12\int_0^t\norm{h_v}^2\dd v\right),\\
+  N_t(B;y)&=\mu[B E_t(h,y)],\qquad D_t(y)=N_t(1;y),\\
+  M_t(B;y)&=N_t(B;y)/D_t(y),\qquad b_t(y)=M_t(h_t;y).
+ \end{aligned}
+\end{equation}
+The integrand is deterministic at each fixed latent value.
+For a deterministic step signal in finitely many coordinates,
+completing the square in the independent Brownian increments
+gives the density $E_t$. Passing to arbitrary $L^2$ signals
+follows by approximation since
+\begin{equation}\label{eq:hellinger}
+ \E_{\W}\sqrt{E_t(h,y)E_t(k,y)}
+           =\exp(-\norm{h-k}_{L^2(0,t;\cH)}^2/8).
+\end{equation}
+This identity follows from the one-dimensional Gaussian
+exponential integral and gives $L^1$ continuity by
+Cauchy--Schwarz. Thus $D_t$ is the observation density
+and $M_t(B;Y)=\E[B\mid\cY_t]$. For brevity we suppress
+$Y$ in forecasts.
+
+Under $\W$ both $D$ and $N(B)$ are martingales, with
+differentials $N_t(h_t)\cdot\dd y_t$ and
+$N_t(B\otimes h_t)\dd y_t$, respectively. At fixed mesh
+and bounded $B$ this follows by the isometry, since the
+signal energy is bounded. Truncation then gives the same
+identities for square integrable queries. The tensor $B\otimes h$ acts
+on a noise direction $v$ by $B\ip h v$. The innovation
+\[
+                    I_t=Y_t-\int_0^t b_v(Y)\dd v
+\]
+is Brownian in $\cY_t$. Each coordinate is a continuous
+martingale by conditional expectation in~\eqref{eq:experiment},
+and its brackets are the Brownian brackets. Applying Itô's
+formula to the exponential of any imaginary finite linear
+combination gives independent Gaussian increments.
+The quotient rule now gives a forward--backward system.
+For every horizon $T$,
+\begin{equation}\label{eq:fbsde}
+ \begin{aligned}
+      Y_t&=I_t+\int_0^t M_v(h_v;Y)\dd v,\\
+      M_t(B)&=M_T(B)-\int_t^T Z_v(B)\dd I_v,\\
+      Z_t(B)&=M_t(B\otimes h_t)-M_t(B)\otimes M_t(h_t).
+ \end{aligned}
+\end{equation}
+All static forecasts are used together. In particular
+$M_t(h_t)$ is the diagonal of the two-parameter family
+$M_t(h_v)$. Formula~\eqref{eq:likelihood} gives the
+terminal functions and the coefficient of the forward
+equation at fixed mesh. Sections~\ref{sec:limit}--\ref{sec:coefficients}
+construct their limits using the Wilson integrals~\eqref{eq:wilson}.
+
+For a time-dependent query $B_v$ assume continuously
+differentiable paths and finite fourth moments of
+$\sup_{v\le T}(\norm{B_v}+\norm{\dot B_v})$ on each
+compact interval. Then replace the second line by
+\begin{equation}\label{eq:driver}
+ M_t(B_t)=M_T(B_T)-\int_t^T M_v(\dot B_v)\dd v
+                              -\int_t^T Z_v(B_v)\dd I_v .
+\end{equation}
+Indeed differentiate the extra factor in the numerator.
+For instance in the continuum
+$\partial_t\mathsf A(s(t))=2s(t)\mathsf G(s(t))$.
+With $L_s$ the derivative of the force plus
+$\de_A\de_A^*$ in this frame, the force channel has
+$\dot h^1_t=-h^1_t+2s(t)L_{s(t)}h^1_t$.
+Here $\de_A^*G=0$ follows from gauge invariance of $S$.
+On a mesh use the right-coordinate operator in
+Section~\ref{sec:parabolic}. The same formula holds for $h^1$
+because the extra bracket on the force itself vanishes.
+The diagonal formulation in~\eqref{eq:fbsde} works for
+the memory without differentiating an indicator.
+
+\paragraph{Terminal condition}
+For $t>T_j$ define two estimates
+\begin{equation}\label{eq:estimator}
+ \begin{aligned}
+    \widehat C_{2j,t}&=
+          \frac{Y^3_{t,j}-Y^3_{1,j}}{w_j(t-1)},\\
+    \widehat C_{2j-1,t}&=\rho\left(
+       \frac1{t-T_j}\int_{T_j}^t
+                     \ip{e^\cdot\phi_j}{\dd Y^2_v}\right).
+ \end{aligned}
+\end{equation}
+In the last expression the test in the second noise space
+is $u\mapsto e^u\phi_j(u)$, extended by zero. The drift
+of its scalar observation after $T_j$ is exactly the
+uncompressed integral in~\eqref{eq:forceprobes}. Thus in
+the experiment the mean square errors are bounded by
+$w_j^{-2}/(t-1)$ and
+$\norm{e^\cdot\phi_j}^2/(t-T_j)$, respectively, by the
+isometry and the Lipschitz bound. Denote the respective
+bounds by $e_{2j}(t),e_{2j-1}(t)$. The conditional means
+$M_t(C_i)$ do at least as well. These error bounds are
+independent of the signal law and of the mesh.
+
+At a fixed mesh the products of the
+based loops at one time determine the marked gauge class.
+In fact use a path from $o$ to each vertex. The frame given
+by these paths puts each link equal to the marked product
+around the path to its tail, the link and the reverse path
+from its head. All these paths occur since grid coordinates
+are rational. The finite heat ODE is invertible and
+equivariant by compactness, so the initial marked class is
+also determined. The quotient of the compact marked
+link space is compact and its continuous injective map
+to the product of loop intervals has continuous inverse
+on its image. Thus every continuous invariant query is
+measurable in the completed terminal observation field.
+For a square integrable invariant query approximate it in
+mean square by continuous functions and average the
+approximants over the vertex group. This averaging
+preserves the approximation by Jensen and invariance.
+Martingale convergence then gives $M_\infty(B)=B$.
+For these queries one may take $T=\infty$ in the second line of~\eqref{eq:fbsde}, in mean square.
+
+\subsection{A terminal value for the drift}
+
+A version with an unknown forward drift will be crucial.
+On $0\le t\le T$ consider
+\begin{equation}\label{eq:logFBSDE}
+ \begin{aligned}
+    Y_t &= I_t+\int_0^t\beta_v\dd v,\\
+    H_t &= \log D_T(Y)
+             -\frac12\int_t^T\norm{\beta_v}^2\dd v
+             -\int_t^T\ip{\beta_v}{\dd I_v},\qquad H_0=0 .
+ \end{aligned}
+\end{equation}
+The same unknown $\beta$ is the drift of the observation
+and the integrand in the backward equation. The terminal
+function is evaluated on the forward path. At a finite mesh
+the experiment gives a solution, with $H_t=\log D_t(Y)$
+and $\beta_t=M_t(h_t)$. In fact under the reference law
+$\dd D_t=D_t\ip{b_t}{\dd y_t}$, and the observation law
+is equivalent to the reference law. Substitute
+$\dd Y=\dd I+b\dd t$ in the logarithm rule.
+Equivalently $e^{-H_t}$ starts at one, has differential
+$-e^{-H_t}\ip{\beta_t}{\dd I_t}$ and ends at $1/D_T(Y)$.
+
+For the limit we shall specify only the scalar terminal
+function, by a convergent calculation at deterministic
+finite-dimensional arguments. Even the law of the latent
+variable will be an output. Section~\ref{sec:filter}
+proves uniqueness for this boundary condition and derives
+the forecast equations. It is important to normalise at
+zero. Adding a constant to the logarithm of a likelihood
+would otherwise change the backward value without changing
+the drift.
+
+\subsection{How the Wilson action enters the backward data}
+
+The covariance equation in~\eqref{eq:fbsde} is valid for
+any prior. We next identify the extra equation that we
+will estimate. Let $X$ be a smooth vector field on links,
+possibly depending on the mark, and let $\D_X$ act with
+the mark fixed. Divergence is relative to product Haar.
+Put $q_*=g^2$ and
+\begin{equation}\label{eq:score}
+ \begin{aligned}
+  \mathfrak d X&=\D_X S-q_*\Div X,\\
+  n_t(X)&=\E\left[\int_0^t\ip{\D_X h_v}{\dd W_v}
+                                         \ \middle|\ \cY_t\right].
+ \end{aligned}
+\end{equation}
+The derivative includes the paths defining $Q$. At fixed
+mesh it is bounded on finite time intervals for bounded
+smooth $X$ by the choice of enumeration. For the Wilson
+integral,
+\begin{equation}\label{eq:scoreidentity}
+           q_* n_t(X)=M_t(\mathfrak d X).
+\end{equation}
+Indeed differentiate $E_t(h,y)$ in~\eqref{eq:likelihood}.
+The logarithmic derivative is the integral against
+$\dd y_v-h_v\dd v$ in~\eqref{eq:score}. Integrating by
+parts in the link variables gives~\eqref{eq:scoreidentity}.
+One can first project on finitely many step noise coordinates
+and then pass to the limit by the isometry and the bounded
+energy and derivative at fixed mesh.
+
+Conversely, even the expectation of~\eqref{eq:scoreidentity}
+for every $X$ identifies the finite integral among laws with
+Haar mark. Indeed it gives $\mu[\mathfrak d X]=0$.
+Taking $X=e^{S/q_*}\phi X_0$ for a constant right component
+$X_0$ shows that the finite measure $e^{S/q_*}\mu$ annihilates
+all derivatives $X_0\phi$. By translating $\phi$ this gives
+invariance under each one-parameter subgroup. The exponential
+map is onto by diagonalisation. Averaging over all left
+translations on each edge proves the assertion, including
+independence of the mark. For simultaneous gauge-invariant
+laws it suffices to take equivariant fields, by averaging
+$X$ under vertex transformations.
+
+There is also a terminal form with a source fixed by the
+observed force. Set
+\[
+  U_t^X=q_*^{-1}\D_X S(V(s(t)))-\Div X,\qquad
+  R_t^X=n_t(X)-M_t(U_t^X).
+\]
+Here and below $\D_X$ on a flowed function differentiates
+the entire composition with the flow. Differentiating
+\eqref{eq:energy} and using~\eqref{eq:driver} gives
+\begin{equation}\label{eq:scoreBSDE}
+ R_t^X=R_T^X+\int_t^T M_v\big(\ip{h_v^1}{\D_X h_v^1}\big)\dd v
+     -\int_t^T Z_v(q_*^{-1}\mathfrak d X-U_v^X)\dd I_v .
+\end{equation}
+At fixed mesh $R_T^X\to0$ in mean square since
+$U_T^X\to q_*^{-1}\mathfrak d X$ uniformly.
+There is no uniform assertion here about a bare divergence
+as the number of sites tends to infinity.
+
+We will use two weak forms of these equations. In the first,
+choose $X$ so that $\mathfrak d X$ is a local force test
+at a positive heat time plus controlled terms. This is the
+content of Theorem~\ref{th:stein}. The associated finite
+changes of variables control the entire record, including
+the part invisible to first variations at stationary fields.
+In the second, differentiate an unnormalised forecast
+$N_t(B)$ under a change of cutoff. A dot denotes the
+change with integration coordinates and observation
+labels fixed. Use families for which $B$ and $h$ are
+continuously differentiable in the parameter, with bounded
+values and derivatives at fixed mesh and finite horizon,
+in the signal space $L^2([0,T];\cH)$ for $h$. Then
+\begin{equation}\label{eq:weakscore}
+ \begin{aligned}
+ -q_*\partial_\theta N_t(B)
+    &=\mu\big[(\dot S-\mu\dot S)B E_t\big]
+                              -q_*\,\mu\big[\partial_\theta(B E_t)\big],\\
+ \partial_\theta E_t&=E_t\int_0^t
+                      \ip{\dot h_v}{\dd y_v-h_v\dd v}.
+ \end{aligned}
+\end{equation}
+These identities hold in $L^p(\W)$ for finite $p\ge1$ by
+differentiating~\eqref{eq:likelihood}. Indeed the Gaussian
+exponential has all finite moments at bounded deterministic
+energy and the linear integral is continuous in the
+integrand in each such norm. We use this calculation for
+finite projections in time and space of all three channels,
+with smooth spatial tests in the force projections and
+fixed link labels in the loop projections. During changes
+of lengths we interpolate the scalar pairings, avoiding
+differentiation of a moving cell indicator in $L^2$.
+In both forms the centring or divergence is essential. The
+absolute size of $\dot S$ alone would give a divergent bound.

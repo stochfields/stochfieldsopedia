@@ -1,0 +1,480 @@
+\section{The connection at heat time zero}\label{sec:trace}
+
+We use the temporal frame fixed at $s_0$ in
+Section~\ref{sec:record} and work on bounded boxes of the
+cover. In that frame use the letter $A$ for the continuum
+potential. On the grid write
+\[
+          A_i^a=(U_i-I)/a,\qquad
+          \mathsf A_i^a=\operatorname{pr}_{\mathfrak k} A_i^a ,
+\]
+where $U_i$ is the framed link. For this section put
+\begin{equation}\label{eq:NL}
+ \begin{aligned}
+   L_i^a&=\sum_j\partial_j^- B_{ji},&
+   N_i^a&=\partial_s\mathsf A_i^a-L_i^a,\\
+   L_i&=\sum_j\partial_j F_{ji},&
+   N_i&=\sum_j[A_j,F_{ji}] .
+ \end{aligned}
+\end{equation}
+The difference in $L_i^a$ is ordinary, and $B$ denotes
+the projected square as in Section~\ref{sec:regularity}.
+Write $\iota_a$ for extension by constants on half-open
+cells. At the endpoint we use this extension for all
+arrays, including differences taken before extension.
+
+For a bounded box $D_1$ and $0<\eta<1$ use the seminorm
+\begin{equation}\label{eq:negtest}
+ \norm{f}_{-\eta;D_1}=
+  \sup_{\substack{x\in D_1,\ 0<l\le1\\\phi\in\mathcal B}}
+          l^\eta\left|\ip{f}{l^{-3}\phi((\cdot-x)/l)}\right|.
+\end{equation}
+Here $\mathcal B$ consists of smooth tests supported
+in the unit ball with supremum and first derivative
+bounded by one. Use the seminorm componentwise. The pairings
+are distributional. We use the local little Hölder space
+$\mathcal C^{-\eta}_{\rm loc}$, the completion of smooth
+fields for these seminorms on increasing boxes. Each
+fixed compact smooth test is controlled by one of the
+seminorms, by a partition of unity. Thus every Cauchy
+sequence has a distributional limit. Taking that limit
+on each rescaled test in the Cauchy inequality shows
+convergence in the displayed seminorms. A countable
+dense choice of the parameters and smooth tests suffices
+for the supremum, by continuity for $l>0$. Smooth fields
+with the topology of local uniform convergence form a
+separable space, so the completion is separable as well.
+
+Locally bounded functions belong to the space. Indeed a
+smooth approximate identity gives uniform convergence on
+the tests with $l$ bounded below, using the derivative
+bound.
+For small $l$ use $l^\eta$. Also for $0<\sigma\le\eta$
+one has $\norm f_{-\eta;D_1}\le\norm f_{-\sigma;D_1}$.
+We relate these seminorms to heat regularisation below.
+
+\begin{theorem}[Temporal trace]\label{th:trace}
+Under the law produced by Theorem~\ref{th:filter}, there
+is a distributional connection $\mathfrak A$ such that
+almost surely
+\begin{equation}\label{eq:trace}
+       A(s)=\mathfrak A+\int_0^s L(v)\dd v+
+                              \int_0^s N(v)\dd v .
+\end{equation}
+On every bounded time interval $[0,S]$ the integrands
+are absolutely integrable in $\mathcal C^{-\eta}_{\rm loc}$
+and $\mathcal C^{-\sigma}_{\rm loc}$, respectively, for
+$1/2<\eta<1$, $0<\sigma<1$. The integrated norms on every
+box have moments of all finite orders. With $A(0)=\mathfrak A$
+the trajectory is continuous down to zero in
+$\mathcal C^{-\eta}_{\rm loc}$. For a common innovation,
+as $a=L/n\to0$, we have for $1\le p<\infty$
+\begin{equation}\label{eq:traceconverge}
+ \begin{aligned}
+  \E\sup_{0\le s\le S}
+    \norm{\iota_a\mathsf A^a(s)-A(s)}_{-\eta;D_1}^p
+                                                  &\longrightarrow0,\\
+  \E\left(\int_0^S
+     \big(\norm{\iota_a L^a-L}_{-\eta;D_1}
+          +\norm{\iota_a N^a-N}_{-\sigma;D_1}\big)\dd s\right)^p
+                                                  &\longrightarrow0 .
+ \end{aligned}
+\end{equation}
+The trace transforms by the usual affine action of a
+fixed smooth change of spatial frame. The recovered
+marked heat orbit determines it, including its period
+transitions.
+\end{theorem}
+
+\subsection{The two parts of the velocity}
+
+We prove, with $r=\sqrt{s+a^2}$ small,
+\begin{equation}\label{eq:tracebounds}
+ \begin{aligned}
+   \norm{\norm{\iota_a L^a(s)}_{-\eta;D_1}}_{L^p}
+       &\le C r^{-5/2+\eta}\ell(r)^C,\\
+   \norm{\norm{\iota_a N^a(s)}_{-\sigma;D_1}}_{L^p}
+       &\le C r^{-2+\theta}
+ \end{aligned}
+\end{equation}
+for some $\theta=\theta(p,\sigma)>0$. In the proof all
+spatial suprema may be taken on a fixed larger box,
+enlarged also for the test functions. Write $O_p(d)$
+for a random variable of $L^p$ norm at most $C_p d$.
+The estimates below hold for every finite $p$, apart
+from those explicitly stated at a particular exponent.
+
+In~\eqref{eq:NL} test $\iota_a L^a$ first at $l\ge r$.
+The extension commutes with translation by one lattice
+spacing. Move the difference to the smooth test, whose
+differenced $L^1$ norm is at most $C/l$, by integrating
+the derivative over that step. This costs
+$C l^{\eta-1}\norm B_\infty$ after weighting.
+For $l<r$ use $C r^\eta\norm{L^a}_\infty$.
+Since $\eta<1$, the two bounds give
+\[
+  \norm{\iota_a L^a}_{-\eta;D_1}
+      \le C\left(r^{\eta-1}\norm B_\infty+
+                               r^\eta\norm{L^a}_\infty\right).
+\]
+Here $\norm B_\infty=O_p(r^{-3/2}\ell(r))$.
+The covariant difference costs $O_p(r^{-5/2}\ell(r))$ by
+Theorem~\ref{th:sharp}. The correction is a product of
+$A^a$ with $B$ up to unitary factors, so it costs
+$O_p(r^{-2}\ell(r)^2)$ by~\eqref{eq:tracepotential}.
+This proves the first bound of~\eqref{eq:tracebounds}.
+
+For the other term, write $x-j$ for $x-a e_j$. We have
+\begin{equation}\label{eq:Nexpand}
+ \begin{aligned}
+ N_i^a(s,x)
+     &=\sum_j[\mathsf A^a_j(s,x-j),B_{ji}(s,x-j)]
+           -\frac a2[G_i(s,x),\mathsf A^a_i(s,x)]
+           +E_i^a(s,x),\\
+ \norm{E^a(s)}_\infty
+     &\le C\norm{A^a(s)}_\infty^2
+               \big(a\norm{B(s)}_\infty+a^2\norm{G(s)}_\infty\big).
+ \end{aligned}
+\end{equation}
+In fact $|A_i^a-\mathsf A_i^a|\le C a|A_i^a|^2$ globally.
+For $U=I+H\in\mathrm{SU}(N)$, unitarity gives $H+H^*=-H^*H$,
+and $\det(I+H)=1$ gives $|\Tr H|\le C |H|^2$ by
+expansion of the determinant and boundedness of $H$.
+These are the two parts discarded by projection.
+
+For $Z=B_{ji}$ the exact difference in
+$-G_i=\sum_j\nabla_j^- B_{ji}$ from the ordinary one is
+\[
+   (\nabla_j^- Z-\partial_j^- Z)(x)
+        =\frac{Z-U_j^{-1} Z U_j}{a}(x-j)
+        =\big(U_j^{-1}[A^a_j,Z]\big)(x-j).
+\]
+Replacing $U_j^{-1}$ by identity and $A^a_j$ by
+$\mathsf A^a_j$ gives the first term of the error bound.
+Next $\partial_s\mathsf A_i^a=-G_i-a\operatorname{pr}_{\mathfrak k}
+(G_i A_i^a)$. Replacing $A_i^a$ here by $\mathsf A_i^a$
+costs $C a^2|G_i||A_i^a|^2$. The projection of a product
+of two skew Hermitian matrices is half their bracket.
+This proves~\eqref{eq:Nexpand}. By $a\le r$,
+Theorem~\ref{th:sharp} and~\eqref{eq:tracepotential},
+\[
+   r^2\norm{E^a(s)}_\infty=O_p(r^{1/2}\ell(r)^3),\qquad
+   r^2\norm{N^a(s)}_\infty=O_p(\ell(r)^3).
+\]
+The term with $a$ times the bracket of $G$ and
+$\mathsf A^a$ still needs a cancellation down to $r=a$.
+
+Use the temporal equation once to write
+\begin{equation}\label{eq:forceintegral}
+     r^{1/2}\mathsf A^a_j(s,x)=
+        \int_r^{r^{63/64}}
+              2\sqrt r\,\rho^{-3/2}g_\rho(x)\dd\rho
+                         +O_p(r^{1/128}\ell(r)^2)
+\end{equation}
+with the error in spatial supremum. Here $g_\rho$ uses
+the component $j$ in this equation. The upper endpoint
+costs $O_p(r^{1/128}\ell(r))$ by~\eqref{eq:tracepotential},
+since $\sqrt r\,(r^{63/64})^{-1/2}=r^{1/128}$.
+The difference between $G_j U_j$ and $G_j$ contributes
+at most
+\[
+    C_p\sqrt r\int_r^{r^{63/64}}
+                       a\rho^{-3}\ell(\rho)^2\,2\rho\dd\rho
+                     \le C'_p\sqrt r\,\ell(r)^2
+\]
+in that norm. The sign of the integral is positive as
+the equation is integrated back from the larger time.
+The total mass of the weight in~\eqref{eq:forceintegral}
+is at most four.
+
+Put $Z=r^2\iota_a N^a(s)$. For cubes $Q$ as in
+Lemma~\ref{lem:pair}, that lemma now gives
+\begin{equation}\label{eq:Nmean}
+       \norm{\frac1{|Q|}\int_Q Z}_{L^2}
+                   \le C r^\epsilon
+\end{equation}
+for some fixed $\epsilon>0$. Indeed insert
+\eqref{eq:forceintegral} in both brackets of
+\eqref{eq:Nexpand}, noting the exact identity
+\[
+           a r^{3/2}G_i[r]=
+                  \sum_j r^{3/2}(I-T_{-j}) B_{ij}[r] .
+\]
+In the first bracket one pairs
+$\sqrt r\,\mathsf A_j^a$ with $r^{3/2}B_{ji}$ at
+$x-j$. In the second one pairs $\sqrt r\,\mathsf A_i^a$
+with $a r^{3/2}G_i$ at $x$, reversing the order of the
+bracket. Thus the integrands are precisely sums of the
+commutators in Lemma~\ref{lem:pair}, on the same cube
+or its translate by one step. The contributions from
+the error in~\eqref{eq:forceintegral} cost at most
+$C r^{1/128}\ell(r)^3$ in $L^2$ of the spatial supremum
+by Hölder's inequality. The integral triangle inequality
+and the bounded mass now give~\eqref{eq:Nmean} with any
+$0<\epsilon<\min(\delta',1/128)$, where $\delta'$ is
+the exponent in that lemma.
+
+We explain the gain in a negative norm. Tile a neighbourhood
+of the enlarged box by grid cubes of side
+$R=[r^{3/4}]_a$. For tests of size $l\le r^\zeta$ in
+\eqref{eq:negtest} use $r^{\zeta\sigma}\norm Z_\infty$.
+For larger tests use their values at one vertex of
+each cube. With $0<\zeta<3/4$ this gives
+\[
+ \norm Z_{-\sigma;D_1}\le
+ C\left((r^{\zeta\sigma}+R r^{-\zeta})\norm Z_\infty
+        + r^{-3\zeta}\sum_Q\left|\int_Q Z\right|\right).
+\]
+In fact $R\le l$ and the union of cubes meeting the
+support has volume at most $C l^3$, while the test
+gradient is bounded by $l^{-4}$. The sum can be taken
+over the whole enlarged box, thus also after taking the
+supremum in the norm. Its expectation is $O(r^\epsilon)$
+by~\eqref{eq:Nmean} and the bounded total volume. Take
+$3\zeta<\epsilon$. For every
+$0<c<\min(\zeta\sigma,3/4-\zeta,\epsilon-3\zeta)$
+we have $\E\norm Z_{-\sigma;D_1}\le C_c r^c$.
+Interpolating this bound with $C_p\ell(r)^3$ in $L^{2p}$
+uses weight $1/(2p-1)$ on the first bound. This proves
+the second line of~\eqref{eq:tracebounds}, for instance
+with $\theta=c/(4p-2)$.
+The tiling here only estimates a distributional norm of
+an array already evaluated on the original links.
+
+\subsection{Passage to the endpoint}
+
+Fix $0<\epsilon<S$. On $[\epsilon,S]$ the fields
+in~\eqref{eq:NL} converge locally uniformly in probability
+for the common innovation, in the sense of cell extensions,
+by Theorem~\ref{th:filter}. The passage from multilinear
+interpolation to cell values costs at most $C a$ times
+a first difference bound on a larger box. Such bounds
+for all arrays used here, including differences and
+time derivatives, have bounded higher moments by
+Section~\ref{sec:regularity}. This gives convergence on
+that interval in every finite $L^p$ as well.
+At each fixed $s>0$ the bounds~\eqref{eq:tracebounds}
+therefore pass to $L,N$ with $r=\sqrt s$.
+
+For any
+$0<\lambda<\min(\eta-1/2,\theta)$, using $r\ge\sqrt s$
+and absorbing logarithms, the integral triangle inequality
+now gives
+\[
+  \norm{\int_0^\epsilon
+       \big(\norm{\iota_a L^a(s)}_{-\eta;D_1}
+            +\norm{\iota_a N^a(s)}_{-\sigma;D_1}\big)\dd s}_{L^p}
+       \le C\int_0^\epsilon s^{-1+\lambda/2}\dd s
+       \le C'\epsilon^{\lambda/2}
+\]
+for small $\epsilon$, uniformly on grids and also for
+the limiting fields. Grids with $a$ bounded below
+use their uniform crude bounds. This proves absolute
+integrability, and splitting the interval at $\epsilon$
+proves the second limit of~\eqref{eq:traceconverge}.
+
+For the trajectory take $\sigma$ smaller than $\eta$,
+which makes both integrands integrable in the same
+weaker space. At positive times $\partial_s A=L+N$ by
+\eqref{eq:continuum}. Hence
+$\mathfrak A=A(S)-\int_0^S(L+N)\dd s$ is independent
+of $S>0$ and gives~\eqref{eq:trace} and the claimed
+continuity. For the difference of the two trajectories
+at any $0\le s\le S$, use their difference at $S$
+plus the integral of the differences of velocities.
+This proves the first limit of~\eqref{eq:traceconverge}.
+The almost sure assertions about the continuum trajectory
+hold simultaneously by exhaustion over boxes, integer
+upper endpoints and countable sequences of exponents
+decreasing to $1/2$ and zero, respectively.
+
+Multiplication by a fixed smooth matrix field is bounded
+in~\eqref{eq:negtest} by the ordinary product rule for
+the test, locally with one extra margin. Hence the
+identity $A^k=k^{-1}A k+k^{-1}\de k$ passes to the
+trace. For a period translate by $L k$ the smooth
+transition matrices of Lemma~\ref{lem:trajectories}
+in particular give the distributional identity
+\[
+  \mathfrak A(\cdot+L k)
+       =T_k^{-1}\mathfrak A T_k+T_k^{-1}\de T_k .
+\]
+This finishes the proof of Theorem~\ref{th:trace}.
+
+\subsection{The endpoint as a forecast}
+
+The trace convergence has a consequence for the
+backward variables. The following comparison runs over
+the entire observation clock for the means, including
+the terminal value. Write $\cQ^n_s=\iota_a\mathsf A^a(s)$
+and $\cQ_s=A(s)$ for $0\le s\le S$, with the convention
+of Theorem~\ref{th:trace} at zero. Apply $M_t$ and $Z_t$
+to fields by testing each real component against smooth
+compact tests. For $Z_t$ use~\eqref{eq:negtest} with the
+$\cH$ norm of the resulting integrand inside the supremum.
+Denote this seminorm by $\norm{\cdot}_{-\eta;D_1;\cH}$.
+Throughout, $h^n$ and $h$ are the signals of the terminal
+records coupled by the common innovation.
+Stochastic integrals below are taken on scalar tests.
+
+\begin{corollary}[Trace forecasts]\label{cor:tracefilters}
+For the common innovation, $1/2<\eta<1$, finite $S,T$
+and $1\le p<\infty$ one has in $L^p$ as $n\to\infty$
+\begin{equation}\label{eq:traceforecasts}
+ \begin{aligned}
+ &\sup_{t\ge0,\ 0\le s\le S}
+      \norm{M_t^n(\cQ^n_s)-M_t(\cQ_s)}_{-\eta;D_1}
+                                     \longrightarrow0,\\
+ &\sup_{0\le t\le T,\ 0\le s\le S}
+      \norm{Z_t^n(\cQ^n_s)-Z_t(\cQ_s)}_{-\eta;D_1;\cH}
+                                     \longrightarrow0.
+ \end{aligned}
+\end{equation}
+In particular, for arbitrary $n\to\infty$ and
+$u\to\infty$ jointly,
+\[
+   \sup_{t\ge u,\ 0\le s\le S}
+       \norm{M_t^n(\cQ^n_s)-\cQ_s}_{-\eta;D_1}
+                \longrightarrow0\quad\text{in }L^p .
+\]
+For each fixed $s$ and smooth compact test $\phi$,
+\[
+   \left(\int_0^\infty
+      \norm{Z_t^n(\ip{\cQ^n_s}{\phi})-
+                      Z_t(\ip{\cQ_s}{\phi})}_{\cH}^2\dd t\right)^{1/2}
+                  \longrightarrow0
+                    \qquad\text{in every finite }L^p.
+\]
+\end{corollary}
+
+\begin{proof}
+Use the filtration $\cI_t$ of the common innovation.
+For every $n$ and for the limit this equals the
+corresponding observation filtration up to completion,
+by Theorem~\ref{th:filter} and the formula for $I$
+in terms of the observation. The tested variables are
+measurable functions of their respective terminal
+records and have all moments. The posterior formula
+and the approximation following~\eqref{eq:weightedprofile}
+give the static martingale equations for them,
+including at $s=0$.
+
+For clarity, one can take versions of the means and
+covariances continuous in $t,s$ on compact intervals in
+the indicated seminorms. In the posterior numerator use
+\eqref{eq:maxexp} with the extra integrable weight
+\[
+   \big(1+\sup_{s\le S}\norm{\cQ_s}_{-\eta;D_1}\big)
+   \big(1+\sup_{t\le T}\norm{h_t}_{\cH}\big).
+\]
+Its product with $1+\int_0^T\norm{h_t}^2\dd t$ is
+integrable by the moments just proved. Dominated
+convergence in the posterior integrals and positivity
+of the denominator give continuity. Here the seminorm
+of a tensor of a field and a noise vector is bounded
+by the product of their norms. The same proof works
+on the grids. It suffices to check identities first on
+a countable dense set of tests, scales and times.
+
+Put $d_n=\sup_{s\le S}\norm{\cQ^n_s-\cQ_s}_{-\eta;D_1}$.
+By~\eqref{eq:traceconverge} this tends to zero in all
+finite moments. At each $t$ the first supremum over $s$
+in~\eqref{eq:traceforecasts} is bounded by
+$\E[d_n\mid\cI_t]$. Apply Doob's inequality on increasing
+finite intervals, with any exponent above one. This
+proves the first assertion.
+
+The limiting continuous path $s\mapsto \cQ_s$ on
+$[0,S]$ is measurable in the terminal innovation
+filtration. In the supremum of the displayed spatial
+seminorm it can be approximated in $L^q$, $q>1$, by
+random paths taking finitely many deterministic values
+on events in some $\cI_v$ with $v<\infty$. Indeed first
+use separability and integrability of the path, then
+approximate the finitely many events using the increasing
+filtrations, for instance by thresholding their
+conditional probabilities at $1/2$. For such a path its
+forecast at $t\ge v$ equals the path itself.
+Doob's inequality applied to the approximation error
+therefore gives
+\[
+     \sup_{t\ge u,\ 0\le s\le S}
+           \norm{M_t(\cQ_s)-\cQ_s}_{-\eta;D_1}
+                   \longrightarrow0\quad\text{in }L^q
+\]
+as $u\to\infty$. Combined with the first assertion
+this proves the joint limit.
+
+For the second assertion of~\eqref{eq:traceforecasts} put
+\[
+   H^n_*=\sup_{t\le T}\norm{h_t^n}_{\cH},\qquad
+   j_n=\sup_{t\le T}\norm{h_t^n-h_t}_{\cH},\qquad
+   Q_*=\sup_{s\le S}\norm{\cQ_s}_{-\eta;D_1}.
+\]
+The signals are part of the terminal records in
+Lemma~\ref{lem:trajectories}. Hence $j_n\to0$ in
+probability by Theorem~\ref{th:filter} and in every
+finite $L^p$ by their uniform higher moments.
+For the conditional means of $\cQ^n_s\otimes h^n_t$
+and $\cQ_s\otimes h_t$ the corresponding difference,
+uniformly in $s$, is bounded by
+$\E[d_n H^n_*+Q_* j_n\mid\cI_t]$.
+For the difference of products of means use
+\[
+  \E[d_n\mid\cI_t]\E[H^n_*\mid\cI_t]+
+             \E[Q_*\mid\cI_t]\E[j_n\mid\cI_t].
+\]
+Doob's and Hölder's inequalities now give the second
+assertion by the covariance formula.
+
+Finally fix $s,\phi$. The difference $m_t$ of the
+tested martingales is the conditional mean of
+$X=\ip{\cQ^n_s-\cQ_s}{\phi}$ in $\cI_t$. Its quadratic
+variation $V_t$ is the displayed squared integrand
+difference integrated up to $t$, since both stochastic
+integrals use $I$. For an integer $q\ge1$ the product
+rule for $m_t^2 V_t^{q-1}$ gives at bounded localising
+stops $\tau$
+\[
+   \E V_\tau^q\le q\,\E(m_\tau^2 V_\tau^{q-1})
+       \le q\,\norm X_{L^{2q}}^2(\E V_\tau^q)^{1-1/q}.
+\]
+Indeed the term with $\dd(V^{q-1})$ is nonnegative,
+and $\int_0^\tau V^{q-1}\dd V=V_\tau^q/q$.
+Letting the stops increase to infinity proves
+$\E V_\infty^q\le q^q\E|X|^{2q}$. The trace convergence
+then proves the last assertion.
+\end{proof}
+
+\paragraph{The time integral of the measured force}
+For each compact smooth test $\phi$ on the cover,
+$\ip{\mathfrak A}{\phi}$ is a terminal query of the
+observation with moments of all orders. Its conditional
+means satisfy~\eqref{eq:fbsde} with their usual covariance
+integrands, by the approximation argument following
+\eqref{eq:weightedprofile}. In particular the following
+improper integral describes its terminal value in the
+same fixed frame, for a test supported in the interior
+of the fundamental cube,
+\begin{equation}\label{eq:terminalforce}
+  \ip{\mathfrak A}{\phi}
+   =\ip{\mathsf A(s_0)}{\phi}
+      +g\int_0^\infty r_t\,\ip{h^1_t}{\phi}\dd t.
+\end{equation}
+This is~\eqref{eq:recoverA} with the upper limit
+increased to infinity. Indeed $g r_t h^1_t=2s(t)\mathsf G(s(t))$
+and $\de s/\de t=-2s$. The integral of the absolute
+value has all finite moments by~\eqref{eq:trace}.
+At each fixed observation time $t$ one may take
+conditional means under this integral. One also has
+\[
+ Z_t(\ip{\mathfrak A}{\phi})
+   =Z_t(\ip{\mathsf A(s_0)}{\phi})
+        +g\int_0^\infty r_v Z_t(\ip{h^1_v}{\phi})\dd v .
+\]
+In fact multiply~\eqref{eq:terminalforce} by $h_t$,
+condition, and subtract the product of means.
+Hölder's inequality and the moments of the signal
+supremum on compact observation intervals justify the
+interchange. The quantities at $v$ here are static
+queries at observation time $t$, including when $v>t$.

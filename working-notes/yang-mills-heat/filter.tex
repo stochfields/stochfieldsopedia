@@ -1,0 +1,537 @@
+\section{Solving the system with the innovation}\label{sec:filter}
+
+We now pass from uniqueness in law to a solution for a
+given innovation. With the limits just proved put
+\begin{equation}\label{eq:coeff}
+ M_t(B;y)=N_t(B;y)/D_t(y),\qquad
+ Z_t(B;y)=\Lambda_t(B;y)/D_t(y)-M_t(B;y)\otimes b_t(y).
+\end{equation}
+Use non-anticipating Borel versions on the coordinate path
+space, continuous in time almost surely on every finite
+interval. To obtain these, construct the stochastic integrals
+first by finite-coordinate simple approximations and take
+pointwise limits of subsequences converging almost surely
+uniformly on compact intervals. Do the same for the limits
+in~\eqref{eq:Nlimit}. At each time use zero if the limit at
+that time fails or the denominator vanishes. For a continuous
+family of queries take the limits in its supremum norm.
+The uniform Cauchy criterion on rational times shows
+that failures through time $T$ lie in null events measurable
+from the paths through $T$. This matters because the
+changes of probability are made on finite intervals.
+
+\begin{theorem}[Innovation and terminal value]\label{th:filter}
+On a filtered space with a cylindrical Brownian motion $I$
+relative to that filtration, there is a unique adapted
+continuous solution of~\eqref{eq:logFBSDE} with locally
+finite drift energy and terminal data~\eqref{eq:boundary},
+on any finite interval and consistently on the half line.
+The solution is a non-anticipating measurable function of
+$I$. Its drift and forecasts satisfy~\eqref{eq:fbsde}
+with~\eqref{eq:coeff}.
+For the solution on the half line the limits
+$M_\infty(C_j)$ are almost surely the coordinates of a
+smooth marked heat orbit $\mathsf X$. Its forecasts on
+finite intervals are conditional expectations of their
+queries on this terminal orbit.
+
+With the same innovation, on every $[0,T]$ the finite
+systems converge in the time supremum norm in every
+$L^p$, $1\le p<\infty$, for $H,\beta$, the admissible
+forecasts and their integrands in the indicated norms.
+Use the continuous versions of the integrands. The
+difference of the two observations tends to zero also in
+the norm of absolutely continuous paths starting at zero
+with square integrable $\cH$-valued derivative. The terminal
+records converge in probability in the topology of
+Lemma~\ref{lem:trajectories}. These conclusions include
+convergence in law of the unmarked Wilson heat trajectories
+and require no initial continuum distribution.
+\end{theorem}
+
+\subsection{The backward martingales}
+
+First use the solution on the observation space in
+Theorem~\ref{th:weak}. By~\eqref{eq:outputexperiment},
+\eqref{eq:outputlaw} and the Gaussian shift calculation,
+\[
+           M_t(B)=\E_P[B(\mathsf X)\mid\cY_t],
+               \qquad b_t=M_t(h_t).
+\]
+Here the second equation uses the diagonal of the
+continuous family with an extra time index. Applying the
+quotient rule to the differential in
+Theorem~\ref{th:coeff} proves~\eqref{eq:fbsde}. For a
+static query and $p\ge1$, Jensen gives
+\begin{equation}\label{eq:forecastmoment}
+             \E_P\norm{M_t(B)}^p
+                        \le\int\norm B^p\dd\nu .
+\end{equation}
+The right side is independent of the observation horizon.
+For each admissible static Hilbert valued query, martingale
+convergence in mean square and almost surely gives terminal
+value $B(\mathsf X)$ since the orbit is measurable in the whole
+observation. In particular with $c$ of Theorem~\ref{th:recover},
+for any polynomial in finitely many entries one has
+\begin{equation}\label{eq:mult}
+               M_\infty(p(C))=p(c)\quad P\text{-almost surely}.
+\end{equation}
+To obtain the terminal values also for continuous
+families, approximate $B$ in mean square under $\nu$ by
+a finite sum $Q(C)$ of vectors times polynomials in
+the record coordinates. Such approximations follow by the compact
+interpolation just used and uniform polynomial approximation
+of its scalar functions. Apply Doob's inequality to the
+nonnegative submartingale $\norm{M_t(B-Q)}$ and use
+\eqref{eq:forecastmoment} and~\eqref{eq:outputlaw} for
+$\norm{B-Q}^2$. This gives
+\[
+  \E_P\sup_{t\ge0}\norm{M_t(B)-M_t(Q)}^2
+               \le 4\int\norm{B-Q}^2\dd\nu
+\]
+by increasing the finite horizons. The finite sums tend
+to $Q(c)$ by~\eqref{eq:mult}. Taking a sequence with
+summable square root errors gives $M_t(B)\to B(\mathsf X)$
+almost surely and in mean square, including in the uniform
+norm for families. Thus $M_t(B)=\E_P[B(\mathsf X)\mid\cY_t]$.
+For a static Hilbert valued query the isometry now gives
+\[
+  M_t(B)=B(\mathsf X)-\int_t^\infty Z_v(B)\dd I_v
+  \qquad\text{in mean square}.
+\]
+The same equations hold for any solution of the boundary
+problem on a possibly larger filtration. Indeed
+Theorem~\ref{th:weak} identifies $I$ and $H$ as functions
+of $Y$, and $I$ is Brownian in that filtration. The
+stochastic integrals transfer by simple approximation.
+The moment bound and the terminal limits make the static
+forecasts true martingales in the larger filtration too.
+
+\subsection{Two records driven by the same innovation}
+
+Here is a pathwise uniqueness argument. We include the
+details because a pointwise version of a Wiener integral
+need not be continuous in the path topology.
+Suppose $y,y'$ are two solutions on the same filtered
+space with common Brownian innovation $I$. By
+Theorem~\ref{th:weak} the drift of each is $b$ evaluated
+on its observation. We prove uniqueness even for two
+solutions of this forward equation alone with finite drift
+energy. On a finite interval either observation law is
+absolutely continuous with respect to $\W$. Indeed write
+its drift as $b_v$
+and stop it at energy $m$. Under the density
+\[
+  \exp\left(-\int_0^T\ip{b_v{\bf1}_{v\le\tau_m}}{\dd I_v}
+               -\tfrac12\int_0^{T\wedge\tau_m}\norm{b_v}^2\dd v\right)
+\]
+the innovation plus this stopped drift is Wiener.
+For completeness the exponential is a true density
+since its localised squares have expectation at most
+$e^m$, by factoring off the nonnegative exponential
+local martingale for twice the integrand. The product
+rule and the bracket argument above identify the new
+Brownian motion. The density is strictly positive.
+Let $m\to\infty$ to obtain absolute continuity for the
+unstopped observation. In particular neither solution
+sees exceptional reference paths.
+
+Use~\eqref{eq:outputlaw} and let $\rho_t,\rho_t'$ denote
+the probability measures with densities proportional to
+$E_t(h,y),E_t(h,y')$ relative to $\nu$. For almost every
+Wiener path the integral over $\nu$ of
+\[
+    \left(\sup_{v\le T}E_v(h,y)\right)
+         \left(1+\sup_{v\le T}\norm{h_v}^2\right)
+\]
+is finite by~\eqref{eq:maxexp} and the moment estimates.
+We can therefore use one jointly measurable likelihood
+version with continuous time paths for $\nu$-almost every
+signal and carry the posterior identities to every time
+by dominated convergence. For almost every
+pair of solution paths and $\nu$-almost every $x$,
+\begin{equation}\label{eq:shiftratio}
+    \log\frac{E_t(h(x),y)}{E_t(h(x),y')}
+             =\int_0^t\ip{h_v(x)}{b_v(y)-b_v(y')}\dd v .
+\end{equation}
+To verify this choose deterministic finite-coordinate
+step approximations to $h(x)$ in $L^2([0,T]\times\nu;\cH)$.
+Along a subsequence the stochastic integrals converge
+uniformly in time $\W\times\nu$-almost surely by Doob's
+inequality, and the step signals converge in time $L^2$
+for $\nu$-almost every $x$. Use absolute continuity on
+both paths and subtract the finite sums before taking
+the limit. This proves~\eqref{eq:shiftratio}. It needs
+no common exceptional set for arbitrary translations.
+
+Write $p,p'$ for the two posterior densities at time $t$.
+Their symmetrised entropy, by~\eqref{eq:shiftratio}, is
+\[
+ H=\int(p-p')\log(p/p')\dd\nu
+    =\int(p-p')\int_0^t\ip{h_v}{b_v(y)-b_v(y')}\dd v\dd\nu .
+\]
+All integrals are finite by the posterior second moments
+and the assumed energy. For $r>0$ the elementary inequality
+$(r-1)\log r\ge2(r-1)^2/(r+1)$ follows by differentiation.
+Hence for any Hilbert valued $f$,
+\[
+       \norm{(\rho_t-\rho'_t)f}^2
+             \le\tfrac12 H\,(\rho_t+\rho'_t)\norm f^2 .
+\]
+Apply it to the inner time integral in $H$ and then to $h_t$.
+With $d_t=b_t(y)-b_t(y')$ this gives
+\begin{equation}\label{eq:twopoint}
+ \norm{d_t}^2\le\tfrac14
+     \left((\rho_t+\rho'_t)\norm{h_t}^2\right)
+     \left((\rho_t+\rho'_t)\int_0^t\norm{h_v}^2\dd v\right)
+                             \int_0^t\norm{d_v}^2\dd v .
+\end{equation}
+Both factors in parentheses are bounded on $[0,T]$
+almost surely. Use the continuous forecast of
+$\sup_{v\le T}\norm{h_v}^2$ and absolute continuity,
+first at rational times and then by continuity, or for
+almost every time by Fubini. Gronwall gives $y=y'$.
+The same proof at fixed mesh uses its own finite integral.
+This two-point estimate does not require exponential
+moments of the energy.
+
+\paragraph{Strong existence}
+Take the weak solution~\eqref{eq:innovlimit}. On the
+countable product of continuous path spaces take a regular
+conditional law of $y$ given $I$. One direct construction
+uses a complete separable metric for this product and
+nested countable Borel partitions with cells of diameter
+at most $2^{-m}$ at level $m$. Obtain them by successive
+refinements using countable covers by small open balls.
+Take conditional probabilities given $I$ for all cells.
+Outside one null set these are consistent along every
+refinement. With independent uniform random variables,
+choose successive cells using the probabilities of the
+children divided by that of the parent. Representatives
+of the nested cells converge by completeness. For a bounded
+Lipschitz function its value at level $m$ differs from its
+limit by at most its Lipschitz constant times $2^{-m}$.
+Conditioning on $I$ and using the cell probabilities proves
+the required conditional expectation identity, first for
+these functions and then for all bounded Borel functions.
+
+Draw two independent copies using this law given the
+same $I$. The latter remains
+Brownian in the joint filtration. Indeed the conditional
+expectation of any bounded function of $y$ up to time
+$t$, given the full $I$, depends only on $I$ up to $t$,
+since the future increments are independent of $\cY_t$.
+Multiply two such conditional expectations and use this
+same independence. This proves the assertion first for
+cylinder functions and then for the generated sigma fields.
+The copies coincide by~\eqref{eq:twopoint}. Thus their
+conditional law is a point mass, as is seen by testing
+a countable separating family. The path is a measurable
+function of $I$, non-anticipating by the conditional
+expectation property at rational times and continuity.
+This constructs it on any Brownian space. The backward
+variables are uniquely specified by~\eqref{eq:pathlaw}
+and~\eqref{eq:coeff}. The argument works on a single
+interval as well as on the half line.
+
+\subsection{Convergence for a common innovation}
+
+Let $Y^n,Y$ be the strong solutions with the same $I$.
+The observation laws on $[0,T]$ converge in total variation
+by Theorem~\ref{th:terminal}. On the reference space the
+coefficients $b^n,M^n,Z^n$ converge uniformly in probability
+to $b,M,Z$ by~\eqref{eq:Nlimit}, strict positivity and
+the quotient formula. For a time-dependent query use the
+continuous two-parameter families and take the diagonal.
+Convergence in probability of the coefficients evaluated
+at the \emph{same} path persists when this path has the
+law of $Y^n$, by absolute continuity of $P$ and total
+variation convergence. To compare two different paths,
+set
+\[
+  d_v=b_v^n(Y^n)-b_v(Y),\qquad
+  \epsilon_n=\sup_{v\le T}\norm{b_v^n(Y^n)-b_v(Y^n)} .
+\]
+Then $\epsilon_n\to0$ in probability. Let $\rho_t^y$
+denote the \emph{limiting} posterior evaluated at $y$, and
+put
+\[
+  J=1+\norm B+\sup_{v\le T}\norm{h_v},\qquad
+  K_n=\sup_{t\le T}(\rho_t^{Y^n}+\rho_t^Y)J^4 .
+\]
+The variables $K_n$ are tight. Indeed $\sup_{t\le T}\rho_t^y J^4$
+is finite for Wiener-almost every path, by~\eqref{eq:maxexp},
+the signal and query moments, and strict positivity of the
+density. Transfer this property to $P$ and use total
+variation convergence of the observation laws.
+
+Since $Y^n-Y=\int_0^\cdot d_v\dd v$, the proof
+of~\eqref{eq:shiftratio} applies with this $d$ on the
+right and the same limiting likelihood on both paths.
+Thus the entropy argument for~\eqref{eq:twopoint} gives
+\begin{equation}\label{eq:twopath}
+  \norm{(\rho_t^{Y^n}-\rho_t^Y)f}^2
+       \le \frac{T K_n^2}{4}\int_0^t\norm{d_v}^2\dd v
+                       \qquad (\norm f\le J^2).
+\end{equation}
+Here $f$ may be $h_t$, $B$ or $B\otimes h_t$, using
+the estimate pointwise in any family parameter and then
+taking suprema. Apply it first to $h_t$ to obtain
+\[
+   \norm{d_t}^2\le2\epsilon_n^2+
+                \frac{T K_n^2}{2}\int_0^t\norm{d_v}^2\dd v .
+\]
+Gronwall bounds $\sup_{t\le T}\norm{d_t}^2$ by
+$2\epsilon_n^2\exp(T^2 K_n^2/2)$, which tends to zero
+in probability by tightness of $K_n$.
+No moment of the exponential of $K_n$ is needed. This
+proves convergence of the observations in the stated
+difference norm. The other two choices of $f$ and the
+covariance formula give uniform convergence in probability
+of the forecasts and integrands, since all the means
+under the two limiting posteriors are bounded by $K_n$.
+
+These convergences hold also in every finite $L^p$.
+Indeed the suprema of the drift, forecasts and integrands
+for the $n$th solution are bounded by twice the supremum
+of the forecast of the corresponding $J^2$. Apply Doob's
+inequality at any exponent above one, Jensen's inequality
+and the uniform moments in the definition of admissibility.
+The same reasoning applies to the limit. Uniform
+integrability proves the assertion. For the scalar process,
+\[
+ H_t^n-H_t=\int_0^t\ip{d_v}{\dd I_v}
+       +\frac12\int_0^t\ip{d_v}{b_v^n(Y^n)+b_v(Y)}\dd v .
+\]
+The second term tends to zero in the same norms by
+Cauchy--Schwarz. For the martingale $M$ in the first
+term, the bound
+$\E\sup_{t\le T}|M_t|^{2j}
+ \le C_j\E(\int_0^T\norm{d_v}^2\dd v)^j$ for positive
+integers $j$ follows by applying Doob's inequality and
+Itô's formula to the stopped martingale, bounding the
+resulting integral by $\sup|M|^{2j-2}\int\norm d^2$,
+then using Hölder and removing the stopping. This
+proves the asserted convergence for $H$.
+
+Finally fix $j$. For all sufficiently large $t$,
+\[
+ \E |M_\infty^n(C_j)-M_t^n(C_j)|^2\le e_j(t)
+\]
+and the same holds in the limit. Let $n\to\infty$ at fixed
+$t$, then $t\to\infty$. This gives convergence in probability
+for every terminal coordinate with the same innovation.
+The terminal grid records have the law of the original
+marked grid by the finite terminal condition. Lemma~\ref{lem:trajectories}
+gives joint tightness with $\mathsf X$. Every limit of the
+pair has equal record coordinates and consists of smooth
+marked records almost surely, hence is supported on the
+diagonal. This proves terminal convergence in the claimed
+topology and completes Theorem~\ref{th:filter}.
+
+\subsection{The system with an unknown conditional law}
+
+We give a formulation in which the forward drift is the
+mean under an unknown probability kernel. In particular
+the backward equation can determine the initial kernel
+as well. The only prescribed scalar function is still
+\eqref{eq:boundary}.
+
+\begin{proposition}[Uniqueness for the coupled filter]\label{prop:coupled}
+Let $\pi_t$ be adapted, jointly measurable probability
+kernels on smooth marked heat records. Consider
+\begin{equation}\label{eq:coupled}
+ \begin{aligned}
+    \dd Y_t&=\beta_t\dd t+\dd I_t,\qquad
+                  Y_0=0,\qquad \beta_t=\pi_t h_t,\\
+    \pi_t f&=\pi_T f-\int_t^T
+          \ip{\pi_v(f h_v)-(\pi_v f)\beta_v}{\dd I_v},\\
+    \log D_T(Y)&=\int_0^T\ip{\beta_v}{\dd I_v}
+                      +\frac12\int_0^T\norm{\beta_v}^2\dd v .
+ \end{aligned}
+\end{equation}
+Use every $0\le t\le T<\infty$ and all bounded continuous
+real functions $f$ of the record in the topology of
+Lemma~\ref{lem:trajectories}. Require continuous forecasts,
+predictable integrands and
+$\int_0^T\pi_v\norm{h_v}^2\dd v<\infty$ almost surely.
+Then the solution is unique for the given innovation.
+Its kernel is the posterior of Theorem~\ref{th:filter}
+and its terminal values are $f(\mathsf X)$. No initial
+moments of $\pi_0$ are prescribed. In the middle equation
+it suffices to test continuous functions of finite
+lists of the coordinates $C_i$ on the product cube.
+The scalar terminal identity is needed only for positive
+integer horizons.
+\end{proposition}
+
+\begin{proof}
+The conditional laws already constructed give existence.
+Indeed the likelihood formula defines the kernels on a
+common set of full probability through each finite time,
+using the integrable supremum from~\eqref{eq:maxexp} and
+the moments of $\nu$. For a bounded continuous $f$ of the
+whole record, first use polynomials in the coordinates
+$C$ to approximate it in $L^4(\nu)$. This is possible
+by the compact inverse and polynomial approximation, as in
+the proof of~\eqref{eq:mult}. For an error $e$ the squared
+$L^2$ norm of the integrand error in the middle equation
+of~\eqref{eq:coupled} is at most
+\[
+  4\left(\nu|e|^4\right)^{1/2}
+            \left(\nu\norm{h_v}^4\right)^{1/2}
+\]
+by Jensen and Cauchy--Schwarz. The isometry and Doob's
+inequality give the extension. The energy condition holds
+by conditional expectation and integration in time.
+
+For uniqueness, the first and last equations supply
+\eqref{eq:logFBSDE} by taking $H_t$ equal to the sum of
+the integrals through time $t$. Apply this on each integer
+horizon. Thus the observation and drift are determined by Theorem~\ref{th:filter}. In
+particular they determine $\mathsf X$ from $Y$. We now
+use the memory to identify the kernel at \emph{every}
+time, including zero.
+
+Write $X_{2j}=C_{2j}$ and $X_{2j-1}=\rho^{-1}(C_{2j-1})$.
+The latter is finite on every smooth marked record. For any
+finite list $J$ take $r$ larger than one and all the $T_j$
+of the odd entries. There are deterministic directions
+$\psi_k\in\cH$ such that
+\[
+   \ip{\psi_k}{h_v(x)}=X_k(x)
+                  \qquad(k\in J,\ v\ge r).
+\]
+Indeed use the third component $w_j^{-1}$ times its $j$th
+basis vector for $k=2j$ and the second component
+$e^\cdot\phi_j$ for $k=2j-1$, as in~\eqref{eq:estimator}.
+Fix $u\in\R^J$, write $\psi=\sum_{k\in J}u_k \psi_k$ and put
+$X=(X_k)_{k\in J}$. On an interval $[r,r+l]$ of length $l>0$ use
+\[
+ \begin{aligned}
+   f_v(x)&=\chi_M(X(x))\exp\left(
+            i\frac{r+l-v}{l}\,u\cdot X(x)\right),\\
+   \cE_v&=\exp\left(
+         \frac{i}{l}\ip{\psi}{Y_v-Y_r}
+          +\frac{v-r}{2l^2}\norm{\psi}^2\right).
+ \end{aligned}
+\]
+Here $i=\sqrt{-1}$ in the exponentials, and
+$0\le\chi_M\le1$ is a continuous cutoff on $\R^J$ equal
+to one on the ball of radius $M$ and zero beyond $2M$.
+Interpret the scalar observation along $\psi$ by its
+cylindrical integral. Real and imaginary parts are tested
+separately. The cutoffs ensure that each $f_v$ extends
+continuously to the full cube of the corresponding $C_i$,
+including endpoints.
+
+The product $\cE_v\pi_v f_v$ is a bounded martingale.
+Indeed $\dd \cE_v=(i/l)\cE_v\ip{\psi}{\dd Y_v}$. The drift of
+the product, including the bracket in~\eqref{eq:coupled},
+is
+\[
+  \cE_v\pi_v\left(\partial_v f_v+
+                    (i/l)f_v\ip{\psi}{h_v}\right)\dd v=0 .
+\]
+To justify the time-dependent test directly, expand the
+exponential in $f_v$ in Taylor polynomials. These are
+finite sums of time coefficients times static tests
+after multiplication by $\chi_M$. The covariance equation
+and product rule apply to each such sum. Each product
+minus its integrated drift is a bounded local martingale,
+since $\ip{\psi}{h_v}=u\cdot X$ is bounded on the support.
+Uniform convergence there of the functions and their time
+derivatives gives the assertion.
+
+Condition at $r$ and send $M\to\infty$ by bounded
+convergence. This gives
+\begin{equation}\label{eq:replaycharacteristic}
+ \pi_r\exp(iu\cdot X)=
+   e^{\norm{\psi}^2/(2l)}\,
+     \E\left[\exp\left(\frac{i}{l}\ip{\psi}{Y_{r+l}-Y_r}\right)
+                                     \ \middle|\ \cF_r\right],
+\end{equation}
+where $\cF_r$ is the given filtration. By
+\eqref{eq:outputexperiment}, the observed scalar divided
+by $l$ differs from $u\cdot X(\mathsf X)$ by a centred
+Gaussian of variance $\norm{\psi}^2/l$ in the joint law.
+Thus $l\to\infty$ gives the conditional characteristic
+function of $X(\mathsf X)$ given $\cF_r$. Every static
+forecast of a bounded continuous cylinder test is a
+bounded martingale by~\eqref{eq:coupled}. The tower rule
+therefore gives the same identification at any $t<r$,
+using the cutoff once more for the exponential test.
+Taking rational $u$ and then using continuity identifies
+the conditional laws of all finite lists. Equivalently
+one can convolve with a Gaussian of arbitrarily small
+variance and use its integrable Fourier representation.
+
+The forecasts of coordinate polynomials in
+Theorem~\ref{th:filter} are these conditional means even
+in the larger filtration. Rational times and the countable
+collection of monomials therefore give equality of the
+two kernels simultaneously by continuity. The full list
+determines each smooth marked record and has a measurable
+inverse on the compact images of full measure already
+used. This proves the claimed posterior and, in particular,
+$\pi_0=\nu$ almost surely. The terminal values of all the
+stated tests follow by the martingale convergence theorem.
+\end{proof}
+
+\subsection{Sizes of the forecasts}
+
+We spell out the regularity of the resulting scale
+dynamics. In the limit
+\begin{equation}\label{eq:continuumW}
+ \sup_{0<s\le s_0}\left\{
+       s^{3/4+\kappa/2}\norm{F(s)}_\infty+
+       s^{5/4+\kappa/2}\norm{G(s)}_\infty\right\}
+               \quad\text{belongs to every finite }L^p
+\end{equation}
+for $\kappa>0$. First take the supremum away from zero
+in~\eqref{eq:W}, use convergence on that interval, then
+increase the intervals. The polynomial interior bounds
+of Section~\ref{sec:regularity} justify the drivers
+in~\eqref{eq:driver} on compact observation intervals
+by truncation and the product rule. Equivalently take
+time differences of the static forecast identity. For
+the stochastic integral this passage uses the conditional
+second and fourth moments of the differentiated query
+and of the signal, the isometry and Cauchy--Schwarz.
+
+For $r=r_t$ the forecast of the framed force at $s(t)$
+therefore has size $O(r^{-5/2-\kappa})$ in every finite
+$L^p$ over the observation law, with the spatial supremum
+inside the norm. The curvature forecast has size
+$O(r^{-3/2-\kappa})$. The corresponding statements hold
+on grids for $a\le r\le\sqrt{s_0}$, using the face
+defect in place of curvature. On the fundamental cube,
+or on any fixed bounded box of the cover with the constant
+allowed to depend on that box, integration of the heat
+equation in the frozen frame gives
+\[
+  \norm{\sup_x|\mathsf A(s(t),x)|}_{L^p}
+       \le C_{p,\kappa}(1+r^{-1/2-\kappa}).
+\]
+The same estimate holds for the forecast by Jensen, and
+in a local ordered frame at time $s(t)$ on a box of radius
+$r$ by the strip inequality. For the latter frame use
+the marked value $Q$ at its centre. In particular with
+$m_i$ the conditional means of those local potentials,
+\[
+  \norm{\sup_x|\partial_i m_j-\partial_j m_i+[m_i,m_j]|}_{L^p}
+                            \le C_{p,\kappa} r^{-3/2-\kappa}
+\]
+on the box for bounded $r$. At each fixed $r>0$ the
+polynomial interior estimates and the ordered frame formula
+justify spatial differentiation under conditional expectation.
+Indeed the corresponding quantity for a sample differs from the ordinary curl by
+the quadratic term, which costs the square of the bound
+with $\kappa/2$ and exponent $2p$. On the grid expand a
+square in the four link differences from identity. The
+linear part divided by $a^2$ projects to the forward curl.
+The other terms cost at most $C$ times the sum of the
+squared link differences divided by $a^2$, bounded by
+the same strip estimate. This proves the grid version
+as well. The forecast of a curvature and the curvature
+of a forecast are different observables.

@@ -1,0 +1,581 @@
+\section{The field in a shrinking heat ball}\label{sec:profile}
+
+The Gaussian calculation determines a space-time limit.
+It also gives a way to ask what a fixed part of the
+observation can predict at much finer scales.
+
+In the limiting orbit take the ordered frame from $o$,
+with the original mark, at heat time $r^2$. Hold it
+fixed for all times in this section. Denote the fields in
+this frame by $A^{(r)},F^{(r)},G^{(r)}$. On
+$(0,\infty)\times\R^3$ set
+\begin{equation}\label{eq:profile}
+ \begin{aligned}
+   \cA_r(\tau,y)&=r^{1/2} A^{(r)}(r^2\tau,r y),\\
+   \cF_r(\tau,y)&=r^{3/2} F^{(r)}(r^2\tau,r y),\\
+   \cG_r(\tau,y)&=r^{5/2} G^{(r)}(r^2\tau,r y).
+ \end{aligned}
+\end{equation}
+Use one component for each increasing pair of indices
+on two-forms. Let $\xi$ denote standard real white noise
+on $\mathfrak k$-valued two-forms in $\R^3$, with the
+inner product of Section~\ref{sec:record} in the colour
+variable. This means the centred Gaussian linear map on
+the real $L^2$ space with covariance its inner product.
+It can be constructed by summing independent standard
+normals along an orthonormal basis, in mean square.
+Write $\mathsf P_{\rm ex}$ for the orthogonal projection
+on exact two-forms, meaning the closure of exterior
+derivatives of compactly supported smooth one-forms.
+
+\begin{theorem}[Local Gaussian limit]\label{th:profile}
+The triple~\eqref{eq:profile} converges in law in
+$C^\infty_{\rm loc}$ as $r\downarrow0$. Its limit is
+centred Gaussian with
+\begin{equation}\label{eq:freeprofile}
+ \cG(\tau)=g\,\de^*e^{\tau\Delta}\xi,\qquad
+ \cF(\tau)=g\,\mathsf P_{\rm ex} e^{\tau\Delta}\xi .
+\end{equation}
+At $\tau=1$ the potential $\cA$ is the ordered primitive
+of $\cF$. At other times take
+$\cA(\tau)=\cA(1)-\int_1^\tau\cG(v)\dd v$.
+The convergence holds for moments of every fixed order
+of the fields and their derivatives on compact sets.
+
+For every fixed $T<\infty$ the conditional law of
+\eqref{eq:profile} given the observation through $t$
+converges weakly to the same deterministic Gaussian law
+for almost every observation, simultaneously for
+$0\le t\le T$. At each time use one posterior of the
+terminal marked orbit for all $r$.
+For any continuous real test $\Phi$ of at most polynomial
+growth in finitely many local seminorms, put
+\[
+  B_r=\Phi(\cA_r,\cF_r,\cG_r),\qquad
+  m_\Phi=\E\Phi(\cA,\cF,\cG).
+\]
+Its forecast and the integrand in its backward equation
+satisfy, in every finite $L^p$,
+\begin{equation}\label{eq:profileforecast}
+ \sup_{0\le t\le T}
+  \big(|M_t(B_r)-m_\Phi|+\norm{Z_t(B_r)}_{\cH}\big)
+                                \longrightarrow 0 .
+\end{equation}
+For bounded continuous tests this also holds almost surely.
+\end{theorem}
+
+\subsection{Inserting a macroscopic test in the variation}
+
+We prove the following strengthening of
+Theorem~\ref{th:gaussian}. For a bounded continuous
+function $\phi$ of any finite list of the variables
+\eqref{eq:localF} and every integrable function $B$
+of the terminal marked record,
+\begin{equation}\label{eq:stablegaussian}
+       \E[B\,\phi(X_r)]\longrightarrow
+              \E B\,\E\phi(X),
+\end{equation}
+where $X$ has the Gaussian law there. In this formula
+$B$ is fixed while $r$ tends to zero.
+
+First take $B$ to be a bounded nonnegative Lipschitz
+function of marked based polygons at finitely many
+fixed positive heat times. On the grids take the
+corresponding rounded polygons, with matrices conjugated
+by the same mark at all these times. Use $E_R$ as in
+Section~\ref{sec:sharp} through a small fixed $R$ with
+$R^2$ less than half the smallest of the specified times.
+Use the same curvature threshold $e$ and $\alpha=1/4$
+at every radius.
+We will need, on $E_R$,
+\begin{equation}\label{eq:macrot}
+ \left| B(\Xi_\lambda U,q)-B(U,q)\right|\le C_R|\lambda|,
+             \qquad |\lambda|\le t_0\sqrt r
+\end{equation}
+for any fixed $t_0$ and all sufficiently small $r\ge a$.
+Here $\Xi$ is the very same variation as in
+Section~\ref{sec:fluctuations} for one fixed linear
+combination of profiles.
+
+We give the details because a global bound of order
+$1/r$ on the unscaled initial velocity would be
+insufficient. Temporarily assume a small envelope
+\[
+ \rho^2\norm{F}_\infty+\rho^3\norm{G}_\infty
+        \le C_1 e(\rho/R)^2+C_2\rho^\alpha,
+                         \qquad a\le\rho\le R ,
+\]
+along the variation, with fixed large constants.
+We take $e,R$ small in this order after the constants.
+For Lemma~\ref{lem:long} the extra force term is bounded
+by $C_1 e\,\rho/R$. On $\rho\le r\le R$ it is also
+bounded by $C_1 e\,\rho/r$, so the same envelope allows
+the use of~\eqref{eq:leadingX}. The initial velocity is
+$-X$, with
+\[
+  X=X_{\rm loc}+X_{\rm rem},\qquad
+  X_{\rm loc}=r^{-1}J_{r:a}^* b,\qquad
+  \norm{X_{\rm rem}}_\infty\le C .
+\]
+Here the metric is the identity. The pointwise kernel
+of $J_{r:a}$ is bounded by $C r^{-3}e^{-c\dist(x,y)/r}$
+relative to cell mass, since the norm in
+Lemma~\ref{lem:long} includes $r$ times the supremum.
+As $b$ is bounded with support of volume $O(r^3)$
+within distance $C r$ of $o$,
+\[
+   |X_{\rm loc}(x)|\le C r^{-1}e^{-c\dist(x,o)/r},
+       \qquad a^3\sum_x |X_{\rm loc}(x)|\le C r^2 .
+\]
+These estimates are uniform in the mark by unitarity
+and the analytic norm of the profile. Write
+$Y_\rho=J_{\rho:a}X$.
+Then for $\rho\le R$
+\begin{equation}\label{eq:influence}
+   |Y_\rho|_{V[\rho],\rho}
+      \le C w_r(\rho),\qquad
+   w_r(\rho)=\min\{\rho/r,(r/\rho)^2\}+\rho .
+\end{equation}
+For $\rho\le r$ use~\eqref{eq:motion}. For $\rho\ge r$
+apply the kernel estimate of Lemma~\ref{lem:long} in the
+output norm to
+$X_{\rm loc}$ and~\eqref{eq:motion} to $X_{\rm rem}$.
+The physical divergence of $Y_\rho$ costs at most
+$C w_r(\rho)/\rho^2$ by~\eqref{eq:probe}.
+With $\dd s=2\rho\dd\rho$, the rotation in the proof
+of~\eqref{eq:displacement} is therefore bounded per unit
+parameter by
+\[
+ C\int_a^R w_r(\rho)\frac{\dd\rho}{\rho}
+                          \le C(1+1/2+R)
+\]
+at every vertex.
+
+The moving curvature variation costs at most $C w_r(\rho)$
+in these units. Its integrated cost divided by
+$\rho^\alpha$ is bounded by
+$C t_0(r^{1/2-\alpha}+\sqrt r\,R^{1-\alpha})$,
+which tends to zero uniformly in $\rho$. Start at
+\eqref{eq:sumF} on $E_R$. The perturbed curvature thus
+obeys the nondecreasing bound
+$e(\rho/R)^2+(C+1)\rho^\alpha$. Apply~\eqref{eq:gfromF}
+to obtain the bound for $G$ as well. Choose $C_1,C_2$
+with a strict margin for these two bounds, and then
+$e,R$ as above. Continuity closes the temporary assumption.
+In this argument the exponential bound on $\Prob(E_R^c)$
+of Theorem~\ref{th:heat} is used with the resulting
+smaller fixed $e$.
+
+At and after $R$ the continuation argument
+of~\eqref{eq:continuation} applies with enlarged fixed
+thresholds. It uses only the small bounds on a last
+fraction of the interval and the action at $R$.
+Thus on every fixed later interval up to the last
+specified time the curvature and force are bounded
+in terms of $R$. Start with~\eqref{eq:influence} at
+$R$ and use Lemma~\ref{lem:interval} on finitely many
+short intervals in units depending on $R$. In physical
+units the divergence on each such interval starting at
+$s'$ costs at most $C_R(s-s'+a^2)^{-1/2}$, integrable
+uniformly in $a$. Thus the moving velocity and accumulated
+rotation are bounded by $C_R$ at each specified time.
+The moving part differentiates a polygon of length $\ell$
+at cost at most $\ell$ times the supremum of the moving
+velocity, by unitarity. The vertical part telescopes,
+leaving only a commutator with the rotation at $o$.
+The rounded lengths remain bounded. Integrate in the
+variation parameter and use the Lipschitz bound for $B$
+to get~\eqref{eq:macrot}.
+
+Write $B^a$ for the grid test. For a single linear
+combination of profiles, let $X_r^a$ and $v$ be as
+in Section~\ref{sec:fluctuations} and put
+\[
+  (\mathcal T_t\phi)(x)
+        =\exp((tx-t^2 v/2)/q_*)\,\phi(x-tv).
+\]
+Use the nonnegative test $B^a\phi(X_r^a)$ on the
+image of $E_{\sqrt r}$, with $\phi$ bounded and continuous.
+The change of variables keeps the mark fixed, so the
+same inequality holds after averaging over it.
+For $\sqrt r<R$ one has $E_R\subset E_{\sqrt r}$.
+On $E_R$ replacing the image value of $B^a$ by its
+initial one costs at most $C_R|t|\sqrt r\,\norm\phi_\infty$
+by~\eqref{eq:macrot}, since the density ratio integrated
+on this set is at most one. On the remainder this
+replacement costs $C_t\Prob(E_R^c)^{1/2}$ by
+Cauchy--Schwarz and the exponential bound at $2t$
+in Section~\ref{sec:fluctuations}. In particular this
+constant is independent of $R$.
+
+Let $a/r,r\to0$ along a subsequence of joint convergence
+of $X_r^a$ and the marked polygon values, then let
+$R\to0$. Such subsequences exist by tightness.
+After the replacement, the transformed integrand on
+$E_{\sqrt r}$ converges in law with the uniform errors of
+Section~\ref{sec:fluctuations}, since the complement
+has vanishing probability. It is uniformly integrable
+by the same bound at $2t$. Writing $X,B$ for the joint
+limit, we obtain
+\[
+          \E[B(\mathcal T_t\phi)(X)]\le\E[B\phi(X)] .
+\]
+This holds also for unbounded nonnegative continuous
+tests by truncation. Use $-t$ with test $\mathcal T_t\phi$
+to get equality. For $\phi=1$ the moment generating
+function with weight $B$ is therefore $\E B$ times the
+same Gaussian moment generating function. Taking linear
+combinations determines the weighted joint law. By
+Theorem~\ref{th:filter}, at each fixed $r$ the grid
+quantities and $B^a$ converge jointly to their continuum
+analogues. For any sequence $r\to0$, choose grids so that
+$a/r\to0$ and the weighted expectation of the specified
+bounded continuous test differs from its continuum value
+by $o(1)$. This proves~\eqref{eq:stablegaussian} for
+these weights.
+
+Take rational based polygons at a sequence of positive
+times tending to zero. This countable family determines
+the whole record. Indeed at each such time the ordered
+paths identify the marked fields, and the forward
+uniqueness in Lemma~\ref{lem:trajectories} identifies
+them at every later time by that same change of frame.
+In the ordered frame at $s_0$ these identifications agree
+for all starting times below $s_0$. On compact sets of
+arbitrarily large probability the resulting continuous
+injection has a continuous inverse on its image.
+Consequently bounded Lipschitz functions of finite
+lists span a dense subspace in $L^1$ of the record law,
+by conditional expectation on increasing lists and
+continuous approximation on a finite product of compact
+groups. This proves~\eqref{eq:stablegaussian} in general.
+
+\subsection{Tightness and identification of the profile}
+
+Let $D_r=\partial+\sqrt r[\cA_r,\cdot]$ and write
+$\de_r$ for the exterior operator formed with $D_r$.
+The scaled equations are
+\begin{equation}\label{eq:scaledfree}
+ \begin{aligned}
+   \partial_\tau\cA_r&=-\cG_r,\qquad
+   (\cF_r)_{ij}=\partial_i(\cA_r)_j-\partial_j(\cA_r)_i+
+                         \sqrt r\,[(\cA_r)_i,(\cA_r)_j],\\
+   \cG_r&=\de_r^*\cF_r,\qquad
+   \partial_\tau\cF_r=-\de_r\cG_r .
+ \end{aligned}
+\end{equation}
+Here $D_r^j$ denotes the array of all ordered products
+of $j$ covariant derivatives. At each $\tau>0$, whenever
+$r\sqrt{\tau}$ is sufficiently small, Theorem~\ref{th:sharp}
+gives for $j\ge0$ and $1\le p<\infty$
+\begin{equation}\label{eq:freemom}
+ \sup_z\norm{\sup_{|y-z|\le\sqrt{\tau}}
+   \left(\tau^{3/4+j/2}|D_r^j\cF_r(\tau,y)|
+        +\tau^{5/4+j/2}|D_r^j\cG_r(\tau,y)|\right)}_{L^p}
+       \le C_{j,p}.
+\end{equation}
+Indeed first take the grid limit at fixed $r,\tau$,
+using radius $\sqrt{r^2\tau+a^2}$ there. Convergence of
+all ordinary differences and the formula for the links
+give convergence of covariant differences in the original
+frame. Take bounded truncations of the suprema, covering
+a slightly enlarged ball by a bounded number of grid balls
+of this radius, and remove the truncations by monotone
+convergence. A change to the frame at $r^2$ preserves
+pointwise norms, and each $D_r$ contributes a factor $r$
+relative to the physical covariant derivative.
+
+Here are details of compactness in a common frame. Work on
+a compact interval of positive times enlarged to include
+one, in a box containing its ordered coordinate paths.
+Bound the suprema of $D_r^j\cF_r,D_r^j\cG_r$ there in
+each $L^p$ by their values at one and the integrals of
+their time derivatives. Commuting a time derivative past
+$D_r$ gives $-\sqrt r[\cG_r,\cdot]$, and differentiating
+$\de_r^*\cF_r$ uses the last equation
+of~\eqref{eq:scaledfree}. Thus the required integrals
+are bounded by~\eqref{eq:freemom} and Hölder's inequality.
+At time one use the strip formulae
+\[
+ \begin{aligned}
+    (\cA_r)_3(y)&=0,\\
+    (\cA_r)_2(y)&=\int_0^{y_3}(\cF_r)_{32}(y_1,y_2,v)\dd v,\\
+    (\cA_r)_1(y)&=\int_0^{y_2}(\cF_r)_{21}(y_1,v,0)\dd v+
+                   \int_0^{y_3}(\cF_r)_{31}(y_1,y_2,v)\dd v .
+ \end{aligned}
+\]
+They are exact since the relevant commutators vanish on
+the indicated sets. At all other times integrate
+$\partial_\tau\cA_r=-\cG_r$. This bounds the potential.
+An ordinary spatial derivative of order $j$ on $\cF_r$
+or $\cG_r$ uses derivatives of $\cA_r$ of order at most
+$j-1$ in the conversion from $D_r$. The strip formulae
+and time integration then give order $j$ on $\cA_r$.
+Induct, and use~\eqref{eq:scaledfree} for the remaining
+time derivatives. This proves tightness in the asserted
+topology by compact exhaustion and uniform integrability
+of every polynomial in the indicated seminorms.
+
+Any limit satisfies~\eqref{eq:scaledfree} with the
+bracket terms removed. In particular
+$\partial_\tau\cG=-\de^*\de\cG=\Delta\cG$ since
+$\de^*\cG=0$. The bounds~\eqref{eq:freemom} pass to
+the limit with ordinary derivatives. The constants are
+independent of $\tau$ since for each fixed $\tau>0$
+the restriction on $r\sqrt{\tau}$ holds eventually.
+
+For a fixed $\tau>0$ the pairing of $\cG_r(\tau)$ with
+a compact smooth profile $b$ differs in probability by
+$o(1)$ from
+\[
+           X_{r\sqrt{\tau}}\big(\tau^{1/4} b(\sqrt{\tau}\,\cdot)\big).
+\]
+Indeed after $x=r y$ the latter integral has the same
+scale factor, since
+$(r\sqrt{\tau})^{-1/2}\tau^{1/4}=r^{-1/2}$.
+The two ordered frames have the same mark and differ by
+transport with coefficient $\sqrt r\,\cA_r$ at time $\tau$
+along paths of bounded length in the scaled coordinates.
+On the support of $b$ this transport differs from the
+identity by at most $C_b\sqrt r$ times the supremum of
+$|\cA_r|$ on a fixed box. The pairing error is thus
+$O(\sqrt r)$ in every finite $L^p$ by Hölder's inequality.
+
+For $b_\tau(y)=\tau^{1/4}b(\sqrt{\tau}\,y)$ the heat
+kernel gives
+\[
+  \de e^\Delta b_\tau(y)=
+       \tau^{3/4}(\de e^{\tau\Delta}b)(\sqrt{\tau}\,y).
+\]
+The two powers of $\tau^{3/4}$ in the covariance cancel
+the Jacobian. By~\eqref{eq:stablegaussian}, the one-time
+force law is centred Gaussian with covariance
+\[
+     g^2\ip{\de e^{\tau\Delta}b}{\de e^{\tau\Delta}c}_2 .
+\]
+This holds also under any fixed bounded probability
+density on the marked record. The compactness and moment
+bounds then hold with constants depending on the bound
+on the density.
+
+For $0<v<t$ the heat equation implies
+$\cG(t)=e^{(t-v)\Delta}\cG(v)$ as distributions.
+To justify uniqueness at infinity, test on $[v,t]$
+with $e^{(t-u)\Delta}b$ times a smooth spatial cutoff,
+one on the ball of radius $M$ and zero beyond $2M$.
+After integration by parts the only errors contain
+cutoff derivatives. Their expectations in absolute value
+tend to zero by the spatially uniform first moments and
+the rapid decay of the test and its derivatives, uniform
+on this time interval. The same estimates remove the
+cutoffs in the boundary values. The one-time field
+acts on rapidly decreasing tests by approximation with
+cutoffs in $L^1$ of probability, again by its uniform
+first moments. This agrees in law with the Gaussian
+extension by the white-noise isometry. The earliest
+time in a finite list therefore determines the joint
+force law. In particular at the later time $t$ testing
+against $b$ amounts to testing at $v$ against
+$e^{(t-v)\Delta}b$. This gives the first formula
+in~\eqref{eq:freeprofile} with the same noise at all
+times. A countable dense set of tests at positive rational
+times determines the law on smooth fields.
+
+The bound $C t^{-3/4}$ for the pointwise second-moment
+norm of $\cF(t)$ tends to zero as $t\to\infty$.
+Consequently in mean square against compact tests,
+\[
+                 \cF(\tau)=\int_\tau^\infty\de\cG(u)\dd u .
+\]
+The integrand is bounded by $C u^{-7/4}$ in pointwise
+second-moment norm. Inserting the force law gives the
+multiplier $\de\de^*(-\Delta)^{-1}e^{\tau\Delta}$ on
+$g\xi$. At frequency $k\ne0$, let $\iota_k$ denote
+contraction with $k$, the adjoint of exterior multiplication
+by $k$. The identity
+\[
+  \iota_k(k\wedge\eta)+k\wedge\iota_k\eta=|k|^2\eta
+\]
+gives the orthogonal projection
+$\eta\mapsto k\wedge\iota_k\eta/|k|^2$ onto two-forms
+with a factor $k$. This is $\mathsf P_{\rm ex}$.
+Indeed the orthogonal complement to the indicated
+closure is the kernel of $\de^*$ in distributions,
+that is, the kernel of contraction with $k$ almost
+everywhere. The multiplier computation follows by
+integrating to a finite time first, then dominated
+convergence in the white-noise isometry. The strip
+formulae and time integration recover the potential
+linearly. All the displayed Gaussian fields have the
+smooth joint version supplied by the limit. This proves
+uniqueness of the limit and the moment assertion.
+
+\subsection{The forecast on a fixed observation interval}
+
+For bounded continuous $\Phi$ the proof with a bounded
+density implies that for every integrable real or separable
+Hilbert valued $J$ on the space of records,
+\begin{equation}\label{eq:weightedprofile}
+    \int J(B_r-m_\Phi)\dd\nu\longrightarrow0
+\end{equation}
+in the norm of the target space. Indeed this holds first
+for indicator functions by normalisation, then for simple
+functions and finally in $L^1(\nu)$ by approximation.
+The error from the last approximation is at most twice
+the supremum of $|\Phi|$ times the $L^1$ error.
+A finite net therefore gives uniform convergence for
+$J$ in any compact subset of this $L^1$ space.
+
+For a record $x$ put $H_*(x)=\sup_{t\le T}\norm{h_t(x)}$.
+By~\eqref{eq:maxexp} and the moments of $H_*$, almost
+every observation $y$ satisfies
+\[
+  \int (1+H_*(x))\sup_{t\le T} E_t(h(x),y)\,\nu(\dd x)
+                                      <\infty .
+\]
+Indeed the bound holds under Wiener measure by Fubini
+and transfers by equivalence. For the same $y$, outside
+one null set, these exponentials are continuous and
+strictly positive for all $t\le T$ for $\nu$-almost
+all $x$. Hence $D_t(y)$ is continuous and bounded away
+from zero on this interval. Write
+$p_t(x)=E_t(h(x),y)/D_t(y)$, the posterior density
+by~\eqref{eq:outputlaw} and Theorem~\ref{th:filter}.
+Dominated convergence gives continuity of
+\[
+      t\longmapsto (p_t,p_t h_t)
+             \quad\text{in }L^1(\nu;\R\oplus\cH).
+\]
+Its image is compact. Apply~\eqref{eq:weightedprofile}
+uniformly on this image. The first component gives
+weak convergence of the conditional laws and uniform
+convergence of the means. Subtract the first component
+times $b_t(y)$ from the second. Since this drift is
+bounded on the interval for the fixed path, we obtain
+the uniform convergence of $Z_t(B_r)$ by~\eqref{eq:coeff}.
+The full set of observations used for this argument
+does not depend on $r$ or on the bounded continuous test.
+
+Here are the moment and stochastic integral details.
+For a real static query $B$ with finite moments of all
+orders the posterior expressions in~\eqref{eq:coeff}
+are continuous in time almost surely. Include the factor
+$1+|B|$ in the preceding Fubini estimate. For $p\ge2$
+we have
+\[
+  \norm{\sup_{t\le T}\big(|M_t(B)|+\norm{Z_t(B)}_{\cH}\big)}_{L^p(P)}
+       \le C_{p,T}\norm B_{L^{2p}(\nu)} .
+\]
+Indeed $\norm{Z_t(B)}\le
+ M_t(|B|H_*)+M_t(|B|)M_t(H_*)$. Apply Doob's
+inequality to the nonnegative conditional means and
+use Hölder's inequality and the moments of $H_*$.
+Approximating $B$ in $L^{2p}(\nu)$ by polynomials in
+finitely many $C_j$ and using the isometry proves
+\eqref{eq:fbsde} for this static query. Thus the
+calculated covariance is its martingale integrand.
+
+For bounded tests the displayed bound at higher powers
+upgrades the almost sure convergence to every finite
+$L^p$. For polynomial growth truncate $\Phi$ continuously.
+By the local bounds of all orders, the truncation errors
+in $B_r$ tend to zero in $L^{2p}(\nu)$ uniformly for
+small $r$, and the Gaussian means converge as well.
+This proves~\eqref{eq:profileforecast} and completes
+Theorem~\ref{th:profile}.
+
+\subsection{Energy in the force measurement}
+
+Put $d_K=N^2-1$ and $c_K=d_K(8\pi)^{-3/2}$.
+The following limits concern the noiseless signal within
+the observation. They hold for the terminal orbit produced
+by the forward--backward system.
+
+\begin{corollary}\label{cor:energylimit}
+As $s\downarrow0$ we have, in every finite $L^p$,
+\begin{equation}\label{eq:energylimit}
+   \frac{s^{3/2}}{L^3} S(A(s))\longrightarrow g^2 c_K,
+   \qquad
+   \frac{s^{5/2}}{L^3}\norm{G(s)}_2^2
+                         \longrightarrow \tfrac32 g^2 c_K .
+\end{equation}
+In particular $r_t^3\norm{h^1_t}^2\to 6 L^3 c_K$ as
+$t\to\infty$ in the same spaces. With the memory
+weight in~\eqref{eq:record}, the entire signal satisfies
+\[
+     r_t^3\norm{h_t}^2\longrightarrow6L^3 c_K,\qquad
+     \frac{r_t^3}{2}\int_0^t\norm{h_u}^2\dd u
+                                  \longrightarrow L^3 c_K .
+\]
+\end{corollary}
+
+\begin{proof}
+At a point the means of $\frac12|\cF(1)|^2$ and
+$|\cG(1)|^2$ are
+\[
+ g^2 d_K \int_{\R^3} e^{-2|k|^2}\frac{\dd k}{(2\pi)^3},
+ \qquad
+ 2g^2 d_K \int_{\R^3} |k|^2 e^{-2|k|^2}
+                                   \frac{\dd k}{(2\pi)^3}.
+\]
+Indeed the projection has rank two for each colour and
+the two nonzero singular values of contraction with $k$
+are $|k|$. Gaussian integration gives the constants in
+\eqref{eq:energylimit}.
+
+To obtain convergence of the spatial means we need
+no decorrelation estimate on the original torus.
+Write $Z_r(x)$ for either $\tfrac12 r^3|F(r^2,x)|^2$
+or $r^5|G(r^2,x)|^2$ and let $m$ be its proposed limiting
+mean. The law of this continuous field is translation
+invariant. Indeed the scalar norms at grid sites are
+invariant in law under grid translations. Approximate
+any finite list of points by grid sites and a common
+translation by grid translations. Uniform convergence
+on compact sets gives the assertion by continuity.
+For a cube $D_M=[-M,M]^3$ set
+\[
+            Z_{r,M}(x)=\frac{1}{|D_M|}
+                   \int_{D_M} Z_r(x+r y)\dd y .
+\]
+This has the same spatial integral as $Z_r$.
+Jensen's inequality and translation invariance give
+\[
+ \E\left|\frac{1}{L^3}\int_D Z_r(x)\dd x-m\right|^2
+                         \le \E|Z_{r,M}(o)-m|^2.
+\]
+At fixed $M$ the right side converges by
+Theorem~\ref{th:profile} to the variance of the corresponding
+Gaussian field's quadratic average. Every covariance
+entry of the Gaussian field is a function of separation
+in $L^2(\R^3)$, by Plancherel and the Gaussian decay of
+the Fourier multipliers in~\eqref{eq:freeprofile}.
+Differentiating the bivariate Gaussian moment generating
+function gives $\Cov(X^2,Y^2)=2\Cov(X,Y)^2$ for centred
+Gaussian pairs. Thus the covariance $C$ of the quadratic
+field is integrable. The variance is bounded by
+\[
+    \frac{1}{|D_M|^2}\int_{D_M}\int_{D_M}
+                |C(y-z)|\dd y\dd z
+             \le\frac{\norm{C}_{L^1(\R^3)}}{|D_M|}.
+\]
+Let $M\to\infty$ to obtain mean square convergence.
+Uniform higher moments follow by Jensen and
+\eqref{eq:freemom}. Interpolation and the definition
+of $h^1_t$ give its claimed limit.
+
+For completeness, $r_u^3\norm{h^1_u}^2$ is now bounded in
+$L^p$ uniformly over $u\ge0$, using~\eqref{eq:continuumW}
+on compact time intervals. Thus
+\[
+   \norm{r_t^3\norm{h^2_t}^2}_{L^p}
+       \le C_p\int_0^t e^{-3(t-u)-2u}\dd u
+       \le C_p e^{-2t}.
+\]
+The third component has bounded norm by summability of
+$w_j^2$, which proves the first full signal limit.
+For the second write the scaled integral as
+$\tfrac12\int_0^t e^{-3(t-u)} r_u^3\norm{h_u}^2\dd u$.
+Change variable to $t-u$ and use dominated convergence
+in $L^p$. The exponential integrates to $1/3$.
+\end{proof}
