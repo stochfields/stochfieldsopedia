@@ -33,6 +33,7 @@ the project and the common notation, and lists the accounts by model.
 | Fractional quartic field: uniqueness from the Dyson–Schwinger equation | `fractional-phi4-ds-uniqueness.tm` | `fractional-phi4-ds-uniqueness-audit.txt`, `fractional-phi4-ds-uniqueness-verification.txt` |
 | The fractional quartic field from its field equations | `fractional-phi4-ds-fbsde.tm` | `fractional-phi4-ds-fbsde-audit.txt`, `fractional-phi4-ds-fbsde-verification.txt` |
 | Rotation invariance in full space | `rotation-invariance.tm` | `rotation-invariance-audit.txt`, `rotation-invariance-verification.txt` |
+| [The domain Markov property of the quartic field](html/phi4-domain-markov.html) · [PDF](html/phi4-domain-markov.pdf) | [phi4-domain-markov.tm](phi4-domain-markov.tm) | [Audit](phi4-domain-markov-audit.txt), [verification](phi4-domain-markov-verification.txt) |
 | Gluing the quartic field across a smooth surface (research note) | `phi4-trace-gluing.tm` | `phi4-trace-gluing-audit.txt`, `phi4-trace-gluing-verification.txt` |
 | Sine-Gordon: from the Dyson–Schwinger equation to the FBSDE | `sine-gordon-ds-fbsde.tm` | `sine-gordon-ds-fbsde-audit.txt`, `sine-gordon-ds-fbsde-verification.txt` |
 | Exponential interaction: uniqueness | `exponential-interaction-uniqueness.tm` | `exponential-interaction-uniqueness-audit.txt`, `exponential-interaction-uniqueness-verification.txt` |

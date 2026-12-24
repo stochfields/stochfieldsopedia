@@ -1,4 +1,4 @@
-<TeXmacs|2.1.5>
+<TeXmacs|2.1.4>
 
 <style|<tuple|article|british|preview-ref|stochfieldsopedia>>
 
@@ -7,6 +7,20 @@
 
   <news-abstract|New, extended and corrected accounts of the collection, most
   recent first.>
+
+  <\news-item>
+    <with|font-series|bold|24 December 2026> \<cdot\>
+    <with|font-shape|italic|new account><next-line><with|font-series|bold|<hlink|The
+    domain Markov property of the quartic
+    field|phi4-domain-markov.tm#thm:main>>
+
+    A surface observation and two conditional volume observations recover the
+    field on the whole space. The account brings the gluing argument and six
+    working notes together. It proves <hlink|conditioning on the
+    trace|phi4-domain-markov.tm#M-thm:main> for every solution of the
+    quantitative field equation and explains when the three Brownian
+    innovations suffice.
+  </news-item>
 
   <\news-item>
     <with|font-series|bold|23 December 2026> \<cdot\>

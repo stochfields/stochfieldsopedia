@@ -2,7 +2,13 @@
 
 These working notes study the massive real scalar $\Phi^4_3$ field with $K=m^2-\Delta$. Fix a smooth compact separating surface. The trace is a random distribution obtained by averaging along normals in mean square on each test. The question is whether this trace contains all the information shared by the two sides and how to recover the full forward–backward stochastic differential equation (FBSDE) from three smaller ones.
 
-## Where to start
+## The consolidated account
+
+[The domain Markov property of the quartic field](../html/phi4-domain-markov.pdf) includes the bulk construction, the gluing argument and the six notes below. Start with Sections 1–5 for the Gaussian splitting and the three observations. Sections 158–159 derive the interacting surface equation and recover the full FBSDE. Section 186 completes the proof of Theorem 1.1.
+
+The guide below uses the original numbering of the individual notes.
+
+## Reading the separate notes
 
 Start with [M · The domain Markov property in full space](phi4-markov-characterisation/phi4-markov-characterisation.tm). Theorem 1.1 treats **every solution of the quantitative Dyson–Schwinger equation** of [F, Definition 1.1](../fractional-phi4-ds-fbsde.tm) at $\sigma=1$, depth four, for $m,\lambda>0$ and finite real $r$. No invariance or particular construction of the state is assumed. For each fixed smooth compact cut the conditional law on the bounded side given the open exterior depends only on the trace. The two sides share precisely the completed trace sigma field, which is also the information in all shrinking neighbourhoods of the cut. Multiple components and holes are allowed.
 

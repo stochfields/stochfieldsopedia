@@ -1,0 +1,42 @@
+The domain Markov property of the quartic field
+Internal review of the synthesis, 24 December 2026
+
+Theorem 1.1 uses the quantitative prescription of Definition 6.1
+at one component, exponent one and depth four. The compact surface
+is fixed. Theorem 146.1 identifies the conditional product, the common
+sigma field and the germ. Theorem 159.1 recovers the three records and
+the projected backward values. Section 186 collects the implications.
+
+For a prescribed state the reconstruction at general coupling is in law.
+An exterior state must be supplied when uniqueness is unavailable.
+The alternative construction of Theorem 171.1 changes rates at infinity.
+It does not prove strong reconstruction at unit rate merely from
+triviality of the initial germ. Theorem 179.1 and Corollary 180.1 use
+finite susceptibility of one periodic limit or its rotation average.
+Theorem 181.1 treats smooth graphs with bounded first and second
+derivatives under that condition. It does not select arbitrary laws on
+an infinite surface. The results for typical free data plus bounded
+perturbations do not certify every deterministic boundary value.
+
+The volume incorporates the bulk construction of fractional-phi4-ds-fbsde,
+the periodic comparison of phi4-trace-gluing and the six working notes
+on boundary forces, Dirichlet uniqueness, the surface law, fixed traces,
+nested cuts and local characterisation. Their individual mathematical
+audit records give the detailed earlier reviews in local numbering.
+The prefixes F, G, B, D, E, P, N and M on internal labels identify
+these sources in that order. The scalar ferromagnetic correlation and
+susceptibility inequalities are cited inputs.
+
+Independent internal readings of the new opening checked the energy
+projection, normal signs on a sphere, finite response identity,
+filtration and independence in the projection. The new scalar
+two-loop calculation was checked against the triangular hierarchy
+and the two zero momentum anchors. The first mass is r minus the
+tadpole. The second includes the finite terms r squared divided by
+m squared and three times lambda times r times the diagonal of the
+operator square. The cube in the remaining term is pointwise.
+
+This is a synthesis of previously reviewed arguments. The full body
+has not received a second independent line-by-line mathematical
+review in its new order. Cross-reference checks verify destinations,
+not the applicability of each cited result. External review is pending.

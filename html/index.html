@@ -3,7 +3,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:x="https://www.texmacs.org/2002/extensions" xmlns:m="http://www.w3.org/1998/Math/MathML">
   <head>
     <title>Stochfieldsopedia</title>
-    <meta charset="utf-8" content="TeXmacs 2.1.5" name="generator"></meta>
+    <meta charset="utf-8" content="TeXmacs 2.1.4" name="generator"></meta>
     <style type="text/css">
       body { text-align: justify } h5 { display: inline; padding-right: 1em }
       h6 { display: inline; padding-right: 1em } table { border-collapse:
@@ -29,7 +29,7 @@
       white-space: nowrap; } .underline { text-decoration: underline; }
       .overline { text-decoration: overline; } .strike-through {
       text-decoration: line-through; } del { text-decoration: line-through
-      wavy red; } .fill-out { text-decoration: underline dotted; } 
+      wavy red; } .fill-out { text-decoration: underline dotted; }
     </style>
     <link href="favicon-32x32.png" rel="icon"></link>
     <link href="max-html.css" type="text/css" rel="stylesheet"></link>
@@ -43,7 +43,7 @@
     </div>
     <div class="sfo-header">
       <div class="sfo-logo">
-        <img class="image sfo-logo-img" src="stochfields-logo.png" width="176"></img>
+        <img class="image sfo-logo-img" src="index-1.png" width="176"></img>
       </div>
       <div class="sfo-head-text">
         <div class="sfo-title">
@@ -93,10 +93,10 @@
       This collection is part of <a href="https://stochfields.github.io/docs/main.html">StochFields</a>, a research
       programme on the stochastic analysis of quantum fields. The goal of the
       project is a comprehensive construction of various models of Euclidean
-      fields in a unified framework. 
+      fields in a unified framework.
     </p>
     <p>
-      
+
     </p>
     <p>
       In every account the field is revealed by resolution. A Gaussian
@@ -113,7 +113,7 @@
       For fermions the noise is a bounded Grassmann noise on a Fock space.
     </p>
     <p>
-      
+
     </p>
     <p>
       The accounts are written in GNU TeXmacs. They are listed below by model.
@@ -151,7 +151,7 @@
           Rotation invariance in full space <span style="margin-left: 5mm"></span> <a href="#auto-8">3</a>
         </p>
         <p>
-          Gluing across a smooth surface <span style="margin-left: 5mm"></span> <a href="#auto-9">3</a>
+          The domain Markov property <span style="margin-left: 5mm"></span> <a href="#auto-9">3</a>
         </p>
         <p style="margin-top: 0.6em; margin-bottom: 0.2em">
           <b><font color="#8c1c13">Sine-Gordon field</font></b> <span style="margin-left: 5mm"></span> <a
@@ -338,21 +338,19 @@
       of the limiting drifts</a> hold for each subsequential law. See the <a
       href="rotation-invariance-audit.txt">mathematical audit</a> and <a href="rotation-invariance-verification.txt">verification record</a>.
     </p>
-    <h3 id="auto-9"><a href="phi4-trace-gluing.html">Gluing across a smooth surface</a> <a class="sfo-pdf" href="phi4-trace-gluing.pdf">PDF</a><span
+    <h3 id="auto-9"><a href="phi4-domain-markov.html">The domain Markov property</a> <a class="sfo-pdf" href="phi4-domain-markov.pdf">PDF</a><span
     style="margin-left: 1em"></span></h3>
     <p>
-      <a href="phi4-trace-gluing.html">This research note</a> studies the scalar \(\Phi_3^4\) field
-      across a smooth compact surface in \(\mathbb{R}^3\). For unaveraged
-      periodic limits the two sides are conditionally independent given the
-      trace (<a href="phi4-trace-gluing.html#thm:main">Theorem 1.1</a>). The two Dirichlet equations and a
-      surface equation glue under <a href="phi4-trace-gluing.html#thm:converse">continuum conditions</a> that admit
-      <a href="phi4-trace-gluing.html#thm:separate">separate tests</a> on each region. At small coupling the
-      compatible systems are unique. In this regime the Markov property and
-      the three weak equations extend to smooth <a href="phi4-trace-gluing.html#thm:graphmarkov">noncompact graphs</a>
-      with bounded first and second derivatives. The plane trace law then
-      determines the full field (<a href="phi4-trace-gluing.html#thm:core">Theorem 40.2</a>). A <a href="phi4-trace-gluing.html#thm:planetest">one-sided
-      test</a> selects the plane law. See the <a href="phi4-trace-gluing-audit.txt">mathematical audit</a>
-      and <a href="phi4-trace-gluing-verification.txt">verification record</a>.
+      For the ordinary scalar \(\Phi_3^4\) field, the trace on a smooth
+      compact surface separates the two sides for every solution of the
+      quantitative field equation (<a href="phi4-domain-markov.html#thm:main">Theorem 1.1</a>). Starting with
+      the <a href="phi4-domain-markov.html#sec:free">Gaussian splitting</a>, the account derives <a href="phi4-domain-markov.html#M-thm:gluing">three
+      stochastic equations</a> and recovers the full equation by hiding the
+      trace. Finite susceptibility gives <a href="phi4-domain-markov.html#M-thm:unique">uniqueness</a> and strong
+      gluing on <a href="phi4-domain-markov.html#M-thm:graph">unbounded graphs</a>. See the <a href="phi4-domain-markov-audit.txt">mathematical
+      audit</a> and <a href="phi4-domain-markov-verification.txt">verification record</a>. The <a href="phi4-trace-gluing.html">earlier
+      research note</a> gives the shorter argument for unaveraged periodic
+      limits and <a href="phi4-trace-gluing.html#thm:core">reconstruction from a plane</a>.
     </p>
     <h2 id="auto-10">Sine-Gordon field<span style="margin-left: 1em"></span></h2>
     <p>

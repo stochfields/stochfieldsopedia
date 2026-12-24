@@ -1,0 +1,33 @@
+The domain Markov property of the quartic field
+24 December 2026
+
+GNU TeXmacs 2.1.4, Cork encoding, repository article style. Three
+native passes on the account and on both catalogue pages. The final
+two extracted texts agree. The PDFs have 396, 8 and 5 pages respectively.
+The account has 35 parts, 190 sections, 63 theorems, 271 proof blocks
+and 1,226 distinct explicit labels. No unresolved marker or reference
+was found. The opening, including the spherical example, and the
+two-loop calculation were inspected visually. All pages were rendered.
+Automated word bounds on the full account found no horizontal overflow.
+The structural delimiter and spacing checks passed. The index used
+the local Source Sans Pro alias in a temporary build package.
+
+In the absence of the max-html plugin the native MathJax export used
+temporary theorem and contents wrappers and a Scheme hook retaining
+equation anchors. The existing site CSS and JavaScript are unchanged.
+All 17,688 formulae across the three pages passed the MathJax check.
+Local file and fragment checks passed. These checks do not certify
+the mathematical proof. See the accompanying audit for its scope.
+
+SHA256 for this edition
+
+87531950e4c996ac9e6a676c37cba22deba7a4d5415cbf479b6e8205f0901c21  phi4-domain-markov.tm
+431069b0f17e0d843c5c697bb49baef6418ab732709d092f3eb8f1548859b9de  html/phi4-domain-markov.pdf
+96ec829b25577f1e506dc3dd23816fa298477aee4507a74b1d3bb40bf85c39c8  html/phi4-domain-markov.html
+ab7ace47a3f7ee5d090464b09f93d72bd86c22ed3218e9ce78ddd184fb951932  html/phi4-domain-markov-1.png
+40ed5001186c127c3cf42c10fe4898e84c4abd22a682629ca05b876e7addad05  index.tm
+022c4facb97167f8bbdd2987e3b5571be0c3a1d79c06987c224b69ecc8db93da  whats-new.tm
+563005841900d96f62cd85767aa10db9bb66af1e38be073aa6e5836ddf4dd288  html/index.pdf
+b770cb619421f225b1ea47f8eecb7def1082562b9c1bcc8b3d9a9004e550694a  html/index.html
+b59778aeb7f353081ddce90d8213f52a1417eaf799783b75e7cb55b956fd63b7  html/whats-new.pdf
+fd5b1c77d8ec08700a40965dd4e626b81d895cccc1fef8c597b99a954c449261  html/whats-new.html
