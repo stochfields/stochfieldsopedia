@@ -2,6 +2,8 @@
 
 **Research draft, December 2026.** This is a proposed proof for the Wilson laws of $\mathrm{SU}(N)$ on a fixed three-torus. The most important points to check independently are the uniform estimates on the transported derivatives in §§9–10 and the comparison of cutoffs in §§12–13.
 
+The [TeXmacs edition](yang-mills-heat.tm) uses the repository style through the adjacent link. The [mathematical audit](yang-mills-heat-audit.txt) and [verification record](yang-mills-heat-verification.txt) describe the checks. The PDF stays local, as for the other working notes.
+
 ## What selects the law?
 
 Read [§1](opening.tex), [§3](intrinsic.tex) and [§25](quotient.tex) for the construction on gauge orbits. The signal follows the Yang–Mills force at heat time $s_0 e^{-2t}$. A common rotation is integrated out inside each tensor moment. The direction encodes delayed readings of the force and loops at $s_0$. The norm fixes the rate of change of the action. Both the observation and the conditional law evolve continuously in $t$.

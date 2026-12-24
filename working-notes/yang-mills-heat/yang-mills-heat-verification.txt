@@ -1,0 +1,21 @@
+Continuous observation of the three-dimensional Yang–Mills heat flow
+Verification, 24 December 2026
+
+LaTeX baseline 712a759. Three pdfLaTeX passes, 124 pages.
+All 16 Python checks passed with warnings treated as errors.
+These are finite examples and consistency tests only.
+
+TeXmacs 2.1.5, repository style, three headless typesetting passes.
+The last two passes had identical extracted text, with no unresolved
+reference markers. All 276 labelled numbers agree with the LaTeX build.
+Checked the imported tree for brackets, nonbreaking spaces and slanted
+inequalities. The typesetter reported font substitution. The rendered
+document uses TeX Gyre Pagella text and mathematics. Inspected the
+page overview and selected pages. No outlying lines in the margin scan.
+
+The local PDF has 126 pages. Its automatic author metadata was cleared
+and the extracted text checked again. The PDF is not tracked in Git.
+
+SHA256
+284736d99bfd73af460771b5b53c02b0810b005c987eca7324647ecdbf4a1ff5  yang-mills-heat.tm
+b9cf50f0b9d088241ee3cb6249b2303ff17f81fdd322ec61753de5bdc99978b9  yang-mills-heat.pdf

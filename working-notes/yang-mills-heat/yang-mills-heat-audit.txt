@@ -1,0 +1,34 @@
+Continuous observation of the three-dimensional Yang–Mills heat flow
+Mathematical audit, 24 December 2026
+
+Research draft. The LaTeX baseline for this edition is commit 712a759.
+Codex reviewed the derivations in sections, with separate read-only
+reviews of the indicated arguments and edits checked against the source.
+These are computational and AI reviews. Independent expert verification
+of the proposed proof is outstanding.
+
+Sections 2–3 and 16–19, 25. The log likelihood has a prescribed scalar
+terminal function. The Wilson integrals enter here. The proof compares
+laws on the full observation space and then uses the Hellinger process
+and a posterior entropy bound to compare two drifts on one innovation.
+The marked and unmarked observations are distinct. Only the latter uses
+the full action identity for its entire continuum signal.
+
+Sections 4–8 and 11. Checks covered the stationary instability argument,
+the compact auxiliary integrals, Hodge heat estimates, moving frames,
+the sign of the finite displacement and the first-exit cutoffs.
+
+Sections 9–10 and 12–13. These are the most consequential estimates to
+recheck. In particular check the locality bounds in the analytic norms,
+the gain after summing the reflected one-form responses, and the lagged
+derivative of the action including the metric and vertical variations.
+The scale integrals act on the original links. Pairwise comparisons
+of ordinary Wilson grids use products at one endpoint. No effective
+density is passed from one comparison to another.
+
+Sections 14–15 and 20–24. The reviews included the discrete curvature
+equation, small-scale Gaussian limit, two-point colour cancellation,
+trace and restart. The trace is distribution valued. The construction
+is for fixed volume, with the Wilson prescription retained throughout.
+It gives no independent uniqueness theorem for a bare continuum
+Dyson–Schwinger equation.
