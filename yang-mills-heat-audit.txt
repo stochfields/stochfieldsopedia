@@ -1,0 +1,117 @@
+Continuous observation of the three-dimensional Yang–Mills heat flow
+Mathematical audit, 24 December 2026
+
+Research draft. The LaTeX baseline for this edition is commit 712a759.
+Codex reviewed the derivations in sections, with separate read-only
+reviews of the indicated arguments and edits checked against the source.
+These are computational and AI reviews. Independent expert verification
+of the proposed proof is outstanding.
+
+Sections 2–3 and 16–19, 25. The log likelihood has a prescribed scalar
+terminal function. The Wilson integrals enter here. The proof compares
+laws on the full observation space and then uses the Hellinger process
+and a posterior entropy bound to compare two drifts on one innovation.
+The marked and unmarked observations are distinct. Only the latter uses
+the full action identity for its entire continuum signal.
+
+Sections 4–8 and 11. Checks covered the stationary instability argument,
+the compact auxiliary integrals, Hodge heat estimates, moving frames,
+the sign of the finite displacement and the first-exit cutoffs.
+
+Sections 9–10 and 12–13. These are the most consequential estimates to
+recheck. In particular check the locality bounds in the analytic norms,
+the gain after summing the reflected one-form responses, and the lagged
+derivative of the action including the metric and vertical variations.
+The scale integrals act on the original links. Pairwise comparisons
+of ordinary Wilson grids use products at one endpoint. No effective
+density is passed from one comparison to another.
+
+Sections 14–15 and 20–24. The reviews included the discrete curvature
+equation, small-scale Gaussian limit, two-point colour cancellation,
+trace and restart. The trace is distribution valued. The construction
+is for fixed volume, with the Wilson prescription retained throughout.
+It gives no independent uniqueness theorem for a bare continuum
+Dyson–Schwinger equation.
+
+Induction review, 27 December 2026
+
+Both manuscript editions incorporate the 26 December corrections and
+the following changes to the proof. The conclusion of this review is
+conditional. Given the uniform forward interval estimates in §§7–8
+and the one-interval estimates of Lemma 10.1, the bounds in §§10 and
+12 close without assuming the desired bound at the same order. The
+reviews and finite tests do not independently establish the analytic
+inputs or the continuum theorem.
+
+Locality (§§9–10). Compare translated and reflected copies on the same
+torus with the same mesh parameter, radii and orientation law. In the
+agreement region match the stencils, cell masses and retained layers,
+as well as the field. For the marked comparison keep the root data
+and factor out the final common rotation before applying locality.
+Derivatives of that rotation in the initial variation remain in the
+formula. A fixed terminal chart and a smaller Cauchy ball control the
+change of chart. Restrict both tensors to the common region before
+subtracting multilinear contractions. This avoids comparing arbitrary
+decompositions of the two tensors.
+
+The gain in (10.2). The input is the complete, orientation-averaged
+unmarked source. Its locality already follows from lower orders.
+Linearise at a constant curl with a radial cutoff about the link
+midpoint. On a repeating grid inversion cancels the cell-mass sum of
+B_* D over a full period. The input kernel is used after removing B.
+On a grid with one exceptional slab reflect the entire torus through
+the midpoint. Away from the slab the two grids agree locally and the
+linear responses have opposite signs. Their difference is exponentially
+small in m, up to a polynomial, with m proportional to 1+|log(p/R)|.
+The enlarged strip has kernel mass O(m p/R). This argument only needs
+finite tori. Reflection symmetry of the defective grid alone would
+not imply cancellation at an arbitrary edge.
+
+Induction (§10.3). A source of degree j and jet order n has rank 2j−n.
+The rank strictly decreases at every input of a product and on moving
+back through a strict jet drop. After suppressing unchanged steps there
+are j leaves. The total branching excess is j−1 and the internal jet
+losses telescope to at most j−n. Thus at most 2j−n−1 such operations
+can consume analytic radius or exponential decay. This is independent
+of the mesh.
+
+Along an unchanged stretch all slots use one orientation per interval
+and the same terminal field. Sum the full products of held tangents.
+At p=R the product is the identity and the source has the one-interval
+bound directly. The possibly short mesh step uses the fixed-ratio
+bound. For n≥1 the remaining power of p/R is j−3+2n, zero only at
+(j,n)=(1,1) where only the mesh contributes. For n=0 first sum the
+one-slot density. The marked exponent is j and the unmarked exponent
+is j−1+ν with ν=γ/4. Interpolation with crude locality subtracts
+ζ(2+ν) from the latter. Choosing 0<ζ<ν/(2+ν) keeps it positive.
+Equation (10.4) now sums the sources with no repeated constant.
+
+Remainders (§10.4). The first discarded term has K≤d≤2K−2. Its
+charge r^(d−2) per box gives at most order r^(K−5) in fixed volume.
+The propagated error and vector difference have factors C' D^(−(K−3))
+and C'/D. Fix D_0 large enough for both to be at most one half, then
+choose R_0. At a short step both old remainders vanish. Induction on
+the length of the integration list is on the original links throughout.
+
+Scalar comparison (§12). Regroup the degree-zero action exactly. The
+tree has one scalar input, possibly the late derivative of degree one.
+The bound becomes 2d−n. When the old scalar has degree zero, the force
+of degree d is available from §10. Use the same averaging law one
+order further. The term −Div(U_{R,k} P_R) moves to the other side
+with positive sign and the constant times P_0 cancels in normalisation.
+No derivative of the test above k+1 is used in this last estimate.
+
+Other corrections. The exponential kernel estimate starts at the mesh.
+The gain for b uses the full scaled Hölder norm. Endpoint averages are
+distinguished from the intermediate dual masses. In the exit argument
+first take the mesh limit at fixed smoothing parameter. The terminal
+likelihood uses a single locally continuous martingale version across
+horizons. The lifted trace needs its period transitions for recovery,
+as shown by the centre-twist test in §24.
+
+Catalogue edition, 27 December 2026
+
+The public article reproduces the revised TeXmacs manuscript unchanged.
+The index distinguishes this continuous heat-flow construction from
+the earlier covariant filter. The independent analytic review described
+above remains outstanding.

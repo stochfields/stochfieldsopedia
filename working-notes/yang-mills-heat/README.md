@@ -2,7 +2,7 @@
 
 **Research draft, December 2026.** This is a proposed proof for the Wilson laws of $\mathrm{SU}(N)$ on a fixed three-torus. The most important points to check independently are the uniform estimates on the transported derivatives in §§9–10 and the comparison of cutoffs in §§12–13.
 
-The [TeXmacs edition](yang-mills-heat.tm) uses the repository style through the adjacent link. The [mathematical audit](yang-mills-heat-audit.txt) and [verification record](yang-mills-heat-verification.txt) describe the checks. The PDF stays local, as for the other working notes.
+Read the [web edition](https://stochfields.github.io/stochfieldsopedia/yang-mills-heat.html#th:main) or the [PDF](../../html/yang-mills-heat.pdf). The [TeXmacs source](../../yang-mills-heat.tm), [mathematical audit](../../yang-mills-heat-audit.txt) and [verification record](../../yang-mills-heat-verification.txt) are at the repository root. This directory contains the split LaTeX source, the review and the checks. The original paths for the native edition and records remain available as links.
 
 Both editions incorporate the corrections from the [26 December review](adversarial-audit-2026-12-26.md). The [original patch](referee-clarifications-2026-12-26.diff) is archived against `111f65a`. The current proof of (10.2) compares reflected copies of the same finite torus.
 

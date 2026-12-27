@@ -1,4 +1,4 @@
-<TeXmacs|2.1.4>
+<TeXmacs|2.1.5>
 
 <style|<tuple|article|british|preview-ref|stochfieldsopedia>>
 
@@ -7,6 +7,20 @@
 
   <news-abstract|New, extended and corrected accounts of the collection, most
   recent first.>
+
+  <\news-item>
+    <with|font-series|bold|27 December 2026> \<cdot\>
+    <with|font-shape|italic|research draft><next-line><with|font-series|bold|<hlink|Continuous
+    observation of the three-dimensional Yang\UMills heat
+    flow|yang-mills-heat.tm#th:main>>
+
+    Can one recover a random gauge orbit by observing the Yang\UMills force
+    at ever shorter heat times? The draft proposes a construction on a fixed
+    three-torus. Finite Wilson integrals supply the terminal condition of a
+    forward\Ubackward stochastic equation. The
+    <hlink|audit|yang-mills-heat-audit.txt> explains where the induction uses
+    uniform heat estimates that still need independent verification.
+  </news-item>
 
   <\news-item>
     <with|font-series|bold|24 December 2026> \<cdot\>

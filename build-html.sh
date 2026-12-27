@@ -45,6 +45,12 @@ for f in glob.glob(sys.argv[1] + '/*.tm'):
     # on the entry page: a link to its PDF, and one to the PDF of each
     # account after its title (a subsection* linked to the account)
     name = f.rsplit('/', 1)[1][:-3]
+    # The two prose conditions under sums otherwise export as
+    # \operatorname inside \textrm, which MathJax rejects.
+    if name == 'yang-mills-heat':
+        t = re.sub(r'\*<with\|math-font-family\|rm\|(at\s+termination|in\s+one\s+period)>',
+                   lambda m: '<space|0.17em><with|mode|text|' +
+                             ' '.join(m.group(1).split()) + '>', t)
     top = '<sfo-pdflink|index>' if name == 'index' else '<sfo-backlink|%s>' % name
     t, n = re.subn(r'(<\\body>\n)', lambda m: m.group(1) + '  ' + top + '\n\n', t, count=1)
     if n != 1:
@@ -75,7 +81,7 @@ for f in "$@"; do               # PDFs of the documents, linked from the pages
   if [ -f "$b.pdf" ]; then cp "$b.pdf" "$OUT/"; else echo "no $b.pdf: typeset it first"; fi
   # The entry page links the local review records of these accounts.
   case "$b" in
-    critical-sine-gordon|sine-gordon-flow|abelian-higgs-*|vector-wilson-fisher|rotation-invariance|phi4-domain-markov)
+    critical-sine-gordon|sine-gordon-flow|abelian-higgs-*|vector-wilson-fisher|rotation-invariance|phi4-domain-markov|yang-mills-heat)
       for record in "$b-audit.txt" "$b-verification.txt"; do
         if [ -f "$record" ]; then cp "$record" "$OUT/"; fi
       done ;;

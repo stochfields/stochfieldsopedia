@@ -46,6 +46,14 @@ the project and the common notation, and lists the accounts by model.
 | The sharp scalar cutoff in the Abelian Higgs model | `abelian-higgs-sharp-cutoff.tm` | `abelian-higgs-sharp-cutoff-audit.txt`, `abelian-higgs-sharp-cutoff-verification.txt` |
 | The two-dimensional Abelian Higgs field | `abelian-higgs-2d.tm` | `abelian-higgs-2d-audit.txt`, `abelian-higgs-2d-verification.txt` |
 | [Covariant filtering for SU(N) Yang–Mills on a three-torus](html/yang-mills-3d.html) (research draft) | [yang-mills-3d.tm](yang-mills-3d.tm) · [PDF](html/yang-mills-3d.pdf) | — |
+| [Continuous observation of the three-dimensional Yang–Mills heat flow](html/yang-mills-heat.html) (research draft) | [yang-mills-heat.tm](yang-mills-heat.tm) · [PDF](html/yang-mills-heat.pdf) | [Audit](yang-mills-heat-audit.txt) · [Verification](yang-mills-heat-verification.txt) |
+
+The [continuous Yang–Mills draft](html/yang-mills-heat.html#th:main) proposes a
+Wilson limit on a fixed three-torus. One gauge-invariant observation of the
+heat force drives the filter. The estimates use the original lattice links
+throughout. The uniform heat estimates still need independent review.
+The [reading guide](working-notes/yang-mills-heat/) links the LaTeX source,
+the induction argument and the 18 checks.
 
 [Rotation invariance in full space](html/rotation-invariance.html#thm:main)
 applies to each subsequential limit of the periodic fractional quartic
