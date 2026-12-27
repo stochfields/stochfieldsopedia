@@ -36,6 +36,40 @@ the gauges in supremum norm. The constants may
 depend on the trajectory and the chosen smooth frame.
 \end{theorem}
 
+\paragraph{Why the period data matter}
+The lifted potential alone can lose information even under
+the Wilson law. Put $z=e^{2\pi i/N}I$ and take
+$u\in(\Z/N\Z)^3$. On the grid cover transform the links by
+$c(x)^{-1}V_{xy}c(y)$, where
+$c(x)=z^{\sum_i u_i\lfloor x_i/L\rfloor}$. This multiplies
+period seam links by central elements, preserves the
+action and Haar measure and commutes with the heat flow.
+The ordered frame becomes $c(x)^{-1}Q_x$. Thus all
+lifted framed links remain the same, whereas $T_k$
+becomes $z^{-u\cdot k}T_k$. This symmetry passes to
+the limiting law of the positive-time fields and
+transitions, and the lifted trace stays unchanged.
+
+Write $T_i=T_{e_i}(o)$ and let $H$ be the subgroup of
+twists fixing a given unmarked orbit. For $u\in H$ there
+is a simultaneous conjugation sending $T_i$ to
+$z^{-u_i}T_i$ for each $i$. The ordered products
+$T_1^{a_1}T_2^{a_2}T_3^{a_3}$, $0\le a_i<N$, transform
+by the characters $u\mapsto\exp(-2\pi i u\cdot a/N)$.
+There are $|H|$ distinct restrictions of these characters
+to $H$. Indeed the corresponding rows indexed by $H$ of
+the full Fourier matrix are orthogonal, so the columns
+have rank $|H|$, and distinct restricted characters are
+orthogonal on $H$. Choose one product for each restriction.
+These nonzero matrices are pairwise orthogonal in the
+complex Hilbert--Schmidt inner product by conjugation
+invariance. Hence $|H|\le N^2$. Any measurable prediction
+of the unmarked orbit from the bare lift has the same
+value under all $N^3$ twists and can succeed for at most
+$|H|$ of them. Averaging over the twists and then over
+the invariant law gives a success probability at most
+$1/N$. The transitions below retain the period data.
+
 \subsection{Periodic representatives and heat norms}
 
 By Lemma~\ref{lem:trajectories} the smooth transitions

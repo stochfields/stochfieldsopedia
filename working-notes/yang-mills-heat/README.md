@@ -4,6 +4,10 @@
 
 The [TeXmacs edition](yang-mills-heat.tm) uses the repository style through the adjacent link. The [mathematical audit](yang-mills-heat-audit.txt) and [verification record](yang-mills-heat-verification.txt) describe the checks. The PDF stays local, as for the other working notes.
 
+Both editions incorporate the corrections from the [26 December review](adversarial-audit-2026-12-26.md). The [original patch](referee-clarifications-2026-12-26.diff) is archived against `111f65a`. The current proof of (10.2) compares reflected copies of the same finite torus.
+
+The [induction in §10.3](bounds.tex#L501) bounds the number of losses of analytic radius at fixed degree and sums the terms of unchanged order in one heat propagator. [§12](comparison.tex#L489) gives the corresponding scalar argument. The [27 December audit](yang-mills-heat-audit.txt) records where the proof depends on the uniform heat estimates in §§7–8. The [induction tests](checks/check_induction.py) check the degree count, tensor order and summation powers.
+
 ## What selects the law?
 
 Read [§1](opening.tex), [§3](intrinsic.tex) and [§25](quotient.tex) for the construction on gauge orbits. The signal follows the Yang–Mills force at heat time $s_0 e^{-2t}$. A common rotation is integrated out inside each tensor moment. The direction encodes delayed readings of the force and loops at $s_0$. The norm fixes the rate of change of the action. Both the observation and the conditional law evolve continuously in $t$.
@@ -33,7 +37,7 @@ printf '%s\n' "$out/yang-mills-heat.pdf"
 The [checks](checks/) require Python 3 and NumPy. They test finite-dimensional identities, powers and normalisations. In particular they cannot establish estimates uniform in the mesh or validate the continuum conclusion.
 
 ```sh
-for check in checks/check_*.py
+for check in checks/check_*.py checks/adversarial_20261226.py
 do
     python3 -W error "$check" || exit 1
 done

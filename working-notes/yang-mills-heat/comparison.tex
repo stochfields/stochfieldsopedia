@@ -58,7 +58,8 @@ value on the background tube. It includes derivatives along local
 directions whose potential and curl have Hölder exponent
 at least $\gamma/2$ in these units. For the first derivative
 on such a direction the bound gains a factor $b$ if the
-scaled curvature norm of the background is at most $b\le1$.
+full scaled $C^\gamma$ norm of the curvature, including its
+supremum, is at most $b\le1$.
 For the undifferentiated scalar the gain is $b^2$.
 These last two gains refer to the curvature at the
 argument where the scalar or its derivative is evaluated.
@@ -115,7 +116,7 @@ decay away from the box. The same estimate applies on the
 held and varied histories in a fixed finite number of
 operations of Section~\ref{sec:freeze}, including derivatives
 of the propagated expression. For a true segment with
-scaled curvature norm at most $b$ at its left end, the
+full scaled $C^\gamma$ curvature norm at most $b$ at its left end, the
 undifferentiated estimate gains a factor $b$.
 \end{lemma}
 
@@ -486,7 +487,36 @@ This retains $h^\omega$ in the locality estimate before
 further substitutions.
 
 Induct in positive degree and at each degree in decreasing
-jet order $n$. Choose $0<\xi<1-\omega$ in
+jet order $n$. Here is a count of the operations for which
+a smaller tube or a smaller exponential rate may be needed.
+In one term of the expansion let the input degrees and jet
+orders be $d_s,n_s$. Count the initial action as an input
+of degree and order zero. Each term from the late part of
+\eqref{eq:cutint} starts instead with one derivative of
+the terminal scalar and one power of $q_*$. Count it as a
+leaf with both indices one, also in~\eqref{eq:metricterm}
+before adding the force factors. The output has
+\[
+       d=\sum_s d_s,\qquad n\le\sum_s n_s .
+\]
+Indeed $\Psi$ leaves the last jets fixed, and each connection
+derivative of a force tensor can add at most one terminal
+derivative. In the tree of a single term the sum of
+$\sum_s n_s-n$ over internal vertices telescopes to the sum of
+the leaf orders minus the final order, at most $d-n$.
+Every strict drop at unchanged degree uses at least one of
+these units. There are at most $d+1$ leaves, since there is
+only one scalar input and all force leaves have positive
+degree. Thus summing the number of inputs minus one over the
+internal vertices gives at most $d$. There are at most $2d-n$ branch
+points and strict one-input drops together. Along the
+degree zero scalar branch regroup the entire action at
+each output as above. No analytic loss is incurred there.
+The force estimates have already been proved, including
+at degree $d$ when the old scalar has degree zero.
+This leaves only the unchanged scalar order to sum below.
+
+Choose $0<\xi<1-\omega$ in
 \eqref{eq:scalarpower}. In a substitution involving an
 old scalar of degree $i$ and a force coefficient of
 degree $j\ge1$, Lemma~\ref{lem:ops} gives at the new
@@ -603,9 +633,22 @@ coefficients one order further gives
        \D S[U_{R,k+1}P_R]+c_{k+1}P_0+
                               A_{R,k+1}P_R .
 \end{equation}
-A constant times $P_0$ will cancel exactly
-in a normalised comparison. This device permits using
-only finitely many derivatives of smooth cutoffs.
+Here all operators on both sides are constructed with
+the same $\mathcal K_R$. The coefficient of degree $k+1$
+on the left of~\eqref{eq:scalar} is zero. On its right
+the lower-degree vector contributes $-\Div(U_{R,k}P_R)$,
+which gives~\eqref{eq:lastdiv} with the displayed signs.
+The cell masses sum to a fixed multiple of the volume.
+Consequently
+\[
+ \big|\Div(U_{R,k}P_R)-c_{k+1}P_0\big|
+ \le C_k\left(a^{-3} R^k(1+|\log a|)
+        +R^{k-3}(a/R)^\omega\right)[P_R]_{R,k+1}.
+\]
+We used~\eqref{eq:ubound}, the crude bound on $\nabla S$
+and~\eqref{eq:scalarbound} over the volume. A constant
+times $P_0$ will cancel exactly in a normalised comparison.
+No derivative of $P_R$ above order $k+1$ enters this estimate.
 
 
 \subsection{Cutoffs for the differentiable comparison}
@@ -805,6 +848,9 @@ on scale $R_-$, by~\eqref{eq:freg}, \eqref{eq:greg} and
 after a time translation, on a preceding interval of length
 $c R_-^2$. The support bounds give the needed smallness up
 to $b_0$, and $R_-\ll b_0^4$ supplies it thereafter.
+At a smaller scale $l\le R_-$ the full scaled $C^\gamma$
+norm of curvature is at most $C(l/R_-)^2$ by restriction
+and rescaling. The corresponding force bound is $C(l/R_-)^3$.
 For $l=\sqrt{t-v+a^2}\le R_-$,
 Lemma~\ref{lem:lag} gives the bound
 $C l^{-3}(l/R_-)^2(a/l)^{2\omega}$ for the first term

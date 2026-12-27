@@ -27,8 +27,8 @@
     short-time estimates we transport integration by parts in continuous heat
     time on the original links. Instability excludes concentration at
     stationary fields. A cancellation in the variation of a colour bracket
-    gives a distributional initial connection which determines the heat
-    orbit. We also obtain a local Gaussian limit.
+    gives a distributional initial connection on the torus which determines
+    the heat orbit. We also obtain a local Gaussian limit.
   </abstract>>
 
   <\with|old-principal-title|<value|principal-section*>|principal-section*|<macro|name|<old-principal-title|<resize|<arg|name>||<minus|1b|1.05em>||>>>>
@@ -225,16 +225,18 @@
       time derivatives on compact positive-time intervals in the orbit
       topology. The connection has a temporal trace at zero in
       <math|\<cal-C\><rsup|-1/2-\<delta\>><rsub|<math-up|loc>>> for every
-      <math|0\<less\>\<delta\>\<less\>1/2>. This distributional connection
-      determines the trajectory up to smooth gauge. The marked
-      filter<nbsp><eqref|eq:coupled> gives the same orbit law and also gives
-      convergence in the fixed frames of Section<nbsp><reference|sec:record>.
+      <math|0\<less\>\<delta\>\<less\>1/2>. This distributional connection on
+      the torus determines the trajectory up to smooth gauge in the class of
+      Theorem<nbsp><reference|th:restart>. On the cover the data include the
+      smooth period transitions. The marked filter<nbsp><eqref|eq:coupled>
+      gives the same orbit law and also gives convergence in the fixed frames
+      of Section<nbsp><reference|sec:record>.
 
       The limiting law obeys<nbsp><eqref|eq:continuumW> and the sharp local
       bounds<nbsp><eqref|eq:freemom>. On shrinking heat balls the rescaled
-      fields have the conditional Gaussian limit<nbsp><eqref|eq:freeprofile>.
-      The action and the force energy have the
-      asymptotics<nbsp><eqref|eq:energylimit>.
+      fields in the marked frame have the conditional Gaussian
+      limit<nbsp><eqref|eq:freeprofile>. The action and the force energy have
+      the asymptotics<nbsp><eqref|eq:energylimit>.
     </theorem>
   </key-result>
 
@@ -922,8 +924,10 @@
   The first line uses only the ordinary Wilson integral, with the
   deterministic Haar integration internal
   to<nbsp><eqref|eq:orbitobservation>. The second limit is taken in
-  <math|L<rsup|1>> of Wiener measure. Choose measurable versions, taking the
-  value one on exceptional sets.
+  <math|L<rsup|1>> of Wiener measure. For simultaneous horizons use the
+  continuous martingale version constructed in
+  Section<nbsp><reference|sec:limit>. For a single fixed horizon in isolation
+  the exceptional set may be assigned the value one.
 
   <\theorem>
     <dueto|Intrinsic forward\Ubackward system><label|th:orbit>Both limits
@@ -1877,9 +1881,9 @@
   from this seminorm to supremum by <math|C*l<rsup|\<gamma\>>>. For the
   Hölder estimate at distances below <math|l> use the difference in
   Lemma<nbsp><reference|lem:kernel>, and above <math|l> use the original
-  data. These arguments also prove the following locality statement. On
-  intervals <math|0\<leqslant\>t\<leqslant\>R<rsup|2>>, one may put weights
-  <math|exp <around|(|c<space|0.17em><math-up|dist><around|(|x,x<rsub|0>|)>/R|)>>
+  data. These arguments also prove the following locality statement. For
+  <math|a\<leqslant\>R\<leqslant\>L> and <math|0\<leqslant\>t\<leqslant\>R<rsup|2>>,
+  one may put weights <math|exp <around|(|c<space|0.17em><math-up|dist><around|(|x,x<rsub|0>|)>/R|)>>
   or their reciprocals on the norms, decreasing <math|c> once. A source
   supported at distance <math|D> therefore has an extra <math|exp
   <around|(|-c*D/R|)>> in a ball about <math|x<rsub|0>> of radius <math|R>.
@@ -2280,6 +2284,9 @@
     </equation*>
 
     This proves the assertion for the two-form, and for <math|z> in supremum.
+    For <math|b> itself, the initial heat term preserves the Hölder bound.
+    The two mild sources cost at most a constant times the running supremum
+    times <math|<big|int><rsub|0><rsup|t><around|(|l<rsub|v><rsup|-1-\<gamma\>>+l<rsub|v><rsup|-\<gamma\>>|)>\<mathd\>v\<leqslant\>C>.
     The same proof works when the time increments of the background in the
     link potential norm are bounded by
 
@@ -2842,10 +2849,15 @@
   <math|C*e<rsup|-c*D>> times the bound at that centre, including
   <math|\<kappa\><rsub|r><around|(|x|)>>, in the same tensor norm on
   restrictions. One may equivalently use smooth cutoffs equal to one on the
-  inner third. Root data are included in the comparison for marked terms. For
-  bounded <math|D> use the size bound. The same convention applies to other
-  local contractions with given weights summing to a bounded amount per box,
-  for instance one centre of weight one per box.
+  inner third. We include all translates and reflections of the grids of
+  Section<nbsp><reference|sec:meshes>, keeping the same torus, mesh
+  parameter, radii and averaging law. Agreement in the ball means agreement
+  of the physical grid, cell masses, local stencils and field there,
+  including the designation of retained layers when used. In the marked
+  comparison the root is part of these local data. For bounded <math|D> use
+  the size bound. The same convention applies to other local contractions
+  with given weights summing to a bounded amount per box, for instance one
+  centre of weight one per box.
 
   The following conventions make estimates of local tensors unambiguous. To
   recenter a tensor from scale <math|r> at scale <math|R\<geqslant\>r> after
@@ -3035,6 +3047,18 @@
   to constant mark functions picks out exactly the unmarked tensors. They are
   independent of the root.
 
+  For locality on a prescribed pair always take the argument of the terminal
+  test to be <math|P<rsub|t>*q>. In operator notation put
+  <math|<around|(|\<cal-R\><rsub|P>*g|)><around|(|q|)>=g*<around|(|P*q|)>>
+  and write an operator on mark functions as
+  <math|K=\<cal-R\><rsub|P<rsub|t>>*<around|(|\<cal-R\><rsub|P<rsub|t><rsup|-1>>*K|)>>.
+  We estimate the coefficient in parentheses for locality. It acts as the
+  identity on the mark in every untouched term. Indeed <math|P<rsub|t>>
+  itself can depend on a rotation far from the centre. The rotation is fixed
+  in a hold derivative, whereas an initial variation differentiates the whole
+  expression, including this outside translation. In temporal gauge
+  <math|P<rsub|t>=I>.
+
   Finally, average the <em|identity> over the two choices of orienting each
   of the three coordinate axes, carrying all entries back by the coordinate
   change. One may equivalently perform the construction in all eight
@@ -3188,8 +3212,11 @@
       an actual trajectory take the radius <math|\<tau\>> in <math|N<rsub|r>>
       sufficiently small. The displacement in the moving
       chart<nbsp><eqref|eq:bvar> for a perturbation in that ball must lie in
-      the ball of radius <math|\<tau\>/2> at <math|R>. This last condition is
-      verified below for the ratios used for iteration.
+      the ball of radius <math|\<tau\>/2> at <math|R>. This inclusion is
+      proved below when <math|R/r\<geqslant\>D<rsub|0>>. For
+      <math|R/r\<less\>D<rsub|0>> we have <math|r=a> and use a smaller input
+      radius <math|\<tau\><rsub|a>> in <math|N<rsub|a>>, keeping
+      <math|\<tau\>> at the output.
     </enumerate>
   </lemma>
 
@@ -3203,15 +3230,41 @@
     of order <math|n> only requires products of coefficients of positive
     orders on <math|n> disjoint nonempty sets of these variables, and a
     coefficient of the linear slot on the remaining variables. A derivative
-    on the mark is a derivative in its finite matrix representation. In the
-    projective tensor norm a product of output directions has norm at most
-    the product of their norms, and coefficient extraction integrates such
-    products on circles with total cost at most
-    <math|<big|prod>c<rsub|i><rsup|-1>>. Localisation follows by putting the
-    exponential weight on one input at a time in the difference equation of
-    Lemma<nbsp><reference|lem:interval>. Put <math|s=r<rsup|2>-a<rsup|2>>,
-    <math|t=R<rsup|2>-a<rsup|2>>. Under an initial variation of a prescribed
-    pair the first variation of its root rotation is
+    on the mark is a derivative in its finite matrix representation.
+
+    For clarity fix <math|V=V<around|[|R|]>> and let <math|b> be the terminal
+    displacement under a new initial variation. To read a jet at
+    <math|V<rsup|b>> use a second terminal variable <math|c> and put
+
+    <\equation*>
+      l<rsub|e>=h<rsub|e><rsup|-1>*log <around|(|exp
+      <around|(|h<rsub|e>*c<rsub|e>|)>*exp
+      <around|(|h<rsub|e>*b<rsub|e>|)>|)>.
+    </equation*>
+
+    Then <math|<around|(|V<rsup|b>|)><rsup|c>=V<rsup|l>> and the linear slot
+    <math|Z> of the jet enters the original chart as
+    <math|\<Pi\><rsub|l><rsup|-1>*\<Pi\><rsub|c>*Z>. The terms of
+    <math|l-b-c> have both inputs and at least one edge length. The product
+    estimate after<nbsp><eqref|eq:jet> therefore gives
+    <math|<around|\<\|\|\>|l-b-c|\<\|\|\>>\<leqslant\>C<around|\<\|\|\>|b|\<\|\|\>><around|\<\|\|\>|c|\<\|\|\>>>
+    in the sum norm, by putting the summable bound on one factor and the
+    local supremum on the others. The same argument preserves a weight on any
+    one factor. Thus <math|<around|\<\|\|\>|b|\<\|\|\>>\<leqslant\>\<tau\>/2>
+    leaves a ball of radius <math|c<rsub|0>*\<tau\>> for <math|c>, with
+    <math|c<rsub|0>\<gtr\>0> uniform in the mesh. For an old jet of order
+    <math|n> and a new one of order <math|m> only the Taylor polynomial
+    through <math|n+m> at <math|V> is needed, since <math|l> vanishes when
+    all parameters vanish. Use this polynomial only after the moving-frame
+    identity has been applied to the invariant test. In the projective tensor
+    norm a product of output directions has norm at most the product of their
+    norms, and coefficient extraction integrates such products on circles
+    with total cost at most <math|<big|prod>c<rsub|i><rsup|-1>>. Localisation
+    follows by putting the exponential weight on one input at a time in the
+    difference equation of Lemma<nbsp><reference|lem:interval>. Put
+    <math|s=r<rsup|2>-a<rsup|2>>, <math|t=R<rsup|2>-a<rsup|2>>. Under an
+    initial variation of a prescribed pair the first variation of its root
+    rotation is
 
     <\equation*>
       <big|int><rsub|s><rsup|t>P<rsub|t>*P<rsub|v><rsup|-1>*<space|0.17em>\<delta\>*z*<around|(|v,o|)>*<space|0.17em>P<rsub|v>\<mathd\>v,
@@ -3331,7 +3384,35 @@
     including its time increments if it produces a new path. For bounded
     <math|D> use the size bound directly. The corrected paths agree on the
     smaller box. This procedure loses only a fixed fraction of the comparison
-    distance at a time. All losses occur a bounded number of times within one
+    distance at a time.
+
+    We make explicit how to compare the tensor inputs at each such step. Keep
+    the centres within a small fixed fraction of the agreement radius
+    <math|D> about the output centre. For an input there, cut every direction
+    off inside the common region of the locality estimate, with the cutoff
+    equal to one on a smaller concentric ball. The discarded terms cost
+    <math|C*e<rsup|-c*D>> times the charge in a weaker weight. The two
+    retained tensors are now in a common space. Their difference has the same
+    small bound by locality on restrictions, since multiplication by this
+    cutoff followed by zero extension is bounded on each slot. Subtract the
+    multilinear contractions one input at a time. For a common tensor use one
+    decomposition on both grids, supported inside the agreement region by the
+    cutoff. For a difference tensor use its own projective norm. This
+    argument applies on each Cauchy circle, after the preceding correction of
+    any small discrepancy of the histories. For a marked term compare the
+    rotation equations at the root if it lies in the smaller ball. Otherwise
+    use the decay to the root.
+
+    For the comparison at <math|y> with an old centre <math|x>, the size
+    bound already gives exponential decay in
+    <math|d=<math-up|dist><around|(|x,y|)>/r>. This suffices when <math|d>
+    exceeds a fixed fraction of <math|D>, including for centres present on
+    just one grid. Otherwise combine it with the preceding comparison by
+    taking a geometric mean. The resulting decay in <math|D+d> permits the
+    change of centre and the sum in <math|x>, with a smaller exponent. Thus
+    the locality used in differentiating <math|A<rsub|x>> passes to the next
+    contraction. The induction starts with the input tensors and a single
+    propagation. All losses occur a bounded number of times within one
     expression. This proves the lemma.
   </proof>
 
@@ -3403,12 +3484,15 @@
   this symmetry. The statements concern their total density or a complete
   scalar contraction.
 
-  For a vector <math|Z<rsub|p>> with the symmetries of the grid we need a
-  stronger estimate after propagation over a time comparable to
-  <math|R<rsup|2>>. Use a held background <math|V> at scale <math|R>. Let
-  <math|J> be the product of held tangent propagators with this same
-  argument, allowing a different reflected orientation on each subinterval.
-  Then, for some <math|\<nu\>\<gtr\>0> depending only on <math|\<gamma\>>,
+  For a covariant vector <math|Z<rsub|p>> we need a stronger estimate after
+  propagation over a time comparable to <math|R<rsup|2>>. Assume its rule
+  commutes with translations and reflections of the grid and has the stated
+  analytic size and locality under changes of both grid and field as in
+  Section<nbsp><reference|sec:jets>. This comparison will be used even on the
+  fixed torus. Use a held background <math|V> at scale <math|R>. Let <math|J>
+  be the product of held tangent propagators with this same argument,
+  allowing a different reflected orientation on each subinterval. Then, for
+  some <math|\<nu\>\<gtr\>0> depending only on <math|\<gamma\>>,
 
   <\equation>
     <around|\<\|\|\>|J*Z<rsub|p>|\<\|\|\>><rsub|\<infty\>>+R<rsup|-1><around|\||J*Z<rsub|p>|\|><rsub|V,R>\<leqslant\>C*\<lambda\><rsup|2+\<nu\>><label|eq:vectorpower>
@@ -3429,9 +3513,13 @@
   bounded multiplication of size <math|C*h<around|\||G|\|>\<leqslant\>C<around|\<\|\|\>|F|\<\|\|\>><rsub|\<infty\>>>,
   with <math|h=a/R>. Such time-dependent potentials are allowed
   in<nbsp><eqref|eq:diffsys> and its adjoint, without differentiating them.
-  The input of <math|J> is Hölder after removal of <math|B<around|(|V|)>>.
-  For the output probe norm one can use the second half of the interval after
-  estimating the supremum on the first half.
+  On agreeing boxes their differences a distance <math|b> inside the margin
+  in <math|R> units are <math|O<around|(|e<rsup|-c*b/h>|)>> by the inverse
+  series applied to <math|h*G>. Thus the held kernel comparison is uniform
+  over the same lists of orientations. The input of <math|J> is Hölder after
+  removal of <math|B<around|(|V|)>>. For the output probe norm one can use
+  the second half of the interval after estimating the supremum on the first
+  half.
 
   In the preceding local chart replace the connection, to first order, by a
   linear potential with constant curl equal to the curvature at the central
@@ -3447,73 +3535,94 @@
   Indeed the difference of the transported face densities has the first bound
   by Hölder continuity, and the error in the strip products and logarithms is
   quadratic. In the Hölder comparison of strips one uses the common lengths
-  and the two end differences as above. The linearisation of <math|Z<rsub|p>>
-  annihilates gradients, by gauge covariance and its zero value at the
-  identity. Thus changing the origin in the linear potential has no effect,
-  up to the arbitrary locality error at the cutoff. The quadratic Taylor
-  error is <math|O<around|(|<around|(|1+m|)><rsup|C>*\<lambda\><rsup|4>|)>>.
+  and the two end differences as above. The quadratic Taylor error is
+  <math|O<around|(|<around|(|1+m|)><rsup|C>*\<lambda\><rsup|4>|)>>.
 
-  In the periodic bulk the coefficients of this linear response to constant
-  curl are periodic with the cell. One may define them on the infinite cover
-  by using successive cutoffs of a linear potential. More precisely take
-  successively larger periodic boxes with the same mesh, averaging kernel and
-  local rules. The local estimates are independent of these volumes, since
-  the sums of exponentials over boxes are bounded on the infinite cover. The
-  locality estimate on a Cauchy circle gives a common limit for each
-  compactly supported input. The linear response differences on successive
-  annuli are bounded by a polynomial times a decaying exponential, by
-  Cauchy's formula and locality. A gradient with polynomial growth is
-  annihilated by the same argument using cutoffs of its primitive.
-
-  More explicitly, let <math|H<rsub|i*j>=R<rsup|2>*F<rsub|i*j><around|(|V|)>>
-  in a bounded local frame and write <math|H<around|(|x|)>> for the values at
-  faces based at <math|x>. Denote by <math|D<rsub|p,\<beta\>>> the bulk
-  response at a link of type <math|\<beta\>> within a period to the linear
-  potential in units <math|p>, as a map on constant two-forms. These maps are
-  uniformly bounded by the annulus estimate. Away from a strip of width
-  <math|C*m*p> about any exceptional slab we have
+  We make the linear response precise on the original torus. Use units
+  <math|p>, let <math|c<rsub|e>> be the midpoint of the output edge <math|e>
+  and choose a smooth radial cutoff <math|\<chi\>> equal to one near zero and
+  supported in the ball of radius <math|1/4>. For a constant two-form
+  <math|H<rsub|0>> take the input on an edge in direction <math|j> with
+  midpoint <math|s> to be
 
   <\equation*>
-    Z<rsub|p><around|(|V|)><rsub|e>=\<lambda\><rsup|2>*D<rsub|p,\<beta\><around|(|e|)>>*H<around|(|x|)>+O<around|(|<around|(|1+m|)><rsup|C>*<around|(|\<lambda\><rsup|2+\<gamma\>>+\<lambda\><rsup|4>|)>|)>,<space|2em>e=<around|(|x,y|)>.
+    A<rsup|e><rsub|j><around|(|s|)>=\<chi\>*<around|(|<around|(|s-c<rsub|e>|)>/m|)><space|0.17em><tfrac|1|2><big|sum><rsub|i><around|(|s<rsub|i>-c<rsub|e,i>|)><around|(|H<rsub|0>|)><rsub|i*j>,<space|2em>D<rsub|e>*H<rsub|0>=<around|(|\<mathD\>Z<rsub|p><around|(|I|)><around|[|A<rsup|e>|]>|)><rsub|e>.
   </equation*>
 
-  Here the ordered gauge is based at <math|x>, so its change is the identity
-  at the output. The response commutes with constant colour rotations. This
-  permits evaluating the formula at neighbouring links in one local frame.
-  The bulk substitution uses locality on the cutoff ball, including for the
-  Cauchy integral of the linearisation.
+  Use the lifted ball and extend by zero. The displacement in this derivative
+  is in <math|p> units. The cutoff potential has background norm at most
+  <math|C*<around|(|1+m|)><rsup|C>> for <math|<around|\||H<rsub|0>|\|>\<leqslant\>1>,
+  by the first and second difference bounds on the cutoff. Thus changing the
+  input or grid outside a ball of radius <math|c<rsub|1>*m> while preserving
+  these bounds costs at most <math|C*<around|(|1+m|)><rsup|C>*e<rsup|-c*m>>
+  in the response. Apply locality to the values on a Cauchy circle of radius
+  <math|c*<around|(|1+m|)><rsup|-C>>. Comparing the cutoffs at <math|m> and
+  <math|m/2> and summing down to bounded radius shows that the
+  <math|D<rsub|e>> are uniformly bounded.
 
-  Simultaneous inversion preserves a constant two-form and reverses each
-  output one-form, with a shift to the other end of a reversed link. The flat
-  metric commutes with this operation. Differentiating the parallel transport
-  in the reversal of a link gives zero here since
-  <math|Z<rsub|p><around|(|I|)>=0>. Hence for each direction <math|i> and
-  constant two-form <math|H<rsub|0>>,
+  The linearisation annihilates gradients by gauge covariance and
+  <math|Z<rsub|p><around|(|I|)>=0>. In the inner ball the ordered affine
+  potential and the one displayed above differ by the gradient of a quadratic
+  polynomial. Indeed their curls agree and each component is independent of
+  its own coordinate, so the ordinary polynomial gradient gives the exact
+  divided differences. Cut off the primitive outside a smaller ball. Its
+  gradient still has polynomially bounded background norm and the remaining
+  difference has the preceding exponential estimate. Taking <math|C<rsub|0>>
+  sufficiently large, in a frame based at <math|x> we obtain
+
+  <\equation*>
+    Z<rsub|p><around|(|V|)><rsub|e>=\<lambda\><rsup|2>*D<rsub|e>*H<around|(|x|)>+O<around|(|<around|(|1+m|)><rsup|C>*<around|(|\<lambda\><rsup|2+\<gamma\>>+\<lambda\><rsup|4>|)>|)>,<space|2em>H<around|(|x|)>=R<rsup|2>*F<around|(|V|)><around|(|x|)>,<space|1em>e=<around|(|x,y|)>.
+  </equation*>
+
+  Here <math|H> uses the faces based at <math|x>. The change to the ordered
+  frame fixes <math|x>, and <math|D<rsub|e>> commutes with constant colour
+  rotations, permitting the comparison in one local frame.
+
+  Simultaneous inversion preserves <math|H<rsub|0>>. With the midpoint
+  cutoffs it carries the input exactly to the corresponding input at the
+  image edge, expressed in positive orientation. The output changes sign
+  because reversing a link gives minus inverse parallel transport and
+  <math|Z<rsub|p><around|(|I|)>=0>. On a fully periodic grid the
+  <math|D<rsub|e>> are periodic by translation covariance. Inversion about a
+  retained vertex permutes the edge types, preserving mass, and commutes with
+  <math|B<rsub|\<ast\>>>. Writing <math|D*H<rsub|0>> for the array with
+  entries <math|D<rsub|e>*H<rsub|0>> gives
 
   <\equation*>
     <big|sum><rsub|<stack|<tformat|<table|<row|<cell|e\<parallel\>i>>|<row|<cell|e*<with|math-font-family|rm|in
-    one period>>>>>>>m<around|(|e|)>*<space|0.17em><around|(|B<rsub|\<ast\>>*D<rsub|p>*H<rsub|0>|)><rsub|e>=0.
+    one period>>>>>>>m<around|(|e|)>*<space|0.17em><around|(|B<rsub|\<ast\>>*D*H<rsub|0>|)><rsub|e>=0
   </equation*>
 
-  This follows by pairing the terms under the permutation of the cell types,
-  which preserves the masses.
+  for each direction <math|i>.
+
+  With one exceptional slab the bulk is an ordinary uniform grid. For
+  <math|e> farther than <math|C*m*p> from the slab reflect the entire grid
+  through <math|c<rsub|e>>. The positive image edge is <math|e> itself. Both
+  grids agree near it on a ball of radius <math|c<rsub|1>*m> in units
+  <math|p>, including the two input fields on the Cauchy circle. Indeed in
+  each uniform coordinate the reflection is about a grid site or an interval
+  midpoint, and the reflected slab is equally distant. The responses are
+  opposite, so <math|2<around|\||D<rsub|e>*H<rsub|0>|\|>\<leqslant\>C*<around|(|1+m|)><rsup|C>*e<rsup|-c*m><around|\||H<rsub|0>|\|>>
+  by the grid comparison. This gives the required gain pointwise off the
+  strip, also during the length deformation.
 
   Split <math|J=J<rsub|2>*J<rsub|1>> at half time and write
   <math|J<rsub|1>=K*B<around|(|V|)>>. In units <math|R> the action of
   <math|K> is a sum against <math|m<around|(|e|)>/R<rsup|3>> with a bounded
   exponentially decreasing kernel. In a bounded chart
   <math|B<around|(|V|)>-B<rsub|\<ast\>>> costs <math|O<around|(|h|)>> times
-  the ordinary vector bound. On a period, including the fixed stencil of
-  <math|B<rsub|\<ast\>>>, replacing <math|H<around|(|x|)>> and the kernel row
-  by their respective values at one site costs
+  the ordinary vector bound. In the periodic case, on a period including the
+  fixed stencil of <math|B<rsub|\<ast\>>>, replacing <math|H<around|(|x|)>>
+  and the kernel row by their respective values at one site costs
   <math|O<around|(|h<rsup|\<gamma\>>|)>> times the corresponding bounds, by
   the curvature and input kernel estimates. Use a separate kernel value for
   each input direction. Changes of frame across a period cost
   <math|O<around|(|h|)>>. Thus the displayed sum cancels the remaining term.
-  Include incomplete periods and stencils meeting the exceptional strip in
-  its enlargement by <math|C*a>. The kernel mass of this enlargement is at
-  most <math|C*m*\<lambda\>>, by summing the exponential over two transverse
-  coordinates. Using the ordinary vector bound there gives
+  In the one-slab case use the pointwise gain above and enlarge the
+  exceptional strip by <math|C*a> for the stencils. The kernel mass of this
+  enlargement is at most <math|C*m*\<lambda\>> by summing the exponential
+  over two transverse coordinates. Using the ordinary vector bound there
+  gives
 
   <\equation*>
     <around|\<\|\|\>|J<rsub|1>*Z<rsub|p>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>C*<around|(|1+m|)><rsup|C>*<around|(|\<lambda\><rsup|2+\<gamma\>>+\<lambda\><rsup|4>+<around|(|h<rsup|\<gamma\>>+\<lambda\>|)>*\<lambda\><rsup|2-\<gamma\>/4>|)>.
@@ -3524,19 +3633,22 @@
   <math|\<nu\>=\<gamma\>/4>. Balls meeting a periodic seam can always be
   lifted to the cover. When <math|m*p> is too large for the chart the ratio
   is bounded below and the size estimate suffices, taking <math|R<rsub|0>>
-  small compared with the period of the physical torus. This proof uses the
-  symmetry only after adding the responses of a complete period. A single
-  site in a decorated period need not have a vanishing linear response.
+  small compared with the period of the physical torus. On a decorated grid
+  the cancellation is for a complete period. At a single site the response
+  need not vanish.
 
   <subsection|Adding the scales>
 
   We prove<nbsp><eqref|eq:massF> by induction in <math|j>, and for each
-  <math|j> in decreasing order of <math|n>. Regard a term produced at a
-  radius <math|p> as a source until the next use of the operation which
-  created it. More explicitly, in passing from <math|r> to <math|R> the terms
-  involving two or more old <math|M>'s have strictly smaller input degrees.
-  By Lemma<nbsp><reference|lem:ops> their charges are bounded at the required
-  degree, since
+  <math|j> in decreasing order of <math|n>. At every order we prove size,
+  holomorphy and locality together on all the grid copies of
+  Section<nbsp><reference|sec:jets>. The mesh terms have these properties by
+  the inverse series of Section<nbsp><reference|sec:meshes>. The symmetries
+  hold for the complete tensors by the orientation average. Form the source
+  at radius <math|p> by collecting the non-diagonal terms there. In passing
+  from <math|r> to <math|R> the terms involving two or more old <math|M>'s
+  have strictly smaller input degrees. By Lemma<nbsp><reference|lem:ops>
+  their charges are bounded at the required degree, since
 
   <\equation>
     r<rsup|i-2>*<space|0.17em>r<rsup|2>*<space|0.17em>r<rsup|j-2>=r<rsup|i+j-2>.<label|eq:multcharge>
@@ -3546,32 +3658,82 @@
   order are bounded on this one interval by the inner induction. Derivatives
   on the mark which are new also lower the number of connection derivatives.
   Keep the label of a mark differentiation in all its descendants, even if
-  the resulting matrix operator admits a simpler algebraic expression. The
-  remaining, diagonal term of order <math|n> transports all <math|n+1>
-  directions by the linear <math|J>, in the held argument. No derivative acts
-  on the old tensor in this term. Substituting successive diagonal terms thus
-  evaluates every preceding coefficient on the <em|same> final field.
-  Averages over reflections give averages of these products. This is the
-  reason for keeping the coefficient at the held field
-  in<nbsp><eqref|eq:raise>.
+  the resulting matrix operator admits a simpler algebraic expression.
+
+  Here is a bound on the number of operations in this induction that can
+  require a smaller analytic radius or weaken an exponential rate. Give an
+  input of degree <math|j> and jet order <math|n> the integer <math|2*j-n>.
+  If a term uses <math|b> old coefficients with indices
+  <math|<around|(|j<rsub|i>,n<rsub|i>|)>>, then
+
+  <\equation*>
+    j=<big|sum><rsub|i=1><rsup|b>j<rsub|i>,<space|2em>n\<leqslant\><big|sum><rsub|i=1><rsup|b>n<rsub|i>,<space|2em>2*j-n=<big|sum><rsub|i=1><rsup|b><around|(|2*j<rsub|i>-n<rsub|i>|)>+<big|sum><rsub|i=1><rsup|b>n<rsub|i>-n.
+  </equation*>
+
+  Indeed <math|\<Psi\>> holds the last jets fixed, and each new set of
+  <math|n<rsub|i>> differentiations can add at most <math|n<rsub|i>> last
+  derivatives. Each input integer is at least one. Thus for
+  <math|b\<geqslant\>2> every input integer is strictly smaller than the
+  output integer. For <math|b=1> the same holds whenever a derivative misses
+  the last jet.
+
+  More precisely, expand a term back to the mesh and suppress stretches with
+  one input of unchanged order. The leaves have degree one, so there are
+  <math|j> leaves. The sum of <math|b-1> over the branch points is
+  <math|j-1>. The sum of the losses <math|<big|sum><rsub|i>n<rsub|i>-n> over
+  internal vertices is the sum of the leaf orders minus the final order, at
+  most <math|j-n>. Every remaining one-input step costs at least one such
+  loss. There are therefore at most <math|2*j-n-1> branch points and strict
+  one-input drops together. This count is independent of <math|R/a>. It
+  bounds also the number of intervening stretches up to a constant depending
+  on <math|j>. A product of <math|b> inputs uses <math|b-1> integrated holds
+  <math|\<Psi\>> followed by the evaluation <math|#>. The differentiations
+  have bounded order. Consequently the finite losses in
+  Lemma<nbsp><reference|lem:ops> can be allocated in advance, provided each
+  whole unchanged stretch is estimated at once.
+
+  For the unchanged order all <math|n> derivatives must fall on separate
+  first variations of the terminal chart. A derivative of the linear tangent
+  slot, of its chart transfer or of the root rotation would lower that order.
+  The first chart variation at zero is <math|J> by<nbsp><eqref|eq:bvar>. The
+  diagonal term therefore transports all <math|n+1> directions by the linear
+  <math|J> in the held argument. No derivative acts on the old tensor in this
+  term. Substituting successive diagonal terms thus evaluates every preceding
+  coefficient on the <em|same> final field. Averages over reflections give
+  averages of these products. This is the reason for keeping the coefficient
+  at the held field in<nbsp><eqref|eq:raise>.
 
   For clarity, expand just this linear part of the integral
   equation<nbsp><eqref|eq:Trec> until a source or the mesh. In the resulting
-  repeated integral write <math|p<rsub|0>=R>, <math|p<rsub|j+1>=max
-  <around|(|a,p<rsub|j>*e<rsup|-v<rsub|j>>|)>> and stop at the first
-  <math|p<rsub|j>=a>. The integration weights are the probability densities
-  <math|\<omega\><rsub|0><around|(|v<rsub|j>|)>>. For every such list and
-  every <math|\<delta\>\<gtr\>0>,
+  repeated integral write <math|p<rsub|0>=R>, <math|p<rsub|l+1>=max
+  <around|(|a,p<rsub|l>*e<rsup|-v<rsub|l>>|)>> and stop at the first
+  <math|p<rsub|H>=a>. The integration weights are the probability densities
+  <math|\<omega\><rsub|0><around|(|v<rsub|l>|)>>. Write <math|S<rsub|p,j,n>>
+  for the sum of the non-diagonal terms at <math|p> with these indices,
+  already averaged over their own input radius and orientation. At the mesh
+  use the seed instead. Write <math|M<rsub|R,j,n>> for the corresponding jet
+  tensor, summing the one-slot density before repartitioning when <math|n=0>.
+  At a fixed final field <math|V> the expansion is
+
+  <\equation*>
+    M<rsub|R,j,n><around|(|V|)>=\<bbb-E\>*<big|sum><rsub|l=0><rsup|H><around|(|J<rsub|R:p<rsub|l>><rsup|<math-up|held>><around|(|V|)>|)><rsup|\<otimes\><around|(|n+1|)>>*S<rsub|p<rsub|l>,j,n><around|(|V|)>.
+  </equation*>
+
+  Here the expectation is only over the radius list and the successive
+  choices of orientation. All slots on a given interval use the same choice.
+  The product from <math|p<rsub|l>> to <math|R> runs in increasing heat time
+  on each input and is the identity at <math|l=0>. The formula follows by
+  separating the first source from the first diagonal term and substituting
+  again in the latter. It uses no estimate for <math|M<rsub|p,j,n>> at an
+  earlier radius <math|p>. For every such list and every
+  <math|\<delta\>\<gtr\>0>,
 
   <\equation>
-    <big|sum><rsub|j:<space|0.17em>p<rsub|j>\<gtr\>a><around|(|p<rsub|j>/R|)><rsup|\<delta\>>\<leqslant\><around|(|1-D<rsub|0><rsup|-\<delta\>>|)><rsup|-1>.<label|eq:listsum>
+    <big|sum><rsub|l:<space|0.17em>p<rsub|l>\<gtr\>a><around|(|p<rsub|l>/R|)><rsup|\<delta\>>\<leqslant\><around|(|1-D<rsub|0><rsup|-\<delta\>>|)><rsup|-1>.<label|eq:listsum>
   </equation>
 
-  The mesh occurs once. A source at <math|p<rsub|j>> comprises <em|all> the
-  non-diagonal terms there, already averaged over its own earlier argument.
-  This is simply repeated substitution in a linear integral equation. It
-  permits using the symmetries of a whole source before applying a norm, and
-  then<nbsp><eqref|eq:listsum> under the integral.
+  The mesh occurs once. We use the symmetries of the complete source before
+  taking a norm and then apply<nbsp><eqref|eq:listsum> under the integral.
 
   Consider a source produced at <math|p> and propagated to
   <math|R\<geqslant\>D<rsub|0>*p>. A unit direction there has height
@@ -3593,13 +3755,15 @@
 
   For <math|n=0> add the entries before propagation. Intermediate partitions
   of a one-slot density sum to the identity and drop out by linearity along
-  this diagonal. The unmarked source has height <math|C*p<rsup|j-3>>, is
-  covariant, has the grid symmetries by the orientation average, and is local
-  by Lemma<nbsp><reference|lem:ops>. By<nbsp><eqref|eq:vectorpower> its
-  output probe norm is at most <math|C*R*p<rsup|j-3>*\<lambda\><rsup|2+\<nu\>>>.
-  The marked source has height <math|C*p<rsup|j-3>> times its exponential to
-  the root. Convolution with the kernel gives on <math|B*<around|(|x,R|)>> a
-  probe bound
+  this diagonal. Restriction to constant mark functions gives the unmarked
+  source, independent of the root. It has height <math|C*p<rsup|j-3>>, is
+  covariant and has the grid symmetries by the orientation average. Its
+  analyticity and locality on all grid copies follow from the mesh estimate
+  or Lemma<nbsp><reference|lem:ops> applied to earlier inductive orders
+  alone. By<nbsp><eqref|eq:vectorpower> its output probe norm is at most
+  <math|C*R*p<rsup|j-3>*\<lambda\><rsup|2+\<nu\>>>. The marked source has
+  height <math|C*p<rsup|j-3>> times its exponential to the root. Convolution
+  with the kernel gives on <math|B*<around|(|x,R|)>> a probe bound
 
   <\equation*>
     C*R*p<rsup|j-3>*\<lambda\><rsup|3>*e<rsup|-c<math-up|dist><around|(|x,o|)>/R>
@@ -3621,22 +3785,26 @@
   <math|C*p/R>. Take <math|D<rsub|0>> large. In an off-diagonal term the
   finitely many variations can thus be made on a smaller fixed tube. For a
   single short initial step the mesh expression is analytic on such a tube
-  directly. For a term containing several coefficients at one scale use
-  smaller radii at higher degree. Across diagonal terms there is no
-  differentiation and hence no loss of radius. Second, the locality bound
-  survives summation. For two backgrounds agreeing to distance <math|d*R>
-  from the output box, use the kernel comparison of
-  Lemma<nbsp><reference|lem:interval> on the inner third. This retains the
-  normalisation relative to cell mass, uniformly for the time-dependent
-  bounded potentials from orientations. For <math|n\<geqslant\>1> the input
-  tensor at the common centre has its locality estimate to distance
-  <math|d*R/p> in its own units. Cut its directions off inside the agreement
-  region, keeping each <math|L<rsup|1>> norm <math|O<around|(|p<rsup|2>|)>>
-  and gaining <math|C*e<rsup|-c*d*R/p>> on the tails. Subtract the two
-  propagated products one slot at a time. The kernel comparison on the inner
-  part and the size estimate on the tails give<nbsp><eqref|eq:diag> times
-  <math|C*e<rsup|-c*d>>. For <math|n=0> discard inputs beyond <math|d*R/3> by
-  the kernel tail and compare the remaining inputs using their locality at
+  directly. For a term containing several coefficients at one scale take
+  smaller tubes at higher degree and, within a degree, at lower jet order.
+  These losses occur only in the finite induction over orders. Across
+  diagonal terms there is no differentiation and every source sees the same
+  field. Second, the locality bound survives summation. For two backgrounds
+  agreeing to distance <math|d*R> from the output box, use the kernel
+  comparison of Lemma<nbsp><reference|lem:interval> on the inner third. This
+  retains the normalisation relative to cell mass, uniformly for the
+  time-dependent bounded potentials from orientations. For
+  <math|n\<geqslant\>1> the input tensor at the common centre has its
+  locality estimate to distance <math|d*R/p> in its own units. Cut its
+  directions off inside the agreement region, keeping each <math|L<rsup|1>>
+  norm <math|O<around|(|p<rsup|2>|)>> and gaining <math|C*e<rsup|-c*d*R/p>>
+  on the tails. Subtract the two propagated products one slot at a time. The
+  kernel comparison on the inner part and the size estimate on the tails
+  give<nbsp><eqref|eq:diag> times <math|C*e<rsup|-c*d>>. The exponential
+  weights of the restricted output slots cost at most
+  <math|e<rsup|<around|(|n+1|)>*c<rprime|'>*d>>, absorbed by taking
+  <math|c<rprime|'>> small. For <math|n=0> discard inputs beyond <math|d*R/3>
+  by the kernel tail and compare the remaining inputs using their locality at
   <math|p>. For a marked source keep part of the exponential to the root in
   the convolution, retaining <math|\<lambda\><rsup|3>>. For the unmarked
   vector cancellation one may interpolate the crude exponential estimate with
@@ -3690,15 +3858,25 @@
 
   Take <math|R<rsub|0>> small after <math|D<rsub|0>> so that the sum of the
   two bounds is at most <math|C<rprime|'>*D<rsup|-2>*N<rsub|R><around|(|f|)>>,
-  where <math|C<rprime|'>> is independent of <math|D<rsub|0>>. The terminated
-  list in<nbsp><eqref|eq:Trec> after summing the whole volume costs
-  <math|C<rsub|D<rsub|0>>*r<rsup|K-5>*N<rsub|R><around|(|f|)>>
-  by<nbsp><eqref|eq:multcharge>. The old error on <math|<wide|\<Gamma\>|^>*f>
-  thus has induction factor <math|C<rprime|'>*D<rsup|-2>*D<rsup|-<around|(|K-5|)>>>
-  in the asserted bound. This proves the second inequality
-  of<nbsp><eqref|eq:steinbounds>. It is important to estimate the old error
-  on the <em|whole> modified pullback, since its derivatives need not be of
-  bounded order as the mesh changes.
+  where <math|C<rprime|'>> is independent of <math|D<rsub|0>>. Indeed on the
+  long steps <math|D\<leqslant\>D<rsub|0><rsup|2>>, so we may require
+  <math|C<rsub|D<rsub|0>>*R<rsub|0>\<leqslant\>D<rsub|0><rsup|-4>> in the
+  second bound of<nbsp><eqref|eq:Gammabound>. The first term at termination
+  in each branch of<nbsp><eqref|eq:Trec> has degree <math|d> with
+  <math|K\<leqslant\>d\<leqslant\>2*K-2>. Indeed its parent has degree at
+  most <math|K-1> and the last operator adds at most <math|K-1>. The last
+  jets consequently use at most <math|2*K-2> derivatives. For each such
+  term<nbsp><eqref|eq:multcharge> gives charge
+  <math|C<rsub|D<rsub|0>,K>*r<rsup|d-2>> per box and summing the boxes costs
+  <math|O<around|(|r<rsup|-3>|)>>. The number of substitution patterns on one
+  interval depends only on <math|K>. The half-radius inclusion supplies the
+  spare derivatives, including those of order at least <math|K>. Thus the
+  total is at most <math|C<rsub|D<rsub|0>,K>*r<rsup|K-5>*N<rsub|R><around|(|f|)>>.
+  The old error on <math|<wide|\<Gamma\>|^>*f> thus has induction factor
+  <math|C<rprime|'>*D<rsup|-2>*D<rsup|-<around|(|K-5|)>>> in the asserted
+  bound. This proves the second inequality of<nbsp><eqref|eq:steinbounds>. It
+  is important to estimate the old error on the <em|whole> modified pullback,
+  since its derivatives need not be of bounded order as the mesh changes.
 
   Let <math|T<rsub|R><rsup|0>*f=M<around|(|U|)>*J<rsub|R:a><rsup|\<ast\>>*f<rsup|\<sharp\>>>.
   The norm of this vector in supremum is at most
@@ -3714,7 +3892,14 @@
 
   The induction factor for<nbsp><eqref|eq:Tbound> is <math|C<rprime|'>/D> and
   the new term costs at most <math|C<rsub|D<rsub|0>>*r<rsup|-1>*N<rsub|R><around|(|f|)>>.
-  This completes the proof of Theorem<nbsp><reference|th:stein>.
+  For clarity, take <math|D<rsub|0>> so large that both induction factors are
+  at most <math|1/2> on the long steps. On the other steps the two propagated
+  remainders vanish at the mesh. After division by the target bounds the new
+  terms are bounded by a constant depending on <math|D<rsub|0>,K>, since
+  <math|D\<leqslant\>D<rsub|0><rsup|2>>. The average has mass one. Induction
+  on the maximal remaining length of a radius list now bounds both normalised
+  remainders by twice this constant. This completes the proof of
+  Theorem<nbsp><reference|th:stein>.
 
   <subsection|A finite order version><label|sec:finiteorder>
 
@@ -3777,21 +3962,55 @@
   size <math|C*D<rsup|-2>*\<tau\>> of the terminal chart displacement. The
   value itself is unchanged along the pullback.
 
-  Now extract coefficients in<nbsp><eqref|eq:Trec> and induct in <math|i>,
-  starting with the direct bound for <math|T<rsub|R><rsup|0>>. The order
-  <math|i> coefficient uses only jets through order <math|i>. For
-  <math|i\<gtr\>0> the term with <math|\<ell\>=0> has induction factor
-  <math|C<rsub|i>*D<rsup|-i>> relative to
-  <math|R<rsup|i-2><around|\||f|\|><rsub|R,i,\<tau\>>>. Choose
-  <math|D<rsub|0>> large for the finite list of orders. For
-  <math|\<ell\>\<geqslant\>1> the lower-degree estimate gives a bound
-  <math|C<rsub|D<rsub|0>,i>*r<rsup|i-\<ell\>-2>*r<rsup|\<ell\>><around|\||f|\|><rsub|R,i,\<tau\>>>.
-  This proves that in<nbsp><eqref|eq:finiteT> the norm
-  <math|N<rsub|R><around|(|f|)>> can be replaced by the corresponding fixed
-  jet norm. Cauchy's formula bounds that norm by
-  <math|C<rsub|i>*N<rsub|R><around|(|f|)>> for analytic tests. The same fixed
-  jet version for <math|M<rsub|R,i>> follows from<nbsp><eqref|eq:massF>. Thus
-  at each positive degree we have the exact identities
+  One can keep the same delay kernel for all finite orders. Fix a largest
+  order <math|m<rsub|\<ast\>>\<less\>K> and use a common jet weight
+  <math|0\<less\>\<delta\>\<leqslant\>min <around|(|1,\<tau\>|)>> for orders
+  up to <math|m<rsub|\<ast\>>>. This does not change the analytic balls. In
+  the <math|n>th jet of <math|\<Gamma\>*f> the only term involving
+  <math|f<rsup|<around|(|n|)>>> is
+
+  <\equation*>
+    f<rsup|<around|(|n|)>>*<around|(|V<around|[|R|]>,q;J*Y<rsub|0>;J*Y<rsub|1>,\<ldots\>,J*Y<rsub|n>|)>,<space|2em>J=J<rsub|R:r>.
+  </equation*>
+
+  Each derivative must reach the terminal chart displacement once. A
+  derivative on the mark, a half transport or the linear slot leaves fewer
+  than <math|n> connection derivatives. On
+  <math|D<rsub|0>\<leqslant\>D\<leqslant\>D<rsub|0><rsup|2>> the displayed
+  term has operator norm at most <math|<around|(|C*D<rsup|-2>|)><rsup|n+1><around|\<\|\|\>|f<rsup|<around|(|n|)>>|\<\|\|\>><rsub|R,<math-up|op>>>
+  with <math|C> independent of <math|m<rsub|\<ast\>>,D<rsub|0>>. After
+  multiplication by <math|\<delta\><rsup|n>> the remaining terms together
+  cost at most <math|C<rsub|D<rsub|0>,m<rsub|\<ast\>>>*\<delta\><around|\||f|\|><rsub|R,n,\<delta\>>>
+  by the one-interval chain rule, since each uses a jet of order
+  <math|p\<less\>n> and gains <math|\<delta\><rsup|n-p>>. Choose
+  <math|D<rsub|0>> with <math|2*C/D<rsub|0>\<less\>1/2>, and then
+  <math|\<delta\>> so that <math|C<rsub|D<rsub|0>,m<rsub|\<ast\>>>*\<delta\>\<leqslant\>C*D<rsub|0><rsup|-4>>.
+  Thus the first jet estimate holds with <math|2*C> in place of
+  <math|C<rsub|m>>. The positive-degree estimate with weight <math|\<delta\>>
+  has a constant allowed to depend on <math|D<rsub|0>,m<rsub|\<ast\>>,\<delta\>>.
+
+  Now extract coefficients in<nbsp><eqref|eq:Trec> and induct in
+  <math|i\<leqslant\>m<rsub|\<ast\>>>, starting with the direct bound for
+  <math|T<rsub|R><rsup|0>>. At degree <math|i\<gtr\>0> the earlier
+  coefficient of degree <math|i-\<ell\>> uses at most <math|i-\<ell\>>
+  derivatives of the pullback of degree <math|\<ell\>>, hence at most
+  <math|i> terminal derivatives. For <math|\<ell\>=0> the induction factor
+  relative to <math|R<rsup|i-2><around|\||f|\|><rsub|R,i,\<delta\>>> is
+  <math|2*C*D<rsup|-i>> on a long step. On a short step this term vanishes
+  since <math|T<rsub|a><rsup|<around|[|i|]>>=0>. For
+  <math|\<ell\>\<geqslant\>1> the lower-degree bound costs at most
+  <math|C<rsub|D<rsub|0>,m<rsub|\<ast\>>,\<delta\>>*r<rsup|i-\<ell\>-2>*r<rsup|\<ell\>><around|\||f|\|><rsub|R,i,\<delta\>>>.
+  After division by <math|R<rsup|i-2>> the scale factor is
+  <math|D<rsup|2-i>>, bounded even at <math|i=1> since
+  <math|D\<leqslant\>D<rsub|0><rsup|2>>. Thus the lower degrees give a
+  bounded source, and the same induction on the list length applies. The two
+  fixed jet weights give equivalent norms. This proves that
+  in<nbsp><eqref|eq:finiteT> the norm <math|N<rsub|R><around|(|f|)>> can be
+  replaced by the corresponding fixed jet norm. Cauchy's formula bounds that
+  norm by <math|C<rsub|i>*N<rsub|R><around|(|f|)>> for analytic tests. The
+  same fixed jet version for <math|M<rsub|R,i>> follows
+  from<nbsp><eqref|eq:massF>. Thus at each positive degree we have the exact
+  identities
 
   <\equation>
     <math-up|div>T<rsub|R><rsup|<around|[|i-1|]>>*f=\<mathD\>S*<around|[|T<rsub|R><rsup|<around|[|i|]>>*f|]>+M<rsub|R,i>*f.<label|eq:coefficient>
@@ -4340,12 +4559,19 @@
     <around|\||\<partial\><rsub|\<lambda\>>*H+Q<rsub|A><around|(|b<rsup|0>|)>|\|>=0.
   </equation*>
 
-  For each fixed <math|\<delta\>> the inner bound holds for every sequence of
-  evaluation parameters tending to zero. Choose <math|\<delta\>> small enough
-  to make this bound less than <math|c<rsub|5>>. If there were no interval of
-  fixed positive length with <math|\<partial\><rsub|\<lambda\>>*H\<geqslant\>c<rsub|5>>
-  for all sufficiently late members, we could choose failure parameters
-  tending to zero along a subsequence, a contradiction.
+  More explicitly, on the enlarged support of <math|b<rsup|0>>, the error in
+  replacing <math|C<rsub|V>*b> by <math|\<mathd\><rsub|A>b<rsup|0>> is
+  bounded by <math|C<rsub|\<delta\>><around|\<\|\|\>|C<rsub|V>*b-\<mathd\><rsub|A>b<rsup|0>|\<\|\|\>><rsub|\<infty\>>=o<around|(|1|)>>
+  at fixed <math|\<delta\>>. After summation by parts the cost of replacing
+  <math|Y> is at most <math|C<around|\<\|\|\>|Y-b<rsup|0>|\<\|\|\>><rsub|\<infty\>>>
+  there, with <math|C> independent of <math|\<delta\>>. By the integral
+  estimate and the flat kernel bound, the upper limit of this cost is at most
+  <math|C<rprime|'>*\<delta\>> for every sequence of evaluation parameters
+  tending to zero. Choose <math|\<delta\>> small enough to make this bound
+  less than <math|c<rsub|5>>. If there were no interval of fixed positive
+  length with <math|\<partial\><rsub|\<lambda\>>*H\<geqslant\>c<rsub|5>> for
+  all sufficiently late members, we could choose failure parameters tending
+  to zero along a subsequence, a contradiction.
 
   At the starting point <math|H=o<around|(|1|)>> for this fixed
   <math|\<delta\>>. For a fixed sufficiently short length
@@ -4498,12 +4724,13 @@
     background tube. It includes derivatives along local directions whose
     potential and curl have Hölder exponent at least <math|\<gamma\>/2> in
     these units. For the first derivative on such a direction the bound gains
-    a factor <math|b> if the scaled curvature norm of the background is at
-    most <math|b\<leqslant\>1>. For the undifferentiated scalar the gain is
-    <math|b<rsup|2>>. These last two gains refer to the curvature at the
-    argument where the scalar or its derivative is evaluated. The uniform
-    charge on a fixed tube uses <math|b=1>. In particular, centring the tube
-    at the trivial field does not give a vanishing charge on the tube.
+    a factor <math|b> if the full scaled <math|C<rsup|\<gamma\>>> norm of the
+    curvature, including its supremum, is at most <math|b\<leqslant\>1>. For
+    the undifferentiated scalar the gain is <math|b<rsup|2>>. These last two
+    gains refer to the curvature at the argument where the scalar or its
+    derivative is evaluated. The uniform charge on a fixed tube uses
+    <math|b=1>. In particular, centring the tube at the trivial field does
+    not give a vanishing charge on the tube.
   </lemma>
 
   <\proof>
@@ -4552,9 +4779,9 @@
     from the box. The same estimate applies on the held and varied histories
     in a fixed finite number of operations of
     Section<nbsp><reference|sec:freeze>, including derivatives of the
-    propagated expression. For a true segment with scaled curvature norm at
-    most <math|b> at its left end, the undifferentiated estimate gains a
-    factor <math|b>.
+    propagated expression. For a true segment with full scaled
+    <math|C<rsup|\<gamma\>>> curvature norm at most <math|b> at its left end,
+    the undifferentiated estimate gains a factor <math|b>.
   </lemma>
 
   <\proof>
@@ -4924,7 +5151,35 @@
     further substitutions.
 
     Induct in positive degree and at each degree in decreasing jet order
-    <math|n>. Choose <math|0\<less\>\<xi\>\<less\>1-\<omega\>>
+    <math|n>. Here is a count of the operations for which a smaller tube or a
+    smaller exponential rate may be needed. In one term of the expansion let
+    the input degrees and jet orders be <math|d<rsub|s>,n<rsub|s>>. Count the
+    initial action as an input of degree and order zero. Each term from the
+    late part of<nbsp><eqref|eq:cutint> starts instead with one derivative of
+    the terminal scalar and one power of <math|q<rsub|\<ast\>>>. Count it as
+    a leaf with both indices one, also in<nbsp><eqref|eq:metricterm> before
+    adding the force factors. The output has
+
+    <\equation*>
+      d=<big|sum><rsub|s>d<rsub|s>,<space|2em>n\<leqslant\><big|sum><rsub|s>n<rsub|s>.
+    </equation*>
+
+    Indeed <math|\<Psi\>> leaves the last jets fixed, and each connection
+    derivative of a force tensor can add at most one terminal derivative. In
+    the tree of a single term the sum of <math|<big|sum><rsub|s>n<rsub|s>-n>
+    over internal vertices telescopes to the sum of the leaf orders minus the
+    final order, at most <math|d-n>. Every strict drop at unchanged degree
+    uses at least one of these units. There are at most <math|d+1> leaves,
+    since there is only one scalar input and all force leaves have positive
+    degree. Thus summing the number of inputs minus one over the internal
+    vertices gives at most <math|d>. There are at most <math|2*d-n> branch
+    points and strict one-input drops together. Along the degree zero scalar
+    branch regroup the entire action at each output as above. No analytic
+    loss is incurred there. The force estimates have already been proved,
+    including at degree <math|d> when the old scalar has degree zero. This
+    leaves only the unchanged scalar order to sum below.
+
+    Choose <math|0\<less\>\<xi\>\<less\>1-\<omega\>>
     in<nbsp><eqref|eq:scalarpower>. In a substitution involving an old scalar
     of degree <math|i> and a force coefficient of degree
     <math|j\<geqslant\>1>, Lemma<nbsp><reference|lem:ops> gives at the new
@@ -5037,9 +5292,22 @@
     <math-up|div><around|(|U<rsub|R,k>*P<rsub|R>|)>=\<mathD\>S*<around|[|U<rsub|R,k+1>*P<rsub|R>|]>+c<rsub|k+1>*P<rsub|0>+A<rsub|R,k+1>*P<rsub|R>.<label|eq:lastdiv>
   </equation>
 
-  A constant times <math|P<rsub|0>> will cancel exactly in a normalised
-  comparison. This device permits using only finitely many derivatives of
-  smooth cutoffs.
+  Here all operators on both sides are constructed with the same
+  <math|\<cal-K\><rsub|R>>. The coefficient of degree <math|k+1> on the left
+  of<nbsp><eqref|eq:scalar> is zero. On its right the lower-degree vector
+  contributes <math|-<math-up|div><around|(|U<rsub|R,k>*P<rsub|R>|)>>, which
+  gives<nbsp><eqref|eq:lastdiv> with the displayed signs. The cell masses sum
+  to a fixed multiple of the volume. Consequently
+
+  <\equation*>
+    <around|\||<math-up|div><around|(|U<rsub|R,k>*P<rsub|R>|)>-c<rsub|k+1>*P<rsub|0>|\|>\<leqslant\>C<rsub|k>*<around*|(|a<rsup|-3>*R<rsup|k>*<around|(|1+<around|\||log
+    a|\|>|)>+R<rsup|k-3>*<around|(|a/R|)><rsup|\<omega\>>|)><around|[|P<rsub|R>|]><rsub|R,k+1>.
+  </equation*>
+
+  We used<nbsp><eqref|eq:ubound>, the crude bound on <math|\<nabla\>*S>
+  and<nbsp><eqref|eq:scalarbound> over the volume. A constant times
+  <math|P<rsub|0>> will cancel exactly in a normalised comparison. No
+  derivative of <math|P<rsub|R>> above order <math|k+1> enters this estimate.
 
   <subsection|Cutoffs for the differentiable comparison>
 
@@ -5241,7 +5509,11 @@
   a time translation, on a preceding interval of length
   <math|c*R<rsub|-><rsup|2>>. The support bounds give the needed smallness up
   to <math|b<rsub|0>>, and <math|R<rsub|->\<ll\>b<rsub|0><rsup|4>> supplies
-  it thereafter. For <math|l=<sqrt|t-v+a<rsup|2>>\<leqslant\>R<rsub|->>,
+  it thereafter. At a smaller scale <math|l\<leqslant\>R<rsub|->> the full
+  scaled <math|C<rsup|\<gamma\>>> norm of curvature is at most
+  <math|C*<around|(|l/R<rsub|->|)><rsup|2>> by restriction and rescaling. The
+  corresponding force bound is <math|C*<around|(|l/R<rsub|->|)><rsup|3>>. For
+  <math|l=<sqrt|t-v+a<rsup|2>>\<leqslant\>R<rsub|->>,
   Lemma<nbsp><reference|lem:lag> gives the bound
   <math|C*l<rsup|-3>*<around|(|l/R<rsub|->|)><rsup|2>*<around|(|a/l|)><rsup|2*\<omega\>>>
   for the first term of<nbsp><eqref|eq:velocitydot>. The estimate
@@ -5380,9 +5652,12 @@
   </equation>
 
   Here <math|Q> uses the connection at <math|s<rsub|0>> and the same ordered
-  coordinate runs on every grid. On an ordinary rectangular grid the cell
-  embedding gives the same formula with cell averages of the test. The
-  expected error of replacing them by point values is <math|O<around|(|a|)>>
+  coordinate runs on every grid. At an ordinary end with constant spacing in
+  each direction, the cell embedding gives the same formula with cell
+  averages of the test. On a nonuniform intermediate grid, the transverse
+  quadrature uses dual lengths, which can differ from the widths of the
+  lower-corner cells. At the ordinary ends the expected error of replacing
+  cell averages by point values is <math|O<around|(|a|)>>
   by<nbsp><eqref|eq:W>. We keep the label of the base vertex fixed at the
   origin. Lengths vary only in the last deformation of
   Section<nbsp><reference|sec:meshes>, and positions there have derivatives
@@ -6862,7 +7137,12 @@
   the finite continuous martingales along a subsequence converging uniformly
   almost surely on each integer interval. Exceptional sets through any finite
   time are contained in null events of that interval, by the uniform Cauchy
-  criterion on rational times. We always use the local completions. No
+  criterion on rational times. Whenever the equations are imposed
+  simultaneously at all horizons, use the terminal values of this single
+  continuous martingale version. The projection formula specifies its value
+  in <math|L<rsup|1><around|(|\<bbb-W\>|)>> at each fixed time. The choices
+  of representatives at a countable list of horizons, in particular the
+  positive integers, are immaterial. We always use the local completions. No
   assumption about equivalence with Wiener measure on an infinite interval
   will be made. We use <math|D,d> for the marked and
   <math|<wide|D|\<bar\>>,<wide|d|\<bar\>>> for the unmarked densities below.
@@ -9975,6 +10255,40 @@
     trajectory and the chosen smooth frame.
   </theorem>
 
+  <paragraph|Why the period data matter> The lifted potential alone can lose
+  information even under the Wilson law. Put <math|z=e<rsup|2*\<pi\>*i/N>*I>
+  and take <math|u\<in\><around|(|\<bbb-Z\>/N*\<bbb-Z\>|)><rsup|3>>. On the
+  grid cover transform the links by <math|c<around|(|x|)><rsup|-1>*V<rsub|x*y>*c<around|(|y|)>>,
+  where <math|c<around|(|x|)>=z<rsup|<big|sum><rsub|i>u<rsub|i>*<around|\<lfloor\>|x<rsub|i>/L|\<rfloor\>>>>.
+  This multiplies period seam links by central elements, preserves the action
+  and Haar measure and commutes with the heat flow. The ordered frame becomes
+  <math|c<around|(|x|)><rsup|-1>*Q<rsub|x>>. Thus all lifted framed links
+  remain the same, whereas <math|T<rsub|k>> becomes
+  <math|z<rsup|-u\<cdot\>k>*T<rsub|k>>. This symmetry passes to the limiting
+  law of the positive-time fields and transitions, and the lifted trace stays
+  unchanged.
+
+  Write <math|T<rsub|i>=T<rsub|e<rsub|i>><around|(|o|)>> and let <math|H> be
+  the subgroup of twists fixing a given unmarked orbit. For <math|u\<in\>H>
+  there is a simultaneous conjugation sending <math|T<rsub|i>> to
+  <math|z<rsup|-u<rsub|i>>*T<rsub|i>> for each <math|i>. The ordered products
+  <math|T<rsub|1><rsup|a<rsub|1>>*T<rsub|2><rsup|a<rsub|2>>*T<rsub|3><rsup|a<rsub|3>>>,
+  <math|0\<leqslant\>a<rsub|i>\<less\>N>, transform by the characters
+  <math|u\<mapsto\>exp <around|(|-2*\<pi\>*i*u\<cdot\>a/N|)>>. There are
+  <math|<around|\||H|\|>> distinct restrictions of these characters to
+  <math|H>. Indeed the corresponding rows indexed by <math|H> of the full
+  Fourier matrix are orthogonal, so the columns have rank
+  <math|<around|\||H|\|>>, and distinct restricted characters are orthogonal
+  on <math|H>. Choose one product for each restriction. These nonzero
+  matrices are pairwise orthogonal in the complex Hilbert\USchmidt inner
+  product by conjugation invariance. Hence
+  <math|<around|\||H|\|>\<leqslant\>N<rsup|2>>. Any measurable prediction of
+  the unmarked orbit from the bare lift has the same value under all
+  <math|N<rsup|3>> twists and can succeed for at most <math|<around|\||H|\|>>
+  of them. Averaging over the twists and then over the invariant law gives a
+  success probability at most <math|1/N>. The transitions below retain the
+  period data.
+
   <subsection|Periodic representatives and heat norms>
 
   By Lemma<nbsp><reference|lem:trajectories> the smooth transitions give a
@@ -10934,315 +11248,315 @@
 <\references>
   <\collection>
     <associate|auto-1|<tuple|1|1>>
-    <associate|auto-10|<tuple|10|37>>
-    <associate|auto-11|<tuple|11|45>>
-    <associate|auto-12|<tuple|12|53>>
-    <associate|auto-13|<tuple|13|62>>
-    <associate|auto-14|<tuple|14|67>>
-    <associate|auto-15|<tuple|15|71>>
-    <associate|auto-16|<tuple|16|74>>
-    <associate|auto-17|<tuple|17|82>>
-    <associate|auto-18|<tuple|18|88>>
-    <associate|auto-19|<tuple|19|90>>
+    <associate|auto-10|<tuple|10|38>>
+    <associate|auto-11|<tuple|11|48>>
+    <associate|auto-12|<tuple|12|55>>
+    <associate|auto-13|<tuple|13|66>>
+    <associate|auto-14|<tuple|14|71>>
+    <associate|auto-15|<tuple|15|75>>
+    <associate|auto-16|<tuple|16|78>>
+    <associate|auto-17|<tuple|17|85>>
+    <associate|auto-18|<tuple|18|92>>
+    <associate|auto-19|<tuple|19|93>>
     <associate|auto-2|<tuple|2|4>>
-    <associate|auto-20|<tuple|20|95>>
-    <associate|auto-21|<tuple|21|97>>
-    <associate|auto-22|<tuple|22|104>>
-    <associate|auto-23|<tuple|23|110>>
-    <associate|auto-24|<tuple|24|115>>
-    <associate|auto-25|<tuple|25|121>>
-    <associate|auto-26|<tuple|25.6|126>>
-    <associate|auto-27|<tuple|25.6|126>>
+    <associate|auto-20|<tuple|20|99>>
+    <associate|auto-21|<tuple|21|101>>
+    <associate|auto-22|<tuple|22|107>>
+    <associate|auto-23|<tuple|23|113>>
+    <associate|auto-24|<tuple|24|118>>
+    <associate|auto-25|<tuple|25|125>>
+    <associate|auto-26|<tuple|25.6|130>>
+    <associate|auto-27|<tuple|25.6|130>>
     <associate|auto-3|<tuple|3|10>>
     <associate|auto-4|<tuple|4|12>>
-    <associate|auto-5|<tuple|5|14>>
+    <associate|auto-5|<tuple|5|15>>
     <associate|auto-6|<tuple|6|18>>
     <associate|auto-7|<tuple|7|21>>
     <associate|auto-8|<tuple|8|23>>
     <associate|auto-9|<tuple|9|31>>
-    <associate|bib-AM|<tuple|AM|126>>
-    <associate|bib-CC|<tuple|CC|126>>
-    <associate|bib-CF|<tuple|CF|126>>
-    <associate|bib-DS|<tuple|DS|126>>
-    <associate|bib-HF|<tuple|HF|126>>
-    <associate|bib-HI|<tuple|HI|126>>
-    <associate|bib-S|<tuple|S|126>>
-    <associate|cor:energylimit|<tuple|21.2|103>>
-    <associate|cor:tracefilters|<tuple|23.2|113>>
-    <associate|eq:Bernsteinlocal|<tuple|15.4|74>>
-    <associate|eq:Gammabound|<tuple|10.6|44>>
-    <associate|eq:NL|<tuple|23.1|110>>
-    <associate|eq:Nexpand|<tuple|23.6|111>>
-    <associate|eq:Nlimit|<tuple|18.1|89>>
-    <associate|eq:Nmean|<tuple|23.8|112>>
+    <associate|bib-AM|<tuple|AM|130>>
+    <associate|bib-CC|<tuple|CC|130>>
+    <associate|bib-CF|<tuple|CF|130>>
+    <associate|bib-DS|<tuple|DS|130>>
+    <associate|bib-HF|<tuple|HF|130>>
+    <associate|bib-HI|<tuple|HI|130>>
+    <associate|bib-S|<tuple|S|130>>
+    <associate|cor:energylimit|<tuple|21.2|106>>
+    <associate|cor:tracefilters|<tuple|23.2|117>>
+    <associate|eq:Bernsteinlocal|<tuple|15.4|77>>
+    <associate|eq:Gammabound|<tuple|10.6|46>>
+    <associate|eq:NL|<tuple|23.1|113>>
+    <associate|eq:Nexpand|<tuple|23.6|115>>
+    <associate|eq:Nlimit|<tuple|18.1|92>>
+    <associate|eq:Nmean|<tuple|23.8|115>>
     <associate|eq:Tbound|<tuple|9.6|32>>
     <associate|eq:Trec|<tuple|9.13|37>>
-    <associate|eq:W|<tuple|11.2|46>>
+    <associate|eq:W|<tuple|11.2|48>>
     <associate|eq:admissible|<tuple|8.14|30>>
     <associate|eq:basic1|<tuple|8.5|25>>
     <associate|eq:basic2|<tuple|8.6|25>>
-    <associate|eq:blow|<tuple|11.10|49>>
-    <associate|eq:bochner|<tuple|4.2|12>>
-    <associate|eq:boundary|<tuple|16.9|79>>
-    <associate|eq:bridge|<tuple|5.4|15>>
+    <associate|eq:blow|<tuple|11.10|51>>
+    <associate|eq:bochner|<tuple|4.2|13>>
+    <associate|eq:boundary|<tuple|16.9|82>>
+    <associate|eq:bridge|<tuple|5.4|16>>
     <associate|eq:bvar|<tuple|8.3|24>>
-    <associate|eq:cacc|<tuple|4.4|13>>
-    <associate|eq:coeff|<tuple|19.1|90>>
-    <associate|eq:coefficient|<tuple|10.8|45>>
-    <associate|eq:colour|<tuple|22.9|108>>
-    <associate|eq:compare|<tuple|12.1|53>>
-    <associate|eq:comparisoncov|<tuple|12.16|62>>
-    <associate|eq:continuation|<tuple|11.13|52>>
-    <associate|eq:continuum|<tuple|2.3|4>>
-    <associate|eq:continuumW|<tuple|19.9|94>>
-    <associate|eq:cost|<tuple|11.5|47>>
-    <associate|eq:costsmooth|<tuple|16.4|76>>
-    <associate|eq:coupled|<tuple|19.7|93>>
-    <associate|eq:covapprox|<tuple|11.12|50>>
-    <associate|eq:covmotion|<tuple|11.11|50>>
-    <associate|eq:cubicF|<tuple|14.2|68>>
-    <associate|eq:cubicforce|<tuple|14.1|68>>
-    <associate|eq:cubicgain|<tuple|14.3|69>>
-    <associate|eq:cubicright|<tuple|14.4|69>>
-    <associate|eq:cutint|<tuple|12.8|56>>
-    <associate|eq:dampbound|<tuple|24.6|118>>
+    <associate|eq:cacc|<tuple|4.4|14>>
+    <associate|eq:coeff|<tuple|19.1|93>>
+    <associate|eq:coefficient|<tuple|10.8|48>>
+    <associate|eq:colour|<tuple|22.9|111>>
+    <associate|eq:compare|<tuple|12.1|55>>
+    <associate|eq:comparisoncov|<tuple|12.16|65>>
+    <associate|eq:continuation|<tuple|11.13|55>>
+    <associate|eq:continuum|<tuple|2.3|5>>
+    <associate|eq:continuumW|<tuple|19.9|98>>
+    <associate|eq:cost|<tuple|11.5|49>>
+    <associate|eq:costsmooth|<tuple|16.4|80>>
+    <associate|eq:coupled|<tuple|19.7|96>>
+    <associate|eq:covapprox|<tuple|11.12|53>>
+    <associate|eq:covmotion|<tuple|11.11|53>>
+    <associate|eq:cubicF|<tuple|14.2|72>>
+    <associate|eq:cubicforce|<tuple|14.1|71>>
+    <associate|eq:cubicgain|<tuple|14.3|72>>
+    <associate|eq:cubicright|<tuple|14.4|73>>
+    <associate|eq:cutint|<tuple|12.8|59>>
+    <associate|eq:dampbound|<tuple|24.6|122>>
     <associate|eq:delay|<tuple|9.9|34>>
-    <associate|eq:delayed|<tuple|12.15|61>>
-    <associate|eq:diag|<tuple|10.5|43>>
-    <associate|eq:diff|<tuple|8.7|25>>
-    <associate|eq:diffsys|<tuple|8.9|25>>
-    <associate|eq:discrepancy|<tuple|24.4|117>>
-    <associate|eq:displacement|<tuple|11.8|47>>
-    <associate|eq:dotS|<tuple|12.2|53>>
-    <associate|eq:driftrate|<tuple|17.3|83>>
-    <associate|eq:driver|<tuple|2.14|7>>
-    <associate|eq:early|<tuple|12.12|59>>
-    <associate|eq:energy|<tuple|2.7|5>>
+    <associate|eq:delayed|<tuple|12.15|65>>
+    <associate|eq:diag|<tuple|10.5|45>>
+    <associate|eq:diff|<tuple|8.7|26>>
+    <associate|eq:diffsys|<tuple|8.9|26>>
+    <associate|eq:discrepancy|<tuple|24.4|121>>
+    <associate|eq:displacement|<tuple|11.8|50>>
+    <associate|eq:dotS|<tuple|12.2|56>>
+    <associate|eq:driftrate|<tuple|17.3|87>>
+    <associate|eq:driver|<tuple|2.14|8>>
+    <associate|eq:early|<tuple|12.12|63>>
+    <associate|eq:energy|<tuple|2.7|6>>
     <associate|eq:energyJ|<tuple|8.11|28>>
-    <associate|eq:energylimit|<tuple|21.10|103>>
-    <associate|eq:entropyshift|<tuple|17.7|85>>
-    <associate|eq:estimator|<tuple|2.15|7>>
-    <associate|eq:experiment|<tuple|2.10|6>>
-    <associate|eq:farresponse|<tuple|22.11|109>>
+    <associate|eq:energylimit|<tuple|21.10|106>>
+    <associate|eq:entropyshift|<tuple|17.7|89>>
+    <associate|eq:estimator|<tuple|2.15|8>>
+    <associate|eq:experiment|<tuple|2.10|7>>
+    <associate|eq:farresponse|<tuple|22.11|113>>
     <associate|eq:fbsde|<tuple|2.13|7>>
-    <associate|eq:finiteT|<tuple|10.7|44>>
-    <associate|eq:finitechannel|<tuple|16.7|79>>
-    <associate|eq:flatenergy|<tuple|5.10|17>>
+    <associate|eq:finiteT|<tuple|10.7|47>>
+    <associate|eq:finitechannel|<tuple|16.7|82>>
+    <associate|eq:flatenergy|<tuple|5.10|18>>
     <associate|eq:floor|<tuple|9.10|35>>
-    <associate|eq:forcecomplex|<tuple|13.3|64>>
-    <associate|eq:forcedata|<tuple|13.1|63>>
-    <associate|eq:forceintegral|<tuple|23.7|112>>
-    <associate|eq:forceparam|<tuple|13.9|66>>
+    <associate|eq:forcecomplex|<tuple|13.3|67>>
+    <associate|eq:forcedata|<tuple|13.1|66>>
+    <associate|eq:forceintegral|<tuple|23.7|115>>
+    <associate|eq:forceparam|<tuple|13.9|70>>
     <associate|eq:forceprobes|<tuple|2.8|6>>
-    <associate|eq:forecastmoment|<tuple|19.2|90>>
-    <associate|eq:freemom|<tuple|21.8|100>>
-    <associate|eq:freeprofile|<tuple|21.2|98>>
+    <associate|eq:forecastmoment|<tuple|19.2|94>>
+    <associate|eq:freemom|<tuple|21.8|104>>
+    <associate|eq:freeprofile|<tuple|21.2|101>>
     <associate|eq:freezeQ|<tuple|2.4|5>>
-    <associate|eq:freg|<tuple|8.12|29>>
-    <associate|eq:fullenergy|<tuple|3.2|10>>
-    <associate|eq:fullseries|<tuple|16.6|77>>
-    <associate|eq:futurelaw|<tuple|25.6|125>>
-    <associate|eq:gamma|<tuple|9.2|31>>
-    <associate|eq:gaussiancov|<tuple|20.2|95>>
-    <associate|eq:gfromF|<tuple|11.3|46>>
-    <associate|eq:greg|<tuple|8.13|29>>
-    <associate|eq:h1|<tuple|7.2|21>>
-    <associate|eq:heatnorm|<tuple|24.1|116>>
-    <associate|eq:heatoriginal|<tuple|2.2|4>>
+    <associate|eq:freg|<tuple|8.12|30>>
+    <associate|eq:fullenergy|<tuple|3.2|11>>
+    <associate|eq:fullseries|<tuple|16.6|81>>
+    <associate|eq:futurelaw|<tuple|25.6|129>>
+    <associate|eq:gamma|<tuple|9.2|32>>
+    <associate|eq:gaussiancov|<tuple|20.2|99>>
+    <associate|eq:gfromF|<tuple|11.3|48>>
+    <associate|eq:greg|<tuple|8.13|30>>
+    <associate|eq:h1|<tuple|7.2|22>>
+    <associate|eq:heatnorm|<tuple|24.1|120>>
+    <associate|eq:heatoriginal|<tuple|2.2|5>>
     <associate|eq:hellinger|<tuple|2.12|7>>
-    <associate|eq:hellprocess|<tuple|17.6|85>>
+    <associate|eq:hellprocess|<tuple|17.6|88>>
     <associate|eq:hessian|<tuple|4.1|12>>
-    <associate|eq:hk|<tuple|7.3|21>>
+    <associate|eq:hk|<tuple|7.3|22>>
     <associate|eq:hodge|<tuple|7.1|21>>
-    <associate|eq:ibp|<tuple|9.1|31>>
-    <associate|eq:influence|<tuple|21.6|99>>
-    <associate|eq:innovlimit|<tuple|17.2|83>>
-    <associate|eq:insertion|<tuple|12.4|55>>
-    <associate|eq:intdrift|<tuple|17.9|86>>
+    <associate|eq:ibp|<tuple|9.1|32>>
+    <associate|eq:influence|<tuple|21.6|102>>
+    <associate|eq:innovlimit|<tuple|17.2|86>>
+    <associate|eq:insertion|<tuple|12.4|58>>
+    <associate|eq:intdrift|<tuple|17.9|89>>
     <associate|eq:interpolate|<tuple|5.6|16>>
-    <associate|eq:jacobian|<tuple|11.7|47>>
+    <associate|eq:jacobian|<tuple|11.7|50>>
     <associate|eq:jet|<tuple|9.7|33>>
-    <associate|eq:jetcost|<tuple|12.14|61>>
+    <associate|eq:jetcost|<tuple|12.14|64>>
     <associate|eq:jg|<tuple|8.1|23>>
-    <associate|eq:jointcoordinates|<tuple|17.12|87>>
-    <associate|eq:killed|<tuple|22.10|109>>
-    <associate|eq:lagsize|<tuple|12.3|54>>
-    <associate|eq:largersquare|<tuple|22.3|105>>
-    <associate|eq:lastdiv|<tuple|12.11|59>>
-    <associate|eq:late|<tuple|12.13|60>>
-    <associate|eq:leadingX|<tuple|11.6|47>>
-    <associate|eq:liftproperty|<tuple|5.7|16>>
-    <associate|eq:likelihood|<tuple|2.11|6>>
-    <associate|eq:lipH|<tuple|11.9|48>>
-    <associate|eq:listsum|<tuple|10.4|42>>
-    <associate|eq:localF|<tuple|20.1|95>>
+    <associate|eq:jointcoordinates|<tuple|17.12|91>>
+    <associate|eq:killed|<tuple|22.10|112>>
+    <associate|eq:lagsize|<tuple|12.3|56>>
+    <associate|eq:largersquare|<tuple|22.3|108>>
+    <associate|eq:lastdiv|<tuple|12.11|62>>
+    <associate|eq:late|<tuple|12.13|64>>
+    <associate|eq:leadingX|<tuple|11.6|49>>
+    <associate|eq:liftproperty|<tuple|5.7|17>>
+    <associate|eq:likelihood|<tuple|2.11|7>>
+    <associate|eq:lipH|<tuple|11.9|50>>
+    <associate|eq:listsum|<tuple|10.4|44>>
+    <associate|eq:localF|<tuple|20.1|99>>
     <associate|eq:localstable|<tuple|4.5|14>>
-    <associate|eq:localtest|<tuple|11.4|46>>
+    <associate|eq:localtest|<tuple|11.4|49>>
     <associate|eq:logFBSDE|<tuple|2.16|8>>
-    <associate|eq:macrot|<tuple|21.5|98>>
-    <associate|eq:martmax|<tuple|17.10|86>>
-    <associate|eq:massF|<tuple|9.8|33>>
-    <associate|eq:massprobe|<tuple|25.2|123>>
-    <associate|eq:massread|<tuple|25.1|122>>
-    <associate|eq:maxexp|<tuple|18.3|89>>
+    <associate|eq:macrot|<tuple|21.5|102>>
+    <associate|eq:martmax|<tuple|17.10|89>>
+    <associate|eq:massF|<tuple|9.8|34>>
+    <associate|eq:massprobe|<tuple|25.2|127>>
+    <associate|eq:massread|<tuple|25.1|126>>
+    <associate|eq:maxexp|<tuple|18.3|93>>
     <associate|eq:meanmetric|<tuple|5.9|17>>
-    <associate|eq:metric|<tuple|5.8|16>>
-    <associate|eq:metricterm|<tuple|12.10|57>>
-    <associate|eq:motion|<tuple|8.16|30>>
-    <associate|eq:movingtail|<tuple|15.2|72>>
-    <associate|eq:mult|<tuple|19.3|90>>
-    <associate|eq:multcharge|<tuple|10.3|42>>
-    <associate|eq:negtest|<tuple|23.2|110>>
+    <associate|eq:metric|<tuple|5.8|17>>
+    <associate|eq:metricterm|<tuple|12.10|60>>
+    <associate|eq:motion|<tuple|8.16|31>>
+    <associate|eq:movingtail|<tuple|15.2|75>>
+    <associate|eq:mult|<tuple|19.3|94>>
+    <associate|eq:multcharge|<tuple|10.3|43>>
+    <associate|eq:negtest|<tuple|23.2|114>>
     <associate|eq:nestedframe|<tuple|9.12|35>>
     <associate|eq:observables|<tuple|2.5|5>>
-    <associate|eq:orbitFBSDE|<tuple|3.5|11>>
+    <associate|eq:orbitFBSDE|<tuple|3.5|12>>
     <associate|eq:orbitboundary|<tuple|3.4|11>>
-    <associate|eq:orbitexperiment|<tuple|25.5|123>>
+    <associate|eq:orbitexperiment|<tuple|25.5|127>>
     <associate|eq:orbitobservation|<tuple|3.1|10>>
     <associate|eq:orbitratio|<tuple|3.3|11>>
-    <associate|eq:orderedcurl|<tuple|14.5|71>>
+    <associate|eq:orderedcurl|<tuple|14.5|74>>
     <associate|eq:ordinary|<tuple|5.1|15>>
-    <associate|eq:otherfactors|<tuple|22.4|106>>
-    <associate|eq:outputexperiment|<tuple|17.11|87>>
-    <associate|eq:outputlaw|<tuple|18.2|89>>
-    <associate|eq:pair|<tuple|22.2|104>>
-    <associate|eq:pairX|<tuple|22.5|106>>
-    <associate|eq:pairY|<tuple|22.7|107>>
-    <associate|eq:pairdomain|<tuple|22.6|107>>
-    <associate|eq:pairibp|<tuple|22.8|107>>
-    <associate|eq:pathapprox|<tuple|16.3|76>>
-    <associate|eq:pathlaw|<tuple|17.1|82>>
-    <associate|eq:pathrestart|<tuple|24.2|117>>
+    <associate|eq:otherfactors|<tuple|22.4|109>>
+    <associate|eq:outputexperiment|<tuple|17.11|91>>
+    <associate|eq:outputlaw|<tuple|18.2|92>>
+    <associate|eq:pair|<tuple|22.2|108>>
+    <associate|eq:pairX|<tuple|22.5|110>>
+    <associate|eq:pairY|<tuple|22.7|110>>
+    <associate|eq:pairdomain|<tuple|22.6|110>>
+    <associate|eq:pairibp|<tuple|22.8|111>>
+    <associate|eq:pathapprox|<tuple|16.3|79>>
+    <associate|eq:pathlaw|<tuple|17.1|85>>
+    <associate|eq:pathrestart|<tuple|24.2|121>>
     <associate|eq:phimesh|<tuple|5.2|15>>
-    <associate|eq:picard|<tuple|17.5|84>>
-    <associate|eq:pin|<tuple|5.5|15>>
-    <associate|eq:prevwindow|<tuple|15.3|73>>
-    <associate|eq:probe|<tuple|8.2|23>>
-    <associate|eq:profile|<tuple|21.1|97>>
-    <associate|eq:profileforecast|<tuple|21.3|98>>
+    <associate|eq:picard|<tuple|17.5|87>>
+    <associate|eq:pin|<tuple|5.5|16>>
+    <associate|eq:prevwindow|<tuple|15.3|76>>
+    <associate|eq:probe|<tuple|8.2|24>>
+    <associate|eq:profile|<tuple|21.1|101>>
+    <associate|eq:profileforecast|<tuple|21.3|102>>
     <associate|eq:radial|<tuple|4.3|13>>
     <associate|eq:raise|<tuple|9.11|35>>
-    <associate|eq:ratioerror|<tuple|25.4|123>>
-    <associate|eq:ratioest|<tuple|25.3|123>>
-    <associate|eq:record|<tuple|2.6|5>>
+    <associate|eq:ratioerror|<tuple|25.4|127>>
+    <associate|eq:ratioest|<tuple|25.3|127>>
+    <associate|eq:record|<tuple|2.6|6>>
     <associate|eq:recoverA|<tuple|2.9|6>>
     <associate|eq:rectangle|<tuple|6.2|19>>
-    <associate|eq:relativedamp|<tuple|24.5|118>>
-    <associate|eq:replaycharacteristic|<tuple|19.8|94>>
-    <associate|eq:scalar|<tuple|12.5|55>>
-    <associate|eq:scalarbound|<tuple|12.6|55>>
-    <associate|eq:scalarpower|<tuple|10.1|40>>
-    <associate|eq:scaledfree|<tuple|21.7|100>>
-    <associate|eq:score|<tuple|2.17|8>>
+    <associate|eq:relativedamp|<tuple|24.5|122>>
+    <associate|eq:replaycharacteristic|<tuple|19.8|97>>
+    <associate|eq:scalar|<tuple|12.5|58>>
+    <associate|eq:scalarbound|<tuple|12.6|58>>
+    <associate|eq:scalarpower|<tuple|10.1|41>>
+    <associate|eq:scaledfree|<tuple|21.7|104>>
+    <associate|eq:score|<tuple|2.17|9>>
     <associate|eq:scoreBSDE|<tuple|2.19|9>>
     <associate|eq:scoreidentity|<tuple|2.18|9>>
-    <associate|eq:seedstein|<tuple|9.3|31>>
-    <associate|eq:series|<tuple|16.8|79>>
-    <associate|eq:sharp|<tuple|15.1|71>>
-    <associate|eq:shiftratio|<tuple|19.4|91>>
-    <associate|eq:siginc|<tuple|16.2|75>>
-    <associate|eq:slope|<tuple|20.3|95>>
+    <associate|eq:seedstein|<tuple|9.3|32>>
+    <associate|eq:series|<tuple|16.8|82>>
+    <associate|eq:sharp|<tuple|15.1|75>>
+    <associate|eq:shiftratio|<tuple|19.4|95>>
+    <associate|eq:siginc|<tuple|16.2|78>>
+    <associate|eq:slope|<tuple|20.3|99>>
     <associate|eq:slots|<tuple|8.4|24>>
-    <associate|eq:smallY|<tuple|13.5|65>>
-    <associate|eq:smallp|<tuple|13.6|65>>
-    <associate|eq:sourceJ|<tuple|12.9|57>>
-    <associate|eq:spatialpair|<tuple|13.2|63>>
-    <associate|eq:splitY|<tuple|13.4|65>>
-    <associate|eq:stablegaussian|<tuple|21.4|98>>
+    <associate|eq:smallY|<tuple|13.5|69>>
+    <associate|eq:smallp|<tuple|13.6|69>>
+    <associate|eq:sourceJ|<tuple|12.9|60>>
+    <associate|eq:spatialpair|<tuple|13.2|67>>
+    <associate|eq:splitY|<tuple|13.4|68>>
+    <associate|eq:stablegaussian|<tuple|21.4|102>>
     <associate|eq:stein|<tuple|9.4|32>>
     <associate|eq:steinbounds|<tuple|9.5|32>>
-    <associate|eq:stopping|<tuple|11.1|45>>
-    <associate|eq:strongseries|<tuple|17.4|84>>
+    <associate|eq:stopping|<tuple|11.1|48>>
+    <associate|eq:strongseries|<tuple|17.4|87>>
     <associate|eq:sumF|<tuple|8.15|30>>
-    <associate|eq:surface|<tuple|6.1|18>>
-    <associate|eq:terminalforce|<tuple|23.10|115>>
-    <associate|eq:timeinc|<tuple|8.10|26>>
-    <associate|eq:trace|<tuple|23.3|111>>
-    <associate|eq:tracebounds|<tuple|23.5|111>>
-    <associate|eq:traceconverge|<tuple|23.4|111>>
-    <associate|eq:traceforecasts|<tuple|23.9|113>>
-    <associate|eq:tracepotential|<tuple|22.1|104>>
-    <associate|eq:twogrids|<tuple|17.8|85>>
-    <associate|eq:twopath|<tuple|19.6|92>>
-    <associate|eq:twopoint|<tuple|19.5|91>>
-    <associate|eq:ubound|<tuple|12.7|56>>
+    <associate|eq:surface|<tuple|6.1|19>>
+    <associate|eq:terminalforce|<tuple|23.10|118>>
+    <associate|eq:timeinc|<tuple|8.10|27>>
+    <associate|eq:trace|<tuple|23.3|114>>
+    <associate|eq:tracebounds|<tuple|23.5|114>>
+    <associate|eq:traceconverge|<tuple|23.4|114>>
+    <associate|eq:traceforecasts|<tuple|23.9|117>>
+    <associate|eq:tracepotential|<tuple|22.1|108>>
+    <associate|eq:twogrids|<tuple|17.8|89>>
+    <associate|eq:twopath|<tuple|19.6|96>>
+    <associate|eq:twopoint|<tuple|19.5|95>>
+    <associate|eq:ubound|<tuple|12.7|58>>
     <associate|eq:upper|<tuple|7.4|23>>
     <associate|eq:vectorpower|<tuple|10.2|41>>
-    <associate|eq:velocitydot|<tuple|5.11|17>>
+    <associate|eq:velocitydot|<tuple|5.11|18>>
     <associate|eq:ward|<tuple|5.3|15>>
-    <associate|eq:weakmetric|<tuple|13.8|65>>
-    <associate|eq:weakscore|<tuple|2.20|9>>
-    <associate|eq:weightedprofile|<tuple|21.9|102>>
-    <associate|eq:weightrestart|<tuple|24.3|117>>
-    <associate|eq:whole|<tuple|16.1|75>>
-    <associate|eq:wholerate|<tuple|16.5|77>>
+    <associate|eq:weakmetric|<tuple|13.8|69>>
+    <associate|eq:weakscore|<tuple|2.20|10>>
+    <associate|eq:weightedprofile|<tuple|21.9|105>>
+    <associate|eq:weightrestart|<tuple|24.3|121>>
+    <associate|eq:whole|<tuple|16.1|78>>
+    <associate|eq:wholerate|<tuple|16.5|81>>
     <associate|eq:wilson|<tuple|2.1|4>>
-    <associate|eq:zward|<tuple|13.7|65>>
+    <associate|eq:zward|<tuple|13.7|69>>
     <associate|lem:bridge|<tuple|5.1|16>>
-    <associate|lem:classical|<tuple|12.2|53>>
-    <associate|lem:interval|<tuple|8.1|24>>
-    <associate|lem:kernel|<tuple|7.1|21>>
-    <associate|lem:lag|<tuple|12.3|54>>
+    <associate|lem:classical|<tuple|12.2|56>>
+    <associate|lem:interval|<tuple|8.1|25>>
+    <associate|lem:kernel|<tuple|7.1|22>>
+    <associate|lem:lag|<tuple|12.3|56>>
     <associate|lem:long|<tuple|8.2|30>>
     <associate|lem:ops|<tuple|10.1|38>>
-    <associate|lem:pair|<tuple|22.1|104>>
-    <associate|lem:trajectories|<tuple|16.4|80>>
-    <associate|lem:whole|<tuple|16.1|75>>
-    <associate|prop:coupled|<tuple|19.2|93>>
+    <associate|lem:pair|<tuple|22.1|108>>
+    <associate|lem:trajectories|<tuple|16.4|84>>
+    <associate|lem:whole|<tuple|16.1|78>>
+    <associate|prop:coupled|<tuple|19.2|96>>
     <associate|prop:micro|<tuple|6.1|18>>
-    <associate|prop:partial|<tuple|16.3|79>>
-    <associate|prop:scalar|<tuple|12.4|55>>
-    <associate|sec:boundary|<tuple|17|82>>
-    <associate|sec:bounds|<tuple|10|37>>
+    <associate|prop:partial|<tuple|16.3|82>>
+    <associate|prop:scalar|<tuple|12.4|58>>
+    <associate|sec:boundary|<tuple|17|85>>
+    <associate|sec:bounds|<tuple|10|38>>
     <associate|sec:calculus|<tuple|9|31>>
-    <associate|sec:coefficients|<tuple|18|88>>
-    <associate|sec:comparison|<tuple|12|53>>
-    <associate|sec:filter|<tuple|19|90>>
-    <associate|sec:finiteorder|<tuple|10.5|44>>
+    <associate|sec:coefficients|<tuple|18|92>>
+    <associate|sec:comparison|<tuple|12|55>>
+    <associate|sec:filter|<tuple|19|93>>
+    <associate|sec:finiteorder|<tuple|10.5|47>>
     <associate|sec:finitevar|<tuple|8.2|24>>
-    <associate|sec:fluctuations|<tuple|20|95>>
-    <associate|sec:forcejet|<tuple|13.1|63>>
+    <associate|sec:fluctuations|<tuple|20|99>>
+    <associate|sec:forcejet|<tuple|13.1|67>>
     <associate|sec:freeze|<tuple|9.3|34>>
-    <associate|sec:gain|<tuple|10.2|40>>
+    <associate|sec:gain|<tuple|10.2|41>>
     <associate|sec:intrinsic|<tuple|3|10>>
     <associate|sec:jets|<tuple|9.2|32>>
-    <associate|sec:limit|<tuple|16|74>>
+    <associate|sec:limit|<tuple|16|78>>
     <associate|sec:linear|<tuple|7|21>>
-    <associate|sec:meshes|<tuple|5|14>>
+    <associate|sec:meshes|<tuple|5|15>>
     <associate|sec:micro|<tuple|6|18>>
     <associate|sec:opening|<tuple|1|1>>
-    <associate|sec:pair|<tuple|22|104>>
+    <associate|sec:pair|<tuple|22|107>>
     <associate|sec:parabolic|<tuple|8|23>>
-    <associate|sec:profile|<tuple|21|97>>
-    <associate|sec:quotient|<tuple|25|121>>
+    <associate|sec:profile|<tuple|21|101>>
+    <associate|sec:quotient|<tuple|25|125>>
     <associate|sec:record|<tuple|2|4>>
-    <associate|sec:recursion|<tuple|9.4|36>>
-    <associate|sec:regularity|<tuple|14|67>>
-    <associate|sec:responses|<tuple|13|62>>
-    <associate|sec:restart|<tuple|24|115>>
-    <associate|sec:sharp|<tuple|15|71>>
+    <associate|sec:recursion|<tuple|9.4|37>>
+    <associate|sec:regularity|<tuple|14|71>>
+    <associate|sec:responses|<tuple|13|66>>
+    <associate|sec:restart|<tuple|24|118>>
+    <associate|sec:sharp|<tuple|15|75>>
     <associate|sec:stable|<tuple|4|12>>
-    <associate|sec:stop|<tuple|11|45>>
-    <associate|sec:trace|<tuple|23|110>>
+    <associate|sec:stop|<tuple|11|48>>
+    <associate|sec:trace|<tuple|23|113>>
     <associate|sec:upper|<tuple|7.2|23>>
-    <associate|th:coeff|<tuple|18.1|89>>
-    <associate|th:comparison|<tuple|12.1|53>>
-    <associate|th:drift|<tuple|17.2|83>>
-    <associate|th:filter|<tuple|19.1|90>>
-    <associate|th:gaussian|<tuple|20.1|95>>
-    <associate|th:heat|<tuple|11.1|45>>
+    <associate|th:coeff|<tuple|18.1|92>>
+    <associate|th:comparison|<tuple|12.1|55>>
+    <associate|th:drift|<tuple|17.2|87>>
+    <associate|th:filter|<tuple|19.1|94>>
+    <associate|th:gaussian|<tuple|20.1|99>>
+    <associate|th:heat|<tuple|11.1|48>>
     <associate|th:main|<tuple|1.1|2>>
-    <associate|th:orbit|<tuple|3.1|11>>
-    <associate|th:profile|<tuple|21.1|98>>
-    <associate|th:recover|<tuple|17.3|87>>
-    <associate|th:responses|<tuple|13.1|63>>
-    <associate|th:restart|<tuple|24.1|115>>
-    <associate|th:sharp|<tuple|15.1|71>>
-    <associate|th:stable|<tuple|4.1|12>>
+    <associate|th:orbit|<tuple|3.1|12>>
+    <associate|th:profile|<tuple|21.1|101>>
+    <associate|th:recover|<tuple|17.3|91>>
+    <associate|th:responses|<tuple|13.1|66>>
+    <associate|th:restart|<tuple|24.1|119>>
+    <associate|th:sharp|<tuple|15.1|75>>
+    <associate|th:stable|<tuple|4.1|13>>
     <associate|th:stein|<tuple|9.1|32>>
-    <associate|th:terminal|<tuple|16.2|77>>
-    <associate|th:trace|<tuple|23.1|111>>
-    <associate|th:weak|<tuple|17.1|82>>
+    <associate|th:terminal|<tuple|16.2|81>>
+    <associate|th:trace|<tuple|23.1|114>>
+    <associate|th:weak|<tuple|17.1|85>>
   </collection>
 </references>
 

@@ -222,8 +222,14 @@ about a centre changes its coefficient inside the half ball
 by at most $C e^{-cD}$ times the bound at that centre,
 including $\kappa_r(x)$, in the same tensor norm on restrictions.
 One may equivalently use smooth cutoffs equal to one on the
-inner third. Root data are included in the comparison for
-marked terms. For bounded $D$ use the size bound. The same
+inner third. We include all translates and reflections of
+the grids of Section~\ref{sec:meshes}, keeping the same
+torus, mesh parameter, radii and averaging law. Agreement
+in the ball means agreement of the physical grid, cell
+masses, local stencils and field there, including the
+designation of retained layers when used. In the marked
+comparison the root is part of these local data.
+For bounded $D$ use the size bound. The same
 convention applies to other local contractions with given
 weights summing to a bounded amount per box, for instance
 one centre of weight one per box.
@@ -417,6 +423,18 @@ survives further compositions and differentiations, since
 translations preserve constants. Thus restricting the formal
 coefficients to constant mark functions picks out exactly the
 unmarked tensors. They are independent of the root.
+
+For locality on a prescribed pair always take the argument
+of the terminal test to be $P_t q$. In operator notation put
+$(\mathcal R_P g)(q)=g(Pq)$ and write an operator on mark
+functions as $K=\mathcal R_{P_t}(\mathcal R_{P_t^{-1}}K)$.
+We estimate the coefficient in parentheses for locality.
+It acts as the identity on the mark in every untouched
+term. Indeed $P_t$ itself can depend on a rotation far
+from the centre. The rotation is fixed in a hold derivative,
+whereas an initial variation differentiates the whole
+expression, including this outside translation.
+In temporal gauge $P_t=I$.
 
 Finally, average the \emph{identity} over the two choices of
 orienting each of the three coordinate axes, carrying all

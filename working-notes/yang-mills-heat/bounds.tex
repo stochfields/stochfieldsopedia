@@ -51,8 +51,9 @@ $\Psi A$ on an actual trajectory take the radius $\tau$
 in $N_r$ sufficiently small. The displacement in the
 moving chart~\eqref{eq:bvar} for a perturbation in that
 ball must lie in the ball of radius $\tau/2$ at $R$.
-This last condition is
-verified below for the ratios used for iteration.
+This inclusion is proved below when $R/r\ge D_0$.
+For $R/r<D_0$ we have $r=a$ and use a smaller input
+radius $\tau_a$ in $N_a$, keeping $\tau$ at the output.
 \end{enumerate}
 \end{lemma}
 
@@ -68,6 +69,29 @@ coefficients of positive orders on $n$ disjoint nonempty
 sets of these variables, and a coefficient of the linear
 slot on the remaining variables. A derivative on the mark
 is a derivative in its finite matrix representation.
+
+For clarity fix $V=V[R]$ and let $b$ be the terminal
+displacement under a new initial variation. To read a jet
+at $V^b$ use a second terminal variable $c$ and put
+\[
+  l_e=h_e^{-1}\log\big(\exp(h_e c_e)\exp(h_e b_e)\big).
+\]
+Then $(V^b)^c=V^l$ and the linear slot $Z$ of the jet
+enters the original chart as $\Pi_l^{-1}\Pi_c Z$.
+The terms of $l-b-c$ have both inputs and at least one
+edge length. The product estimate after~\eqref{eq:jet}
+therefore gives
+$\norm{l-b-c}\le C\norm b\norm c$
+in the sum norm, by putting the summable bound on one
+factor and the local supremum on the others. The same
+argument preserves a weight on any one factor.
+Thus $\norm b\le\tau/2$ leaves a ball of radius
+$c_0\tau$ for $c$, with $c_0>0$ uniform in the mesh.
+For an old jet of order $n$ and a new one of order $m$
+only the Taylor polynomial through $n+m$ at $V$ is
+needed, since $l$ vanishes when all parameters vanish.
+Use this polynomial only after the moving-frame identity
+has been applied to the invariant test.
 In the projective tensor norm a product of
 output directions has norm at most the product of their
 norms, and coefficient extraction integrates such products
@@ -206,8 +230,41 @@ operation, including its time increments if it produces
 a new path. For bounded $D$ use the size bound directly.
 The corrected paths agree on the smaller box. This
 procedure loses only a fixed fraction of the comparison
-distance at a time. All losses occur a bounded number
-of times within one expression. This proves the lemma.
+distance at a time.
+
+We make explicit how to compare the tensor inputs at each
+such step. Keep the centres within a small fixed fraction
+of the agreement radius $D$ about the output centre.
+For an input there, cut every direction off inside the
+common region of the locality estimate, with the cutoff
+equal to one on a smaller concentric ball. The discarded
+terms cost $C e^{-cD}$ times the charge in a weaker
+weight. The two retained tensors are now in a common
+space. Their difference has the same small bound by
+locality on restrictions, since multiplication by this
+cutoff followed by zero extension is bounded on each
+slot. Subtract the multilinear contractions one input
+at a time. For a common tensor use one decomposition on
+both grids, supported inside the agreement region by
+the cutoff. For a difference tensor use its own projective
+norm. This argument applies on each Cauchy circle, after
+the preceding correction of any small discrepancy of
+the histories. For a marked term compare the rotation
+equations at the root if it lies in the smaller ball.
+Otherwise use the decay to the root.
+
+For the comparison at $y$ with an old centre $x$, the
+size bound already gives exponential decay in
+$d=\dist(x,y)/r$. This suffices when $d$ exceeds a
+fixed fraction of $D$, including for centres present
+on just one grid. Otherwise combine it with the preceding
+comparison by taking a geometric mean. The resulting
+decay in $D+d$ permits the change of centre and the sum
+in $x$, with a smaller exponent. Thus the locality used
+in differentiating $A_x$ passes to the next contraction.
+The induction starts with the input tensors and a single
+propagation. All losses occur a bounded number of times
+within one expression. This proves the lemma.
 \end{proof}
 
 Only the prescribed history enters this operation.
@@ -284,9 +341,13 @@ Individual tensor decompositions need not have this symmetry.
 The statements concern their total density or a complete
 scalar contraction.
 
-For a vector $Z_p$ with the symmetries of the grid we need
-a stronger estimate after propagation over a time comparable
-to $R^2$. Use a held background $V$ at scale $R$.
+For a covariant vector $Z_p$ we need a stronger estimate
+after propagation over a time comparable to $R^2$. Assume
+its rule commutes with translations and reflections of the
+grid and has the stated analytic size and locality under
+changes of both grid and field as in Section~\ref{sec:jets}.
+This comparison will be used even on the fixed torus.
+Use a held background $V$ at scale $R$.
 Let $J$ be the product of held tangent propagators with
 this same argument, allowing a different reflected
 orientation on each subinterval. Then, for some $\nu>0$
@@ -312,7 +373,11 @@ generators differ only by a bounded multiplication of
 size $C h |G|\le C\norm F_\infty$, with $h=a/R$.
 Such time-dependent potentials are allowed in
 \eqref{eq:diffsys} and its adjoint, without differentiating
-them. The input of $J$ is Hölder after removal of $B(V)$.
+them. On agreeing boxes their differences a distance $b$
+inside the margin in $R$ units are $O(e^{-c b/h})$ by
+the inverse series applied to $h G$. Thus the held kernel
+comparison is uniform over the same lists of orientations.
+The input of $J$ is Hölder after removal of $B(V)$.
 For the output probe norm one can use the second half of
 the interval after estimating the supremum on the first half.
 
@@ -330,79 +395,95 @@ Indeed the difference of the transported face densities
 has the first bound by Hölder continuity, and the error in
 the strip products and logarithms is quadratic. In the
 Hölder comparison of strips one uses the common lengths
-and the two end differences as above. The linearisation
-of $Z_p$ annihilates gradients, by gauge covariance and its
-zero value at the identity. Thus changing the origin in
-the linear potential has no effect, up to the arbitrary
-locality error at the cutoff. The quadratic Taylor error
-is $O((1+m)^C\lambda^4)$.
+and the two end differences as above. The quadratic Taylor
+error is $O((1+m)^C\lambda^4)$.
 
-In the periodic bulk the coefficients of this linear
-response to constant curl are periodic with the cell.
-One may define them on the infinite cover by using
-successive cutoffs of a linear potential. More precisely
-take successively larger periodic boxes with the same
-mesh, averaging kernel and local rules. The local estimates
-are independent of these volumes, since the sums of
-exponentials over boxes are bounded on the infinite cover.
-The locality estimate on a Cauchy circle gives a common
-limit for each compactly supported input. The linear
-response differences on successive annuli are bounded by
-a polynomial times a decaying exponential, by Cauchy's
-formula and locality. A gradient with polynomial growth
-is annihilated by the same argument using cutoffs of its
-primitive.
-
-More explicitly, let $H_{ij}=R^2 F_{ij}(V)$ in a bounded
-local frame and write $H(x)$ for the values at faces
-based at $x$. Denote by $D_{p,\beta}$ the bulk response at
-a link of type $\beta$ within a period to the linear
-potential in units $p$, as a map on constant two-forms.
-These maps are uniformly bounded by the annulus estimate.
-Away from a strip of width $C m p$ about any exceptional
-slab we have
+We make the linear response precise on the original torus.
+Use units $p$, let $c_e$ be the midpoint of the output
+edge $e$ and choose a smooth radial cutoff $\chi$ equal
+to one near zero and supported in the ball of radius
+$1/4$. For a constant two-form $H_0$ take the input on
+an edge in direction $j$ with midpoint $s$ to be
 \[
- Z_p(V)_e=\lambda^2 D_{p,\beta(e)}H(x)
-           +O\big((1+m)^C(\lambda^{2+\gamma}+\lambda^4)\big),
-                     \qquad e=(x,y).
+ A^{e}_j(s)=\chi((s-c_e)/m)\,
+          \tfrac12\sum_i(s_i-c_{e,i})(H_0)_{ij},
+ \qquad D_e H_0=\big(\D Z_p(I)[A^e]\big)_e .
 \]
-Here the ordered gauge is based at $x$, so its change is
-the identity at the output. The response commutes with
-constant colour rotations. This permits evaluating the
-formula at neighbouring links in one local frame. The
-bulk substitution uses locality on the cutoff ball,
-including for the Cauchy integral of the linearisation.
+Use the lifted ball and extend by zero. The displacement
+in this derivative is in $p$ units. The cutoff potential
+has background norm at most $C(1+m)^C$ for $|H_0|\le1$,
+by the first and second difference bounds on the cutoff.
+Thus changing the input or grid outside a ball of radius
+$c_1m$ while preserving these bounds costs at most
+$C(1+m)^C e^{-c m}$ in the response. Apply locality to
+the values on a Cauchy circle of radius $c(1+m)^{-C}$.
+Comparing the cutoffs at $m$ and $m/2$ and summing down
+to bounded radius shows that the $D_e$ are uniformly bounded.
 
-Simultaneous inversion preserves a constant two-form
-and reverses each output one-form, with a shift to the
-other end of a reversed link. The flat metric commutes
-with this operation. Differentiating the parallel transport
-in the reversal of a link gives zero here since $Z_p(I)=0$.
-Hence for each direction $i$ and
-constant two-form $H_0$,
+The linearisation annihilates gradients by gauge covariance
+and $Z_p(I)=0$. In the inner ball the ordered affine
+potential and the one displayed above differ by the
+gradient of a quadratic polynomial. Indeed their curls
+agree and each component is independent of its own coordinate,
+so the ordinary polynomial gradient gives the exact
+divided differences. Cut off the primitive outside a
+smaller ball. Its gradient still has polynomially bounded
+background norm and the remaining difference has the
+preceding exponential estimate. Taking $C_0$ sufficiently
+large, in a frame based at $x$ we obtain
+\[
+ Z_p(V)_e=\lambda^2 D_e H(x)+
+        O\big((1+m)^C(\lambda^{2+\gamma}+\lambda^4)\big),
+ \qquad H(x)=R^2 F(V)(x),\quad e=(x,y).
+\]
+Here $H$ uses the faces based at $x$. The change to the
+ordered frame fixes $x$, and $D_e$ commutes with constant
+colour rotations, permitting the comparison in one local frame.
+
+Simultaneous inversion preserves $H_0$. With the midpoint
+cutoffs it carries the input exactly to the corresponding
+input at the image edge, expressed in positive orientation.
+The output changes sign because reversing a link gives
+minus inverse parallel transport and $Z_p(I)=0$.
+On a fully periodic grid the $D_e$ are periodic by translation
+covariance. Inversion about a retained vertex permutes
+the edge types, preserving mass, and commutes with $B_*$.
+Writing $D H_0$ for the array with entries $D_eH_0$ gives
 \[
    \sum_{\substack{e\parallel i\\e\ {\rm in\ one\ period}}}
-       m(e)\,(B_* D_p H_0)_e=0 .
+       m(e)\,(B_* D H_0)_e=0
 \]
-This follows by pairing the terms under the permutation
-of the cell types, which preserves the masses.
+for each direction $i$.
+
+With one exceptional slab the bulk is an ordinary uniform
+grid. For $e$ farther than $C m p$ from the slab reflect
+the entire grid through $c_e$. The positive image edge
+is $e$ itself. Both grids agree near it on a ball of
+radius $c_1m$ in units $p$, including the two input
+fields on the Cauchy circle. Indeed in each uniform
+coordinate the reflection is about a grid site or an
+interval midpoint, and the reflected slab is equally
+distant. The responses are opposite, so
+$2|D_e H_0|\le C(1+m)^C e^{-cm}|H_0|$ by the grid
+comparison. This gives the required gain pointwise
+off the strip, also during the length deformation.
 
 Split $J=J_2 J_1$ at half time and write $J_1=K B(V)$.
 In units $R$ the action of $K$ is a sum against
 $m(e)/R^3$ with a bounded exponentially decreasing kernel.
 In a bounded chart $B(V)-B_*$ costs $O(h)$ times the
-ordinary vector bound. On a period, including the fixed
-stencil of $B_*$, replacing $H(x)$ and the kernel row
-by their respective values at one site costs
+ordinary vector bound. In the periodic case, on a period
+including the fixed stencil of $B_*$, replacing $H(x)$ and
+the kernel row by their respective values at one site costs
 $O(h^\gamma)$ times the corresponding bounds, by the
 curvature and input kernel estimates. Use a separate
 kernel value for each input direction. Changes of frame
 across a period cost $O(h)$. Thus the displayed sum
-cancels the remaining term. Include incomplete periods and
-stencils meeting the exceptional strip in its enlargement
-by $C a$. The kernel mass of this enlargement is at most
-$C m\lambda$, by summing the exponential over two transverse
-coordinates. Using the ordinary vector bound there gives
+cancels the remaining term. In the one-slab case use the
+pointwise gain above and enlarge the exceptional strip by
+$C a$ for the stencils. The kernel mass of this enlargement
+is at most $C m\lambda$ by summing the exponential over
+two transverse coordinates. Using the ordinary vector bound there gives
 \[
  \norm{J_1 Z_p}_\infty\le C(1+m)^C
    \big(\lambda^{2+\gamma}+\lambda^4+
@@ -414,19 +495,22 @@ Balls meeting a periodic seam can always be lifted to the
 cover. When $m p$ is too large for the chart the ratio is
 bounded below and the size estimate suffices, taking
 $R_0$ small compared with the period of the physical torus.
-This proof uses the symmetry only after adding the responses
-of a complete period. A single site in a decorated period
-need not have a vanishing linear response.
+On a decorated grid the cancellation is for a complete
+period. At a single site the response need not vanish.
 
 \subsection{Adding the scales}
 
 We prove~\eqref{eq:massF} by induction in $j$, and for each
-$j$ in decreasing order of $n$. Regard a term produced at a
-radius $p$ as a source until the next use of the operation
-which created it. More explicitly, in passing from $r$ to $R$
-the terms involving two or more old $M$'s have strictly
-smaller input degrees. By Lemma~\ref{lem:ops} their charges
-are bounded at the required degree, since
+$j$ in decreasing order of $n$. At every order we prove
+size, holomorphy and locality together on all the grid
+copies of Section~\ref{sec:jets}. The mesh terms have these
+properties by the inverse series of Section~\ref{sec:meshes}.
+The symmetries hold for the complete tensors by the
+orientation average. Form the source at radius $p$ by
+collecting the non-diagonal terms there. In passing from
+$r$ to $R$ the terms involving two or more old $M$'s have
+strictly smaller input degrees. By Lemma~\ref{lem:ops}
+their charges are bounded at the required degree, since
 \begin{equation}\label{eq:multcharge}
         r^{i-2}\, r^2\, r^{j-2}=r^{i+j-2}.
 \end{equation}
@@ -436,8 +520,51 @@ inner induction. Derivatives on the mark which are new
 also lower the number of connection derivatives. Keep
 the label of a mark differentiation in all its descendants,
 even if the resulting matrix operator admits a simpler
-algebraic expression. The remaining, diagonal term of order $n$ transports all $n+1$
-directions by the linear $J$, in the held argument. No
+algebraic expression.
+
+Here is a bound on the number of operations in this
+induction that can require a smaller analytic radius
+or weaken an exponential rate. Give an input of degree $j$
+and jet order $n$ the integer $2j-n$. If a term uses $b$
+old coefficients with indices $(j_i,n_i)$, then
+\[
+ j=\sum_{i=1}^b j_i,\qquad
+ n\le\sum_{i=1}^b n_i,\qquad
+ 2j-n=\sum_{i=1}^b(2j_i-n_i)+\sum_{i=1}^b n_i-n .
+\]
+Indeed $\Psi$ holds the last jets fixed, and each new
+set of $n_i$ differentiations can add at most $n_i$
+last derivatives. Each input integer is at least one.
+Thus for $b\ge2$ every input integer is strictly smaller
+than the output integer. For $b=1$ the same holds whenever
+a derivative misses the last jet.
+
+More precisely, expand a term back to the mesh and
+suppress stretches with one input of unchanged order.
+The leaves have degree one, so there are $j$ leaves.
+The sum of $b-1$ over the branch points is $j-1$.
+The sum of the losses $\sum_i n_i-n$ over internal vertices
+is the sum of the leaf orders minus the final order,
+at most $j-n$. Every remaining one-input step costs at
+least one such loss. There are therefore at most
+$2j-n-1$ branch points and strict one-input drops
+together.
+This count is independent of $R/a$. It bounds also
+the number of intervening stretches up to a constant
+depending on $j$. A product of $b$ inputs uses $b-1$
+integrated holds $\Psi$ followed by the evaluation $\#$.
+The differentiations have bounded order.
+Consequently the finite losses in Lemma~\ref{lem:ops}
+can be allocated in advance, provided each whole
+unchanged stretch is estimated at once.
+
+For the unchanged order all $n$ derivatives must fall
+on separate first variations of the terminal chart.
+A derivative of the linear tangent slot, of its chart
+transfer or of the root rotation would lower that order.
+The first chart variation at zero is $J$ by
+\eqref{eq:bvar}. The diagonal term therefore transports
+all $n+1$ directions by the linear $J$ in the held argument. No
 derivative acts on the old tensor in this term. Substituting
 successive diagonal terms thus evaluates every preceding
 coefficient on the \emph{same} final field. Averages over
@@ -448,20 +575,37 @@ reason for keeping the coefficient at the held field in
 For clarity, expand just this linear part of the integral
 equation~\eqref{eq:Trec} until a source or the mesh.
 In the resulting repeated integral write $p_0=R$,
-$p_{j+1}=\max(a,p_j e^{-v_j})$ and stop at the first
-$p_j=a$. The integration weights are the probability
-densities $\omega_0(v_j)$. For every such list and every
+$p_{l+1}=\max(a,p_l e^{-v_l})$ and stop at the first
+$p_H=a$. The integration weights are the probability
+densities $\omega_0(v_l)$. Write $S_{p,j,n}$ for the
+sum of the non-diagonal terms at $p$ with these indices,
+already averaged over their own input radius and orientation.
+At the mesh use the seed instead. Write $M_{R,j,n}$ for
+the corresponding jet tensor, summing the one-slot density
+before repartitioning when $n=0$. At a fixed final field
+$V$ the expansion is
+\[
+ M_{R,j,n}(V)=
+ \E\sum_{l=0}^{H}
+       \big(J_{R:p_l}^{\rm held}(V)\big)^{\otimes(n+1)}
+                              S_{p_l,j,n}(V).
+\]
+Here the expectation is only over the radius list and
+the successive choices of orientation. All slots on a
+given interval use the same choice. The product from
+$p_l$ to $R$ runs in increasing heat time on each input and
+is the identity at $l=0$. The formula follows by separating the
+first source from the first diagonal term and substituting
+again in the latter. It uses no estimate for $M_{p,j,n}$
+at an earlier radius $p$. For every such list and every
 $\delta>0$,
 \begin{equation}\label{eq:listsum}
-          \sum_{j:\,p_j>a}(p_j/R)^\delta
+          \sum_{l:\,p_l>a}(p_l/R)^\delta
                             \le (1-D_0^{-\delta})^{-1}.
 \end{equation}
-The mesh occurs once. A source at $p_j$ comprises
-\emph{all} the non-diagonal terms there, already averaged
-over its own earlier argument. This is simply repeated
-substitution in a linear integral equation. It permits
-using the symmetries of a whole source before applying
-a norm, and then~\eqref{eq:listsum} under the integral.
+The mesh occurs once. We use the symmetries of the complete
+source before taking a norm and then apply
+\eqref{eq:listsum} under the integral.
 
 Consider a source produced at $p$ and propagated to
 $R\ge D_0 p$. A unit direction there has height $1/p$
@@ -482,10 +626,13 @@ weight at $R$.
 
 For $n=0$ add the entries before propagation. Intermediate
 partitions of a one-slot density sum to the identity and
-drop out by linearity along this diagonal. The unmarked
-source has height $C p^{j-3}$, is covariant, has the grid
-symmetries by the orientation average, and is local by
-Lemma~\ref{lem:ops}. By~\eqref{eq:vectorpower} its output
+drop out by linearity along this diagonal. Restriction
+to constant mark functions gives the unmarked source,
+independent of the root. It has height $C p^{j-3}$, is
+covariant and has the grid symmetries by the orientation
+average. Its analyticity and locality on all grid copies
+follow from the mesh estimate or Lemma~\ref{lem:ops}
+applied to earlier inductive orders alone. By~\eqref{eq:vectorpower} its output
 probe norm is at most $C R p^{j-3}\lambda^{2+\nu}$.
 The marked source has height $C p^{j-3}$ times its
 exponential to the root. Convolution with the kernel
@@ -512,8 +659,10 @@ off-diagonal term the finitely many variations can thus
 be made on a smaller fixed tube. For a single short initial
 step the mesh expression is analytic on such a tube directly.
 For a term containing several coefficients at one scale
-use smaller radii at higher degree. Across diagonal terms
-there is no differentiation and hence no loss of radius.
+take smaller tubes at higher degree and, within a degree,
+at lower jet order. These losses occur only in the finite
+induction over orders. Across diagonal terms there is no
+differentiation and every source sees the same field.
 Second, the locality bound survives summation. For two
 backgrounds agreeing to distance $d R$ from the output
 box, use the kernel comparison of Lemma~\ref{lem:interval}
@@ -526,8 +675,10 @@ the agreement region, keeping each $L^1$ norm $O(p^2)$
 and gaining $C e^{-c d R/p}$ on the tails. Subtract the
 two propagated products one slot at a time. The kernel
 comparison on the inner part and the size estimate on
-the tails give~\eqref{eq:diag} times $C e^{-c d}$. For
-$n=0$ discard inputs beyond $d R/3$ by the kernel tail
+the tails give~\eqref{eq:diag} times $C e^{-c d}$.
+The exponential weights of the restricted output slots cost
+at most $e^{(n+1)c'd}$, absorbed by taking $c'$ small.
+For $n=0$ discard inputs beyond $d R/3$ by the kernel tail
 and compare the remaining inputs using their locality at
 $p$. For a marked source keep part of the exponential to
 the root in the convolution, retaining $\lambda^3$.
@@ -588,9 +739,20 @@ another pullback.
 
 Take $R_0$ small after $D_0$ so that the sum of the two bounds
 is at most $C' D^{-2}N_R(f)$, where $C'$ is independent of
-$D_0$. The terminated list in~\eqref{eq:Trec} after summing
-the whole volume costs $C_{D_0}r^{K-5}N_R(f)$ by
-\eqref{eq:multcharge}. The old error on
+$D_0$. Indeed on the long steps
+$D\le D_0^2$, so we may require $C_{D_0}R_0\le D_0^{-4}$
+in the second bound of~\eqref{eq:Gammabound}.
+The first term at termination in each branch of
+\eqref{eq:Trec} has degree $d$ with $K\le d\le 2K-2$.
+Indeed its parent has degree at most $K-1$ and the last
+operator adds at most $K-1$. The last jets consequently
+use at most $2K-2$ derivatives. For each such term
+\eqref{eq:multcharge} gives charge $C_{D_0,K}r^{d-2}$ per
+box and summing the boxes costs $O(r^{-3})$. The number of
+substitution patterns on one interval depends only on $K$.
+The half-radius inclusion supplies the spare derivatives,
+including those of order at least $K$. Thus
+the total is at most $C_{D_0,K}r^{K-5}N_R(f)$. The old error on
 $\widehat\Gamma f$ thus has induction factor
 $C' D^{-2}D^{-(K-5)}$ in the asserted bound. This proves
 the second inequality of~\eqref{eq:steinbounds}. It is
@@ -610,6 +772,14 @@ Now $T_R^0=T_r^0\Gamma$ exactly, so
 \]
 The induction factor for~\eqref{eq:Tbound} is $C'/D$
 and the new term costs at most $C_{D_0} r^{-1}N_R(f)$.
+For clarity, take $D_0$ so large that both induction
+factors are at most $1/2$ on the long steps. On the other
+steps the two propagated remainders vanish at the mesh.
+After division by the target bounds the new terms are
+bounded by a constant depending on $D_0,K$, since
+$D\le D_0^2$. The average has mass one. Induction on
+the maximal remaining length of a radius list now bounds
+both normalised remainders by twice this constant.
 This completes the proof of Theorem~\ref{th:stein}.
 
 \subsection{A finite order version}\label{sec:finiteorder}
@@ -674,14 +844,44 @@ by subtracting the constant term and using the size
 $C D^{-2}\tau$ of the terminal chart displacement.
 The value itself is unchanged along the pullback.
 
+One can keep the same delay kernel for all finite orders.
+Fix a largest order $m_*<K$ and use a common jet weight
+$0<\delta\le\min(1,\tau)$ for orders up to $m_*$. This
+does not change the analytic balls. In the $n$th jet of
+$\Gamma f$ the only term involving $f^{(n)}$ is
+\[
+ f^{(n)}(V[R],q;JY_0;JY_1,\ldots,JY_n),\qquad J=J_{R:r}.
+\]
+Each derivative must reach the terminal chart displacement
+once. A derivative on the mark, a half transport or the
+linear slot leaves fewer than $n$ connection derivatives.
+On $D_0\le D\le D_0^2$ the displayed term has operator
+norm at most $(C D^{-2})^{n+1}\norm{f^{(n)}}_{R,\mathrm{op}}$
+with $C$ independent of $m_*,D_0$. After multiplication
+by $\delta^n$ the remaining terms together cost at most
+$C_{D_0,m_*}\delta |f|_{R,n,\delta}$ by the one-interval
+chain rule, since each uses a jet of order $p<n$ and gains
+$\delta^{n-p}$. Choose $D_0$ with $2C/D_0<1/2$, and then
+$\delta$ so that $C_{D_0,m_*}\delta\le C D_0^{-4}$.
+Thus the first jet estimate holds with $2C$ in place
+of $C_m$. The positive-degree estimate with weight $\delta$
+has a constant allowed to depend on $D_0,m_*,\delta$.
+
 Now extract coefficients in~\eqref{eq:Trec} and induct
-in $i$, starting with the direct bound for $T_R^0$.
-The order $i$ coefficient uses only jets through order $i$.
-For $i>0$ the term with $\ell=0$ has induction factor
-$C_i D^{-i}$ relative to $R^{i-2}|f|_{R,i,\tau}$.
-Choose $D_0$ large for the finite list of orders.
-For $\ell\ge1$ the lower-degree estimate gives a bound
-$C_{D_0,i} r^{i-\ell-2} r^\ell |f|_{R,i,\tau}$.
+in $i\le m_*$, starting with the direct bound for $T_R^0$.
+At degree $i>0$ the earlier coefficient of degree $i-\ell$
+uses at most $i-\ell$ derivatives of the pullback of degree
+$\ell$, hence at most $i$ terminal derivatives. For $\ell=0$
+the induction factor relative to $R^{i-2}|f|_{R,i,\delta}$
+is $2C D^{-i}$ on a long step. On a short step this term
+vanishes since $T_a^{[i]}=0$. For $\ell\ge1$ the
+lower-degree bound costs at most
+$C_{D_0,m_*,\delta} r^{i-\ell-2}r^\ell |f|_{R,i,\delta}$.
+After division by $R^{i-2}$ the scale factor is
+$D^{2-i}$, bounded even at $i=1$ since $D\le D_0^2$.
+Thus the lower degrees give a bounded source, and the
+same induction on the list length applies. The two
+fixed jet weights give equivalent norms.
 This proves that in~\eqref{eq:finiteT} the norm $N_R(f)$
 can be replaced by the corresponding fixed jet norm. Cauchy's formula bounds that norm by
 $C_i N_R(f)$ for analytic tests. The same fixed jet

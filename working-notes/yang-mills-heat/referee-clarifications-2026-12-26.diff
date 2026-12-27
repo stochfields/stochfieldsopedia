@@ -1,0 +1,254 @@
+--- a/working-notes/yang-mills-heat/bounds.tex
++++ b/working-notes/yang-mills-heat/bounds.tex
+@@ -51,8 +51,9 @@
+ in $N_r$ sufficiently small. The displacement in the
+ moving chart~\eqref{eq:bvar} for a perturbation in that
+ ball must lie in the ball of radius $\tau/2$ at $R$.
+-This last condition is
+-verified below for the ratios used for iteration.
++This inclusion is proved below when $R/r\ge D_0$.
++For $R/r<D_0$ we have $r=a$ and use a smaller input
++radius $\tau_a$ in $N_a$, keeping $\tau$ at the output.
+ \end{enumerate}
+ \end{lemma}
+
+@@ -286,7 +287,13 @@
+
+ For a vector $Z_p$ with the symmetries of the grid we need
+ a stronger estimate after propagation over a time comparable
+-to $R^2$. Use a held background $V$ at scale $R$.
++to $R^2$. Here we use locality under changes of the grid.
++The rule defining the vector must commute with translations
++and reflections of the grid and admit the same size and
++locality estimates on arbitrarily large periodic extensions
++of the bulk. In comparing these grids we keep $a$, the radii
++and the averaging law fixed. Use a held background $V$ at
++scale $R$.
+ Let $J$ be the product of held tangent propagators with
+ this same argument, allowing a different reflected
+ orientation on each subinterval. Then, for some $\nu>0$
+@@ -421,7 +428,15 @@
+ \subsection{Adding the scales}
+
+ We prove~\eqref{eq:massF} by induction in $j$, and for each
+-$j$ in decreasing order of $n$. Regard a term produced at a
++$j$ in decreasing order of $n$. We include the periodic
++extensions of the bulk throughout this induction. The mesh
++rule uses local stencils and the uniformly convergent inverse
++series. Each source then uses only lower inductive orders and
++the operations of Lemma~\ref{lem:ops}. Their local constants
++are uniform on these extensions, since the sums of exponentially
++weighted box masses are uniformly bounded. We apply the
++symmetry argument to a complete source before estimating the
++current diagonal. Regard a term produced at a
+ radius $p$ as a source until the next use of the operation
+ which created it. More explicitly, in passing from $r$ to $R$
+ the terms involving two or more old $M$'s have strictly
+--- a/working-notes/yang-mills-heat/comparison.tex
++++ b/working-notes/yang-mills-heat/comparison.tex
+@@ -58,7 +58,8 @@
+ directions whose potential and curl have Hölder exponent
+ at least $\gamma/2$ in these units. For the first derivative
+ on such a direction the bound gains a factor $b$ if the
+-scaled curvature norm of the background is at most $b\le1$.
++full scaled $C^\gamma$ norm of the curvature, including its
++supremum, is at most $b\le1$.
+ For the undifferentiated scalar the gain is $b^2$.
+ These last two gains refer to the curvature at the
+ argument where the scalar or its derivative is evaluated.
+@@ -115,7 +116,7 @@
+ held and varied histories in a fixed finite number of
+ operations of Section~\ref{sec:freeze}, including derivatives
+ of the propagated expression. For a true segment with
+-scaled curvature norm at most $b$ at its left end, the
++full scaled $C^\gamma$ curvature norm at most $b$ at its left end, the
+ undifferentiated estimate gains a factor $b$.
+ \end{lemma}
+
+@@ -805,6 +806,9 @@
+ after a time translation, on a preceding interval of length
+ $c R_-^2$. The support bounds give the needed smallness up
+ to $b_0$, and $R_-\ll b_0^4$ supplies it thereafter.
++At a smaller scale $l\le R_-$ the full scaled $C^\gamma$
++norm of curvature is at most $C(l/R_-)^2$ by restriction
++and rescaling. The corresponding force bound is $C(l/R_-)^3$.
+ For $l=\sqrt{t-v+a^2}\le R_-$,
+ Lemma~\ref{lem:lag} gives the bound
+ $C l^{-3}(l/R_-)^2(a/l)^{2\omega}$ for the first term
+--- a/working-notes/yang-mills-heat/exit.tex
++++ b/working-notes/yang-mills-heat/exit.tex
+@@ -256,9 +256,15 @@
+    \lim_{\delta\downarrow0}\limsup
+         \left|\partial_\lambda H+Q_A(b^0)\right|=0 .
+ \]
+-For each fixed $\delta$ the inner bound holds for every
+-sequence of evaluation parameters tending to zero. Choose
+-$\delta$ small enough to make this bound less than $c_5$.
++More explicitly, on the enlarged support of $b^0$,
++the error in replacing $C_V b$ by $\de_A b^0$ is bounded
++by $C_\delta\norm{C_V b-\de_A b^0}_\infty=o(1)$ at fixed
++$\delta$. After summation by parts the cost of replacing $Y$
++is at most $C\norm{Y-b^0}_\infty$ there, with $C$ independent
++of $\delta$. By the integral estimate and the flat kernel
++bound, the upper limit of this cost is at most $C'\delta$
++for every sequence of evaluation parameters tending to zero.
++Choose $\delta$ small enough to make this bound less than $c_5$.
+ If there were no interval of fixed positive length with
+ $\partial_\lambda H\ge c_5$ for all sufficiently late
+ members, we could choose failure parameters tending to
+--- a/working-notes/yang-mills-heat/intrinsic.tex
++++ b/working-notes/yang-mills-heat/intrinsic.tex
+@@ -132,8 +132,10 @@
+ The first line uses only the ordinary Wilson integral,
+ with the deterministic Haar integration internal to
+ \eqref{eq:orbitobservation}. The second limit is taken in
+-$L^1$ of Wiener measure. Choose measurable versions,
+-taking the value one on exceptional sets.
++$L^1$ of Wiener measure. For simultaneous horizons use
++the continuous martingale version constructed in
++Section~\ref{sec:limit}. For a single fixed horizon in isolation
++the exceptional set may be assigned the value one.
+
+ \begin{theorem}[Intrinsic forward--backward system]\label{th:orbit}
+ Both limits in~\eqref{eq:orbitboundary} exist, the first
+--- a/working-notes/yang-mills-heat/linear.tex
++++ b/working-notes/yang-mills-heat/linear.tex
+@@ -157,7 +157,7 @@
+ by $C l^\gamma$. For the Hölder estimate at distances below
+ $l$ use the difference in Lemma~\ref{lem:kernel}, and above
+ $l$ use the original data. These arguments also prove the
+-following locality statement. On intervals $0\le t\le R^2$,
++following locality statement. For $a\le R\le L$ and $0\le t\le R^2$,
+ one may put weights $\exp(c\,\dist(x,x_0)/R)$ or their
+ reciprocals on the norms, decreasing $c$ once. A source
+ supported at distance $D$ therefore has an extra
+--- a/working-notes/yang-mills-heat/opening.tex
++++ b/working-notes/yang-mills-heat/opening.tex
+@@ -14,8 +14,8 @@
+ parts in continuous heat time on the original links.
+ Instability excludes concentration at stationary fields.
+ A cancellation in the variation of a colour bracket gives
+-a distributional initial connection which determines the
+-heat orbit. We also obtain a local Gaussian limit.
++a distributional initial connection on the torus which
++determines the heat orbit. We also obtain a local Gaussian limit.
+ \end{abstract}
+
+ \tableofcontents
+@@ -105,16 +105,18 @@
+ on compact positive-time intervals in the orbit topology.
+ The connection has a temporal trace at zero in
+ $\mathcal C^{-1/2-\delta}_{\rm loc}$ for every
+-$0<\delta<1/2$. This distributional connection determines
+-the trajectory up to smooth gauge. The marked filter
++$0<\delta<1/2$. This distributional connection on the torus determines
++the trajectory up to smooth gauge in the class of
++Theorem~\ref{th:restart}. On the cover the data include
++the smooth period transitions. The marked filter
+ \eqref{eq:coupled} gives the same orbit law and also
+ gives convergence in the fixed frames of
+ Section~\ref{sec:record}.
+
+ The limiting law obeys~\eqref{eq:continuumW} and the
+ sharp local bounds~\eqref{eq:freemom}. On shrinking heat
+-balls the rescaled fields have the conditional Gaussian
+-limit~\eqref{eq:freeprofile}. The action and the force
++balls the rescaled fields in the marked frame have the
++conditional Gaussian limit~\eqref{eq:freeprofile}. The action and the force
+ energy have the asymptotics~\eqref{eq:energylimit}.
+ \end{theorem}
+
+--- a/working-notes/yang-mills-heat/parabolic.tex
++++ b/working-notes/yang-mills-heat/parabolic.tex
+@@ -354,7 +354,11 @@
+                        {(\sigma+h^2)^{1+\gamma/2}}\le C .
+ \]
+ This proves the assertion for the two-form, and for $z$ in
+-supremum. The same proof works when the time increments of
++supremum. For $b$ itself, the initial heat term preserves the
++Hölder bound. The two mild sources cost at most a constant
++times the running supremum times
++$\int_0^t(l_v^{-1-\gamma}+l_v^{-\gamma})\dd v\le C$.
++The same proof works when the time increments of
+ the background in the link potential norm are bounded by
+ \[
+   C|t-w|^{\gamma/2},\qquad
+--- a/working-notes/yang-mills-heat/paths.tex
++++ b/working-notes/yang-mills-heat/paths.tex
+@@ -479,7 +479,13 @@
+ surely on each integer interval. Exceptional sets through
+ any finite time are contained in null events of that
+ interval, by the uniform Cauchy criterion on rational
+-times. We always use the local completions. No assumption
++times. Whenever the equations are imposed simultaneously
++at all horizons, use the terminal values of this single
++continuous martingale version. The projection formula
++specifies its value in $L^1(\W)$ at each fixed time.
++The choices of representatives at a countable list of
++horizons, in particular the positive integers, are immaterial.
++We always use the local completions. No assumption
+ about equivalence with Wiener measure on an infinite
+ interval will be made. We use $D,d$ for the marked and
+ $\bar D,\bar d$ for the unmarked densities below.
+--- a/working-notes/yang-mills-heat/responses.tex
++++ b/working-notes/yang-mills-heat/responses.tex
+@@ -38,9 +38,12 @@
+              \ip{\Ad(Q_x)\lambda_i(s,x)}{G_e(V(s))}\dd s .
+ \end{equation}
+ Here $Q$ uses the connection at $s_0$ and the same ordered
+-coordinate runs on every grid. On an ordinary rectangular
+-grid the cell embedding gives the same formula with cell
+-averages of the test. The expected error of replacing them
++coordinate runs on every grid. At an ordinary end with
++constant spacing in each direction, the cell embedding gives the same formula with
++cell averages of the test. On a nonuniform intermediate grid,
++the transverse quadrature uses dual lengths, which can differ
++from the widths of the lower-corner cells. At the ordinary
++ends the expected error of replacing cell averages
+ by point values is $O(a)$ by~\eqref{eq:W}. We keep the label
+ of the base vertex fixed at the origin. Lengths vary only
+ in the last deformation of Section~\ref{sec:meshes}, and
+--- a/working-notes/yang-mills-heat/restart.tex
++++ b/working-notes/yang-mills-heat/restart.tex
+@@ -35,7 +35,41 @@
+ the gauges in supremum norm. The constants may
+ depend on the trajectory and the chosen smooth frame.
+ \end{theorem}
++
++\paragraph{Why the period data matter}
++The lifted potential alone can lose information even under
++the Wilson law. Put $z=e^{2\pi i/N}I$ and take
++$u\in(\Z/N\Z)^3$. On the grid cover transform the links by
++$c(x)^{-1}V_{xy}c(y)$, where
++$c(x)=z^{\sum_i u_i\lfloor x_i/L\rfloor}$. This multiplies
++period seam links by central elements, preserves the
++action and Haar measure and commutes with the heat flow.
++The ordered frame becomes $c(x)^{-1}Q_x$. Thus all
++lifted framed links remain the same, whereas $T_k$
++becomes $z^{-u\cdot k}T_k$. This symmetry passes to
++the limiting law of the positive-time fields and
++transitions, and the lifted trace stays unchanged.
++
++Write $T_i=T_{e_i}(o)$ and let $H$ be the subgroup of
++twists fixing a given unmarked orbit. For $u\in H$ there
++is a simultaneous conjugation sending $T_i$ to
++$z^{-u_i}T_i$ for each $i$. The ordered products
++$T_1^{a_1}T_2^{a_2}T_3^{a_3}$, $0\le a_i<N$, transform
++by the characters $u\mapsto\exp(-2\pi i u\cdot a/N)$.
++There are $|H|$ distinct restrictions of these characters
++to $H$. Indeed the corresponding rows indexed by $H$ of
++the full Fourier matrix are orthogonal, so the columns
++have rank $|H|$, and distinct restricted characters are
++orthogonal on $H$. Choose one product for each restriction.
++These nonzero matrices are pairwise orthogonal in the
++complex Hilbert--Schmidt inner product by conjugation
++invariance. Hence $|H|\le N^2$. Any measurable prediction
++of the unmarked orbit from the bare lift has the same
++value under all $N^3$ twists and can succeed for at most
++$|H|$ of them. Averaging over the twists and then over
++the invariant law gives a success probability at most
++$1/N$. The transitions below retain the period data.
+
+ \subsection{Periodic representatives and heat norms}
+
+ By Lemma~\ref{lem:trajectories} the smooth transitions

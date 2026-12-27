@@ -38,9 +38,12 @@ During the deformation use the scalar
              \ip{\Ad(Q_x)\lambda_i(s,x)}{G_e(V(s))}\dd s .
 \end{equation}
 Here $Q$ uses the connection at $s_0$ and the same ordered
-coordinate runs on every grid. On an ordinary rectangular
-grid the cell embedding gives the same formula with cell
-averages of the test. The expected error of replacing them
+coordinate runs on every grid. At an ordinary end with
+constant spacing in each direction, the cell embedding gives the same formula with
+cell averages of the test. On a nonuniform intermediate grid,
+the transverse quadrature uses dual lengths, which can differ
+from the widths of the lower-corner cells. At the ordinary
+ends the expected error of replacing cell averages
 by point values is $O(a)$ by~\eqref{eq:W}. We keep the label
 of the base vertex fixed at the origin. Lengths vary only
 in the last deformation of Section~\ref{sec:meshes}, and
