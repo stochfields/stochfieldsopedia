@@ -325,3 +325,19 @@ renormalized insertion in Proposition 10.5 does not by itself establish
 the quantitative hypothesis of the Dyson–Schwinger uniqueness account.
 da6d15dc275294238073ffd16b50d1eb03063520ba50d04cf84da12f415d2525  fractional-phi4-full-space.tm
 fe6543b85f83c9a45ba08c977465afb22e4670e2ba24f9ae6836779326ee3813  fractional-phi4-full-space.pdf
+
+1 January 2027 · Proposed literature update
+
+Added a literature review and cited the following new entries in the main
+text where the material is used.
+
+A26, D25, DGR26, EW24, GH21, PW26.
+
+Compared the theorem, definition, lemma and proof blocks with 5a083af. Their
+contents are unchanged after normalising whitespace. The scope of the
+earlier mathematical review is unchanged.
+
+SHA256
+eb0753dbe4b2ff9004baf865337f18ab8fdb68d467e301df2fe7cf69dd986e0b  fractional-phi4-full-space.tm
+138480d754edcadf63e8b18e04b1c0df229a9246ee4996e3998659a113883966  fractional-phi4-full-space.pdf
+ea0828b6d2519a1107930cb0712afba1f3fd75bd1fe3470849fdc065f860c719  html/fractional-phi4-full-space.html

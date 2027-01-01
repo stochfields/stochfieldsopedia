@@ -1,4 +1,4 @@
-<TeXmacs|2.1.4>
+<TeXmacs|2.1.5>
 
 <style|<tuple|article|number-long-article|british|preview-ref|stochfieldsopedia>>
 
@@ -233,9 +233,13 @@
     criterion on the plane law alone> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-50><vspace|0.2fn>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-51><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-51><vspace|0.2fn>
+    <no-break><pageref|auto-52><vspace|0.2fn>
   </table-of-contents>
 
   <new-page>
@@ -1278,7 +1282,13 @@
 
   The estimate of Corollary<nbsp><reference|cor:lip> is in surface
   <math|L<rsup|2>>. The trace of the free field has divergent point variance.
-  The next argument explains why the estimate is nevertheless useful.
+  The next argument explains why the estimate is nevertheless useful. A
+  further reason to control boundary modes directly is the nonequivalence
+  result of Albeverio and Liang<nbsp><cite|AL08> for the time-zero field with
+  a spatial cutoff. For the infinite plane, Lemma<nbsp>10.7 of the
+  draft<nbsp><cite|MPE26> supplies a test whose characteristic functions
+  differ under the interacting and free laws. The argument there uses
+  clustering to distinguish the laws by spatial averages.
 
   <paragraph|Comparing the surface spaces> Let <math|T<rsub|h>
   a<around|(|z|)>=a<around|(|\<pi\> z|)>> and call <math|v<rsub|h>>
@@ -2563,8 +2573,10 @@
 
   We now start with three continuum systems. None of the hypotheses below
   involves a sequence of cut graphs. The point is to recognise the nonlinear
-  bulk equation from these data. Indeed, for every signal with the requisite
-  moments, its observation has a Brownian innovation and the process
+  bulk equation from these data. For a two-dimensional gluing argument based
+  on disintegration of the field law, see Lin<nbsp><cite|Lin24>,
+  Section<nbsp>6. Indeed, for every signal with the requisite moments, its
+  observation has a Brownian innovation and the process
   <math|<around|(|K+t|)>\<psi\><rsub|t>-P<rsub|t>> is a martingale in test
   pairings. Even the free field has these properties. The choice of
   interaction enters through the behaviour at large precision.
@@ -6091,11 +6103,13 @@
 
   <section|A graph in full space><label|sec:graphmarkov>
 
-  Here we treat another geometry, including the separating plane. The new
-  issue is whether the part of a closing surface going to infinity could
-  retain information. We will control its influence on an interior
-  observable, using a rotation of two independent innovations to handle the
-  singular part of the trace. In this part the coupling is small.
+  Here we treat another geometry, including the separating plane. In the
+  plane case, compare the prediction estimate in Proposition<nbsp>1.2 of the
+  draft<nbsp><cite|MPF26>. The new issue is whether the part of a closing
+  surface going to infinity could retain information. We will control its
+  influence on an interior observable, using a rotation of two independent
+  innovations to handle the singular part of the trace. In this part the
+  coupling is small.
 
   <\theorem>
     <dueto|Noncompact graphs><label|thm:graphmarkov> Let
@@ -7891,9 +7905,39 @@
   equation involving just the instantaneous surface force, without computing
   that evolution, remains open here.
 
+  <section*|Literature review><label|literature-review>
+
+  A gluing formula must specify which measure to integrate against on the
+  cut. Lin<nbsp><cite|Lin24> uses conditional probabilities and locality of
+  the polynomial interaction to compose amplitudes on two-dimensional
+  surfaces. In three dimensions Albeverio and Liang<nbsp><cite|AL08> proved
+  that even at small coupling, with interaction confined to a bounded region,
+  the law at time zero need not be equivalent to the free one. Barashkov and
+  Gunaratnam<nbsp><cite|BG> construct an interacting boundary measure and use
+  it to glue cylinders and derive conditional independence. In the
+  high-temperature regime the MathePhysics draft<nbsp><cite|MPE26> proposes
+  mutual singularity of the two infinite-plane laws. Its
+  companion<nbsp><cite|MPF26> asks what is lost by omitting a strip of width
+  <math|d> around a circle in that plane. For a Euclidean-invariant lattice
+  limit with uniformly bounded susceptibility and the reconstruction axioms,
+  the proposed prediction error for smooth positive-time cylinders is of
+  order <math|d> in the physical Hilbert space. Letting <math|d> decrease to
+  zero would give conditional independence across the plane.
+
+  For the unaveraged periodic limits of<nbsp><cite|F> the question here is
+  how to recover the bulk dynamics after sampling the two sides. The sum of
+  the initial Dirichlet responses supplies the force on the surface.
+  Projecting onto the observations of the assembled field then recovers the
+  bulk equation. The compact-interface assertion holds at arbitrary positive
+  coupling. The extension to noncompact graphs and uniqueness of the
+  compatible triple require the additional small-coupling hypotheses. The
+  <hlink|domain Markov account|phi4-domain-markov.tm#thm:main> treats the
+  trace and the conditional laws directly through the quantitative field
+  equation.
+
   <section*|References>
 
-  <\bib-list|99>
+  <\bib-list|Lin24>
     <bibitem*|BD><label|bib-BD>R. Bauerschmidt and B. Dagallier,
     <hlink|Log-Sobolev inequality for the <math|\<varphi\><rsub|2><rsup|4>>
     and <math|\<varphi\><rsub|3><rsup|4>>
@@ -7921,6 +7965,28 @@
     <bibitem*|U><label|bib-U><hlink|Uniqueness of the massive fractional
     quartic field at large mass|fractional-phi4-uniqueness.tm>,
     Stochfieldsopedia, 10 November 2026.
+
+    <bibitem*|Lin24><label|bib-Lin24> J. Lin, <em|The Bayes principle and
+    Segal axioms for <math|P<around|(|\<phi\>|)><rsub|2>>, with application
+    to periodic covers>, <hlink|arXiv:2403.12804|https://arxiv.org/abs/2403.12804>
+    (2024).
+
+    <bibitem*|AL08><label|bib-AL08> S. Albeverio and S. Liang, <hlink|<em|A
+    remark on the nonequivalence of the time-zero
+    <math|\<phi\><rsub|3><rsup|4>>-measure with the free field
+    measure>|https://www.math-mprf.org/journal/articles/id1148/>, Markov
+    Processes and Related Fields 14 (2008), 159\U164.
+
+    <bibitem*|MPE26><label|bib-MPE26> MathePhysics, <hlink|<em|Unitary
+    equivalence and essential self-adjointness for
+    <math|\<Phi\><rsub|3><rsup|4>> in finite and infinite
+    volume>|https://github.com/MathePhysics/General-QFT-Results-Slop/blob/4b304d7e08661b89a0a4a61ee5fe2c03ec4c8117/Phi4_3/Equivalence/Phi43_Equivalence.tex#L2803-L2814>,
+    AI-generated draft, Section<nbsp>10 (2026).
+
+    <bibitem*|MPF26><label|bib-MPF26> MathePhysics, <hlink|<em|Type
+    <math|<math-up|III><rsub|1>> double-cone algebras in the
+    <math|\<Phi\><rsub|3><rsup|4>> model>|https://github.com/MathePhysics/General-QFT-Results-Slop/blob/4b304d7e08661b89a0a4a61ee5fe2c03ec4c8117/Phi4_3/Factoriality/Phi43_Factoriality.tex#L104-L122>,
+    AI-generated draft, Proposition<nbsp>1.2 (2026).
   </bib-list>
 </body>
 
@@ -7945,324 +8011,330 @@
     <associate|auto-1|<tuple|I|2>>
     <associate|auto-10|<tuple|III|11>>
     <associate|auto-11|<tuple|8|11>>
-    <associate|auto-12|<tuple|9|13>>
-    <associate|auto-13|<tuple|10|14>>
+    <associate|auto-12|<tuple|9|12>>
+    <associate|auto-13|<tuple|10|13>>
     <associate|auto-14|<tuple|11|15>>
-    <associate|auto-15|<tuple|IV|16>>
-    <associate|auto-16|<tuple|12|16>>
-    <associate|auto-17|<tuple|13|17>>
-    <associate|auto-18|<tuple|14|20>>
-    <associate|auto-19|<tuple|15|23>>
+    <associate|auto-15|<tuple|IV|15>>
+    <associate|auto-16|<tuple|12|15>>
+    <associate|auto-17|<tuple|13|16>>
+    <associate|auto-18|<tuple|14|19>>
+    <associate|auto-19|<tuple|15|22>>
     <associate|auto-2|<tuple|1|2>>
     <associate|auto-20|<tuple|16|24>>
     <associate|auto-21|<tuple|17|25>>
-    <associate|auto-22|<tuple|18|26>>
-    <associate|auto-23|<tuple|V|28>>
-    <associate|auto-24|<tuple|19|28>>
-    <associate|auto-25|<tuple|20|32>>
-    <associate|auto-26|<tuple|21|35>>
-    <associate|auto-27|<tuple|22|37>>
-    <associate|auto-28|<tuple|VI|39>>
-    <associate|auto-29|<tuple|23|39>>
+    <associate|auto-22|<tuple|18|25>>
+    <associate|auto-23|<tuple|V|27>>
+    <associate|auto-24|<tuple|19|27>>
+    <associate|auto-25|<tuple|20|31>>
+    <associate|auto-26|<tuple|21|34>>
+    <associate|auto-27|<tuple|22|36>>
+    <associate|auto-28|<tuple|VI|38>>
+    <associate|auto-29|<tuple|23|38>>
     <associate|auto-3|<tuple|2|3>>
-    <associate|auto-30|<tuple|24|41>>
+    <associate|auto-30|<tuple|24|40>>
     <associate|auto-31|<tuple|25|42>>
-    <associate|auto-32|<tuple|26|45>>
-    <associate|auto-33|<tuple|27|47>>
-    <associate|auto-34|<tuple|28|50>>
-    <associate|auto-35|<tuple|VII|52>>
-    <associate|auto-36|<tuple|29|52>>
-    <associate|auto-37|<tuple|30|53>>
-    <associate|auto-38|<tuple|31|56>>
-    <associate|auto-39|<tuple|32|60>>
+    <associate|auto-32|<tuple|26|44>>
+    <associate|auto-33|<tuple|27|46>>
+    <associate|auto-34|<tuple|28|49>>
+    <associate|auto-35|<tuple|VII|51>>
+    <associate|auto-36|<tuple|29|51>>
+    <associate|auto-37|<tuple|30|52>>
+    <associate|auto-38|<tuple|31|55>>
+    <associate|auto-39|<tuple|32|59>>
     <associate|auto-4|<tuple|3|4>>
-    <associate|auto-40|<tuple|33|63>>
-    <associate|auto-41|<tuple|VIII|65>>
-    <associate|auto-42|<tuple|34|65>>
-    <associate|auto-43|<tuple|35|66>>
-    <associate|auto-44|<tuple|36|68>>
-    <associate|auto-45|<tuple|37|71>>
-    <associate|auto-46|<tuple|IX|76>>
-    <associate|auto-47|<tuple|38|76>>
-    <associate|auto-48|<tuple|39|76>>
-    <associate|auto-49|<tuple|40|79>>
+    <associate|auto-40|<tuple|33|62>>
+    <associate|auto-41|<tuple|VIII|64>>
+    <associate|auto-42|<tuple|34|64>>
+    <associate|auto-43|<tuple|35|65>>
+    <associate|auto-44|<tuple|36|67>>
+    <associate|auto-45|<tuple|37|70>>
+    <associate|auto-46|<tuple|IX|75>>
+    <associate|auto-47|<tuple|38|75>>
+    <associate|auto-48|<tuple|39|75>>
+    <associate|auto-49|<tuple|40|78>>
     <associate|auto-5|<tuple|4|5>>
-    <associate|auto-50|<tuple|41|81>>
-    <associate|auto-51|<tuple|41.2|85>>
+    <associate|auto-50|<tuple|41|80>>
+    <associate|auto-51|<tuple|41.2|84>>
+    <associate|auto-52|<tuple|41.2|84>>
     <associate|auto-6|<tuple|II|7>>
     <associate|auto-7|<tuple|5|7>>
     <associate|auto-8|<tuple|6|8>>
     <associate|auto-9|<tuple|7|9>>
-    <associate|bib-BD|<tuple|BD|85>>
-    <associate|bib-BFS|<tuple|BFS|85>>
-    <associate|bib-BG|<tuple|BG|85>>
-    <associate|bib-DSS|<tuple|DSS|85>>
-    <associate|bib-F|<tuple|F|85>>
-    <associate|bib-U|<tuple|U|85>>
-    <associate|cor:germ|<tuple|18.1|26>>
+    <associate|bib-AL08|<tuple|AL08|85>>
+    <associate|bib-BD|<tuple|BD|84>>
+    <associate|bib-BFS|<tuple|BFS|84>>
+    <associate|bib-BG|<tuple|BG|84>>
+    <associate|bib-DSS|<tuple|DSS|84>>
+    <associate|bib-F|<tuple|F|84>>
+    <associate|bib-Lin24|<tuple|Lin24|84>>
+    <associate|bib-MPE26|<tuple|MPE26|85>>
+    <associate|bib-MPF26|<tuple|MPF26|85>>
+    <associate|bib-U|<tuple|U|84>>
+    <associate|cor:germ|<tuple|18.1|25>>
     <associate|cor:lip|<tuple|7.2|10>>
-    <associate|cor:many|<tuple|33.1|63>>
-    <associate|cor:planerp|<tuple|38.1|76>>
-    <associate|cor:stationary|<tuple|28.1|50>>
+    <associate|cor:many|<tuple|33.1|62>>
+    <associate|cor:planerp|<tuple|38.1|75>>
+    <associate|cor:stationary|<tuple|28.1|49>>
     <associate|cor:three|<tuple|17.1|25>>
-    <associate|cor:twocuts|<tuple|28.2|51>>
+    <associate|cor:twocuts|<tuple|28.2|50>>
     <associate|def:intrinsic|<tuple|19.1|30>>
-    <associate|def:separate|<tuple|29.1|53>>
+    <associate|def:separate|<tuple|29.1|52>>
     <associate|def:weak|<tuple|12.1|16>>
-    <associate|eq:Ctest|<tuple|27.5|49>>
-    <associate|eq:Dcomp|<tuple|23.3|39>>
-    <associate|eq:approx|<tuple|10.2|15>>
-    <associate|eq:apred|<tuple|32.5|61>>
-    <associate|eq:asymptotic|<tuple|39.7|78>>
-    <associate|eq:avg|<tuple|40.2|80>>
-    <associate|eq:backtest|<tuple|27.4|48>>
-    <associate|eq:ball|<tuple|20.5|33>>
+    <associate|eq:Ctest|<tuple|27.5|48>>
+    <associate|eq:Dcomp|<tuple|23.3|38>>
+    <associate|eq:approx|<tuple|10.2|14>>
+    <associate|eq:apred|<tuple|32.5|60>>
+    <associate|eq:asymptotic|<tuple|39.7|77>>
+    <associate|eq:avg|<tuple|40.2|79>>
+    <associate|eq:backtest|<tuple|27.4|47>>
+    <associate|eq:ball|<tuple|20.5|32>>
     <associate|eq:barrier|<tuple|7.1|9>>
-    <associate|eq:barrierpoisson|<tuple|31.3|58>>
-    <associate|eq:betterinc|<tuple|32.1|60>>
-    <associate|eq:betterrow|<tuple|32.2|60>>
-    <associate|eq:boot|<tuple|26.2|46>>
-    <associate|eq:bulk|<tuple|8.4|12>>
-    <associate|eq:bulkmoment|<tuple|41.2|82>>
-    <associate|eq:coarse|<tuple|25.2|43>>
-    <associate|eq:column|<tuple|32.4|61>>
-    <associate|eq:combined|<tuple|12.2|17>>
-    <associate|eq:continuumR|<tuple|15.1|23>>
-    <associate|eq:coord|<tuple|8.3|12>>
+    <associate|eq:barrierpoisson|<tuple|31.3|57>>
+    <associate|eq:betterinc|<tuple|32.1|59>>
+    <associate|eq:betterrow|<tuple|32.2|59>>
+    <associate|eq:boot|<tuple|26.2|45>>
+    <associate|eq:bulk|<tuple|8.4|11>>
+    <associate|eq:bulkmoment|<tuple|41.2|81>>
+    <associate|eq:coarse|<tuple|25.2|42>>
+    <associate|eq:column|<tuple|32.4|60>>
+    <associate|eq:combined|<tuple|12.2|16>>
+    <associate|eq:continuumR|<tuple|15.1|22>>
+    <associate|eq:coord|<tuple|8.3|11>>
     <associate|eq:cost|<tuple|14.4|20>>
-    <associate|eq:costdir|<tuple|26.5|47>>
+    <associate|eq:costdir|<tuple|26.5|46>>
     <associate|eq:couple|<tuple|8.1|11>>
-    <associate|eq:couplingdrift|<tuple|39.4|77>>
-    <associate|eq:crude|<tuple|25.3|43>>
-    <associate|eq:cutY|<tuple|21.3|36>>
-    <associate|eq:decaylip|<tuple|35.3|67>>
-    <associate|eq:detnorm|<tuple|23.1|39>>
+    <associate|eq:couplingdrift|<tuple|39.4|76>>
+    <associate|eq:crude|<tuple|25.3|42>>
+    <associate|eq:cutY|<tuple|21.3|35>>
+    <associate|eq:decaylip|<tuple|35.3|66>>
+    <associate|eq:detnorm|<tuple|23.1|38>>
     <associate|eq:diag|<tuple|6.1|8>>
-    <associate|eq:dirHa|<tuple|19.10|31>>
-    <associate|eq:dirjump|<tuple|26.6|47>>
-    <associate|eq:dirnorm|<tuple|26.3|46>>
-    <associate|eq:drifter|<tuple|25.4|43>>
-    <associate|eq:drifttail|<tuple|27.1|48>>
-    <associate|eq:dualestimate|<tuple|22.5|38>>
-    <associate|eq:each|<tuple|14.1|20>>
-    <associate|eq:envelope|<tuple|40.1|79>>
-    <associate|eq:explicitdefect|<tuple|19.4|29>>
-    <associate|eq:far|<tuple|20.4|33>>
+    <associate|eq:dirHa|<tuple|19.10|30>>
+    <associate|eq:dirjump|<tuple|26.6|46>>
+    <associate|eq:dirnorm|<tuple|26.3|45>>
+    <associate|eq:drifter|<tuple|25.4|42>>
+    <associate|eq:drifttail|<tuple|27.1|47>>
+    <associate|eq:dualestimate|<tuple|22.5|37>>
+    <associate|eq:each|<tuple|14.1|19>>
+    <associate|eq:envelope|<tuple|40.1|78>>
+    <associate|eq:explicitdefect|<tuple|19.4|28>>
+    <associate|eq:far|<tuple|20.4|32>>
     <associate|eq:fbs|<tuple|3.2|4>>
-    <associate|eq:finiteprod|<tuple|24.1|41>>
-    <associate|eq:flatgradient|<tuple|39.1|76>>
-    <associate|eq:flatregular|<tuple|39.5|78>>
+    <associate|eq:finiteprod|<tuple|24.1|40>>
+    <associate|eq:flatgradient|<tuple|39.1|75>>
+    <associate|eq:flatregular|<tuple|39.5|77>>
     <associate|eq:flow|<tuple|3.4|5>>
-    <associate|eq:form|<tuple|39.3|77>>
-    <associate|eq:formalforce|<tuple|24.2|41>>
+    <associate|eq:form|<tuple|39.3|76>>
+    <associate|eq:formalforce|<tuple|24.2|40>>
     <associate|eq:free|<tuple|5.1|7>>
-    <associate|eq:freecomp|<tuple|23.2|39>>
-    <associate|eq:gain|<tuple|26.1|45>>
-    <associate|eq:germ|<tuple|18.1|26>>
+    <associate|eq:freecomp|<tuple|23.2|38>>
+    <associate|eq:gain|<tuple|26.1|44>>
+    <associate|eq:germ|<tuple|18.1|25>>
     <associate|eq:ibp|<tuple|3.1|4>>
-    <associate|eq:ibpbulk|<tuple|24.4|42>>
-    <associate|eq:improve|<tuple|27.3|48>>
-    <associate|eq:incforce|<tuple|14.7|22>>
-    <associate|eq:incrementV|<tuple|22.2|37>>
-    <associate|eq:interiorback|<tuple|26.4|46>>
+    <associate|eq:ibpbulk|<tuple|24.4|41>>
+    <associate|eq:improve|<tuple|27.3|47>>
+    <associate|eq:incforce|<tuple|14.7|21>>
+    <associate|eq:incrementV|<tuple|22.2|36>>
+    <associate|eq:interiorback|<tuple|26.4|45>>
     <associate|eq:joint|<tuple|11.1|15>>
-    <associate|eq:layer|<tuple|14.2|20>>
-    <associate|eq:layerq|<tuple|29.3|52>>
+    <associate|eq:layer|<tuple|14.2|19>>
+    <associate|eq:layerq|<tuple|29.3|51>>
     <associate|eq:limitforce|<tuple|13.1|18>>
-    <associate|eq:lineartrace|<tuple|19.12|31>>
+    <associate|eq:lineartrace|<tuple|19.12|30>>
     <associate|eq:lip|<tuple|7.3|10>>
-    <associate|eq:localise|<tuple|36.1|68>>
-    <associate|eq:localref|<tuple|19.1|28>>
+    <associate|eq:localise|<tuple|36.1|67>>
+    <associate|eq:localref|<tuple|19.1|27>>
     <associate|eq:maj|<tuple|5.2|7>>
-    <associate|eq:many|<tuple|33.1|63>>
+    <associate|eq:many|<tuple|33.1|62>>
     <associate|eq:markov|<tuple|1.1|2>>
     <associate|eq:mass|<tuple|2.1|3>>
-    <associate|eq:massvariation|<tuple|35.2|66>>
+    <associate|eq:massvariation|<tuple|35.2|65>>
     <associate|eq:meas|<tuple|3.3|4>>
     <associate|eq:mix|<tuple|4.4|6>>
-    <associate|eq:mixedR|<tuple|15.2|23>>
-    <associate|eq:momS|<tuple|20.1|32>>
-    <associate|eq:momentclass|<tuple|19.7|30>>
-    <associate|eq:momentrec|<tuple|20.3|33>>
+    <associate|eq:mixedR|<tuple|15.2|22>>
+    <associate|eq:momS|<tuple|20.1|31>>
+    <associate|eq:momentclass|<tuple|19.7|29>>
+    <associate|eq:momentrec|<tuple|20.3|32>>
     <associate|eq:net|<tuple|10.1|14>>
-    <associate|eq:netincrement|<tuple|22.3|37>>
-    <associate|eq:normal|<tuple|24.5|42>>
-    <associate|eq:nosurface|<tuple|24.3|42>>
-    <associate|eq:oneball|<tuple|28.1|50>>
-    <associate|eq:ordered|<tuple|27.6|49>>
-    <associate|eq:pairnorm|<tuple|25.5|44>>
+    <associate|eq:netincrement|<tuple|22.3|36>>
+    <associate|eq:normal|<tuple|24.5|41>>
+    <associate|eq:nosurface|<tuple|24.3|41>>
+    <associate|eq:oneball|<tuple|28.1|49>>
+    <associate|eq:ordered|<tuple|27.6|48>>
+    <associate|eq:pairnorm|<tuple|25.5|43>>
     <associate|eq:parameter|<tuple|3.5|5>>
-    <associate|eq:partition|<tuple|30.3|55>>
-    <associate|eq:perturb|<tuple|21.4|36>>
-    <associate|eq:planeC|<tuple|39.6|78>>
-    <associate|eq:planeclass|<tuple|41.1|81>>
-    <associate|eq:planelaw|<tuple|41.3|83>>
-    <associate|eq:planerp|<tuple|38.1|76>>
-    <associate|eq:planesemigroup|<tuple|39.2|76>>
-    <associate|eq:planetest|<tuple|41.4|83>>
-    <associate|eq:poisson|<tuple|31.1|57>>
-    <associate|eq:positive|<tuple|20.2|33>>
+    <associate|eq:partition|<tuple|30.3|54>>
+    <associate|eq:perturb|<tuple|21.4|35>>
+    <associate|eq:planeC|<tuple|39.6|77>>
+    <associate|eq:planeclass|<tuple|41.1|80>>
+    <associate|eq:planelaw|<tuple|41.3|82>>
+    <associate|eq:planerp|<tuple|38.1|75>>
+    <associate|eq:planesemigroup|<tuple|39.2|75>>
+    <associate|eq:planetest|<tuple|41.4|82>>
+    <associate|eq:poisson|<tuple|31.1|56>>
+    <associate|eq:positive|<tuple|20.2|32>>
     <associate|eq:predict|<tuple|14.3|20>>
-    <associate|eq:predictflux|<tuple|30.2|54>>
-    <associate|eq:probvec|<tuple|29.7|53>>
-    <associate|eq:producttrans|<tuple|19.11|31>>
-    <associate|eq:project|<tuple|16.1|25>>
+    <associate|eq:predictflux|<tuple|30.2|53>>
+    <associate|eq:probvec|<tuple|29.7|52>>
+    <associate|eq:producttrans|<tuple|19.11|30>>
+    <associate|eq:project|<tuple|16.1|24>>
     <associate|eq:qbound|<tuple|5.4|8>>
-    <associate|eq:randomdata|<tuple|29.4|52>>
-    <associate|eq:randomnorm|<tuple|29.5|52>>
+    <associate|eq:randomdata|<tuple|29.4|51>>
+    <associate|eq:randomnorm|<tuple|29.5|51>>
     <associate|eq:rate|<tuple|4.3|6>>
-    <associate|eq:rawflux|<tuple|29.1|52>>
-    <associate|eq:recoverbulk|<tuple|40.3|81>>
-    <associate|eq:regulator|<tuple|19.3|29>>
-    <associate|eq:rem|<tuple|8.2|12>>
-    <associate|eq:resample|<tuple|36.2|68>>
-    <associate|eq:resampleerr|<tuple|36.3|69>>
+    <associate|eq:rawflux|<tuple|29.1|51>>
+    <associate|eq:recoverbulk|<tuple|40.3|80>>
+    <associate|eq:regulator|<tuple|19.3|28>>
+    <associate|eq:rem|<tuple|8.2|11>>
+    <associate|eq:resample|<tuple|36.2|67>>
+    <associate|eq:resampleerr|<tuple|36.3|67>>
     <associate|eq:resolution|<tuple|19.6|29>>
-    <associate|eq:response|<tuple|15.5|24>>
-    <associate|eq:revealed|<tuple|22.1|37>>
-    <associate|eq:rotateerror|<tuple|36.5|69>>
-    <associate|eq:rotatemove|<tuple|36.6|69>>
-    <associate|eq:secondrow|<tuple|36.4|69>>
+    <associate|eq:response|<tuple|15.5|23>>
+    <associate|eq:revealed|<tuple|22.1|36>>
+    <associate|eq:rotateerror|<tuple|36.5|68>>
+    <associate|eq:rotatemove|<tuple|36.6|68>>
+    <associate|eq:secondrow|<tuple|36.4|68>>
     <associate|eq:selection|<tuple|19.14|31>>
-    <associate|eq:separateforce|<tuple|29.8|53>>
-    <associate|eq:shield|<tuple|20.6|34>>
+    <associate|eq:separateforce|<tuple|29.8|52>>
+    <associate|eq:shield|<tuple|20.6|33>>
     <associate|eq:side|<tuple|4.1|5>>
-    <associate|eq:sideUV|<tuple|19.9|31>>
-    <associate|eq:sideder|<tuple|29.6|53>>
-    <associate|eq:sideforce|<tuple|29.2|52>>
-    <associate|eq:sideprediction|<tuple|19.8|30>>
+    <associate|eq:sideUV|<tuple|19.9|30>>
+    <associate|eq:sideder|<tuple|29.6|52>>
+    <associate|eq:sideforce|<tuple|29.2|51>>
+    <associate|eq:sideprediction|<tuple|19.8|29>>
     <associate|eq:skeleton|<tuple|5.3|8>>
     <associate|eq:small|<tuple|14.5|20>>
-    <associate|eq:smoothsignal|<tuple|21.1|35>>
+    <associate|eq:smoothsignal|<tuple|21.1|34>>
     <associate|eq:split|<tuple|2.2|4>>
-    <associate|eq:stableY|<tuple|21.2|35>>
-    <associate|eq:startforce|<tuple|14.6|21>>
-    <associate|eq:startlayer|<tuple|23.5|40>>
-    <associate|eq:stripforce|<tuple|32.6|62>>
-    <associate|eq:stripnorms|<tuple|32.3|60>>
-    <associate|eq:sub|<tuple|7.2|10>>
-    <associate|eq:subpoisson|<tuple|31.2|57>>
-    <associate|eq:surf|<tuple|4.2|6>>
-    <associate|eq:targetDS|<tuple|19.5|29>>
-    <associate|eq:telescopemean|<tuple|22.4|37>>
+    <associate|eq:stableY|<tuple|21.2|34>>
+    <associate|eq:startforce|<tuple|14.6|20>>
+    <associate|eq:startlayer|<tuple|23.5|39>>
+    <associate|eq:stripforce|<tuple|32.6|61>>
+    <associate|eq:stripnorms|<tuple|32.3|59>>
+    <associate|eq:sub|<tuple|7.2|9>>
+    <associate|eq:subpoisson|<tuple|31.2|56>>
+    <associate|eq:surf|<tuple|4.2|5>>
+    <associate|eq:targetDS|<tuple|19.5|28>>
+    <associate|eq:telescopemean|<tuple|22.4|36>>
     <associate|eq:three|<tuple|17.1|25>>
-    <associate|eq:traceUV|<tuple|19.13|31>>
+    <associate|eq:traceUV|<tuple|19.13|30>>
     <associate|eq:traceback|<tuple|15.4|23>>
     <associate|eq:transmit|<tuple|15.3|23>>
     <associate|eq:tube|<tuple|18.2|26>>
-    <associate|eq:twoerrors|<tuple|25.1|43>>
-    <associate|eq:twosides|<tuple|9.1|13>>
-    <associate|eq:vanish|<tuple|27.2|48>>
-    <associate|eq:vertex|<tuple|23.4|39>>
+    <associate|eq:twoerrors|<tuple|25.1|42>>
+    <associate|eq:twosides|<tuple|9.1|12>>
+    <associate|eq:vanish|<tuple|27.2|47>>
+    <associate|eq:vertex|<tuple|23.4|38>>
     <associate|eq:weak|<tuple|12.1|16>>
-    <associate|eq:weakgradient|<tuple|30.1|54>>
-    <associate|eq:weightedsus|<tuple|35.1|66>>
-    <associate|eq:weights|<tuple|19.2|28>>
-    <associate|lem:ball|<tuple|20.2|33>>
-    <associate|lem:coarse|<tuple|25.1|43>>
+    <associate|eq:weakgradient|<tuple|30.1|53>>
+    <associate|eq:weightedsus|<tuple|35.1|65>>
+    <associate|eq:weights|<tuple|19.2|27>>
+    <associate|lem:ball|<tuple|20.2|32>>
+    <associate|lem:coarse|<tuple|25.1|42>>
     <associate|lem:collar|<tuple|14.3|20>>
-    <associate|lem:column|<tuple|32.2|61>>
-    <associate|lem:compact|<tuple|10.1|15>>
-    <associate|lem:compare|<tuple|23.1|39>>
-    <associate|lem:cutY|<tuple|21.2|36>>
-    <associate|lem:decaylip|<tuple|35.2|67>>
+    <associate|lem:column|<tuple|32.2|60>>
+    <associate|lem:compact|<tuple|10.1|14>>
+    <associate|lem:compare|<tuple|23.1|38>>
+    <associate|lem:cutY|<tuple|21.2|35>>
+    <associate|lem:decaylip|<tuple|35.2|66>>
     <associate|lem:diag|<tuple|6.1|8>>
-    <associate|lem:drifttail|<tuple|27.1|48>>
-    <associate|lem:far|<tuple|20.1|32>>
-    <associate|lem:fromlaw|<tuple|41.1|82>>
-    <associate|lem:graphtests|<tuple|37.1|71>>
-    <associate|lem:lift|<tuple|13.1|17>>
-    <associate|lem:nosurface|<tuple|24.2|42>>
-    <associate|lem:planarlip|<tuple|40.1|79>>
-    <associate|lem:poisson|<tuple|31.2|57>>
+    <associate|lem:drifttail|<tuple|27.1|47>>
+    <associate|lem:far|<tuple|20.1|31>>
+    <associate|lem:fromlaw|<tuple|41.1|81>>
+    <associate|lem:graphtests|<tuple|37.1|70>>
+    <associate|lem:lift|<tuple|13.1|16>>
+    <associate|lem:nosurface|<tuple|24.2|41>>
+    <associate|lem:planarlip|<tuple|40.1|78>>
+    <associate|lem:poisson|<tuple|31.2|56>>
     <associate|lem:predict|<tuple|14.2|20>>
-    <associate|lem:product|<tuple|30.1|53>>
-    <associate|lem:refinedinc|<tuple|32.1|60>>
-    <associate|lem:remainder|<tuple|8.1|12>>
-    <associate|lem:rotate|<tuple|36.1|68>>
-    <associate|lem:signal|<tuple|21.1|35>>
-    <associate|lem:simplex|<tuple|31.1|56>>
-    <associate|lem:startlayer|<tuple|23.2|40>>
-    <associate|lem:termvanish|<tuple|27.2|48>>
-    <associate|lem:traceprojection|<tuple|30.2|54>>
-    <associate|lem:vanishing|<tuple|26.1|45>>
-    <associate|lem:weakdrift|<tuple|25.2|43>>
-    <associate|lem:weightedsus|<tuple|35.1|66>>
+    <associate|lem:product|<tuple|30.1|52>>
+    <associate|lem:refinedinc|<tuple|32.1|59>>
+    <associate|lem:remainder|<tuple|8.1|11>>
+    <associate|lem:rotate|<tuple|36.1|67>>
+    <associate|lem:signal|<tuple|21.1|34>>
+    <associate|lem:simplex|<tuple|31.1|55>>
+    <associate|lem:startlayer|<tuple|23.2|39>>
+    <associate|lem:termvanish|<tuple|27.2|47>>
+    <associate|lem:traceprojection|<tuple|30.2|53>>
+    <associate|lem:vanishing|<tuple|26.1|44>>
+    <associate|lem:weakdrift|<tuple|25.2|42>>
+    <associate|lem:weightedsus|<tuple|35.1|65>>
+    <associate|literature-review|<tuple|41.2|84>>
     <associate|part:dir|<tuple|II|7>>
-    <associate|part:graphs|<tuple|VIII|65>>
-    <associate|part:interior|<tuple|V|28>>
-    <associate|part:limit|<tuple|IV|16>>
-    <associate|part:plane|<tuple|IX|76>>
-    <associate|part:selection|<tuple|VI|39>>
-    <associate|part:separate|<tuple|VII|52>>
+    <associate|part:graphs|<tuple|VIII|64>>
+    <associate|part:interior|<tuple|V|27>>
+    <associate|part:limit|<tuple|IV|15>>
+    <associate|part:plane|<tuple|IX|75>>
+    <associate|part:selection|<tuple|VI|38>>
+    <associate|part:separate|<tuple|VII|51>>
     <associate|part:systems|<tuple|I|2>>
     <associate|part:trace|<tuple|III|11>>
-    <associate|prop:admit|<tuple|24.1|41>>
+    <associate|prop:admit|<tuple|24.1|40>>
     <associate|prop:barrier|<tuple|7.1|9>>
     <associate|prop:ext|<tuple|7.3|10>>
-    <associate|prop:improve|<tuple|27.3|48>>
-    <associate|prop:layer|<tuple|26.2|46>>
-    <associate|prop:oneforce|<tuple|32.3|61>>
-    <associate|prop:project|<tuple|16.1|25>>
-    <associate|prop:recordlip|<tuple|31.3|58>>
-    <associate|prop:response|<tuple|15.2|24>>
-    <associate|prop:shield|<tuple|20.3|34>>
+    <associate|prop:improve|<tuple|27.3|47>>
+    <associate|prop:layer|<tuple|26.2|45>>
+    <associate|prop:oneforce|<tuple|32.3|60>>
+    <associate|prop:project|<tuple|16.1|24>>
+    <associate|prop:recordlip|<tuple|31.3|57>>
+    <associate|prop:response|<tuple|15.2|23>>
+    <associate|prop:shield|<tuple|20.3|33>>
     <associate|prop:surface|<tuple|4.1|6>>
-    <associate|prop:trace|<tuple|9.1|13>>
+    <associate|prop:trace|<tuple|9.1|12>>
     <associate|sec:assemble|<tuple|16|24>>
     <associate|sec:barrier|<tuple|7|9>>
     <associate|sec:coarse|<tuple|25|42>>
-    <associate|sec:compact|<tuple|10|14>>
-    <associate|sec:comparison|<tuple|23|39>>
-    <associate|sec:converse|<tuple|19|28>>
-    <associate|sec:core|<tuple|40|79>>
+    <associate|sec:compact|<tuple|10|13>>
+    <associate|sec:comparison|<tuple|23|38>>
+    <associate|sec:converse|<tuple|19|27>>
+    <associate|sec:core|<tuple|40|78>>
     <associate|sec:couple|<tuple|8|11>>
     <associate|sec:diagonal|<tuple|6|8>>
-    <associate|sec:dirgain|<tuple|26|45>>
-    <associate|sec:farboundary|<tuple|35|66>>
+    <associate|sec:dirgain|<tuple|26|44>>
+    <associate|sec:farboundary|<tuple|35|65>>
     <associate|sec:filter|<tuple|3|4>>
-    <associate|sec:germ|<tuple|18|26>>
+    <associate|sec:germ|<tuple|18|25>>
     <associate|sec:graph|<tuple|2|3>>
-    <associate|sec:graphmarkov|<tuple|34|65>>
-    <associate|sec:graphsystems|<tuple|37|71>>
-    <associate|sec:hamiltonian|<tuple|39|76>>
-    <associate|sec:individual|<tuple|14|20>>
+    <associate|sec:graphmarkov|<tuple|34|64>>
+    <associate|sec:graphsystems|<tuple|37|70>>
+    <associate|sec:hamiltonian|<tuple|39|75>>
+    <associate|sec:individual|<tuple|14|19>>
     <associate|sec:input|<tuple|5|7>>
-    <associate|sec:jump|<tuple|24|41>>
-    <associate|sec:lawtest|<tuple|41|81>>
-    <associate|sec:locality|<tuple|21|35>>
-    <associate|sec:many|<tuple|33|63>>
+    <associate|sec:jump|<tuple|24|40>>
+    <associate|sec:lawtest|<tuple|41|80>>
+    <associate|sec:locality|<tuple|21|34>>
+    <associate|sec:many|<tuple|33|62>>
     <associate|sec:markov|<tuple|11|15>>
-    <associate|sec:massive|<tuple|20|32>>
-    <associate|sec:othercuts|<tuple|28|50>>
-    <associate|sec:plane|<tuple|38|76>>
-    <associate|sec:probvec|<tuple|31|56>>
-    <associate|sec:response|<tuple|15|23>>
-    <associate|sec:restrict|<tuple|9|13>>
-    <associate|sec:revealed|<tuple|22|37>>
-    <associate|sec:rotate|<tuple|36|68>>
-    <associate|sec:separate|<tuple|29|52>>
-    <associate|sec:separateproof|<tuple|30|53>>
+    <associate|sec:massive|<tuple|20|31>>
+    <associate|sec:othercuts|<tuple|28|49>>
+    <associate|sec:plane|<tuple|38|75>>
+    <associate|sec:probvec|<tuple|31|55>>
+    <associate|sec:response|<tuple|15|22>>
+    <associate|sec:restrict|<tuple|9|12>>
+    <associate|sec:revealed|<tuple|22|36>>
+    <associate|sec:rotate|<tuple|36|67>>
+    <associate|sec:separate|<tuple|29|51>>
+    <associate|sec:separateproof|<tuple|30|52>>
     <associate|sec:several|<tuple|17|25>>
-    <associate|sec:sidebound|<tuple|32|60>>
+    <associate|sec:sidebound|<tuple|32|59>>
     <associate|sec:start|<tuple|1|2>>
-    <associate|sec:test|<tuple|13|17>>
+    <associate|sec:test|<tuple|13|16>>
     <associate|sec:three|<tuple|4|5>>
-    <associate|sec:upgrade|<tuple|27|47>>
-    <associate|sec:weak|<tuple|12|16>>
+    <associate|sec:upgrade|<tuple|27|46>>
+    <associate|sec:weak|<tuple|12|15>>
     <associate|thm:converse|<tuple|19.2|31>>
-    <associate|thm:core|<tuple|40.2|80>>
-    <associate|thm:energy|<tuple|39.1|76>>
+    <associate|thm:core|<tuple|40.2|79>>
+    <associate|thm:energy|<tuple|39.1|75>>
     <associate|thm:finite|<tuple|4.2|6>>
-    <associate|thm:graphmarkov|<tuple|34.1|65>>
-    <associate|thm:individual|<tuple|14.1|20>>
+    <associate|thm:graphmarkov|<tuple|34.1|64>>
+    <associate|thm:individual|<tuple|14.1|19>>
     <associate|thm:main|<tuple|1.1|2>>
     <associate|thm:markov|<tuple|11.1|15>>
-    <associate|thm:planetest|<tuple|41.2|83>>
-    <associate|thm:revealed|<tuple|22.1|37>>
-    <associate|thm:separate|<tuple|29.2|53>>
+    <associate|thm:planetest|<tuple|41.2|82>>
+    <associate|thm:revealed|<tuple|22.1|36>>
+    <associate|thm:separate|<tuple|29.2|52>>
     <associate|thm:surface|<tuple|15.1|23>>
-    <associate|thm:weak|<tuple|13.2|18>>
+    <associate|thm:weak|<tuple|13.2|17>>
   </collection>
 </references>
 
@@ -8305,6 +8377,10 @@
 
       F
 
+      AL08
+
+      MPE26
+
       F
 
       F
@@ -8333,63 +8409,7 @@
 
       F
 
-      F
-
-      F
-
-      F
-
-      F
-
-      F
-
-      F
-
-      F
-
-      F
-
-      F
-
-      F
-
-      F
-
-      F
-
-      F
-
-      BD
-
-      F
-
-      F
-
-      F
-
-      F
-
-      F
-
-      F
-
-      F
-
-      F
-
-      F
-
-      F
-
-      F
-
-      F
-
-      F
-
-      F
-
-      F
+      Lin24
 
       F
 
@@ -8430,6 +8450,78 @@
       F
 
       F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      MPF26
+
+      BD
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      Lin24
+
+      AL08
+
+      BG
+
+      MPE26
+
+      MPF26
 
       F
     </associate>
@@ -8637,9 +8729,13 @@
       criterion on the plane law alone> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-50><vspace|0.2fn>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-51><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-51><vspace|0.2fn>
+      <no-break><pageref|auto-52><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

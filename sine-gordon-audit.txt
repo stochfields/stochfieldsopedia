@@ -367,3 +367,19 @@ redundant thin space before each converted differential was dropped. Labels,
 references and equation numbers are unchanged. Three genuine typesetting
 passes, text stable, no unresolved references or citations, no undefined
 non-primitive tags; sample pages rendered and inspected.
+
+1 January 2027 · Proposed literature update
+
+Added a literature review and cited the following new entries in the main
+text where the material is used.
+
+BCG23, BRV26, BW24, GP26, NRS86, Pel25, SG26.
+
+Compared the theorem, definition, lemma and proof blocks with 5a083af. Their
+contents are unchanged after normalising whitespace. The scope of the
+earlier mathematical review is unchanged.
+
+SHA256
+72f24e622275a4e08e81f4330d4faf4699626ac1fef280fd0cfb3a74c7b459f3  sine-gordon-full-space.tm
+b7090231665970d79f5ed7497f53b107f66dbd58fc0073354a0114143adbd5b0  sine-gordon-full-space.pdf
+60d85b60ad2e9928836696968701c126aed5e9a61e9fd2a7f3a8513345d93491  html/sine-gordon-full-space.html

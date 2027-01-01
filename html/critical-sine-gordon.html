@@ -251,7 +251,11 @@
         <b><font color="#8c1c13">Conclusion</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-37">102</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-38">102</a>
+        <b><font color="#8c1c13">Literature review</font></b> <span style="margin-left: 5mm"></span> <a
+        href="#auto-38">102</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-39">103</a>
       </p>
     </div>
     <p>
@@ -471,7 +475,9 @@ b^2}
     <p>
       Vary the mean height through one period on the support of a fixed probe.
       We measure the curvature of the mean action in the probe direction and
-      keep its first cosine coefficient. For this experiment alone take \(D =
+      keep its first cosine coefficient. For a physical calibration of the
+      marginal model and the relation of the exit length to the mass, see
+      Bhattacharya [<a href="#bib-B26">B26</a>]. For this experiment alone take \(D =
       \lfloor \varepsilon^{- 1} + 1 / 2 \rfloor\) and \(m = 1\). Write
       \(\mathcal{W} (J) = \log \mathbb{E} \exp (\phi^T J)\) under the
       probability measure in <class style="font-style: normal">(<a href="#eq:action">1.1</a>)</class>. The
@@ -661,7 +667,8 @@ b^2}
       independent Gaussian coordinates from fine to coarse, in the order of
       integration. This gives \(r = h + O (h^2)\) and allows us to tune the
       lattice law. Theorem <a href="#th:calibrated">15.1</a> completes the construction in a
-      fixed square.
+      fixed square. For a comparison at fixed positive activity, see the
+      variance estimate in Section 27 of the draft [<a href="#bib-IG26">IG26</a>].
     </p>
     <p>
       <h5>From a periodic observable to the real height.<span style="margin-left: 1em"></span></h5>
@@ -9879,7 +9886,10 @@ c^2 / (2 t)} \mathrm{e}^{- tu^2 / 2}
       A priori the bottom of the spectrum in the orthogonal complement of the
       vacuum could be missed by the linear observables. We show that the
       positive correlations used to prove the gap also exclude this
-      possibility.
+      possibility. For a proposed identification of the decay rate with the
+      vacuum gap strictly below \(8 \pi\), see the draft [<a href="#bib-MG26">MG26</a>].
+      At \(b^2 = 4 \pi\), Bauerschmidt and Webb [<a href="#bib-BW24">BW24</a>] obtain
+      exponential decay through the free fermion correspondence.
     </p>
     <div class="theorem">
       <p style="margin-top: 1em">
@@ -10862,7 +10872,32 @@ h^2 + Ch^3 \leqslant Ch^3\)
       \(C_{\ast}\) comes from the finite-scale gap, before the expansion in
       the measured coupling.
     </p>
-    <h2 id="auto-38">References<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-38"><a id="literature-review"></a>Literature review<span style="margin-left: 1em"></span></h2>
+    <p>
+      How is the mass measured when the Gaussian mass is removed? At the free
+      fermion point \(b^2 = 4 \pi\), Bauerschmidt and Webb [<a href="#bib-BW24">BW24</a>]
+      identify charge and gradient correlations with those of free massive
+      Dirac fermions. At \(b^2 = 8 \pi\), Bhattacharya's preprint [<a href="#bib-B26">B26</a>]
+      calibrates the stiffness and the activity together. Pinning the real
+      height and comparing charged and neutral sectors then relate the
+      physical mass to the length at which the flow leaves weak coupling.
+    </p>
+    <p>
+      Here the first harmonic of a response in a fixed square defines the
+      coupling \(r\). The bare activity changes with the cutoff to keep that
+      response fixed. The draft [<a href="#bib-IG26">IG26</a>] takes the thermodynamic
+      limit first at fixed positive activity. At \(8 \pi\) it proposes a
+      strict reduction in variance relative to the free field for nonzero
+      smooth compactly supported tests of integral zero. This bound alone
+      gives no decay rate at large distance. Two steps enter the mass formula.
+      Winding estimates and reflection give a positive gap. The cubic term of
+      the flow and the second term of the calibration give the factor
+      \(\sqrt{r} \mathrm{e}^{- 1 / r}\) in reference units. The unverified
+      draft [<a href="#bib-MG26">MG26</a>] also relates the vacuum gap to two-point
+      decay, for strictly subcritical frequencies and an ordered removal of
+      the cutoffs.
+    </p>
+    <h2 id="auto-39">References<span style="margin-left: 1em"></span></h2>
     <dl>
       <p>
         <dt>
@@ -10895,6 +10930,42 @@ h^2 + Ch^3 \leqslant Ch^3\)
             <a id="bib-RS17"></a>O. Regev and N. Stephens-Davidowitz, <em>An inequality
             for Gaussians on lattices</em>. <a href="https://doi.org/10.1137/15M1052226">SIAM Journal on Discrete
             Mathematics 31 (2017)</a>.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[BW24]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-BW24"></a> R. Bauerschmidt and C. Webb, <a href="https://doi.org/10.4171/JEMS/1329"><em>The Coleman
+            correspondence at the free fermion point</em></a>, J. Eur. Math.
+            Soc. 26 (2024), 3137&ndash;3241.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[MG26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-MG26"></a> <a href="https://github.com/bauerscr/sg-slop/blob/093b3ca05ac20f2340afabb18c821b264213b334/mg-subcritical.tex">bauerscr/sg-slop, mg-subcritical.tex</a>.
+            Unverified GitHub draft on the subcritical vacuum mass gap,
+            revision 093b3ca (2026).
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[IG26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-IG26"></a> <a href="https://github.com/TrishenGunaratnam/Integrable-qfts/blob/cb693658b1620162a48de3e393709a3e425f2a67/Integrability%20of%20the%20Sinh-%20and%20Sine-Gordon%20models/Integrability%20of%20the%20Sinh-%20and%20Sine-Gordon%20models.tex#L8963-L8971"><em>Integrability of the Sinh- and
+            Sine-Gordon models</em></a>, Section 27, AI-generated draft in T.
+            S. Gunaratnam's <em>Integrable QFTs</em> repository (2026).
           </p>
         </dd>
       </p>

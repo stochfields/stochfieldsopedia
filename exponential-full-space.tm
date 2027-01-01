@@ -304,9 +304,13 @@
     remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-67><vspace|0.2fn>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-68><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-68><vspace|0.2fn>
+    <no-break><pageref|auto-69><vspace|0.2fn>
   </table-of-contents>
 
   <part|Statement and strategy><label|part:statement>
@@ -790,7 +794,10 @@
   write <math|<around|\||\<mu\>|\|>=-\<mu\>>.
 
   The only external input is the theory of Gaussian multiplicative chaos. For
-  a field <math|\<cal-W\>> of law <math|\<mu\><rsup|C>> its covariance is
+  a Lean formalisation of the chaos construction and moment estimates for the
+  free field pinned on the equator of the sphere, see Armstrong and
+  Loher<nbsp><cite|AL26>. For a field <math|\<cal-W\>> of law
+  <math|\<mu\><rsup|C>> its covariance is
   <math|<around|(|2*\<pi\>|)><rsup|-1>*log <around|(|1/<around|\||x-y|\|>|)>>
   plus a continuous function near the diagonal, so <math|\<alpha\>*\<cal-W\>>
   is a log-correlated field with parameter <math|\<alpha\>/<sqrt|2*\<pi\>>>
@@ -1311,8 +1318,10 @@
   </hypothesis>
 
   The limit is taken after the average, and no random measure
-  <math|:e<rsup|\<alpha\>*\<varphi\>>:> is assumed. For every <math|\<nu\>>
-  with Hypothesis<nbsp><reference|ef:hyp:M> write
+  <math|:e<rsup|\<alpha\>*\<varphi\>>:> is assumed. De Vecchi, Gubinelli and
+  Turra<nbsp><cite|DGT22> also take the limit after testing against
+  cylindrical functions, under a coupling hypothesis on the law. For every
+  <math|\<nu\>> with Hypothesis<nbsp><reference|ef:hyp:M> write
 
   <\equation>
     \<ell\><rsup|\<nu\>><rsub|h><around|(|\<frak-G\>|)>=\<bbb-E\><rsub|\<nu\>><around|[|\<frak-G\><around|(|\<varphi\>|)>*<around|\<langle\>|h,K*\<varphi\>|\<rangle\>>-\<mathD\><rsub|h>*\<frak-G\><around|(|\<varphi\>|)>|]>,<label|ef:eq:ell-nu>
@@ -2421,8 +2430,11 @@
   <math|<around|(|-\<infty\>,0|]>>. The last is the damping: for
   <math|\<nu\>\<in\><with|mode|text|font|cal*|O>> and bounded Borel <math|A>,
   <math|\<bbb-E\><big|int><rsub|A><around|\||\<Xi\>|\|>*\<mathd\><around|\||\<frak-F\>|\|>=\<lambda\>*\<alpha\>*\<bbb-E\><big|int><rsub|A><around|\||\<Xi\>|\|>*e<rsup|\<alpha\>*\<Xi\>>*\<mathd\>\<cal-M\>\<leqslant\>\<lambda\>*<around|\||A|\|>/e>:
-  the scale potential is always integrable against the terminal force. No
-  regularity of <math|\<Xi\>> is used, and no rate is needed, since
+  the scale potential is always integrable against the terminal force.
+  Barashkov and Gubinelli<nbsp><cite|BG23> use the same lower bound on
+  <math|x*e<rsup|\<alpha\>*x>> to estimate the energy of the variational
+  minimiser in the proof of Lemma<nbsp>35 of the arXiv version. No regularity
+  of <math|\<Xi\>> is used, and no rate is needed, since
   <math|\<cal-J\><rsub|T>> is monotone. In the sine\UGordon account none of
   these three facts is available, which is why a small coupling is needed
   there.
@@ -2568,8 +2580,10 @@
   measure is defined directly through the chaos on the torus
   (Fact<nbsp><reference|ef:fact:gmc>, applied on
   <math|\<bbb-T\><rsup|2><rsub|L>>; Section<nbsp><reference|ef:sec:torus-input>,
-  input (I1)), and no cutoff is used in this part. On the torus we write
-  <math|Q<rsup|L><rsub|t>>, <math|a<rsup|L><rsub|t>=e<rsup|-\<alpha\><rsup|2>*Q<rsup|L><rsub|t><around|(|0|)>/2>>,
+  input (I1)), and no cutoff is used in this part. Hoshino, Kawabi and
+  Kusuoka<nbsp><cite|HKK23> use this chaos to construct the parabolic
+  dynamics on a fixed torus throughout the subcritical range. On the torus we
+  write <math|Q<rsup|L><rsub|t>>, <math|a<rsup|L><rsub|t>=e<rsup|-\<alpha\><rsup|2>*Q<rsup|L><rsub|t><around|(|0|)>/2>>,
   <math|g<rsup|L><rsub|t>> and so on, and
   <math|\<cal-P\><rsub|L>*h=<big|sum><rsub|n\<in\>\<bbb-Z\><rsup|2>>h<around|(|\<cdot\>+n*L|)>>
   for the periodization. For a Fourier multiplier <math|f<around|(|K|)>> with
@@ -3175,7 +3189,10 @@
   Lemma<nbsp><reference|ef:lem:rooting> and the mass identity of
   Proposition<nbsp><reference|ef:prop:variational>, item 3. The mollifier and
   Pitt's theorem enter only qualitatively: the inequalities have constant
-  <math|1> and pass to the limit. Pitt's theorem is used only here.
+  <math|1> and pass to the limit. Pitt's theorem is used only here. For the
+  corresponding upper bound on the gradient of the effective potential on the
+  lattice torus, see Hofstetter and Zeitouni<nbsp><cite|HZ25>,
+  Lemma<nbsp>2.1.
 
   <\corollary>
     <dueto|Comparison on the torus><label|ef:cor:torus-comparison>Almost
@@ -6349,6 +6366,33 @@
     of the energy identity.
   </enumerate>
 
+  <section*|Literature review><label|literature-review>
+
+  On a fixed torus, Hoshino, Kawabi and Kusuoka<nbsp><cite|HKK21|HKK23>
+  extended global well-posedness of the parabolic stochastic quantisation
+  equation from the second-moment range to the full subcritical range.
+  Hofstetter and Zeitouni<nbsp><cite|HZ25> use the Polchinski flow and the
+  FKG inequality to couple the massive Liouville field to a Gaussian free
+  field on the torus. The difference is nonpositive and Hölder continuous.
+  Their parameter <math|\<beta\>> is our <math|\<alpha\><rsup|2>>.
+
+  Removing the spatial cutoff poses a separate question. Barashkov and
+  Gubinelli<nbsp><cite|BG23> use convexity and a weak forward\Ubackward
+  equation to prove uniqueness of the infinite-volume limit and give a
+  variational characterisation throughout the subcritical range. De Vecchi,
+  Gubinelli and Turra<nbsp><cite|DGT22> obtain existence along subsequences
+  of tori in this range. Here the bounds on the filtered force are uniform in
+  the volume. They put every periodic limit in the observable class, where
+  uniqueness gives convergence of the whole sequence. Identification with the
+  Dirichlet-box construction of Albeverio and Høegh-Krohn<nbsp><cite|AHK74>
+  remains open.
+
+  For the Gaussian multiplicative chaos used in the Wick exponential, see
+  Berestycki<nbsp><cite|Ber17>. Armstrong and Loher's Lean
+  library<nbsp><cite|AL26> formalises the construction and moment estimates
+  in Liouville conformal field theory on the sphere, where the free field is
+  pinned on the equator.
+
   <section*|References>
 
   <\bib-list|DPD03>
@@ -6423,6 +6467,32 @@
     <bibitem*|RV14><label|bib-RV14> R. Rhodes and V. Vargas, <em|Gaussian
     multiplicative chaos and applications: a review>, Probab. Surv. 11
     (2014), 315\U392. <slink|https://arxiv.org/abs/1305.6221>
+
+    <bibitem*|AL26><label|bib-AL26> S. Armstrong and A. Loher, <em|DOZZ: a
+    Lean 4 formalization of the Kupiainen\URhodes\UVargas proof of the DOZZ
+    formula>, version 1.0.0, 2026. <hlink|GitHub:
+    scottnarmstrong/DOZZ|https://github.com/scottnarmstrong/DOZZ/tree/5d770d1a6d69fac6dbb63060e8a89861bf3ee330>.
+
+    <bibitem*|BG23><label|bib-BG23> N. Barashkov and M. Gubinelli, <em|On the
+    variational method for Euclidean quantum fields in infinite volume>,
+    Probab. Math. Phys. 4 (2023), 761\U801.
+    <hlink|arXiv:2112.05562|https://arxiv.org/abs/2112.05562>.
+
+    <bibitem*|DGT22><label|bib-DGT22> F. C. De Vecchi, M. Gubinelli and M.
+    Turra, <em|A singular integration by parts formula for the exponential
+    Euclidean QFT on the plane>, preprint, 2022.
+    <hlink|arXiv:2212.05584|https://arxiv.org/abs/2212.05584>.
+
+    <bibitem*|HKK23><label|bib-HKK23> M. Hoshino, H. Kawabi and S. Kusuoka,
+    <em|Stochastic quantization associated with the <math|exp
+    <around|(|\<Phi\>|)><rsub|2>>-quantum field model driven by space-time
+    white noise on the torus in the full <math|L<rsup|1>>-regime>, Probab.
+    Theory Related Fields 185 (2023), 391\U447.
+    <hlink|arXiv:2007.08171|https://arxiv.org/abs/2007.08171>.
+
+    <bibitem*|HZ25><label|bib-HZ25> M. Hofstetter and O. Zeitouni, <em|The
+    Liouville model in the <math|L<rsup|1>> phase: coupling and extreme
+    values>, preprint, 2025. <hlink|arXiv:2508.15689|https://arxiv.org/abs/2508.15689>.
   </bib-list>
 </body>
 
@@ -6481,15 +6551,15 @@
     <associate|auto-40|<tuple|12.5|31>>
     <associate|auto-41|<tuple|1|31>>
     <associate|auto-42|<tuple|2|31>>
-    <associate|auto-43|<tuple|3|32>>
-    <associate|auto-44|<tuple|13|32>>
+    <associate|auto-43|<tuple|3|31>>
+    <associate|auto-44|<tuple|13|31>>
     <associate|auto-45|<tuple|4|32>>
-    <associate|auto-46|<tuple|14|34>>
-    <associate|auto-47|<tuple|15|35>>
-    <associate|auto-48|<tuple|5|36>>
+    <associate|auto-46|<tuple|14|33>>
+    <associate|auto-47|<tuple|15|34>>
+    <associate|auto-48|<tuple|5|35>>
     <associate|auto-49|<tuple|16|39>>
     <associate|auto-5|<tuple|3|4>>
-    <associate|auto-50|<tuple|6|40>>
+    <associate|auto-50|<tuple|6|39>>
     <associate|auto-51|<tuple|VI|40>>
     <associate|auto-52|<tuple|17|40>>
     <associate|auto-53|<tuple|7|40>>
@@ -6497,7 +6567,7 @@
     <associate|auto-55|<tuple|8|45>>
     <associate|auto-56|<tuple|VII|45>>
     <associate|auto-57|<tuple|19|45>>
-    <associate|auto-58|<tuple|9|46>>
+    <associate|auto-58|<tuple|9|45>>
     <associate|auto-59|<tuple|20|48>>
     <associate|auto-6|<tuple|4|5>>
     <associate|auto-60|<tuple|10|49>>
@@ -6509,29 +6579,35 @@
     <associate|auto-66|<tuple|22|55>>
     <associate|auto-67|<tuple|23|56>>
     <associate|auto-68|<tuple|8|58>>
+    <associate|auto-69|<tuple|8|58>>
     <associate|auto-7|<tuple|2|5>>
     <associate|auto-8|<tuple|3|6>>
     <associate|auto-9|<tuple|5|6>>
     <associate|bib-AHK74|<tuple|AHK74|58>>
+    <associate|bib-AL26|<tuple|AL26|59>>
     <associate|bib-AT07|<tuple|AT07|58>>
     <associate|bib-BC17|<tuple|BC17|58>>
     <associate|bib-BCG26|<tuple|BCG26|58>>
+    <associate|bib-BG23|<tuple|BG23|59>>
     <associate|bib-BL76|<tuple|BL76|58>>
     <associate|bib-Ber17|<tuple|Ber17|58>>
+    <associate|bib-DGT22|<tuple|DGT22|59>>
     <associate|bib-DPD03|<tuple|DPD03|58>>
     <associate|bib-EXP|<tuple|EXP|58>>
     <associate|bib-HKK21|<tuple|HKK21|58>>
+    <associate|bib-HKK23|<tuple|HKK23|59>>
     <associate|bib-HP95|<tuple|HP95|58>>
+    <associate|bib-HZ25|<tuple|HZ25|59>>
     <associate|bib-L4|<tuple|L4|58>>
     <associate|bib-L5|<tuple|L5|58>>
-    <associate|bib-Mos71|<tuple|Mos71|58>>
-    <associate|bib-PW99|<tuple|PW99|58>>
-    <associate|bib-Pit82|<tuple|Pit82|58>>
-    <associate|bib-Pre73|<tuple|Pre73|58>>
-    <associate|bib-RV14|<tuple|RV14|58>>
+    <associate|bib-Mos71|<tuple|Mos71|59>>
+    <associate|bib-PW99|<tuple|PW99|59>>
+    <associate|bib-Pit82|<tuple|Pit82|59>>
+    <associate|bib-Pre73|<tuple|Pre73|59>>
+    <associate|bib-RV14|<tuple|RV14|59>>
     <associate|ef:conj:damping|<tuple|2|57>>
     <associate|ef:cor:flow|<tuple|17.5|42>>
-    <associate|ef:cor:local|<tuple|18.4|45>>
+    <associate|ef:cor:local|<tuple|18.4|44>>
     <associate|ef:cor:plane-forecast|<tuple|18.2|44>>
     <associate|ef:cor:sign|<tuple|7.4|14>>
     <associate|ef:cor:torus-comparison|<tuple|12.6|29>>
@@ -6541,7 +6617,7 @@
     <associate|ef:def:Ow|<tuple|8.3|15>>
     <associate|ef:def:filtering|<tuple|5.1|8>>
     <associate|ef:def:force|<tuple|6.1|9>>
-    <associate|ef:def:monotone|<tuple|20.1|49>>
+    <associate|ef:def:monotone|<tuple|20.1|48>>
     <associate|ef:def:obs|<tuple|8.2|14>>
     <associate|ef:eq:DS|<tuple|7.1|12>>
     <associate|ef:eq:Xi|<tuple|6.4|10>>
@@ -6556,10 +6632,10 @@
     <associate|ef:eq:ell-nu|<tuple|7.2|12>>
     <associate|ef:eq:error|<tuple|21.5|53>>
     <associate|ef:eq:error-triple|<tuple|3.2|6>>
-    <associate|ef:eq:ex-K1|<tuple|15.3|38>>
+    <associate|ef:eq:ex-K1|<tuple|15.3|37>>
     <associate|ef:eq:ex-K2|<tuple|15.4|38>>
     <associate|ef:eq:ex-kernel|<tuple|11.1|24>>
-    <associate|ef:eq:ex-lift|<tuple|13.1|32>>
+    <associate|ef:eq:ex-lift|<tuple|13.1|31>>
     <associate|ef:eq:ex-mollified|<tuple|15.1|36>>
     <associate|ef:eq:ex-palm-D|<tuple|15.2|37>>
     <associate|ef:eq:fbsde|<tuple|8.5|15>>
@@ -6569,34 +6645,34 @@
     <associate|ef:eq:forecast-rep|<tuple|21.6|54>>
     <associate|ef:eq:forward|<tuple|6.2|9>>
     <associate|ef:eq:germ|<tuple|8.2|14>>
-    <associate|ef:eq:germ-flow|<tuple|17.1|41>>
+    <associate|ef:eq:germ-flow|<tuple|17.1|40>>
     <associate|ef:eq:germ-limit|<tuple|8.3|14>>
     <associate|ef:eq:identities|<tuple|3.1|6>>
-    <associate|ef:eq:legendre|<tuple|19.5|47>>
+    <associate|ef:eq:legendre|<tuple|19.5|46>>
     <associate|ef:eq:legendre-coupling|<tuple|20.1|49>>
     <associate|ef:eq:mgerm|<tuple|21.1|50>>
     <associate|ef:eq:monotone|<tuple|8.1|14>>
-    <associate|ef:eq:moreau|<tuple|19.4|47>>
+    <associate|ef:eq:moreau|<tuple|19.4|46>>
     <associate|ef:eq:noint-endpoint|<tuple|10.2|21>>
     <associate|ef:eq:obs|<tuple|8.4|14>>
     <associate|ef:eq:obs-bsde|<tuple|17.3|41>>
     <associate|ef:eq:obs-potential|<tuple|17.2|41>>
     <associate|ef:eq:plane-fk|<tuple|17.4|41>>
-    <associate|ef:eq:plane-sandwich|<tuple|18.1|44>>
+    <associate|ef:eq:plane-sandwich|<tuple|18.1|43>>
     <associate|ef:eq:polchinski|<tuple|19.2|46>>
-    <associate|ef:eq:rooted-comparison|<tuple|17.6|43>>
+    <associate|ef:eq:rooted-comparison|<tuple|17.6|42>>
     <associate|ef:eq:rooting|<tuple|21.3|51>>
     <associate|ef:eq:sandwich|<tuple|21.4|51>>
     <associate|ef:eq:scale-decomposition|<tuple|9.1|17>>
-    <associate|ef:eq:smallness|<tuple|9.2|18>>
-    <associate|ef:eq:speed|<tuple|19.7|48>>
-    <associate|ef:eq:split|<tuple|6.5|10>>
+    <associate|ef:eq:smallness|<tuple|9.2|17>>
+    <associate|ef:eq:speed|<tuple|19.7|47>>
+    <associate|ef:eq:split|<tuple|6.5|11>>
     <associate|ef:eq:terminal-DS|<tuple|7.4|13>>
-    <associate|ef:eq:terminal-any|<tuple|7.3|12>>
+    <associate|ef:eq:terminal-any|<tuple|7.3|13>>
     <associate|ef:eq:torus-D|<tuple|12.8|30>>
     <associate|ef:eq:torus-chaos|<tuple|12.4|28>>
-    <associate|ef:eq:torus-germ|<tuple|12.6|30>>
-    <associate|ef:eq:torus-images|<tuple|12.1|26>>
+    <associate|ef:eq:torus-germ|<tuple|12.6|29>>
+    <associate|ef:eq:torus-images|<tuple|12.1|25>>
     <associate|ef:eq:torus-k|<tuple|12.2|26>>
     <associate|ef:eq:torus-majorant|<tuple|12.7|30>>
     <associate|ef:eq:torus-rooting|<tuple|12.9|30>>
@@ -6618,35 +6694,35 @@
     <associate|ef:lem:coulomb|<tuple|13.2|32>>
     <associate|ef:lem:damping|<tuple|9.4|18>>
     <associate|ef:lem:ex-joint|<tuple|14.2|34>>
-    <associate|ef:lem:ex-lift|<tuple|13.1|32>>
-    <associate|ef:lem:ex-moments|<tuple|13.3|33>>
+    <associate|ef:lem:ex-lift|<tuple|13.1|31>>
+    <associate|ef:lem:ex-moments|<tuple|13.3|32>>
     <associate|ef:lem:ex-palm|<tuple|15.6|37>>
     <associate|ef:lem:ex-tail|<tuple|13.4|33>>
-    <associate|ef:lem:ex-tight|<tuple|14.1|34>>
+    <associate|ef:lem:ex-tight|<tuple|14.1|33>>
     <associate|ef:lem:ex-upper|<tuple|15.4|36>>
     <associate|ef:lem:germ|<tuple|8.1|14>>
-    <associate|ef:lem:germ-flow|<tuple|17.1|41>>
+    <associate|ef:lem:germ-flow|<tuple|17.1|40>>
     <associate|ef:lem:kernel-facts|<tuple|9.1|17>>
     <associate|ef:lem:kernels|<tuple|9.2|17>>
     <associate|ef:lem:kernels-torus|<tuple|9.2|17>>
     <associate|ef:lem:local-resolution|<tuple|18.3|44>>
-    <associate|ef:lem:noint-elem|<tuple|10.3|21>>
+    <associate|ef:lem:noint-elem|<tuple|10.3|20>>
     <associate|ef:lem:noint-endpoint|<tuple|10.4|21>>
     <associate|ef:lem:noint-inputs|<tuple|10.2|20>>
     <associate|ef:lem:pathwise|<tuple|21.10|54>>
     <associate|ef:lem:rooting|<tuple|21.2|51>>
     <associate|ef:lem:tail|<tuple|21.5|52>>
-    <associate|ef:lem:torus-ball|<tuple|12.3|27>>
+    <associate|ef:lem:torus-ball|<tuple|12.3|26>>
     <associate|ef:lem:torus-damping|<tuple|12.4|27>>
-    <associate|ef:lem:torus-germ|<tuple|12.7|30>>
+    <associate|ef:lem:torus-germ|<tuple|12.7|29>>
     <associate|ef:lem:torus-kernels|<tuple|12.2|25>>
     <associate|ef:lem:torus-rooted|<tuple|12.8|30>>
-    <associate|ef:lem:torus-tail|<tuple|12.10|31>>
+    <associate|ef:lem:torus-tail|<tuple|12.10|30>>
     <associate|ef:prop:Ow|<tuple|16.1|39>>
     <associate|ef:prop:bounds|<tuple|19.3|47>>
     <associate|ef:prop:coupling|<tuple|10.1|19>>
     <associate|ef:prop:effective|<tuple|19.1|46>>
-    <associate|ef:prop:error-defect|<tuple|21.12|54>>
+    <associate|ef:prop:error-defect|<tuple|21.12|55>>
     <associate|ef:prop:ex-above|<tuple|15.7|38>>
     <associate|ef:prop:ex-below|<tuple|15.5|36>>
     <associate|ef:prop:ex-ds|<tuple|15.3|36>>
@@ -6658,19 +6734,19 @@
     <associate|ef:prop:nelson|<tuple|6.6|11>>
     <associate|ef:prop:obs-potential|<tuple|17.2|41>>
     <associate|ef:prop:plane-error|<tuple|17.3|41>>
-    <associate|ef:prop:torus-T2|<tuple|12.5|29>>
+    <associate|ef:prop:torus-T2|<tuple|12.5|28>>
     <associate|ef:prop:torus-rooting|<tuple|12.9|30>>
-    <associate|ef:prop:tree|<tuple|17.6|43>>
+    <associate|ef:prop:tree|<tuple|17.6|42>>
     <associate|ef:prop:undamped|<tuple|17.7|43>>
     <associate|ef:prop:variational|<tuple|21.1|50>>
     <associate|ef:rem:finite|<tuple|1.4|4>>
     <associate|ef:sec:damping|<tuple|9|17>>
     <associate|ef:sec:dpd|<tuple|8.1|16>>
     <associate|ef:sec:error|<tuple|17|40>>
-    <associate|ef:sec:ex-bounds|<tuple|13|32>>
+    <associate|ef:sec:ex-bounds|<tuple|13|31>>
     <associate|ef:sec:ex-class|<tuple|16|39>>
-    <associate|ef:sec:ex-compact|<tuple|14|34>>
-    <associate|ef:sec:ex-limit|<tuple|15|35>>
+    <associate|ef:sec:ex-compact|<tuple|14|33>>
+    <associate|ef:sec:ex-limit|<tuple|15|34>>
     <associate|ef:sec:ex-torus|<tuple|11|23>>
     <associate|ef:sec:exact|<tuple|4|8>>
     <associate|ef:sec:filtering|<tuple|5|8>>
@@ -6693,9 +6769,9 @@
     <associate|ef:thm:comparison|<tuple|7.3|13>>
     <associate|ef:thm:convergence|<tuple|16.3|39>>
     <associate|ef:thm:dpd|<tuple|8.7|16>>
-    <associate|ef:thm:dynamic|<tuple|21.4|52>>
+    <associate|ef:thm:dynamic|<tuple|21.4|51>>
     <associate|ef:thm:ex-obs|<tuple|15.2|35>>
-    <associate|ef:thm:ex-sign|<tuple|15.1|35>>
+    <associate|ef:thm:ex-sign|<tuple|15.1|34>>
     <associate|ef:thm:existence|<tuple|16.2|39>>
     <associate|ef:thm:finite|<tuple|20.3|49>>
     <associate|ef:thm:fk|<tuple|17.4|42>>
@@ -6705,16 +6781,17 @@
     <associate|ef:thm:legendre|<tuple|19.2|46>>
     <associate|ef:thm:main|<tuple|1.1|3>>
     <associate|ef:thm:matching|<tuple|8.5|15>>
-    <associate|ef:thm:plane-sandwich|<tuple|18.1|44>>
+    <associate|ef:thm:plane-sandwich|<tuple|18.1|43>>
     <associate|ef:thm:sandwich|<tuple|21.3|51>>
     <associate|ef:thm:structure|<tuple|1.2|3>>
-    <associate|ef:thm:terminal|<tuple|7.2|12>>
+    <associate|ef:thm:terminal|<tuple|7.2|13>>
     <associate|ef:thm:torus-input|<tuple|12.1|24>>
     <associate|ef:thm:unique|<tuple|10.10|23>>
     <associate|ef:thm:unique-noint|<tuple|10.5|21>>
     <associate|ef:thm:uvs|<tuple|21.9|53>>
     <associate|ef:thm:wetterich-int|<tuple|21.7|52>>
     <associate|ef:thm:wick|<tuple|21.8|53>>
+    <associate|literature-review|<tuple|8|58>>
     <associate|part:existence|<tuple|V|23>>
     <associate|part:fbsde|<tuple|III|12>>
     <associate|part:finite|<tuple|VII|45>>
@@ -6769,6 +6846,8 @@
 
       EXP
 
+      AL26
+
       Ber17
 
       RV14
@@ -6779,9 +6858,13 @@
 
       BL76
 
+      DGT22
+
       DPD03
 
       AT07
+
+      BG23
 
       HP95
 
@@ -6789,11 +6872,15 @@
 
       EXP
 
+      HKK23
+
       Pit82
 
       AT07
 
       Pit82
+
+      HZ25
 
       AT07
 
@@ -6828,6 +6915,22 @@
       L5
 
       AHK74
+
+      HKK21
+
+      HKK23
+
+      HZ25
+
+      BG23
+
+      DGT22
+
+      AHK74
+
+      Ber17
+
+      AL26
     </associate>
     <\associate|toc>
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|I<space|2spc>Statement
@@ -7102,9 +7205,13 @@
       remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-67><vspace|0.2fn>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-68><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-68><vspace|0.2fn>
+      <no-break><pageref|auto-69><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

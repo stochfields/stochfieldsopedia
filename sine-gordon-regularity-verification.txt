@@ -73,3 +73,17 @@ SHA256:
   e1a676a33d85fc0e7237b1265cf098b4f16fe7dd2971d2c9bea75c6fa4116fc7  sine-gordon-regularity.tm
   5a54ac154758ff45004419ff09a6ac659dd6330a0305f94f0bece2c0e613b861  sine-gordon-regularity.pdf
   1d6859ac46de9d41b59928193695016e7a1d96052d9b7f18407e9ce40a88dd29  index.tm
+
+1 January 2027 · Editorial verification of the literature update
+
+GNU TeXmacs 2.1.5 produced 36 pages in three passes. The last two PDF text
+extractions agree with no unresolved reference markers. Checked the new
+citation keys against the main text and the HTML bibliography. The HTML
+export has 30 linked citations. MathJax 3.2.2 processed 2158 formulas.
+Checked the local links and the literature review anchor.
+
+SHA256
+
+2bc1c3d0bf046ec201d9f5152a9c929e0e20f8a91572e14ad7b8015aafae570b  sine-gordon-regularity.tm
+cbd80bdcb9c4a89f720380c1f3a89ecc4029f1b1b80492f61b51683ce3bfb7b0  sine-gordon-regularity.pdf
+4715c7e3969997d2b1176f5dd2722b30b46e16bbc5a281dd465321bae7ad6b8e  html/sine-gordon-regularity.html

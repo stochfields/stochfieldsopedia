@@ -501,3 +501,19 @@ SHA256 of native source and PDF
 
 382f9b47d33c20d35b79e0bba7c7f74d8767d23ebeb1e98ea926ad9b8d507573  phi4-trace-gluing.tm
 8ab2eb2a122a9ecac1c6d2f37b2a84082f7436fce5e419b4585008c169d402c7  phi4-trace-gluing.pdf
+
+1 January 2027 · Proposed literature update
+
+Added a literature review and cited the following new entries in the main
+text where the material is used.
+
+AL08, Lin24, MPE26, MPF26.
+
+Compared the theorem, definition, lemma and proof blocks with 5a083af. Their
+contents are unchanged after normalising whitespace. The scope of the
+earlier mathematical review is unchanged.
+
+SHA256
+25a90ee53fea55f8aea3b2fe195df70f9329687ba14e0ad7fc0cfbebd21d98db  phi4-trace-gluing.tm
+52e43cc27d5b2565a768a051546752c31b2252a8d7c5a75b295e5b9999c59d4e  phi4-trace-gluing.pdf
+00a63de17ea9a2c3ffccecba516588a2004fdd084e27a28a90baef9559777d1c  html/phi4-trace-gluing.html

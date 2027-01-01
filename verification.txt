@@ -297,3 +297,17 @@ verification records now refer to the revised proofs.
 
 34ebd4b0eae3d882be251402993b8d6c26d285e8eec466dabfd828bdf0ffe4fa  index.tm
 9714c94a388ad07b23033004e5acc171de9f571cad2e3b433bdafea792d12e90  index.pdf
+
+1 January 2027 · Editorial verification of the literature update
+
+GNU TeXmacs 2.1.5 produced 52 pages in three passes. The last two PDF text
+extractions agree with no unresolved reference markers. Checked the new
+citation keys against the main text and the HTML bibliography. The HTML
+export has 15 linked citations. MathJax 3.2.2 processed 2053 formulas.
+Checked the local links and the literature review anchor.
+
+SHA256
+
+eb0753dbe4b2ff9004baf865337f18ab8fdb68d467e301df2fe7cf69dd986e0b  fractional-phi4-full-space.tm
+138480d754edcadf63e8b18e04b1c0df229a9246ee4996e3998659a113883966  fractional-phi4-full-space.pdf
+ea0828b6d2519a1107930cb0712afba1f3fd75bd1fe3470849fdc065f860c719  html/fractional-phi4-full-space.html

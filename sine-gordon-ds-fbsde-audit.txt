@@ -332,3 +332,19 @@ garbled sentences, torus tests, imported torus uniqueness declared, fixed
 mollifier). The detailed write-up of the proof is kept in the session
 scratchpad (sg-gradient-bound.md); not re-verified: the multi-cluster proof
 of [SG, (16.1)] itself, used as a black box.
+
+1 January 2027 · Proposed literature update
+
+Added a literature review and cited the following new entries in the main
+text where the material is used.
+
+BCG23, BH22, Efr11, GP26, Leh13, SJL25.
+
+Compared the theorem, definition, lemma and proof blocks with 5a083af. Their
+contents are unchanged after normalising whitespace. The scope of the
+earlier mathematical review is unchanged.
+
+SHA256
+b086539806b4b5704b9dbac584d8e7b0918d638d9b554ecfbd8968c157bea91d  sine-gordon-ds-fbsde.tm
+d3c4c537f29c34a28573310da1d69f720cac6537cee4f130772e5c77cc3499da  sine-gordon-ds-fbsde.pdf
+47930c1677c684ee1a8e57e9d0b2d77292047f1312a9a417f76ff25ce32578a7  html/sine-gordon-ds-fbsde.html

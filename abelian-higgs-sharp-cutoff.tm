@@ -142,9 +142,13 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-28>>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-29><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-29><vspace|0.2fn>
+    <no-break><pageref|auto-30><vspace|0.2fn>
   </table-of-contents>
 
   <section|The projected covariance and the mechanism of escape><label|model>
@@ -154,7 +158,10 @@
   uses exact parallel transport along every link. Here we first propagate on
   the full scalar space and project the resulting field onto ordinary Fourier
   modes. The scalar precision on that ball is the inverse of the compressed
-  covariance. This order of operations is essential throughout the proof.
+  covariance. This order of operations is essential throughout the proof. In
+  the two-dimensional regularisation of<nbsp><cite|BCCKM26>,
+  equation<nbsp>(6), the cutoff instead limits the range of integration over
+  resolvents of the covariant operator.
 
   We first construct a transverse shear and a charged test field. Their
   free-energy comparison gives a concrete counterexample. A sharper estimate
@@ -556,7 +563,10 @@
   <around|(|<around|\<langle\>|v,<around|(|-\<Delta\>|)><rsup|-1>*v|\<rangle\>>/2|)>,<eq-number><label|subg>>>|<row|<cell|Q*<around|(|A+H|)>+Q*<around|(|A-H|)>-2*Q<around|(|A|)>>|<cell|\<leqslant\>2*Q<around|(|H|)>,<space|2em>Q*<around|(|n*P<rsub|n>*a|)>=O<rsub|L,a><around|(|n<rsup|3/2>|)><eq-number><label|qshift>>>>>>
 
   for fixed smooth transverse mean-zero <math|a>. All vectors
-  in<nbsp><eqref|subg> are in the retained transverse space.
+  in<nbsp><eqref|subg> are in the retained transverse space. The use of
+  positive loop weights to bound the gauge marginal has a lattice counterpart
+  in Section<nbsp>4 of Chandra and Chevyrev<nbsp><cite|CC24>. Here the bound
+  applies to the reference before the scalar likelihood is included.
 
   Here are the details. The magnetic heat kernel bridge formula used
   in<nbsp><cite|BG> writes <math|Q<around|(|A|)>> as the integral of
@@ -607,7 +617,9 @@
   <math|H-A>. The Maxwell cross terms cancel in their geometric mean
   and<nbsp><eqref|qshift> controls the remaining determinant. Only the
   reference enjoys<nbsp><eqref|subg>. We use both scalar estimates to handle
-  the physical marginal.
+  the physical marginal. For diamagnetic inequalities on the physical lattice
+  gauge marginal with minimally coupled matter see Brydges, Fröhlich and
+  Seiler<nbsp><cite|BFS79>.
 
   <section|A transverse shear and a charged test field>
 
@@ -846,7 +858,9 @@
   compression and the specified leading scalar mass. The argument is
   insensitive to <math|o<around|(|n|)>> changes in <math|\<beta\><rsub|n>>.
   The argument uses projection after inversion. The construction with
-  covariant links has its own mass prescription.
+  covariant links has its own mass prescription. In two dimensions
+  He<nbsp><cite|He26> exploits the lattice diamagnetic estimate to control
+  low gauge frequencies as the volume grows.
 
   <section|The threshold for escape at the cutoff scale><label|threshold>
 
@@ -1747,9 +1761,32 @@
   fixed-time Fourier tails in negative Sobolev norms, or convergence of the
   renormalized nonlinear products.
 
+  <section*|Literature review><label|literature-review>
+
+  The diamagnetic inequalities of Brydges, Fröhlich and
+  Seiler<nbsp><cite|BFS79> control the effect of coupling lattice matter to a
+  gauge field. For a two-dimensional Villain lattice, Chandra and
+  Chevyrev<nbsp><cite|CC24> expand the scalar integral in loops and obtain
+  bounds on the gauge marginal uniform in the mesh. He<nbsp><cite|He26>
+  adapts this quantitative estimate to control low frequencies as the volume
+  grows. These arguments use the way the link phases enter the scalar
+  integral.
+
+  The order of operations also matters for continuum regularisations. In two
+  dimensions Barashkov and coauthors<nbsp><cite|BCCKM26> truncate a
+  stochastic integral of resolvents of a shifted covariant Laplacian. Here we
+  apply an ordinary Fourier projection after inverting the magnetic operator.
+  A change of phase can carry a scalar mode outside the retained ball even
+  when its covariant kinetic energy is small.
+
+  The threshold in this account concerns escape of the connection at the
+  cutoff scale for this particular projection. Below the threshold and at
+  equality, the estimate still allows growth on smaller scales. It gives no
+  phase boundary for the covariant lattice model.
+
   <section*|References>
 
-  <\bib-list|99>
+  <\bib-list|BCCKM26>
     <bibitem*|BG><label|bib-BG>S. Boldt and B. Güneysu, <hlink|Feynman\UKac
     formula for perturbations of order <math|\<leqslant\>1>, and
     noncommutative geometry|https://doi.org/10.1007/s40072-022-00269-3>,
@@ -1760,6 +1797,25 @@
     <hlink|A priori estimates, UV stability and the limiting
     FBSDE|https://mgubi.org/docs/teaching/sissa-2026/cqft_lecture_7.html>,
     SISSA Lectures<nbsp>4 and 7, 2026.
+
+    <bibitem*|BFS79><label|bib-BFS79> D.<nbsp>C.<nbsp>Brydges,
+    J.<nbsp>Fröhlich and E.<nbsp>Seiler. <hlink|<em|On the construction of
+    quantized gauge fields. I. General results>|https://doi.org/10.1016/0003-4916(79)90098-8>.
+    Ann. Phys. <strong|121> (1979), 227\U284.
+
+    <bibitem*|CC24><label|bib-CC24> A.<nbsp>Chandra and I.<nbsp>Chevyrev.
+    <hlink|<em|Gauge field marginal of an Abelian Higgs
+    model>|https://doi.org/10.1007/s00220-024-05008-4>. Commun. Math. Phys.
+    <strong|405> (2024), article<nbsp>143.
+
+    <bibitem*|He26><label|bib-He26> Z.<nbsp>He. <em|An FBSDE approach to the
+    two-dimensional Abelian-Higgs model>. Preprint,
+    <hlink|arXiv:2611.16875|https://arxiv.org/abs/2611.16875>, 2026.
+
+    <bibitem*|BCCKM26><label|bib-BCCKM26> N.<nbsp>Barashkov, A.<nbsp>Chandra,
+    I.<nbsp>Chevyrev, A.<nbsp>Koller and A.<nbsp>Mohamed. <em|A variational
+    approach for the 2D Abelian Yang\UMills\UHiggs measure>. Preprint,
+    <hlink|arXiv:2609.21972|https://arxiv.org/abs/2609.21972>, 2026.
   </bib-list>
 </body>
 
@@ -1781,7 +1837,7 @@
 
 <\references>
   <\collection>
-    <associate|action|<tuple|11.3|12>>
+    <associate|action|<tuple|11.3|13>>
     <associate|annulus|<tuple|14.2|16>>
     <associate|auto-1|<tuple|1|1>>
     <associate|auto-10|<tuple|6.1|8>>
@@ -1790,7 +1846,7 @@
     <associate|auto-13|<tuple|8|9>>
     <associate|auto-14|<tuple|9|10>>
     <associate|auto-15|<tuple|10|11>>
-    <associate|auto-16|<tuple|10.2|11>>
+    <associate|auto-16|<tuple|10.2|12>>
     <associate|auto-17|<tuple|11|12>>
     <associate|auto-18|<tuple|12|13>>
     <associate|auto-19|<tuple|12.1|13>>
@@ -1798,14 +1854,15 @@
     <associate|auto-20|<tuple|12.2|14>>
     <associate|auto-21|<tuple|13|14>>
     <associate|auto-22|<tuple|13.1|15>>
-    <associate|auto-23|<tuple|13.2|15>>
+    <associate|auto-23|<tuple|13.2|16>>
     <associate|auto-24|<tuple|14|16>>
     <associate|auto-25|<tuple|14.3|17>>
     <associate|auto-26|<tuple|14.3|17>>
     <associate|auto-27|<tuple|14.4|18>>
     <associate|auto-28|<tuple|14.6|18>>
-    <associate|auto-29|<tuple|14.6|18>>
+    <associate|auto-29|<tuple|14.6|19>>
     <associate|auto-3|<tuple|1.2|2>>
+    <associate|auto-30|<tuple|14.6|19>>
     <associate|auto-4|<tuple|2|3>>
     <associate|auto-5|<tuple|3|4>>
     <associate|auto-6|<tuple|4|5>>
@@ -1813,12 +1870,16 @@
     <associate|auto-8|<tuple|5.3|7>>
     <associate|auto-9|<tuple|6|8>>
     <associate|baseline|<tuple|12.4|14>>
-    <associate|bib-BG|<tuple|BG|18>>
-    <associate|bib-G|<tuple|G|18>>
+    <associate|bib-BCCKM26|<tuple|BCCKM26|19>>
+    <associate|bib-BFS79|<tuple|BFS79|19>>
+    <associate|bib-BG|<tuple|BG|19>>
+    <associate|bib-CC24|<tuple|CC24|19>>
+    <associate|bib-G|<tuple|G|19>>
+    <associate|bib-He26|<tuple|He26|19>>
     <associate|block|<tuple|2.2|3>>
     <associate|bound|<tuple|11.2|12>>
     <associate|clip|<tuple|9.1|10>>
-    <associate|diagclose|<tuple|14.3|16>>
+    <associate|diagclose|<tuple|14.3|17>>
     <associate|escape|<tuple|7.1|9>>
     <associate|far|<tuple|12.2|13>>
     <associate|firstescape|<tuple|1.3|2>>
@@ -1836,13 +1897,14 @@
     <associate|large|<tuple|3.2|5>>
     <associate|largeA|<tuple|6.1|8>>
     <associate|law|<tuple|1.1|2>>
+    <associate|literature-review|<tuple|14.6|19>>
     <associate|lower|<tuple|3.2|5>>
     <associate|main|<tuple|7.1|9>>
     <associate|mass|<tuple|1.2|2>>
     <associate|model|<tuple|1|1>>
     <associate|noescape|<tuple|7.2|9>>
     <associate|ortho|<tuple|10.2|11>>
-    <associate|outside|<tuple|10.3|11>>
+    <associate|outside|<tuple|10.3|12>>
     <associate|price|<tuple|11.1|12>>
     <associate|profile|<tuple|13.4|16>>
     <associate|qshift|<tuple|4.2|5>>
@@ -1853,10 +1915,10 @@
     <associate|smooth|<tuple|2.1|3>>
     <associate|subg|<tuple|4.1|5>>
     <associate|threshold|<tuple|7|9>>
-    <associate|trace|<tuple|13.2|14>>
+    <associate|trace|<tuple|13.2|15>>
     <associate|translate|<tuple|4.3|6>>
     <associate|trial|<tuple|12.3|13>>
-    <associate|typ|<tuple|8.2|9>>
+    <associate|typ|<tuple|8.2|10>>
     <associate|typg|<tuple|10.1|11>>
     <associate|upper|<tuple|3.1|4>>
     <associate|variance|<tuple|2.1|3>>
@@ -1868,11 +1930,27 @@
 <\auxiliary>
   <\collection>
     <\associate|bib>
+      BCCKM26
+
+      CC24
+
       BG
+
+      BFS79
 
       G
 
+      He26
+
       BG
+
+      BFS79
+
+      CC24
+
+      He26
+
+      BCCKM26
     </associate>
     <\associate|toc>
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>The
@@ -1999,9 +2077,13 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-28>>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-29><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-29><vspace|0.2fn>
+      <no-break><pageref|auto-30><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

@@ -245,3 +245,17 @@ SHA256 of text from pdftotext -layout
 3f8a4ad8eaeaa0338d3536c865b9a7085e82d33f5775f2ee896a9a9644e3fe74  vector-wilson-fisher
 a65ceb4230ad60650677798a92909c6df25a06fb37cf2bbb184226f0aec07012  index
 4610fa0c564186ab82c2a3eeb17f3f42f56f962b292f24f2e65e900628f2fc93  whats-new
+
+1 January 2027 · Editorial verification of the literature update
+
+GNU TeXmacs 2.1.5 produced 164 pages in three passes. The last two PDF text
+extractions agree with no unresolved reference markers. Checked the new
+citation keys against the main text and the HTML bibliography. The HTML
+export has 14 linked citations. MathJax 3.2.2 processed 6957 formulas.
+Checked the local links and the literature review anchor.
+
+SHA256
+
+259c795d525ba612d67f5748303356f1bf3f092f791e29a8b56d6173ca20748a  vector-wilson-fisher.tm
+277e65e161c7def5c0cde1d533d82095e689ac9050f24f9beb2253899ed616f1  vector-wilson-fisher.pdf
+a8b00db5eabbd924197a17d21993ed703facbeba0c479a441c5075fc1b206c5c  html/vector-wilson-fisher.html

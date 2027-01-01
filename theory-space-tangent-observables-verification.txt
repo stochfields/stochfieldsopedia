@@ -45,3 +45,17 @@ Addendum (10 November 2026, after audit A2): Section 7 revised.
 SHA256:
   e32fd2bf16a3f163af35afa967302853ac3242a0551d6341baf337fc831c1aea  theory-space-tangent-observables.tm
   0a07a36e6114ba857b7dd21dfdf85132226e3aff00f05830ab34fa7f73e7bf43  theory-space-tangent-observables.pdf
+
+1 January 2027 · Editorial verification of the literature update
+
+GNU TeXmacs 2.1.5 produced 14 pages in three passes. The last two PDF text
+extractions agree with no unresolved reference markers. Checked the new
+citation keys against the main text and the HTML bibliography. The HTML
+export has 32 linked citations. MathJax 3.2.2 processed 612 formulas.
+Checked the local links and the literature review anchor.
+
+SHA256
+
+1de37ae3b22ee97c9b90a9ed5def38eb0733f7f6d9c58b566d13f2d16c9ec93a  theory-space-tangent-observables.tm
+bff563dce195cb3e1937ca05a0a63c96b72bfc526571d60b379aaa449a9b48fa  theory-space-tangent-observables.pdf
+8fe459c98734c1a67c05f820961eb718fb6cf67718d0a0ca86975fbebf698223  html/theory-space-tangent-observables.html

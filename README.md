@@ -21,6 +21,15 @@ Start with `index.tm`, the entry document of the collection: it introduces
 the project and the common notation, and lists the accounts by model.
 `whats-new.tm` lists the news of the collection.
 
+The [entry page](html/index.html) links to the **Literature review** in
+each account. Each review compares hypotheses, cutoffs and conclusions.
+Citations in the text identify earlier definitions and estimates. For
+example, the [criterion for reconstructing an observable](html/theory-space-tangent-observables.html#ts:lem:coherent)
+refers to Definition 2.5 and Lemma 2.6 of [Gubinelli and
+Paulovics](https://arxiv.org/abs/2611.14296). References to public
+repositories identify the calculation, manuscript or formalisation
+under discussion.
+
 ## Contents
 
 | Account | Document | Review records |

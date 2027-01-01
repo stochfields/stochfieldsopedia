@@ -260,3 +260,19 @@ uniqueness is within Definition 4.4. Uniqueness among arbitrary Gibbs
 states and conformal invariance remain outside the claims. These are
 internal mathematical checks of a proposed proof. Independent human
 review and formal verification remain outstanding.
+
+1 January 2027 · Proposed literature update
+
+Added a literature review and cited the following new entries in the main
+text where the material is used.
+
+H26, LSW17, Par26.
+
+Compared the theorem, definition, lemma and proof blocks with 5a083af. Their
+contents are unchanged after normalising whitespace. The scope of the
+earlier mathematical review is unchanged.
+
+SHA256
+259c795d525ba612d67f5748303356f1bf3f092f791e29a8b56d6173ca20748a  vector-wilson-fisher.tm
+277e65e161c7def5c0cde1d533d82095e689ac9050f24f9beb2253899ed616f1  vector-wilson-fisher.pdf
+a8b00db5eabbd924197a17d21993ed703facbeba0c479a441c5075fc1b206c5c  html/vector-wilson-fisher.html

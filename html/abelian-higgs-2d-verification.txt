@@ -81,3 +81,17 @@ ee9130c82051df9653c66f2f3a9b155ae2d27eb90dac538350a30fa99b1da9ca  abelian-higgs-
 35125eb6f17f01e502f521a0c51ad96d577daf65e8a3d87d60bbd7e277e8a814  abelian-higgs-2d-audit.txt
 fa0e9f2c32aa566071f83c9709bc388733adcb8164a7fd128b31d4ff3f0a3998  html/abelian-higgs-2d.html
 ee9130c82051df9653c66f2f3a9b155ae2d27eb90dac538350a30fa99b1da9ca  html/abelian-higgs-2d.pdf
+
+1 January 2027 · Editorial verification of the literature update
+
+GNU TeXmacs 2.1.5 produced 38 pages in three passes. The last two PDF text
+extractions agree with no unresolved reference markers. Checked the new
+citation keys against the main text and the HTML bibliography. The HTML
+export has 10 linked citations. MathJax 3.2.2 processed 1431 formulas.
+Checked the local links and the literature review anchor.
+
+SHA256
+
+d98353e1b11e89a385d6876c6534ecbeb6f7da2b49af57fd5f1cfbeb6aaf77ac  abelian-higgs-2d.tm
+158da565999ecf2b5a1c8b0bda9451c355746d24d98b19ba523785fc942eb919  abelian-higgs-2d.pdf
+478dc0075016d0669f30a4fe23ba794cf418349ec4dfe4ffc0f99f81bc38935a  html/abelian-higgs-2d.html

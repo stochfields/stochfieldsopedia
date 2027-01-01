@@ -145,3 +145,19 @@ applied:
   ultraviolet items open at every coupling.
 Not verified: the SG estimates behind REG Lemma 6.6, Prop 14.1, Thm
 14.3; the working draft and its external inputs.
+
+1 January 2027 · Proposed literature update
+
+Added a literature review and cited the following new entries in the main
+text where the material is used.
+
+BCG23, GP26.
+
+Compared the theorem, definition, lemma and proof blocks with 5a083af. Their
+contents are unchanged after normalising whitespace. The scope of the
+earlier mathematical review is unchanged.
+
+SHA256
+c7473cdba26825261c07f10740c451187b36de2854aa6bd9da866ce9758de6b3  sine-gordon-force-curve.tm
+5058f501796f8ccb738ab5e1c6954fceb66db33e51dc646c99266b7c50eacdf9  sine-gordon-force-curve.pdf
+a8c3dc45b7955c26a2807be3260e6b0839844d68b4632784b7598c08ccdad98f  html/sine-gordon-force-curve.html

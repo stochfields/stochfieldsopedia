@@ -1,4 +1,4 @@
-<TeXmacs|2.1.4>
+<TeXmacs|2.1.5>
 
 <style|<tuple|article|number-long-article|british|preview-ref|stochfieldsopedia>>
 
@@ -1110,9 +1110,13 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-69><vspace|0.12fn>
 
+    <vspace*|0.36fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-70><vspace|0.12fn>
+
     <vspace*|0.36fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-70><vspace|0.12fn>
+    <no-break><pageref|auto-71><vspace|0.12fn>
   </table-of-contents>
 
   <new-page>
@@ -1140,8 +1144,8 @@
   squares by <math|<around|(|x,i,j|)>>, <math|i\<less\>j>, also for
   <math|n=1,2> where endpoints alone need not specify an edge. In sums over
   <math|p\<ni\>e> we count each occurrence of the edge in the plaquette
-  boundary. Use the seed force <math|\<mathD\>S<rsub|a>> relative to product
-  Haar probability, with
+  boundary. For the Wilson plaquette action<nbsp><cite|Wil74> use the seed
+  force <math|\<mathD\>S<rsub|a>> relative to product Haar probability, with
 
   <\equation>
     <label|seed:law>S<rsub|a>=t<rsup|-2>*H,<space|2em>H=<tfrac|1|2><big|sum><rsub|p><around|\||U<rsub|p>-I|\|><rsup|2>,<space|2em>\<mu\><rsub|a><around|(|\<mathd\>U|)>=Z<rsub|a><rsup|-1>*e<rsup|-S<rsub|a><around|(|U|)>>\<mathd\>U.
@@ -5905,11 +5909,13 @@
   are time-independent vertex frames in which the link logarithms divided by
   the mesh converge uniformly on <math|I> with every order of scaled spatial
   differences to <math|B> and its derivatives. It suffices to compare at the
-  grid sites. This definition does not depend on the smooth representative:
-  apply the sampled smooth gauge and expand the transformed logarithm. In
-  fact if there are two such limits they are gauge related. With
-  <math|b<rsup|a>,c<rsup|a>> the two scaled logarithms and <math|v<rsup|a>>
-  the relative frame, one has
+  grid sites. For the state space of gauge orbits defined through
+  positive-time heat flow and its regularised loop observables, see Cao and
+  Chatterjee<nbsp><cite|CC24>. This definition does not depend on the smooth
+  representative: apply the sampled smooth gauge and expand the transformed
+  logarithm. In fact if there are two such limits they are gauge related.
+  With <math|b<rsup|a>,c<rsup|a>> the two scaled logarithms and
+  <math|v<rsup|a>> the relative frame, one has
 
   <\equation*>
     v<rsup|a>*<around|(|x+e<rsub|i>|)>=e<rsup|-a*c<rsub|i><rsup|a><around|(|x|)>>*v<rsup|a><around|(|x|)>*e<rsup|a*b<rsub|i><rsup|a><around|(|x|)>>.
@@ -10742,6 +10748,10 @@
 
   <subsection|Small flowed Wilson loops>
 
+  The size of the loop now tends to zero together with the smoothing length.
+  For the distinct problem of keeping a loop fixed while removing the cutoff,
+  compare Theorem<nbsp>1.5 of the four-dimensional draft<nbsp><cite|WLRG>.
+
   Let <math|\<Sigma\>> be a fixed nondegenerate axis-parallel rectangle in
   <math|\<bbb-R\><rsup|3>> in a coordinate plane, oriented by
   <math|i\<less\>j>. At resolution <math|s=r<rsup|2>*\<tau\>>,
@@ -10813,9 +10823,11 @@
   renormalisation?><label|sec:potential>
 
   The preceding argument also gives a comparison with a class of
-  single-plaquette actions. We state the hypotheses to specify the extent of
-  this comparison. They allow changes to the action on every plaquette at
-  every cutoff.
+  single-plaquette actions. For a dynamical analogue, Chevyrev, Qu and
+  Shen<nbsp><cite|CQS26> show that several abelian lattice actions lead to
+  the same stochastic heat equation in DeTurck gauge. We state the hypotheses
+  to specify the extent of this comparison. They allow changes to the action
+  on every plaquette at every cutoff.
 
   <\theorem>
     <dueto|Comparison of plaquette actions><label|potential:main> Use
@@ -25668,9 +25680,38 @@
   \<iota\><rsub|a>|\<\|\|\>><rsub|<math-up|op>>\<leqslant\>C<rsub|k>*a> in
   spatial <math|L<rsup|2>>, by smoothness within each cell.
 
+  <section*|Literature review><label|literature-review>
+
+  Which observables should converge as the mesh tends to zero? On a fixed
+  grid, the trace of the ordered product of link variables around a closed
+  path gives a Wilson loop<nbsp><cite|Wil74>. For fields as rough as the
+  three-dimensional Gaussian free field, even the line integral along a curve
+  is problematic. Cao and Chatterjee<nbsp><cite|CC24> use the heat flow to
+  define regularised loops. The present draft seeks convergence of the
+  underlying trajectories modulo gauge on every compact interval of positive
+  heat times. This distinction also matters for small loops. The
+  four-dimensional MathePhysics manuscript<nbsp><cite|WLRG> proposes
+  convergence of renormalised expectations for fixed admissible loops at weak
+  coupling on a torus. In Corollary<nbsp><reference|tangent:loop> a rectangle
+  shrinks with the smoothing length while the mesh is smaller still. The
+  proposed limit is a law for the rescaled trace deficit, expressed through a
+  Gaussian surface integral.
+
+  The research overview on Hexagon<nbsp><cite|AL26> proposes convergence for
+  <math|<math-up|SU><around|(|2|)>> along fixed geometric refinements of the
+  torus. Here the comparison between different refinements is a separate
+  step. The proposed construction uses Wilson\UItô
+  diffusions<nbsp><cite|BCG23> to integrate out fine links conditionally,
+  then compares the resulting laws across integer lattice sides.
+
+  Chevyrev, Qu and Shen<nbsp><cite|CQS26> prove independence of the limiting
+  Langevin dynamics from higher orders of the plaquette action for the
+  abelian group <math|<math-up|U><around|(|1|)>>. The comparison here
+  concerns the equilibrium laws of non-abelian fields at positive resolution.
+
   <section*|References>
 
-  <\bib-list|99>
+  <\bib-list|BCG23>
     <bibitem*|BCG23><label|bib-BCG23>I.<nbsp>Bailleul, I.<nbsp>Chevyrev and
     M.<nbsp>Gubinelli, <em|Wilson\UItô diffusions>, 2023.
     <slink|https://arxiv.org/abs/2307.11580>.
@@ -25693,6 +25734,26 @@
     2026. <slink|https://hexagonmath.org/2610.00506v1>. The site identifies
     this as primarily AI-generated material. We consulted the overview for
     ideas and assume none of the claims.
+
+    <bibitem*|Wil74><label|bib-Wil74> K.<nbsp>G. Wilson,
+    <hlink|<em|Confinement of quarks>|https://doi.org/10.1103/PhysRevD.10.2445>,
+    Physical Review D <strong|10> (1974), 2445\U2459.
+
+    <bibitem*|CC24><label|bib-CC24> S.<nbsp>Cao and S.<nbsp>Chatterjee,
+    <hlink|<em|A state space for 3D Euclidean Yang\UMills
+    theories>|https://doi.org/10.1007/s00220-023-04870-y>, Communications in
+    Mathematical Physics <strong|405> (2024), article 3.
+
+    <bibitem*|CQS26><label|bib-CQS26> I.<nbsp>Chevyrev, Y.<nbsp>Qu and
+    H.<nbsp>Shen, <em|Scaling limit of the 3D abelian Yang\UMills Langevin
+    dynamics>, preprint, <hlink|arXiv:2608.27828|https://arxiv.org/abs/2608.27828>
+    (2026).
+
+    <bibitem*|WLRG><label|bib-WLRG> MathePhysics, <hlink|<em|The continuum
+    limit of the correlation functions of Wilson loops in four-dimensional
+    lattice Yang\UMills theory>|https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/3f7946a88b4093c52097eb0d6d98a92e69882afb/Continuum%20Limit%20Manuscripts/WILSON_LOOPS_CONTINUUM_LIMIT.tex#L131-L177>,
+    AI-generated draft, 1 January 2027. <hlink|Lean dependencies for the
+    bound and limit|https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/3f7946a88b4093c52097eb0d6d98a92e69882afb/LEAN/CoreLean/CoreLean/WilsonLoop/Axioms.lean#L24-L27>.
   </bib-list>
 </body>
 
@@ -25747,7 +25808,7 @@
     <associate|auto-15|<tuple|10|57>>
     <associate|auto-16|<tuple|11|64>>
     <associate|auto-17|<tuple|12|67>>
-    <associate|auto-18|<tuple|13|72>>
+    <associate|auto-18|<tuple|13|73>>
     <associate|auto-19|<tuple|14|78>>
     <associate|auto-2|<tuple|3|12>>
     <associate|auto-20|<tuple|IV|83>>
@@ -25769,7 +25830,7 @@
     <associate|auto-35|<tuple|28|146>>
     <associate|auto-36|<tuple|VI|150>>
     <associate|auto-37|<tuple|29|150>>
-    <associate|auto-38|<tuple|30|154>>
+    <associate|auto-38|<tuple|30|153>>
     <associate|auto-39|<tuple|31|160>>
     <associate|auto-4|<tuple|1|14>>
     <associate|auto-40|<tuple|32|163>>
@@ -25784,11 +25845,11 @@
     <associate|auto-49|<tuple|40|202>>
     <associate|auto-5|<tuple|2|18>>
     <associate|auto-50|<tuple|41|206>>
-    <associate|auto-51|<tuple|VIII|207>>
-    <associate|auto-52|<tuple|42|207>>
+    <associate|auto-51|<tuple|VIII|208>>
+    <associate|auto-52|<tuple|42|208>>
     <associate|auto-53|<tuple|43|211>>
     <associate|auto-54|<tuple|44|215>>
-    <associate|auto-55|<tuple|45|219>>
+    <associate|auto-55|<tuple|45|220>>
     <associate|auto-56|<tuple|46|225>>
     <associate|auto-57|<tuple|47|228>>
     <associate|auto-58|<tuple|48|232>>
@@ -25806,6 +25867,7 @@
     <associate|auto-69|<tuple|57|278>>
     <associate|auto-7|<tuple|4|25>>
     <associate|auto-70|<tuple|57.6|288>>
+    <associate|auto-71|<tuple|57.6|289>>
     <associate|auto-8|<tuple|5|30>>
     <associate|auto-9|<tuple|II|38>>
     <associate|back:I|<tuple|5.5|31>>
@@ -25837,18 +25899,22 @@
     <associate|bg:heat|<tuple|34.12|179>>
     <associate|bg:main|<tuple|34.3|177>>
     <associate|bg:operators|<tuple|34.3|175>>
-    <associate|bg:powers|<tuple|34.1|174>>
+    <associate|bg:powers|<tuple|34.1|175>>
     <associate|bg:product|<tuple|34.13|179>>
     <associate|bg:rate|<tuple|34.7|177>>
     <associate|bg:rescale|<tuple|34.9|177>>
-    <associate|bg:scale|<tuple|34.6|176>>
+    <associate|bg:scale|<tuple|34.6|177>>
     <associate|bg:size|<tuple|34.2|175>>
     <associate|bg:small|<tuple|34.10|178>>
     <associate|bg:solve|<tuple|34.2|176>>
     <associate|bg:transition|<tuple|34.11|178>>
-    <associate|bib-AL26|<tuple|AL26|288>>
-    <associate|bib-BCG23|<tuple|BCG23|288>>
-    <associate|bib-SF|<tuple|SF|288>>
+    <associate|bib-AL26|<tuple|AL26|289>>
+    <associate|bib-BCG23|<tuple|BCG23|289>>
+    <associate|bib-CC24|<tuple|CC24|289>>
+    <associate|bib-CQS26|<tuple|CQS26|289>>
+    <associate|bib-SF|<tuple|SF|289>>
+    <associate|bib-WLRG|<tuple|WLRG|289>>
+    <associate|bib-Wil74|<tuple|Wil74|289>>
     <associate|block:classical-cost|<tuple|1.5|16>>
     <associate|block:derivative|<tuple|1.4|15>>
     <associate|block:energy|<tuple|1.2|16>>
@@ -25860,7 +25926,7 @@
     <associate|ce:constant|<tuple|56.3|271>>
     <associate|ce:constraint|<tuple|56.2|274>>
     <associate|ce:constraintid|<tuple|56.9|274>>
-    <associate|ce:increment|<tuple|56.15|276>>
+    <associate|ce:increment|<tuple|56.15|277>>
     <associate|ce:leak|<tuple|56.14|276>>
     <associate|ce:limits|<tuple|56.4|271>>
     <associate|ce:list|<tuple|56.16|277>>
@@ -25882,7 +25948,7 @@
     <associate|cf:heat|<tuple|55.4|268>>
     <associate|cf:long|<tuple|55.3|267>>
     <associate|cf:longmoment|<tuple|55.5|268>>
-    <associate|cf:low|<tuple|55.9|270>>
+    <associate|cf:low|<tuple|55.9|271>>
     <associate|cf:main|<tuple|55.1|267>>
     <associate|class:A|<tuple|4.3|26>>
     <associate|class:amaj|<tuple|4.4|26>>
@@ -25898,16 +25964,16 @@
     <associate|class:star|<tuple|4.6|27>>
     <associate|class:step|<tuple|4.9|28>>
     <associate|class:trans|<tuple|4.8|28>>
-    <associate|comp:A|<tuple|37.5|191>>
+    <associate|comp:A|<tuple|37.5|192>>
     <associate|comp:change|<tuple|37.4|191>>
     <associate|comp:comm|<tuple|37.9|193>>
     <associate|comp:entropy|<tuple|37.2|190>>
     <associate|comp:freeze|<tuple|37.2|192>>
     <associate|comp:frozen|<tuple|37.7|192>>
-    <associate|comp:late|<tuple|37.1|189>>
-    <associate|comp:norm|<tuple|37.6|191>>
-    <associate|comp:rank|<tuple|37.1|189>>
-    <associate|comp:rot|<tuple|37.8|192>>
+    <associate|comp:late|<tuple|37.1|190>>
+    <associate|comp:norm|<tuple|37.6|192>>
+    <associate|comp:rank|<tuple|37.1|190>>
+    <associate|comp:rot|<tuple|37.8|193>>
     <associate|comp:smooth|<tuple|37.3|190>>
     <associate|conn:R|<tuple|54.4|263>>
     <associate|conn:action|<tuple|53.7|260>>
@@ -25938,7 +26004,7 @@
     <associate|direct:Xi|<tuple|19.20|107>>
     <associate|direct:construction|<tuple|19.3|108>>
     <associate|direct:delta|<tuple|19.22|108>>
-    <associate|direct:early|<tuple|19.24|110>>
+    <associate|direct:early|<tuple|19.24|109>>
     <associate|direct:field|<tuple|19.13|105>>
     <associate|direct:max|<tuple|19.23|109>>
     <associate|direct:mean|<tuple|19.14|105>>
@@ -25966,25 +26032,25 @@
     <associate|effective:bsde|<tuple|24.7|131>>
     <associate|effective:entropy|<tuple|24.8|131>>
     <associate|effective:finite|<tuple|24.1|127>>
-    <associate|effective:hessian|<tuple|24.6|131>>
-    <associate|effective:interpolate|<tuple|24.5|129>>
+    <associate|effective:hessian|<tuple|24.6|130>>
+    <associate|effective:interpolate|<tuple|24.5|128>>
     <associate|effective:main|<tuple|24.1|127>>
     <associate|effective:observed|<tuple|24.9|131>>
     <associate|effective:onto|<tuple|24.2|129>>
     <associate|effective:power|<tuple|24.3|128>>
     <associate|effective:relative|<tuple|24.3|131>>
-    <associate|end:DS|<tuple|13.11|77>>
+    <associate|end:DS|<tuple|13.11|78>>
     <associate|end:bracket|<tuple|13.4|75>>
     <associate|end:derivative|<tuple|13.10|76>>
-    <associate|end:ds|<tuple|13.3|77>>
-    <associate|end:est|<tuple|13.8|75>>
+    <associate|end:ds|<tuple|13.3|78>>
+    <associate|end:est|<tuple|13.8|76>>
     <associate|end:feedback|<tuple|13.3|74>>
     <associate|end:ins|<tuple|13.7|75>>
     <associate|end:likelihood|<tuple|13.9|76>>
     <associate|end:obs|<tuple|13.2|73>>
     <associate|end:omega|<tuple|13.5|75>>
     <associate|end:posterior|<tuple|13.1|73>>
-    <associate|end:small|<tuple|13.2|75>>
+    <associate|end:small|<tuple|13.2|76>>
     <associate|end:system|<tuple|13.1|73>>
     <associate|end:ward|<tuple|13.6|75>>
     <associate|fib:bound|<tuple|5.19|35>>
@@ -25999,10 +26065,10 @@
     <associate|fib:tail|<tuple|5.21|35>>
     <associate|field:covariance|<tuple|30.4|154>>
     <associate|field:defect|<tuple|30.11|159>>
-    <associate|field:entropy|<tuple|30.2|157>>
-    <associate|field:information|<tuple|30.8|157>>
+    <associate|field:entropy|<tuple|30.2|156>>
+    <associate|field:information|<tuple|30.8|156>>
     <associate|field:joint|<tuple|30.9|157>>
-    <associate|field:likelihood|<tuple|30.5|155>>
+    <associate|field:likelihood|<tuple|30.5|154>>
     <associate|field:obs|<tuple|30.1|154>>
     <associate|field:observable|<tuple|30.3|154>>
     <associate|field:pde|<tuple|30.4|159>>
@@ -26010,9 +26076,9 @@
     <associate|field:shift|<tuple|30.6|155>>
     <associate|field:stability|<tuple|30.3|157>>
     <associate|field:system|<tuple|30.1|154>>
-    <associate|field:value|<tuple|30.7|157>>
+    <associate|field:value|<tuple|30.7|156>>
     <associate|field:wide|<tuple|30.2|154>>
-    <associate|flow:BSDE|<tuple|57.9|283>>
+    <associate|flow:BSDE|<tuple|57.9|284>>
     <associate|flow:SDE|<tuple|57.8|283>>
     <associate|flow:closed|<tuple|57.4|283>>
     <associate|flow:closedY|<tuple|57.12|284>>
@@ -26021,16 +26087,16 @@
     <associate|flow:det|<tuple|57.1|278>>
     <associate|flow:diagonal|<tuple|57.5|286>>
     <associate|flow:forces|<tuple|57.2|278>>
-    <associate|flow:joint|<tuple|57.6|286>>
-    <associate|flow:law|<tuple|57.5|279>>
+    <associate|flow:joint|<tuple|57.6|287>>
+    <associate|flow:law|<tuple|57.5|280>>
     <associate|flow:limit|<tuple|57.1|278>>
-    <associate|flow:paths|<tuple|57.3|281>>
+    <associate|flow:paths|<tuple|57.3|282>>
     <associate|flow:pde|<tuple|57.3|278>>
     <associate|flow:resid|<tuple|57.14|285>>
     <associate|flow:rule|<tuple|57.6|281>>
-    <associate|flow:scheme|<tuple|57.10|283>>
+    <associate|flow:scheme|<tuple|57.10|284>>
     <associate|flow:schemeconv|<tuple|57.11|284>>
-    <associate|flow:shift|<tuple|57.7|281>>
+    <associate|flow:shift|<tuple|57.7|282>>
     <associate|flow:twopoint|<tuple|57.13|284>>
     <associate|forecast:bracket|<tuple|25.2|136>>
     <associate|forecast:bracketest|<tuple|25.6|136>>
@@ -26042,38 +26108,38 @@
     <associate|forecast:wide|<tuple|25.2|133>>
     <associate|gauge:fill|<tuple|6.1|38>>
     <associate|gauge:four|<tuple|6.3|40>>
-    <associate|gauge:local|<tuple|6.2|39>>
-    <associate|gauge:planar|<tuple|6.3|39>>
+    <associate|gauge:local|<tuple|6.2|40>>
+    <associate|gauge:planar|<tuple|6.3|40>>
     <associate|gauge:sup|<tuple|6.2|39>>
     <associate|gauge:supbound|<tuple|6.1|39>>
     <associate|gauge:surface|<tuple|6.4|40>>
-    <associate|heat:ade|<tuple|10.3|57>>
+    <associate|heat:ade|<tuple|10.3|58>>
     <associate|heat:comm|<tuple|10.14|63>>
     <associate|heat:cov|<tuple|10.6|59>>
-    <associate|heat:covariance|<tuple|10.4|62>>
+    <associate|heat:covariance|<tuple|10.4|63>>
     <associate|heat:covq|<tuple|10.7|59>>
     <associate|heat:deturck|<tuple|10.2|57>>
-    <associate|heat:early|<tuple|10.9|59>>
+    <associate|heat:early|<tuple|10.9|60>>
     <associate|heat:first|<tuple|10.4|58>>
-    <associate|heat:local|<tuple|10.3|60>>
-    <associate|heat:pair|<tuple|10.2|58>>
-    <associate|heat:pairbd|<tuple|10.5|58>>
-    <associate|heat:poly|<tuple|10.1|57>>
-    <associate|heat:reg|<tuple|10.11|60>>
-    <associate|heat:remainder|<tuple|10.10|60>>
+    <associate|heat:local|<tuple|10.3|61>>
+    <associate|heat:pair|<tuple|10.2|59>>
+    <associate|heat:pairbd|<tuple|10.5|59>>
+    <associate|heat:poly|<tuple|10.1|58>>
+    <associate|heat:reg|<tuple|10.11|61>>
+    <associate|heat:remainder|<tuple|10.10|61>>
     <associate|heat:rms|<tuple|10.8|59>>
-    <associate|heat:source|<tuple|10.12|60>>
+    <associate|heat:source|<tuple|10.12|61>>
     <associate|heat:wilson|<tuple|10.1|57>>
     <associate|heat:ytail|<tuple|10.13|61>>
     <associate|info:Gauss|<tuple|31.6|161>>
     <associate|info:balance|<tuple|31.5|161>>
-    <associate|info:balls|<tuple|31.2|162>>
+    <associate|info:balls|<tuple|31.2|161>>
     <associate|info:lower|<tuple|31.3|160>>
     <associate|info:mmse|<tuple|31.2|160>>
     <associate|info:rank|<tuple|31.4|160>>
     <associate|info:rate|<tuple|31.1|160>>
     <associate|info:sharp|<tuple|31.1|160>>
-    <associate|info:small|<tuple|31.7|162>>
+    <associate|info:small|<tuple|31.7|161>>
     <associate|inh:Econv|<tuple|18.4|98>>
     <associate|inh:Rconv|<tuple|18.6|99>>
     <associate|inh:cumulant|<tuple|18.5|98>>
@@ -26094,9 +26160,9 @@
     <associate|inn:common|<tuple|42.1|208>>
     <associate|inn:forecast|<tuple|42.1|208>>
     <associate|inn:kernel|<tuple|42.6|210>>
-    <associate|inn:lower|<tuple|42.4|209>>
-    <associate|inn:max|<tuple|42.3|209>>
-    <associate|inn:sharp|<tuple|42.2|209>>
+    <associate|inn:lower|<tuple|42.4|210>>
+    <associate|inn:max|<tuple|42.3|210>>
+    <associate|inn:sharp|<tuple|42.2|210>>
     <associate|inn:split|<tuple|42.5|210>>
     <associate|jac:B|<tuple|49.7|240>>
     <associate|jac:J|<tuple|49.6|240>>
@@ -26113,7 +26179,7 @@
     <associate|jac:zero|<tuple|49.4|239>>
     <associate|joint:cancellation|<tuple|39.4|200>>
     <associate|joint:constants|<tuple|39.1|199>>
-    <associate|joint:crude|<tuple|39.6|200>>
+    <associate|joint:crude|<tuple|39.6|201>>
     <associate|joint:early|<tuple|39.8|201>>
     <associate|joint:late|<tuple|39.7|201>>
     <associate|joint:limits|<tuple|39.1|199>>
@@ -26121,17 +26187,17 @@
     <associate|joint:pde|<tuple|39.2|200>>
     <associate|joint:strong|<tuple|39.5|200>>
     <associate|joint:values|<tuple|39.3|199>>
-    <associate|lattice:analytic|<tuple|21.4|116>>
+    <associate|lattice:analytic|<tuple|21.4|115>>
     <associate|lattice:bern|<tuple|21.2|116>>
     <associate|lattice:crude|<tuple|21.6|116>>
     <associate|lattice:der|<tuple|21.5|116>>
-    <associate|lattice:dsource|<tuple|21.7|117>>
+    <associate|lattice:dsource|<tuple|21.7|116>>
     <associate|lattice:early|<tuple|21.10|118>>
     <associate|lattice:energy|<tuple|21.3|115>>
     <associate|lattice:init|<tuple|21.9|118>>
     <associate|lattice:kato|<tuple|21.1|115>>
-    <associate|lattice:mombd|<tuple|21.8|118>>
-    <associate|lattice:moments|<tuple|21.3|118>>
+    <associate|lattice:mombd|<tuple|21.8|117>>
+    <associate|lattice:moments|<tuple|21.3|117>>
     <associate|lattice:remainder|<tuple|21.1|115>>
     <associate|lattice:scalar|<tuple|21.2|115>>
     <associate|lin:B|<tuple|2.5|18>>
@@ -26151,12 +26217,13 @@
     <associate|lin:q|<tuple|2.1|18>>
     <associate|lin:rows|<tuple|2.11|19>>
     <associate|lin:sums|<tuple|2.12|19>>
+    <associate|literature-review|<tuple|57.6|288>>
     <associate|log:A|<tuple|27.2|145>>
-    <associate|log:as|<tuple|27.2|143>>
+    <associate|log:as|<tuple|27.2|142>>
     <associate|log:connection|<tuple|27.9|145>>
     <associate|log:coulomb|<tuple|27.10|145>>
     <associate|log:covar|<tuple|27.6|143>>
-    <associate|log:der|<tuple|27.3|143>>
+    <associate|log:der|<tuple|27.3|142>>
     <associate|log:e|<tuple|27.8|145>>
     <associate|log:gauss|<tuple|27.4|143>>
     <associate|log:gausstail|<tuple|27.5|143>>
@@ -26190,30 +26257,30 @@
     <associate|lw:third|<tuple|17.8|94>>
     <associate|lw:two|<tuple|17.2|91>>
     <associate|lw:upper|<tuple|17.4|95>>
-    <associate|match:main|<tuple|43.1|211>>
+    <associate|match:main|<tuple|43.1|212>>
     <associate|match:prop|<tuple|43.4|214>>
     <associate|match:rate|<tuple|43.1|212>>
     <associate|match:ratio|<tuple|43.2|212>>
     <associate|match:w|<tuple|43.3|213>>
     <associate|matrix:affine|<tuple|46.6|228>>
-    <associate|matrix:bound|<tuple|46.1|225>>
-    <associate|matrix:centred|<tuple|46.4|226>>
-    <associate|matrix:main|<tuple|46.1|225>>
+    <associate|matrix:bound|<tuple|46.1|226>>
+    <associate|matrix:centred|<tuple|46.4|227>>
+    <associate|matrix:main|<tuple|46.1|226>>
     <associate|matrix:mean|<tuple|46.2|226>>
-    <associate|matrix:sums|<tuple|46.3|226>>
+    <associate|matrix:sums|<tuple|46.3|227>>
     <associate|matrix:vel|<tuple|46.5|227>>
     <associate|max:prob|<tuple|41.1|206>>
     <associate|max:test|<tuple|41.2|206>>
     <associate|max:theorem|<tuple|41.1|206>>
-    <associate|max:transfer|<tuple|41.3|206>>
+    <associate|max:transfer|<tuple|41.3|207>>
     <associate|mf:H|<tuple|47.6|231>>
-    <associate|mf:action|<tuple|47.2|228>>
+    <associate|mf:action|<tuple|47.2|229>>
     <associate|mf:close|<tuple|47.3|229>>
-    <associate|mf:eq|<tuple|47.2|230>>
-    <associate|mf:expanded|<tuple|47.5|230>>
+    <associate|mf:eq|<tuple|47.2|231>>
+    <associate|mf:expanded|<tuple|47.5|231>>
     <associate|mf:main|<tuple|47.1|229>>
     <associate|mf:raw|<tuple|47.4|230>>
-    <associate|mf:signal|<tuple|47.1|228>>
+    <associate|mf:signal|<tuple|47.1|229>>
     <associate|mu:T|<tuple|48.10|237>>
     <associate|mu:approx|<tuple|48.6|234>>
     <associate|mu:comparison|<tuple|48.1|233>>
@@ -26223,7 +26290,7 @@
     <associate|mu:equations|<tuple|48.2|237>>
     <associate|mu:full|<tuple|48.5|233>>
     <associate|mu:info|<tuple|48.4|233>>
-    <associate|mu:k|<tuple|48.1|232>>
+    <associate|mu:k|<tuple|48.1|233>>
     <associate|mu:post|<tuple|48.8|235>>
     <associate|mu:sample|<tuple|48.3|233>>
     <associate|noise:S2|<tuple|19.6|102>>
@@ -26248,7 +26315,7 @@
     <associate|obs:smooth|<tuple|12.1|68>>
     <associate|part:accuracy|<tuple|VII|180>>
     <associate|part:connection|<tuple|X|257>>
-    <associate|part:couplings|<tuple|VIII|207>>
+    <associate|part:couplings|<tuple|VIII|208>>
     <associate|part:cutoff|<tuple|IV|83>>
     <associate|part:escape|<tuple|II|38>>
     <associate|part:fibre|<tuple|I|14>>
@@ -26256,27 +26323,27 @@
     <associate|part:law|<tuple|V|110>>
     <associate|part:trace|<tuple|VI|150>>
     <associate|part:variations|<tuple|IX|238>>
-    <associate|path:compare|<tuple|44.6|218>>
+    <associate|path:compare|<tuple|44.6|219>>
     <associate|path:early|<tuple|44.2|216>>
-    <associate|path:integral|<tuple|44.5|218>>
+    <associate|path:integral|<tuple|44.5|219>>
     <associate|path:linear|<tuple|44.1|216>>
     <associate|path:main|<tuple|44.1|215>>
     <associate|path:rotate|<tuple|44.4|218>>
     <associate|path:tiny|<tuple|44.3|218>>
     <associate|post:bounds|<tuple|38.4|195>>
     <associate|post:chain|<tuple|38.8|196>>
-    <associate|post:conc|<tuple|38.13|197>>
+    <associate|post:conc|<tuple|38.13|198>>
     <associate|post:cost|<tuple|38.11|197>>
     <associate|post:cov|<tuple|38.1|194>>
-    <associate|post:e|<tuple|38.12|197>>
+    <associate|post:e|<tuple|38.12|198>>
     <associate|post:eval|<tuple|38.14|198>>
     <associate|post:info|<tuple|38.2|194>>
-    <associate|post:joint|<tuple|38.6|195>>
-    <associate|post:kl|<tuple|38.5|195>>
-    <associate|post:mean|<tuple|38.9|196>>
-    <associate|post:quad|<tuple|38.10|196>>
+    <associate|post:joint|<tuple|38.6|196>>
+    <associate|post:kl|<tuple|38.5|196>>
+    <associate|post:mean|<tuple|38.9|197>>
+    <associate|post:quad|<tuple|38.10|197>>
     <associate|post:reference|<tuple|38.7|196>>
-    <associate|post:spectrum|<tuple|38.3|194>>
+    <associate|post:spectrum|<tuple|38.3|195>>
     <associate|post:theorem|<tuple|38.1|194>>
     <associate|potential:main|<tuple|23.1|124>>
     <associate|potential:normal|<tuple|23.1|124>>
@@ -26287,22 +26354,22 @@
     <associate|rec:conv|<tuple|9.16|54>>
     <associate|rec:covH|<tuple|9.9|51>>
     <associate|rec:est|<tuple|9.3|54>>
-    <associate|rec:frame|<tuple|9.2|49>>
+    <associate|rec:frame|<tuple|9.2|50>>
     <associate|rec:gauge|<tuple|9.4|55>>
-    <associate|rec:heat|<tuple|9.11|52>>
+    <associate|rec:heat|<tuple|9.11|53>>
     <associate|rec:hrec|<tuple|9.19|55>>
     <associate|rec:log|<tuple|9.3|50>>
     <associate|rec:low|<tuple|9.1|51>>
     <associate|rec:lowid|<tuple|9.7|51>>
     <associate|rec:mult|<tuple|9.18|55>>
     <associate|rec:negative|<tuple|9.1|49>>
-    <associate|rec:pair|<tuple|9.17|54>>
+    <associate|rec:pair|<tuple|9.17|55>>
     <associate|rec:prop|<tuple|9.4|50>>
     <associate|rec:rough|<tuple|9.6|51>>
     <associate|rec:scalarupdate|<tuple|9.20|55>>
     <associate|rec:smallerr|<tuple|9.8|51>>
     <associate|rec:smooth|<tuple|9.15|54>>
-    <associate|rec:split|<tuple|9.5|50>>
+    <associate|rec:split|<tuple|9.5|51>>
     <associate|rec:test|<tuple|9.12|53>>
     <associate|rec:testmove|<tuple|9.14|53>>
     <associate|ref:coul|<tuple|14.1|79>>
@@ -26313,23 +26380,23 @@
     <associate|rep:ann|<tuple|7.6|43>>
     <associate|rep:anncost|<tuple|7.7|43>>
     <associate|rep:cap|<tuple|7.4|42>>
-    <associate|rep:cheap|<tuple|7.5|42>>
-    <associate|rep:gain|<tuple|7.8|43>>
+    <associate|rep:cheap|<tuple|7.5|43>>
+    <associate|rep:gain|<tuple|7.8|44>>
     <associate|rep:layer|<tuple|7.2|42>>
-    <associate|rep:local|<tuple|7.1|43>>
+    <associate|rep:local|<tuple|7.1|44>>
     <associate|rep:regime|<tuple|7.1|41>>
     <associate|rep:saving|<tuple|7.2|44>>
     <associate|rep:thick|<tuple|7.3|42>>
-    <associate|res:L|<tuple|40.3|202>>
+    <associate|res:L|<tuple|40.3|203>>
     <associate|res:close|<tuple|40.5|203>>
     <associate|res:comparison|<tuple|40.4|203>>
-    <associate|res:error|<tuple|40.7|204>>
-    <associate|res:integrated|<tuple|40.2|202>>
+    <associate|res:error|<tuple|40.7|205>>
+    <associate|res:integrated|<tuple|40.2|203>>
     <associate|res:kernel|<tuple|40.1|202>>
-    <associate|res:mean|<tuple|40.8|204>>
+    <associate|res:mean|<tuple|40.8|205>>
     <associate|res:sum|<tuple|40.6|203>>
-    <associate|res:tangent|<tuple|40.1|202>>
-    <associate|res:weights|<tuple|40.9|205>>
+    <associate|res:tangent|<tuple|40.1|203>>
+    <associate|res:weights|<tuple|40.9|206>>
     <associate|restart:Q|<tuple|33.9|173>>
     <associate|restart:comparison|<tuple|33.1|171>>
     <associate|restart:curl|<tuple|33.3|171>>
@@ -26358,15 +26425,15 @@
     <associate|sec:creation|<tuple|How this paper was written|12>>
     <associate|sec:direct|<tuple|19.4|105>>
     <associate|sec:effective|<tuple|24|127>>
-    <associate|sec:endpoints|<tuple|13|72>>
+    <associate|sec:endpoints|<tuple|13|73>>
     <associate|sec:fibreest|<tuple|5.5|35>>
-    <associate|sec:fieldfilter|<tuple|30|154>>
+    <associate|sec:fieldfilter|<tuple|30|153>>
     <associate|sec:forecasts|<tuple|25|133>>
     <associate|sec:gauges|<tuple|6|38>>
     <associate|sec:globalwide|<tuple|1.4|16>>
     <associate|sec:information|<tuple|31|160>>
     <associate|sec:inhback|<tuple|18|95>>
-    <associate|sec:innovation|<tuple|42|207>>
+    <associate|sec:innovation|<tuple|42|208>>
     <associate|sec:jacobi|<tuple|49|238>>
     <associate|sec:joint|<tuple|39|199>>
     <associate|sec:latticepde|<tuple|21|114>>
@@ -26385,7 +26452,7 @@
     <associate|sec:observables|<tuple|12|67>>
     <associate|sec:parabolic|<tuple|10|57>>
     <associate|sec:pathwise|<tuple|44|215>>
-    <associate|sec:physicalstrong|<tuple|45|219>>
+    <associate|sec:physicalstrong|<tuple|45|220>>
     <associate|sec:posterior|<tuple|38|194>>
     <associate|sec:potential|<tuple|23|124>>
     <associate|sec:recon|<tuple|9|49>>
@@ -26407,8 +26474,8 @@
     <associate|sec:unstopped|<tuple|20|110>>
     <associate|sec:variations|<tuple|50|243>>
     <associate|seed:law|<tuple|1.1|14>>
-    <associate|sel:defbound|<tuple|8.4|46>>
-    <associate|sel:defect|<tuple|8.2|46>>
+    <associate|sel:defbound|<tuple|8.4|47>>
+    <associate|sel:defect|<tuple|8.2|47>>
     <associate|sel:detail|<tuple|8.3|47>>
     <associate|sel:grad|<tuple|8.6|47>>
     <associate|sel:limit|<tuple|8.4|48>>
@@ -26419,7 +26486,7 @@
     <associate|sel:tail|<tuple|8.5|47>>
     <associate|sel:tv|<tuple|8.7|48>>
     <associate|smoothseed:couple|<tuple|26.3|139>>
-    <associate|smoothseed:fact|<tuple|26.3|141>>
+    <associate|smoothseed:fact|<tuple|26.3|140>>
     <associate|smoothseed:thm|<tuple|26.1|137>>
     <associate|smoothseed:tv|<tuple|26.2|137>>
     <associate|smoothseed:tvbound|<tuple|26.2|137>>
@@ -26428,28 +26495,28 @@
     <associate|strong:end|<tuple|45.2|223>>
     <associate|strong:fore|<tuple|45.7|223>>
     <associate|strong:integrand|<tuple|45.8|223>>
-    <associate|strong:local|<tuple|45.6|222>>
+    <associate|strong:local|<tuple|45.6|223>>
     <associate|strong:overlap|<tuple|45.3|221>>
-    <associate|strong:root|<tuple|45.1|219>>
+    <associate|strong:root|<tuple|45.1|220>>
     <associate|strong:stab|<tuple|45.2|220>>
-    <associate|strong:stop|<tuple|45.5|221>>
+    <associate|strong:stop|<tuple|45.5|222>>
     <associate|strong:thm|<tuple|45.1|220>>
     <associate|strong:wide|<tuple|45.9|224>>
     <associate|strong:ym|<tuple|45.3|224>>
-    <associate|support:ball|<tuple|28.2|147>>
+    <associate|support:ball|<tuple|28.2|146>>
     <associate|support:conditional|<tuple|28.3|147>>
     <associate|support:distance|<tuple|28.1|146>>
     <associate|support:full|<tuple|28.5|148>>
     <associate|support:linear|<tuple|28.4|147>>
     <associate|support:mass|<tuple|28.6|148>>
-    <associate|support:tail|<tuple|28.1|147>>
+    <associate|support:tail|<tuple|28.1|146>>
     <associate|support:thm|<tuple|28.2|148>>
     <associate|tangent:coupling|<tuple|22.1|119>>
-    <associate|tangent:energy|<tuple|22.3|123>>
+    <associate|tangent:energy|<tuple|22.3|122>>
     <associate|tangent:kernel|<tuple|22.3|121>>
     <associate|tangent:limit|<tuple|22.2|121>>
     <associate|tangent:loop|<tuple|22.4|123>>
-    <associate|tangent:point|<tuple|22.2|121>>
+    <associate|tangent:point|<tuple|22.2|120>>
     <associate|tangent:strong|<tuple|22.1|119>>
     <associate|tangent:wilson|<tuple|22.4|123>>
     <associate|temporal:der|<tuple|29.6|152>>
@@ -26466,59 +26533,59 @@
     <associate|tf:band|<tuple|35.4|182>>
     <associate|tf:equation|<tuple|35.9|184>>
     <associate|tf:gain|<tuple|35.3|182>>
-    <associate|tf:grid|<tuple|35.2|183>>
-    <associate|tf:gridPDE|<tuple|35.10|184>>
-    <associate|tf:interpolation|<tuple|35.11|184>>
+    <associate|tf:grid|<tuple|35.2|184>>
+    <associate|tf:gridPDE|<tuple|35.10|185>>
+    <associate|tf:interpolation|<tuple|35.11|185>>
     <associate|tf:mean|<tuple|35.1|182>>
     <associate|tf:one|<tuple|35.5|183>>
     <associate|tf:parts|<tuple|35.8|184>>
     <associate|tf:remainder|<tuple|35.13|185>>
-    <associate|tf:sign|<tuple|35.2|181>>
+    <associate|tf:sign|<tuple|35.2|182>>
     <associate|tf:sob|<tuple|35.6|183>>
     <associate|tf:sum|<tuple|35.14|185>>
     <associate|tf:two|<tuple|35.12|185>>
-    <associate|tf:uniform|<tuple|35.7|183>>
+    <associate|tf:uniform|<tuple|35.7|184>>
     <associate|th:main|<tuple|Main theorem|2>>
-    <associate|tp:bands|<tuple|36.5|187>>
+    <associate|tp:bands|<tuple|36.5|188>>
     <associate|tp:cost|<tuple|36.4|187>>
-    <associate|tp:error|<tuple|36.2|186>>
-    <associate|tp:gain|<tuple|36.1|186>>
-    <associate|tp:main|<tuple|36.1|186>>
-    <associate|tp:sup|<tuple|36.3|186>>
-    <associate|trace:arrays|<tuple|32.2|164>>
+    <associate|tp:error|<tuple|36.2|187>>
+    <associate|tp:gain|<tuple|36.1|187>>
+    <associate|tp:main|<tuple|36.1|187>>
+    <associate|tp:sup|<tuple|36.3|187>>
+    <associate|trace:arrays|<tuple|32.2|163>>
     <associate|trace:cov|<tuple|32.5|164>>
     <associate|trace:eq|<tuple|32.1|163>>
     <associate|trace:grad|<tuple|32.9|165>>
-    <associate|trace:holder|<tuple|32.6|165>>
-    <associate|trace:initial|<tuple|32.8|165>>
+    <associate|trace:holder|<tuple|32.6|164>>
+    <associate|trace:initial|<tuple|32.8|164>>
     <associate|trace:integrable|<tuple|32.14|168>>
-    <associate|trace:lead|<tuple|32.7|165>>
-    <associate|trace:mult|<tuple|32.3|167>>
+    <associate|trace:lead|<tuple|32.7|164>>
+    <associate|trace:mult|<tuple|32.3|166>>
     <associate|trace:multineq|<tuple|32.13|168>>
     <associate|trace:quad|<tuple|32.11|167>>
-    <associate|trace:raw|<tuple|32.12|168>>
-    <associate|trace:rotate|<tuple|32.2|165>>
+    <associate|trace:raw|<tuple|32.12|167>>
+    <associate|trace:rotate|<tuple|32.2|164>>
     <associate|trace:second|<tuple|32.10|165>>
     <associate|trace:seeds|<tuple|32.4|170>>
-    <associate|trace:strong|<tuple|32.3|164>>
+    <associate|trace:strong|<tuple|32.3|163>>
     <associate|trace:tail|<tuple|32.17|169>>
     <associate|trace:thm|<tuple|32.1|163>>
     <associate|trace:transverse|<tuple|32.4|164>>
     <associate|trace:two|<tuple|32.16|169>>
     <associate|trace:velocity|<tuple|32.15|168>>
-    <associate|uhl:bern|<tuple|11.3|64>>
+    <associate|uhl:bern|<tuple|11.3|65>>
     <associate|uhl:coulomb|<tuple|11.2|65>>
     <associate|uhl:energy|<tuple|11.2|64>>
     <associate|uhl:evol|<tuple|11.1|64>>
     <associate|uhl:exponent|<tuple|11.6|67>>
-    <associate|uhl:gaugebd|<tuple|11.4|65>>
-    <associate|uhl:global|<tuple|11.1|64>>
+    <associate|uhl:gaugebd|<tuple|11.4|66>>
+    <associate|uhl:global|<tuple|11.1|65>>
     <associate|uhl:radial|<tuple|11.5|66>>
     <associate|unstopped:B|<tuple|20.1|112>>
-    <associate|unstopped:condition|<tuple|20.2|112>>
+    <associate|unstopped:condition|<tuple|20.2|111>>
     <associate|unstopped:filter|<tuple|20.1|111>>
-    <associate|unstopped:lift|<tuple|20.3|113>>
-    <associate|unstopped:mom|<tuple|20.2|113>>
+    <associate|unstopped:lift|<tuple|20.3|112>>
+    <associate|unstopped:mom|<tuple|20.2|112>>
     <associate|unstopped:poly|<tuple|20.3|113>>
     <associate|var:J|<tuple|50.2|244>>
     <associate|var:bound|<tuple|50.5|246>>
@@ -26550,6 +26617,26 @@
       SF
 
       AL26
+
+      Wil74
+
+      CC24
+
+      WLRG
+
+      CQS26
+
+      Wil74
+
+      CC24
+
+      WLRG
+
+      AL26
+
+      BCG23
+
+      CQS26
     </associate>
     <\associate|toc>
       <vspace*|0.36fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|The
@@ -26877,9 +26964,13 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-69><vspace|0.12fn>
 
+      <vspace*|0.36fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-70><vspace|0.12fn>
+
       <vspace*|0.36fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-70><vspace|0.12fn>
+      <no-break><pageref|auto-71><vspace|0.12fn>
     </associate>
   </collection>
 </auxiliary>

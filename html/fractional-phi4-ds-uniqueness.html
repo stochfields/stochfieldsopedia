@@ -167,7 +167,11 @@
         Scope <span style="margin-left: 5mm"></span> <a href="#auto-15">15</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-16">15</a>
+        <b><font color="#8c1c13">Literature review</font></b> <span style="margin-left: 5mm"></span> <a
+        href="#auto-16">15</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-17">15</a>
       </p>
     </div>
     <h2 id="auto-1"><a id="fu:sec:results"></a>1<span style="margin-left: 1em"></span>Question and results<span style="margin-left: 1em"></span></h2>
@@ -283,7 +287,9 @@
         \leqslant 2\). In <a href="fractional-phi4-full-space.html">[FQ]</a> the endpoint cubic appears only
         through a renormalized correlation insertion <a href="fractional-phi4-full-space.html#prop:tested-eom">[FQ, Proposition
         10.5]</a>, and a Dyson&ndash;Schwinger equation with a mollified cubic
-        defines the interaction only after averaging. This is the situation of
+        defines the interaction only after averaging. For the ordinary
+        Laplacian, Gubinelli and Hofmanov&aacute; [<a href="#bib-GH21">GH21</a>] treat
+        the cubic as a distribution on field space. This is the situation of
         the sine&ndash;Gordon field above \(4 \pi\) <a href="sine-gordon-ds-fbsde.html#ds:sec:renorm">[DS, Section
         10]</a>, and the remedy is the same: the closing hypothesis
         regularizes the interaction by the reference force of <a href="fractional-phi4-uniqueness.html">[FQU]</a>
@@ -435,7 +441,9 @@ J_q . \)</td>
     </div>
     <p>
       This is the realization of <a href="fractional-phi4-full-space.html#sec:exact-flow">[FQ, Section 5]</a>, used there for
-      the lattice laws, here for an arbitrary endpoint law. In particular
+      the lattice laws, here for an arbitrary endpoint law. For the relation
+      between the finite-dimensional Polchinski process and stochastic
+      localisation see Section 4.5 of [<a href="#bib-BBD24">BBD24</a>]. In particular
       \(\Phi_{q_0} = 0\), and the noise \(C_q B_{\mathcal{R}_q}\) has
       covariance \(\mathcal{R}_q C_q^2\), which is the conditional covariance
       of the Gaussian scale path given its endpoint.
@@ -988,13 +996,16 @@ Z_T \rangle \mid \mathcal{F}_q]\) exists in \(L^1\), and
       transported tests \(\mathcal{U}_{q, T}^{\ast} h\), at resolution \(T\),
       whose norms grow at most like \(T / q\) (Lemma <a href="#fu:lem:propagator">4.1</a>). We
       therefore state the field equation at scale \(T\) in the forecast norm,
-      with an error that beats this growth. For \(T \geqslant q_0\) let
-      \(\mathcal{K}_T\) be the set of random tests \(k = \sum_{i \leqslant N}
-      \xi_i h_i\), with \(\xi_i\) cylindrical functions of \((P_r)_{r
-      \leqslant T}\) as in Theorem <a href="#fu:thm:scale">3.6</a>, compactly supported
-      smooth \(h_i\), and \(\int |k (x) | w_0 (x)^{- 3} \mathrm{d} x \leqslant
-      1\) almost surely. For such \(k\), with \(G_{\xi} =\mathbb{E} [\xi \mid
-      \varphi]\), put
+      with an error that beats this growth. Duboeuf and Ruehle [<a href="#bib-DR26">DR26</a>]
+      use discrepancies in Schwinger&ndash;Dyson identities to test samples of
+      a two-dimensional quartic field at fixed Fourier cutoff. Here the bound
+      must hold uniformly over the test class as the resolution increases. For
+      \(T \geqslant q_0\) let \(\mathcal{K}_T\) be the set of random tests \(k
+      = \sum_{i \leqslant N} \xi_i h_i\), with \(\xi_i\) cylindrical functions
+      of \((P_r)_{r \leqslant T}\) as in Theorem <a href="#fu:thm:scale">3.6</a>, compactly
+      supported smooth \(h_i\), and \(\int |k (x) | w_0 (x)^{- 3} \mathrm{d} x
+      \leqslant 1\) almost surely. For such \(k\), with \(G_{\xi} =\mathbb{E}
+      [\xi \mid \varphi]\), put
     </p>
     <table width="100%">
       <tr>
@@ -1794,7 +1805,34 @@ h\|_{L^1}) cr_T \varkappa_T \to 0\), hence (WRI). The
         transported tests in \(L^2\) rather than in a weighted supremum norm.
       </div>
     </p>
-    <h2 id="auto-16">References<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-16"><a id="literature-review"></a>Literature review<span style="margin-left: 1em"></span></h2>
+    <p>
+      In the construction of Gubinelli and Hofmanov&aacute; [<a href="#bib-GH21">GH21</a>],
+      the renormalised cube acts as a distribution on field space. Integration
+      by parts then gives a hierarchy of identities for the correlation
+      functions of a limiting law. The converse problem is to recognise the
+      law from such identities. The link between Polchinski flow and
+      stochastic localisation, described in Section 4.5 of [<a href="#bib-BBD24">BBD24</a>],
+      suggests how to choose the tests. One observes the candidate field in
+      Gaussian noise and lets the tests depend on what the observation
+      resolves.
+    </p>
+    <p>
+      Duboeuf and Ruehle [<a href="#bib-DR26">DR26</a>] use the identities themselves as
+      numerical diagnostics. For a two-dimensional quartic field with a
+      Fourier cutoff, they train a generator using Schwinger&ndash;Dyson
+      identities, then test the same identities with explicit probes to detect
+      discrepancies in the samples.
+    </p>
+    <p>
+      For identification in three dimensions the order of the quantifiers
+      matters. At each resolution \(T\) one first takes the supremum of the
+      defect over the whole weighted test class. Along a sequence tending to
+      infinity this supremum must be \(o (1 / T)\). Whether an equation with a
+      mollified cube and a prescribed finite mass implies that estimate
+      remains open.
+    </p>
+    <h2 id="auto-17">References<span style="margin-left: 1em"></span></h2>
     <dl>
       <p>
         <dt>
@@ -1828,6 +1866,45 @@ h\|_{L^1}) cr_T \varkappa_T \to 0\), hence (WRI). The
             <a id="bib-FQU"></a> <a href="fractional-phi4-uniqueness.html"><em>Uniqueness of the massive fractional
             quartic field at large mass</em></a>, companion account of this
             collection.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[BBD24]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-BBD24"></a> R. Bauerschmidt, T. Bodineau and B. Dagallier,
+            <em>Stochastic dynamics and the Polchinski equation: an
+            introduction</em>. <a href="https://doi.org/10.1214/24-PS27">Probab. Surv. 21</a>, 200&ndash;290
+            (2024).
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[DR26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-DR26"></a> B. Duboeuf and F. Ruehle, <em>Numerical neural network
+            field theory from Schwinger&ndash;Dyson identities</em>. Preprint,
+            <a href="https://arxiv.org/abs/2612.13464">arXiv:2612.13464</a>, 2026. <a href="https://github.com/BastD/NNFT_moment_matching/tree/57cd5ccaa4222d374851e0bdadd801d3b9800ffd">Training code,
+            diagnostics and data</a>.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[GH21]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-GH21"></a> M. Gubinelli and M. Hofmanov&aacute;, <em>A PDE
+            construction of the Euclidean \(\Phi^4_3\) quantum field
+            theory</em>. <a href="https://doi.org/10.1007/s00220-021-04022-0">Comm. Math. Phys. 384</a>, 1&ndash;75
+            (2021).
           </p>
         </dd>
       </p>

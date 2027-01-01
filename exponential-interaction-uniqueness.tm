@@ -171,9 +171,13 @@
     remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-25><vspace|0.2fn>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-26><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-26><vspace|0.2fn>
+    <no-break><pageref|auto-27><vspace|0.2fn>
   </table-of-contents>
 
   <section|Question and results><label|xp:sec:results>
@@ -393,15 +397,18 @@
   (<hlink|[SG]|sine-gordon-full-space.tm>,
   <hlink|[REG]|sine-gordon-regularity.tm>). Here the force
   <math|-\<lambda\>*\<alpha\>*e<rsup|\<alpha\>*\<varphi\>>> has a sign and
-  the interaction is convex, and three consequences replace both. From the
-  sign of the force: the force of the measure is a nonpositive measure (a
-  maximum principle), and the forecasts of the bare germ converge
-  monotonically, so no coherent germ beyond the bare one is needed. From
-  convexity: the terminal pairing of two coupled solutions has a sign (a
-  monotone operator). The coupling and the mass are arbitrary. The price is
-  the integrability Hypothesis<nbsp><reference|xp:hyp:I> of the scale
-  potential against the chaos, which is automatic when
-  <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>.
+  the interaction is convex, and three consequences replace both. The sign
+  can fail for a mixture of positive and negative charges, as in the weighted
+  torus equation of Kusuoka and Nagoji<nbsp><cite|KN25>. The
+  draft<nbsp><cite|Web26> explores the symmetric sinh\UGordon interaction at
+  and beyond criticality, outside the range considered here. From the sign of
+  the force: the force of the measure is a nonpositive measure (a maximum
+  principle), and the forecasts of the bare germ converge monotonically, so
+  no coherent germ beyond the bare one is needed. From convexity: the
+  terminal pairing of two coupled solutions has a sign (a monotone operator).
+  The coupling and the mass are arbitrary. The price is the integrability
+  Hypothesis<nbsp><reference|xp:hyp:I> of the scale potential against the
+  chaos, which is automatic when <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>.
 
   <section|Setting and notation><label|xp:sec:notation>
 
@@ -849,8 +856,10 @@
   </hypothesis>
 
   The limit is taken after the average, and no random measure
-  <math|:e<rsup|\<alpha\>*\<varphi\>>:> is assumed. For every <math|\<nu\>>
-  with Hypothesis<nbsp><reference|xp:hyp:M> write
+  <math|:e<rsup|\<alpha\>*\<varphi\>>:> is assumed. De Vecchi, Gubinelli and
+  Turra<nbsp><cite|DGT22> also take the limit after testing against
+  cylindrical functions, under a coupling hypothesis on the law. For every
+  <math|\<nu\>> with Hypothesis<nbsp><reference|xp:hyp:M> write
 
   <\equation>
     \<ell\><rsup|\<nu\>><rsub|h><around|(|G|)>=\<bbb-E\><rsub|\<nu\>><around|[|G<around|(|\<varphi\>|)>*<around|\<langle\>|h,K*\<varphi\>|\<rangle\>>-\<mathD\><rsub|h>*G<around|(|\<varphi\>|)>|]>,<label|xp:eq:ell-nu>
@@ -1193,7 +1202,10 @@
   product of a measure with a continuous function. Here only continuity is
   needed, because the chaos is a positive measure. Unlike in the Da
   Prato\UDebussche argument, where the regularity of the remainder is proved
-  from the equation by a fixed point, here it is assumed.
+  from the equation by a fixed point, here it is assumed. For the Liouville
+  and sinh\UGordon fields on the torus, Hofstetter<nbsp><cite|Hof25>
+  constructs couplings whose remainders have Sobolev regularity above one in
+  the second-moment range.
 
   <\theorem>
     <dueto|From the Dyson\USchwinger equation to the
@@ -2478,7 +2490,10 @@
   With <math|\<theta\>=1>, which is the first moment, the condition is
   <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>: this is where the threshold of
   Lemma<nbsp><reference|xp:lem:L2> comes from, and a fractional moment
-  removes it.
+  removes it. In the next theorem the upper bound on the gradient of the
+  effective potential has a lattice counterpart. Hofstetter and
+  Zeitouni<nbsp><cite|HZ25>, Lemma<nbsp>2.1, obtain it by Gaussian
+  association.
 
   <\theorem>
     <dueto|The force in the observation coordinate><label|xp:thm:sandwich>Let
@@ -3960,6 +3975,34 @@
     localized form of the energy identity.
   </enumerate>
 
+  <section*|Literature review><label|literature-review>
+
+  Which measures on the plane does the integration by parts formula
+  determine? De Vecchi, Gubinelli and Turra<nbsp><cite|DGT22> require a
+  coupling to the Gaussian free field with a nonpositive remainder controlled
+  in a weighted Besov space. Their Theorem<nbsp>2.13 gives uniqueness in this
+  class for <math|\<alpha\><rsup|2>\<less\>4*\<pi\>*<around|(|3-2*<sqrt|2>|)>>.
+  Here filtering produces the free field from the innovation of each
+  candidate law. The Dyson\USchwinger equation then gives the sign of the
+  remainder.
+
+  The distinction between sign and regularity matters. Hofstetter and
+  Zeitouni<nbsp><cite|HZ25> obtain a Hölder continuous remainder for a
+  particular torus coupling. On the plane we need to identify the terminal
+  force for the intrinsic coupling. Continuity of its scale potential
+  suffices for this step. The monotone comparison also requires integrability
+  against the innovation chaos. This follows for
+  <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>. The <hlink|full-space
+  account|exponential-full-space.tm#ef:thm:main> removes the integrability
+  hypothesis throughout the subcritical range.
+
+  With charges of both signs the force can change sign even for a convex
+  interaction. In the <math|L<rsup|2>> regime Hofstetter<nbsp><cite|Hof25>
+  treats the sinh\UGordon coupling by stochastic control, and Kusuoka and
+  Nagoji<nbsp><cite|KN25> study the weighted parabolic equation on the torus.
+  The draft in<nbsp><cite|Web26> explores critical and supercritical
+  sinh\UGordon, beyond the range of this comparison.
+
   <section*|References>
 
   <\bib-list|DPD03>
@@ -4036,6 +4079,28 @@
 
     <bibitem*|SG><label|bib-SG> <hlink|<em|The massive sine\UGordon field in
     full space>|sine-gordon-full-space.tm>, an account of this collection.
+
+    <bibitem*|DGT22><label|bib-DGT22> F. C. De Vecchi, M. Gubinelli and M.
+    Turra, <em|A singular integration by parts formula for the exponential
+    Euclidean QFT on the plane>, preprint, 2022.
+    <hlink|arXiv:2212.05584|https://arxiv.org/abs/2212.05584>.
+
+    <bibitem*|Hof25><label|bib-Hof25> M. Hofstetter, <em|A coupling for the
+    Liouville and the sinh-Gordon model in the <math|L<rsup|2>> phase>,
+    preprint, 2025. <hlink|arXiv:2510.21563|https://arxiv.org/abs/2510.21563>.
+
+    <bibitem*|HZ25><label|bib-HZ25> M. Hofstetter and O. Zeitouni, <em|The
+    Liouville model in the <math|L<rsup|1>> phase: coupling and extreme
+    values>, preprint, 2025. <hlink|arXiv:2508.15689|https://arxiv.org/abs/2508.15689>.
+
+    <bibitem*|KN25><label|bib-KN25> S. Kusuoka and H. Nagoji, <em|Stochastic
+    quantization of the weighted exponential QFT>, preprint, 2025, revised
+    December 2026. <hlink|arXiv:2512.18927v2|https://arxiv.org/abs/2512.18927v2>.
+
+    <bibitem*|Web26><label|bib-Web26> <em|Construction and freezing of the
+    sinh-Gordon model in the critical and supercritical regimes>, draft
+    outline, 9 December 2026. <hlink|GitHub:
+    chrjuwebb/criticalshG|https://github.com/chrjuwebb/criticalshG/blob/b7b8929a6ad015c620c61f21448dd5cc515f1acb/digestion_new.tex>.
   </bib-list>
 </body>
 
@@ -4058,162 +4123,169 @@
 <\references>
   <\collection>
     <associate|auto-1|<tuple|1|2>>
-    <associate|auto-10|<tuple|7|12>>
-    <associate|auto-11|<tuple|1|15>>
-    <associate|auto-12|<tuple|8|15>>
-    <associate|auto-13|<tuple|2|15>>
-    <associate|auto-14|<tuple|9|19>>
-    <associate|auto-15|<tuple|3|20>>
-    <associate|auto-16|<tuple|10|20>>
-    <associate|auto-17|<tuple|4|27>>
-    <associate|auto-18|<tuple|11|27>>
-    <associate|auto-19|<tuple|5|28>>
+    <associate|auto-10|<tuple|7|13>>
+    <associate|auto-11|<tuple|1|16>>
+    <associate|auto-12|<tuple|8|16>>
+    <associate|auto-13|<tuple|2|16>>
+    <associate|auto-14|<tuple|9|20>>
+    <associate|auto-15|<tuple|3|21>>
+    <associate|auto-16|<tuple|10|21>>
+    <associate|auto-17|<tuple|4|28>>
+    <associate|auto-18|<tuple|11|28>>
+    <associate|auto-19|<tuple|5|29>>
     <associate|auto-2|<tuple|1|4>>
-    <associate|auto-20|<tuple|6|28>>
-    <associate|auto-21|<tuple|7|31>>
-    <associate|auto-22|<tuple|8|33>>
-    <associate|auto-23|<tuple|9|34>>
-    <associate|auto-24|<tuple|12|35>>
-    <associate|auto-25|<tuple|13|36>>
-    <associate|auto-26|<tuple|5|37>>
+    <associate|auto-20|<tuple|6|29>>
+    <associate|auto-21|<tuple|7|32>>
+    <associate|auto-22|<tuple|8|34>>
+    <associate|auto-23|<tuple|9|35>>
+    <associate|auto-24|<tuple|12|36>>
+    <associate|auto-25|<tuple|13|37>>
+    <associate|auto-26|<tuple|5|38>>
+    <associate|auto-27|<tuple|5|38>>
     <associate|auto-3|<tuple|2|5>>
     <associate|auto-4|<tuple|2|5>>
     <associate|auto-5|<tuple|3|6>>
-    <associate|auto-6|<tuple|4|6>>
-    <associate|auto-7|<tuple|5|8>>
-    <associate|auto-8|<tuple|6|10>>
-    <associate|auto-9|<tuple|6.1|11>>
-    <associate|bib-AHK74|<tuple|AHK74|37>>
-    <associate|bib-AT07|<tuple|AT07|37>>
-    <associate|bib-BC17|<tuple|BC17|37>>
-    <associate|bib-BCG26|<tuple|BCG26|37>>
-    <associate|bib-BL76|<tuple|BL76|37>>
-    <associate|bib-Ber17|<tuple|Ber17|37>>
-    <associate|bib-DPD03|<tuple|DPD03|37>>
-    <associate|bib-HKK21|<tuple|HKK21|37>>
-    <associate|bib-HP95|<tuple|HP95|37>>
-    <associate|bib-L4|<tuple|L4|37>>
-    <associate|bib-L5|<tuple|L5|37>>
-    <associate|bib-Mos71|<tuple|Mos71|37>>
-    <associate|bib-PW99|<tuple|PW99|37>>
-    <associate|bib-Pit82|<tuple|Pit82|37>>
-    <associate|bib-Pre73|<tuple|Pre73|37>>
-    <associate|bib-REG|<tuple|REG|37>>
-    <associate|bib-RV14|<tuple|RV14|37>>
-    <associate|bib-SG|<tuple|SG|37>>
-    <associate|xp:conj:damping|<tuple|11.16|34>>
-    <associate|xp:cor:flow|<tuple|11.4|29>>
-    <associate|xp:cor:unique|<tuple|7.6|14>>
+    <associate|auto-6|<tuple|4|7>>
+    <associate|auto-7|<tuple|5|9>>
+    <associate|auto-8|<tuple|6|11>>
+    <associate|auto-9|<tuple|6.1|12>>
+    <associate|bib-AHK74|<tuple|AHK74|38>>
+    <associate|bib-AT07|<tuple|AT07|38>>
+    <associate|bib-BC17|<tuple|BC17|38>>
+    <associate|bib-BCG26|<tuple|BCG26|38>>
+    <associate|bib-BL76|<tuple|BL76|38>>
+    <associate|bib-Ber17|<tuple|Ber17|38>>
+    <associate|bib-DGT22|<tuple|DGT22|39>>
+    <associate|bib-DPD03|<tuple|DPD03|38>>
+    <associate|bib-HKK21|<tuple|HKK21|38>>
+    <associate|bib-HP95|<tuple|HP95|38>>
+    <associate|bib-HZ25|<tuple|HZ25|39>>
+    <associate|bib-Hof25|<tuple|Hof25|39>>
+    <associate|bib-KN25|<tuple|KN25|39>>
+    <associate|bib-L4|<tuple|L4|38>>
+    <associate|bib-L5|<tuple|L5|38>>
+    <associate|bib-Mos71|<tuple|Mos71|38>>
+    <associate|bib-PW99|<tuple|PW99|38>>
+    <associate|bib-Pit82|<tuple|Pit82|39>>
+    <associate|bib-Pre73|<tuple|Pre73|39>>
+    <associate|bib-REG|<tuple|REG|39>>
+    <associate|bib-RV14|<tuple|RV14|39>>
+    <associate|bib-SG|<tuple|SG|39>>
+    <associate|bib-Web26|<tuple|Web26|39>>
+    <associate|literature-review|<tuple|5|38>>
+    <associate|xp:conj:damping|<tuple|11.16|35>>
+    <associate|xp:cor:flow|<tuple|11.4|30>>
+    <associate|xp:cor:unique|<tuple|7.6|15>>
     <associate|xp:def:filtering|<tuple|3.1|6>>
-    <associate|xp:def:force|<tuple|4.1|6>>
-    <associate|xp:def:monotone|<tuple|9.1|19>>
-    <associate|xp:def:obs|<tuple|6.2|10>>
+    <associate|xp:def:force|<tuple|4.1|7>>
+    <associate|xp:def:monotone|<tuple|9.1|20>>
+    <associate|xp:def:obs|<tuple|6.2|11>>
     <associate|xp:eq:DS|<tuple|5.1|9>>
     <associate|xp:eq:Xi|<tuple|4.4|8>>
-    <associate|xp:eq:action|<tuple|8.3|16>>
-    <associate|xp:eq:apriori|<tuple|10.3|22>>
-    <associate|xp:eq:backward|<tuple|4.3|7>>
-    <associate|xp:eq:chaos-forecast|<tuple|4.6|8>>
-    <associate|xp:eq:coordinate-change|<tuple|11.8|32>>
-    <associate|xp:eq:coupling|<tuple|7.1|12>>
-    <associate|xp:eq:effective|<tuple|8.1|15>>
+    <associate|xp:eq:action|<tuple|8.3|17>>
+    <associate|xp:eq:apriori|<tuple|10.3|23>>
+    <associate|xp:eq:backward|<tuple|4.3|8>>
+    <associate|xp:eq:chaos-forecast|<tuple|4.6|9>>
+    <associate|xp:eq:coordinate-change|<tuple|11.8|33>>
+    <associate|xp:eq:coupling|<tuple|7.1|13>>
+    <associate|xp:eq:effective|<tuple|8.1|16>>
     <associate|xp:eq:ell-nu|<tuple|5.2|9>>
-    <associate|xp:eq:error|<tuple|10.6|26>>
+    <associate|xp:eq:error|<tuple|10.6|27>>
     <associate|xp:eq:fbsde|<tuple|6.5|11>>
     <associate|xp:eq:filtering|<tuple|3.1|6>>
-    <associate|xp:eq:fk|<tuple|11.4|29>>
-    <associate|xp:eq:force|<tuple|4.1|6>>
-    <associate|xp:eq:forecast-rep|<tuple|11.7|32>>
+    <associate|xp:eq:fk|<tuple|11.4|30>>
+    <associate|xp:eq:force|<tuple|4.1|7>>
+    <associate|xp:eq:forecast-rep|<tuple|11.7|33>>
     <associate|xp:eq:forward|<tuple|4.2|7>>
-    <associate|xp:eq:germ|<tuple|6.2|10>>
-    <associate|xp:eq:germ-limit|<tuple|6.3|10>>
+    <associate|xp:eq:germ|<tuple|6.2|11>>
+    <associate|xp:eq:germ-limit|<tuple|6.3|11>>
     <associate|xp:eq:identities|<tuple|2.1|5>>
-    <associate|xp:eq:legendre|<tuple|8.5|16>>
-    <associate|xp:eq:legendre-coupling|<tuple|9.1|20>>
-    <associate|xp:eq:mgerm|<tuple|10.1|21>>
-    <associate|xp:eq:monotone|<tuple|6.1|10>>
-    <associate|xp:eq:moreau|<tuple|8.4|16>>
-    <associate|xp:eq:obs|<tuple|6.4|10>>
-    <associate|xp:eq:obs-bsde|<tuple|11.3|28>>
-    <associate|xp:eq:obs-potential|<tuple|11.2|28>>
-    <associate|xp:eq:polchinski|<tuple|8.2|16>>
-    <associate|xp:eq:qv|<tuple|11.6|31>>
-    <associate|xp:eq:rooted-comparison|<tuple|11.5|29>>
-    <associate|xp:eq:rooting|<tuple|10.4|22>>
-    <associate|xp:eq:sandwich|<tuple|10.5|23>>
-    <associate|xp:eq:scale-decomposition|<tuple|11.1|28>>
-    <associate|xp:eq:smallness|<tuple|10.2|21>>
-    <associate|xp:eq:speed|<tuple|8.7|18>>
+    <associate|xp:eq:legendre|<tuple|8.5|17>>
+    <associate|xp:eq:legendre-coupling|<tuple|9.1|21>>
+    <associate|xp:eq:mgerm|<tuple|10.1|22>>
+    <associate|xp:eq:monotone|<tuple|6.1|11>>
+    <associate|xp:eq:moreau|<tuple|8.4|17>>
+    <associate|xp:eq:obs|<tuple|6.4|11>>
+    <associate|xp:eq:obs-bsde|<tuple|11.3|29>>
+    <associate|xp:eq:obs-potential|<tuple|11.2|29>>
+    <associate|xp:eq:polchinski|<tuple|8.2|17>>
+    <associate|xp:eq:qv|<tuple|11.6|32>>
+    <associate|xp:eq:rooted-comparison|<tuple|11.5|30>>
+    <associate|xp:eq:rooting|<tuple|10.4|23>>
+    <associate|xp:eq:sandwich|<tuple|10.5|24>>
+    <associate|xp:eq:scale-decomposition|<tuple|11.1|29>>
+    <associate|xp:eq:smallness|<tuple|10.2|22>>
+    <associate|xp:eq:speed|<tuple|8.7|19>>
     <associate|xp:eq:split|<tuple|4.5|8>>
     <associate|xp:eq:terminal-DS|<tuple|5.4|9>>
     <associate|xp:eq:terminal-any|<tuple|5.3|9>>
-    <associate|xp:eq:wetterich|<tuple|8.6|16>>
+    <associate|xp:eq:wetterich|<tuple|8.6|17>>
     <associate|xp:fact:gmc|<tuple|2.1|5>>
-    <associate|xp:hyp:DS|<tuple|5.1|8>>
-    <associate|xp:hyp:I|<tuple|7.2|13>>
+    <associate|xp:hyp:DS|<tuple|5.1|9>>
+    <associate|xp:hyp:I|<tuple|7.2|14>>
     <associate|xp:hyp:M|<tuple|2.2|6>>
-    <associate|xp:hyp:P|<tuple|9.2|19>>
-    <associate|xp:hyp:R|<tuple|6.4|11>>
-    <associate|xp:lem:I|<tuple|7.4|14>>
-    <associate|xp:lem:L2|<tuple|7.3|13>>
-    <associate|xp:lem:ball|<tuple|11.7|30>>
-    <associate|xp:lem:chaos|<tuple|4.5|8>>
+    <associate|xp:hyp:P|<tuple|9.2|20>>
+    <associate|xp:hyp:R|<tuple|6.4|12>>
+    <associate|xp:lem:I|<tuple|7.4|15>>
+    <associate|xp:lem:L2|<tuple|7.3|14>>
+    <associate|xp:lem:ball|<tuple|11.7|31>>
+    <associate|xp:lem:chaos|<tuple|4.5|9>>
     <associate|xp:lem:conditional|<tuple|3.2|6>>
-    <associate|xp:lem:damping|<tuple|11.8|30>>
-    <associate|xp:lem:germ|<tuple|6.1|10>>
-    <associate|xp:lem:kernel-facts|<tuple|11.1|28>>
-    <associate|xp:lem:kernels|<tuple|10.1|21>>
-    <associate|xp:lem:local-resolution|<tuple|11.15|34>>
-    <associate|xp:lem:pathwise|<tuple|10.13|27>>
-    <associate|xp:lem:qv|<tuple|11.11|31>>
+    <associate|xp:lem:damping|<tuple|11.8|31>>
+    <associate|xp:lem:germ|<tuple|6.1|11>>
+    <associate|xp:lem:kernel-facts|<tuple|11.1|29>>
+    <associate|xp:lem:kernels|<tuple|10.1|22>>
+    <associate|xp:lem:local-resolution|<tuple|11.15|35>>
+    <associate|xp:lem:pathwise|<tuple|10.13|28>>
+    <associate|xp:lem:qv|<tuple|11.11|32>>
     <associate|xp:lem:rooted-moment|<tuple|10.4|23>>
-    <associate|xp:lem:rooting|<tuple|10.3|22>>
-    <associate|xp:lem:smooth|<tuple|10.8|24>>
-    <associate|xp:lem:tail|<tuple|11.10|31>>
-    <associate|xp:prop:bounds|<tuple|8.3|18>>
-    <associate|xp:prop:coupling|<tuple|7.1|12>>
-    <associate|xp:prop:defect|<tuple|10.11|26>>
-    <associate|xp:prop:effective|<tuple|8.1|15>>
-    <associate|xp:prop:error-defect|<tuple|11.13|33>>
+    <associate|xp:lem:rooting|<tuple|10.3|23>>
+    <associate|xp:lem:smooth|<tuple|10.8|25>>
+    <associate|xp:lem:tail|<tuple|11.10|32>>
+    <associate|xp:prop:bounds|<tuple|8.3|19>>
+    <associate|xp:prop:coupling|<tuple|7.1|13>>
+    <associate|xp:prop:defect|<tuple|10.11|27>>
+    <associate|xp:prop:effective|<tuple|8.1|16>>
+    <associate|xp:prop:error-defect|<tuple|11.13|34>>
     <associate|xp:prop:forward|<tuple|4.2|7>>
     <associate|xp:prop:innovation|<tuple|4.4|8>>
-    <associate|xp:prop:martingale|<tuple|4.3|7>>
-    <associate|xp:prop:obs-potential|<tuple|11.2|28>>
-    <associate|xp:prop:response|<tuple|10.7|24>>
-    <associate|xp:prop:tree|<tuple|11.5|29>>
-    <associate|xp:prop:undamped|<tuple|11.6|30>>
-    <associate|xp:prop:variational|<tuple|10.2|21>>
-    <associate|xp:sec:dpd|<tuple|6.1|11>>
-    <associate|xp:sec:dynamic|<tuple|11|27>>
+    <associate|xp:prop:martingale|<tuple|4.3|8>>
+    <associate|xp:prop:obs-potential|<tuple|11.2|29>>
+    <associate|xp:prop:response|<tuple|10.7|25>>
+    <associate|xp:prop:tree|<tuple|11.5|30>>
+    <associate|xp:prop:undamped|<tuple|11.6|31>>
+    <associate|xp:prop:variational|<tuple|10.2|22>>
+    <associate|xp:sec:dpd|<tuple|6.1|12>>
+    <associate|xp:sec:dynamic|<tuple|11|28>>
     <associate|xp:sec:filtering|<tuple|3|6>>
-    <associate|xp:sec:finite|<tuple|9|19>>
-    <associate|xp:sec:forward|<tuple|4|6>>
-    <associate|xp:sec:legendre|<tuple|8|15>>
-    <associate|xp:sec:matching|<tuple|6|10>>
+    <associate|xp:sec:finite|<tuple|9|20>>
+    <associate|xp:sec:forward|<tuple|4|7>>
+    <associate|xp:sec:legendre|<tuple|8|16>>
+    <associate|xp:sec:matching|<tuple|6|11>>
     <associate|xp:sec:notation|<tuple|2|5>>
-    <associate|xp:sec:open|<tuple|13|36>>
+    <associate|xp:sec:open|<tuple|13|37>>
     <associate|xp:sec:results|<tuple|1|2>>
-    <associate|xp:sec:scale|<tuple|12|35>>
-    <associate|xp:sec:terminal|<tuple|5|8>>
-    <associate|xp:sec:uniqueness|<tuple|7|12>>
-    <associate|xp:sec:uvs|<tuple|10|20>>
-    <associate|xp:thm:comparison|<tuple|5.3|9>>
+    <associate|xp:sec:scale|<tuple|12|36>>
+    <associate|xp:sec:terminal|<tuple|5|9>>
+    <associate|xp:sec:uniqueness|<tuple|7|13>>
+    <associate|xp:sec:uvs|<tuple|10|21>>
+    <associate|xp:thm:comparison|<tuple|5.3|10>>
     <associate|xp:thm:dpd|<tuple|6.5|12>>
-    <associate|xp:thm:dynamic|<tuple|11.9|31>>
-    <associate|xp:thm:finite|<tuple|9.3|19>>
-    <associate|xp:thm:fk|<tuple|11.3|29>>
-    <associate|xp:thm:forecast|<tuple|10.6|24>>
-    <associate|xp:thm:forecast-rep|<tuple|11.12|32>>
-    <associate|xp:thm:legendre|<tuple|8.2|16>>
+    <associate|xp:thm:dynamic|<tuple|11.9|32>>
+    <associate|xp:thm:finite|<tuple|9.3|20>>
+    <associate|xp:thm:fk|<tuple|11.3|30>>
+    <associate|xp:thm:forecast|<tuple|10.6|25>>
+    <associate|xp:thm:forecast-rep|<tuple|11.12|33>>
+    <associate|xp:thm:legendre|<tuple|8.2|17>>
     <associate|xp:thm:main|<tuple|1.1|4>>
-    <associate|xp:thm:matching|<tuple|6.3|11>>
-    <associate|xp:thm:plane-sandwich|<tuple|11.14|33>>
-    <associate|xp:thm:sandwich|<tuple|10.5|23>>
+    <associate|xp:thm:matching|<tuple|6.3|12>>
+    <associate|xp:thm:plane-sandwich|<tuple|11.14|34>>
+    <associate|xp:thm:sandwich|<tuple|10.5|24>>
     <associate|xp:thm:terminal|<tuple|5.2|9>>
-    <associate|xp:thm:unique|<tuple|7.5|14>>
-    <associate|xp:thm:uvs|<tuple|10.12|26>>
-    <associate|xp:thm:wetterich-int|<tuple|10.9|25>>
-    <associate|xp:thm:wick|<tuple|10.10|25>>
+    <associate|xp:thm:unique|<tuple|7.5|15>>
+    <associate|xp:thm:uvs|<tuple|10.12|27>>
+    <associate|xp:thm:wetterich-int|<tuple|10.9|26>>
+    <associate|xp:thm:wick|<tuple|10.10|26>>
   </collection>
 </references>
 
@@ -4242,6 +4314,10 @@
 
       HKK21
 
+      KN25
+
+      Web26
+
       Ber17
 
       RV14
@@ -4250,7 +4326,11 @@
 
       DPD03
 
+      DGT22
+
       DPD03
+
+      Hof25
 
       HP95
 
@@ -4278,6 +4358,8 @@
 
       AT07
 
+      HZ25
+
       Pit82
 
       BL76
@@ -4297,6 +4379,16 @@
       L5
 
       AHK74
+
+      DGT22
+
+      HZ25
+
+      Hof25
+
+      KN25
+
+      Web26
     </associate>
     <\associate|toc>
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>Question
@@ -4404,9 +4496,13 @@
       remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-25><vspace|0.2fn>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-26><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-26><vspace|0.2fn>
+      <no-break><pageref|auto-27><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

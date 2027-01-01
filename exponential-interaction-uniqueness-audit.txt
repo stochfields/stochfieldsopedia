@@ -278,3 +278,19 @@ without Hypothesis 7.2 are proved (its audit A2). Updated: abstract,
 "What is proved and what is imported", the paragraph after Conjecture
 11.16 (the conjecture is now a regularity statement), open items 1 and 3.
 No change to the mathematics of this account.
+
+1 January 2027 · Proposed literature update
+
+Added a literature review and cited the following new entries in the main
+text where the material is used.
+
+DGT22, HZ25, Hof25, KN25, Web26.
+
+Compared the theorem, definition, lemma and proof blocks with 5a083af. Their
+contents are unchanged after normalising whitespace. The scope of the
+earlier mathematical review is unchanged.
+
+SHA256
+946cf964a4fc7975772cb0d8ac0c00aa37909cbd90f7c7dc07e95f81c7379592  exponential-interaction-uniqueness.tm
+a94b9f2e61d4772977035431d9a2117109a61eb55ea75943152a5d7c5859f5eb  exponential-interaction-uniqueness.pdf
+e6c80ba200058568cd200cc86f008e76d314e8e633b362fcd3de796639a9f212  html/exponential-interaction-uniqueness.html

@@ -244,3 +244,17 @@ SHA256 of the integrated catalogue
 80ec9f12f5db565dc0c680791da05b548d13bcd905bafc819cb78952603ec29f  whats-new.tm
 97b0d41b5860567379a5c8f5d238090b92bc641390222c8e964690e897b0dbfd  html/whats-new.pdf
 fe3f249bc05e7fa41ed4b1f32618bf54990d504f6d725fb8c113b9c6a96fa93a  html/whats-new.html
+
+1 January 2027 · Editorial verification of the literature update
+
+GNU TeXmacs 2.1.5 produced 85 pages in three passes. The last two PDF text
+extractions agree with no unresolved reference markers. Checked the new
+citation keys against the main text and the HTML bibliography. The HTML
+export has 92 linked citations. MathJax 3.2.2 processed 3432 formulas.
+Checked the local links and the literature review anchor.
+
+SHA256
+
+25a90ee53fea55f8aea3b2fe195df70f9329687ba14e0ad7fc0cfbebd21d98db  phi4-trace-gluing.tm
+52e43cc27d5b2565a768a051546752c31b2252a8d7c5a75b295e5b9999c59d4e  phi4-trace-gluing.pdf
+00a63de17ea9a2c3ffccecba516588a2004fdd084e27a28a90baef9559777d1c  html/phi4-trace-gluing.html

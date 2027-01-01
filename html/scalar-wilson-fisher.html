@@ -619,7 +619,7 @@
         <span style="margin-left: 5mm"></span> <a href="#auto-124">145</a>
       </p>
       <p>
-        46.2<span style="margin-left: 1em"></span>Causal inversion <span style="margin-left: 5mm"></span> <a href="#auto-125">147</a>
+        46.2<span style="margin-left: 1em"></span>Causal inversion <span style="margin-left: 5mm"></span> <a href="#auto-125">148</a>
       </p>
       <p>
         46.3<span style="margin-left: 1em"></span>The matched physical velocities and joint
@@ -631,7 +631,7 @@
       </p>
       <p>
         47.1<span style="margin-left: 1em"></span>A uniform perturbation bound with the spatial
-        kernels retained <span style="margin-left: 5mm"></span> <a href="#auto-128">150</a>
+        kernels retained <span style="margin-left: 5mm"></span> <a href="#auto-128">151</a>
       </p>
       <p>
         47.2<span style="margin-left: 1em"></span>Tadpole cancellation and the actual initial
@@ -639,7 +639,7 @@
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">48<span style="margin-left: 1em"></span>Continuous startup from the
-        physical initial data</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-130">153</a>
+        physical initial data</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-130">154</a>
       </p>
       <p>
         48.1<span style="margin-left: 1em"></span>The finite physical family and continuation of
@@ -675,11 +675,11 @@
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">50<span style="margin-left: 1em"></span>Nonlinear weak transport on the
-        selected physical cores</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-139">164</a>
+        selected physical cores</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-139">165</a>
       </p>
       <p>
         50.1<span style="margin-left: 1em"></span>The comparison norm and averaged physical
-        background <span style="margin-left: 5mm"></span> <a href="#auto-140">164</a>
+        background <span style="margin-left: 5mm"></span> <a href="#auto-140">165</a>
       </p>
       <p>
         50.2<span style="margin-left: 1em"></span>Gaussian stability including the lower
@@ -691,18 +691,22 @@
       </p>
       <p>
         50.4<span style="margin-left: 1em"></span>Comparison of the nonlinear and Gaussian
-        principals <span style="margin-left: 5mm"></span> <a href="#auto-143">168</a>
+        principals <span style="margin-left: 5mm"></span> <a href="#auto-143">169</a>
       </p>
       <p>
         50.5<span style="margin-left: 1em"></span>A closed continuous weak transport estimate
-        <span style="margin-left: 5mm"></span> <a href="#auto-144">169</a>
+        <span style="margin-left: 5mm"></span> <a href="#auto-144">170</a>
       </p>
       <p>
         50.6<span style="margin-left: 1em"></span>Admission of the selected histories and
         relevant forcing <span style="margin-left: 5mm"></span> <a href="#auto-145">171</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-146">172</a>
+        <b><font color="#8c1c13">Literature review</font></b> <span style="margin-left: 5mm"></span> <a
+        href="#auto-146">173</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-147">173</a>
       </p>
     </div>
     <p>
@@ -1031,7 +1035,11 @@
       has engineering exponent \(\beta\), a quartic coefficient has exponent
       \(\varepsilon = 3 - 4 \Delta\), and \(3 - 5 \Delta < 0\). The last
       inequality is the finite-derivative margin used in Theorem <a href="#thm:intrinsic-gaussian-stability">40.4</a>.
-      It does not by itself give a nonlinear estimate.
+      It does not by itself give a nonlinear estimate. Setting the small
+      parameter to zero would give kinetic order three halves. Park's GitHub
+      manuscript [<a href="#bib-Par26">Par26</a>] studies this borderline order in three
+      dimensions for the spread-out Ising model, with the critical two-point
+      function as the observable.
     </p>
     <p>
       <h5>Target.<span style="margin-left: 1em"></span></h5>
@@ -2342,7 +2350,9 @@ h \rangle / 2)\).</i>
       field by its zero-field value is the inequality of Ding, Song and Sun
       [<a href="#bib-DSS23">DSS23</a>]; an extension to a class of even ferromagnets is
       given in [<a href="#bib-ABBD26">ABBD26</a>]. Neither result is imported: the theorem
-      below is proved directly for the quartic densities used here. Its first
+      below is proved directly for the quartic densities used here. Ho [<a
+      href="#bib-Ho26">Ho26</a>] proves the comparison by a maximum principle for a class
+      of continuous spins that includes these quartic densities. Its first
       step, association, is the classical consequence of the lattice condition
       [<a href="#bib-FKG71">FKG71</a>].
     </p>
@@ -20110,7 +20120,34 @@ s)} \| \mathcal{F}_s
       <a href="#sec:physical-nonlinear-limits">12</a>&ndash;<a href="#sec:physical-connecting-trajectory">14</a> pass the nonlinear limits and
       close the entire-trajectory phase.
     </p>
-    <h2 id="auto-146">References<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-146"><a id="literature-review"></a>Literature review<span style="margin-left: 1em"></span></h2>
+    <p>
+      The critical two-point function can have the same decay exponent as the
+      free field even when the limiting law is non-Gaussian. For weakly
+      coupled long-range lattice spins, Lohmann, Slade and Wallace [<a href="#bib-LSW17">LSW17</a>]
+      prove this decay below the upper critical dimension. In three dimensions
+      their exponent is \(2 \Delta\) in our notation. At the borderline
+      kinetic order \(3 / 2\), Park's GitHub manuscript [<a href="#bib-Par26">Par26</a>]
+      proposes a two-point asymptotic for the spread-out Ising model at
+      sufficiently large fixed spread radius. Our kinetic order is slightly
+      larger. Here fluctuations of the conditional covariance distinguish the
+      massless law from a Gaussian law with the same two-point function.
+    </p>
+    <p>
+      The covariance also enters at a different stage. For ferromagnetic Ising
+      spins, Ding, Song and Sun [<a href="#bib-DSS23">DSS23</a>] show that each covariance
+      is largest at zero external field, even when the applied field changes
+      sign. Two 2026 preprints extend this comparison to continuous spins.
+      Abdelghani and collaborators [<a href="#bib-ABBD26">ABBD26</a>] assume a single-site
+      GHS condition. Ho [<a href="#bib-Ho26">Ho26</a>] uses a parabolic maximum principle
+      for even potentials whose derivatives are convex on the positive
+      half-line. The quartic potential meets this last condition even with a
+      negative quadratic coefficient. The entrywise bound controls the
+      response of the finite systems throughout the mass tuning. The <a href="vector-wilson-fisher.html">vector
+      account</a> replaces the scalar comparison by estimates on a cubic field
+      equation and the exchange of two observations.
+    </p>
+    <h2 id="auto-147">References<span style="margin-left: 1em"></span></h2>
     <dl>
       <p>
         <dt>
@@ -20438,6 +20475,30 @@ s)} \| \mathcal{F}_s
           <p>
             <a id="bib-Kal21"></a> O. Kallenberg, <em>Foundations of Modern
             Probability</em>, third edition, Springer, 2021.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[Par26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-Par26"></a> J. Park, <em>Correlation function of the fractional
+            spread-out Ising models at their upper critical dimension and
+            critical temperature</em>, manuscript (2026). <a href="https://github.com/jiwoonGit/ising_phi4/blob/18de8251b3c0af0ecfe2fb05a303dc57e8ede228/fractional_spread_out_ising_rg/spread_out_ising_rg.tex">GitHub,
+            jiwoonGit/ising_phi4, revision 18de825</a>.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[Ho26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-Ho26"></a> F.-H. Ho, <em>The Ding&ndash;Song&ndash;Sun inequality
+            via a maximum principle</em>, preprint (2026). <a href="https://arxiv.org/abs/2609.10528">arXiv:2609.10528</a>.
           </p>
         </dd>
       </p>

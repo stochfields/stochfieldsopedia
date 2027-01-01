@@ -117,19 +117,19 @@
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">6<span style="margin-left: 1em"></span>Starting the heat
-        equation</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-6">18</a>
+        equation</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-6">19</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">7<span style="margin-left: 1em"></span>Heat kernels on the comparison
-        grids</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-7">21</a>
+        grids</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-7">22</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">8<span style="margin-left: 1em"></span>Variations of the
-        measurement</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-8">23</a>
+        measurement</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-8">24</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">9<span style="margin-left: 1em"></span>Transporting the Wilson
-        integration by parts</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-9">31</a>
+        integration by parts</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-9">32</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">10<span style="margin-left: 1em"></span>Summability of the transported
@@ -137,11 +137,11 @@
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">11<span style="margin-left: 1em"></span>Concentration of the force and
-        curvature</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-11">48</a>
+        curvature</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-11">49</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">12<span style="margin-left: 1em"></span>Cutoff differentiation on a heat
-        interval</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-12">55</a>
+        interval</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-12">56</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">13<span style="margin-left: 1em"></span>Measuring the force across an
@@ -196,17 +196,23 @@
         system</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-25">125</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">Provenance</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-26">130</a>
+        <b><font color="#8c1c13">Literature review</font></b> <span style="margin-left: 5mm"></span> <a
+        href="#auto-26">130</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-27">130</a>
+        <b><font color="#8c1c13">Provenance</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-27">130</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-28">130</a>
       </p>
     </div>
     <h2 id="auto-1"><a id="sec:opening"></a>1<span style="margin-left: 1em"></span>The construction<span style="margin-left: 1em"></span></h2>
     <p>
       At a fixed positive time, Yang&ndash;Mills heat flow makes transport
-      around a smooth curve meaningful. The problem is to construct a law on
-      all these positive-time fields from the Wilson weights as the lattice
+      around a smooth curve meaningful. For a prescription that renormalises
+      the loop expectation itself, see Definition 1.3 of the four-dimensional
+      draft [<a href="#bib-WLRG">WLRG</a>]. The problem is to construct a law on all
+      these positive-time fields from the Wilson weights as the lattice
       spacing vanishes. The heat equation provides a possible observation of
       the unknown field. More precisely, if \(A\) denotes a heat trajectory
       and \(G = - \partial_s A\) its force, then
@@ -221,10 +227,11 @@
     </center>
     <p>
       Thus there is a continuous clock on which the quadratic term in a
-      Gaussian likelihood is exactly the change in Wilson action. This
-      suggests observing the right-hand field with white noise. The unobserved
-      gauge and the possible stationary fields require some care in turning
-      this suggestion into a construction.
+      Gaussian likelihood is exactly the change in Wilson action. For the
+      monotonicity of the action along the lattice flow, see L&uuml;scher [<a
+      href="#bib-Lus10">Lus10</a>], equation (1.4). This suggests observing the right-hand
+      field with white noise. The unobserved gauge and the possible stationary
+      fields require some care in turning this suggestion into a construction.
     </p>
     <p>
       The central equation can be written down before defining any continuum
@@ -495,7 +502,9 @@
       \(S\) in this metric, in right components. To translate conventions,
       dividing both the trace and the action by \(N\) leaves \(G\) unchanged.
       The same probability then has coupling \(g / \sqrt{N}\) in the
-      normalised convention. The heat equation is
+      normalised convention. For a numerical integration of the link equation,
+      see the Runge&ndash;Kutta step in [<a href="#bib-Bon">Bon</a>], following Appendix
+      C of [<a href="#bib-Lus10">Lus10</a>]. The heat equation is
     </p>
     <table width="100%">
       <tr>
@@ -12063,11 +12072,13 @@ v.\)
     style="margin-left: 1em"></span></h2>
     <p>
       For the trajectories constructed here, the trace loses no information
-      about the orbit. We prove this with a gauge correction applied to the
-      difference from a known trajectory. In a periodic frame we compare the
-      potential at time \(s\) with the ordinary heat smoothing of its trace at
-      that same time. Their difference tends to zero in a stronger norm than
-      is available for the trace itself.
+      about the orbit. For local existence from a prescribed random
+      distribution in DeTurck gauge, see Cao and Chatterjee [<a href="#bib-CCr21">CCr21</a>].
+      We prove this with a gauge correction applied to the difference from a
+      known trajectory. In a periodic frame we compare the potential at time
+      \(s\) with the ordinary heat smoothing of its trace at that same time.
+      Their difference tends to zero in a stronger norm than is available for
+      the trace itself.
     </p>
     <div class="theorem">
       <p style="margin-top: 1em">
@@ -13161,7 +13172,38 @@ e_w
       On a fixed grid the same argument applies, with positive amplitude at
       every time beyond \(t_a + 1\). This proves Theorem <a href="#th:orbit">3.1</a>.
     </p>
-    <h2 id="auto-26">Provenance<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-26"><a id="literature-review"></a>Literature review<span style="margin-left: 1em"></span></h2>
+    <p>
+      The Wilson flow decreases the lattice action. L&uuml;scher [<a href="#bib-Lus10">Lus10</a>]
+      uses positive flow time to probe the field at a chosen length scale. A
+      numerical implementation of the flow step is available in Bonati's code
+      [<a href="#bib-Bon">Bon</a>]. The present draft runs the observation clock towards
+      shorter heat times. The action lost to smoothing then supplies the
+      quadratic term in the likelihood of the observed force. Here a loop is
+      evaluated after a positive time of smoothing. In four dimensions the
+      MathePhysics draft [<a href="#bib-WLRG">WLRG</a>] divides correlations by a product
+      of loop factors. Theorem 1.5 proposes summable changes between
+      successive cutoffs for admissible, pairwise vertex-disjoint loops at
+      small coupling on a fixed torus. The project's Lean audit still lists an
+      unproved step in this bound.
+    </p>
+    <p>
+      There are two distinct recovery problems. Allinger and Mitter [<a href="#bib-AM">AM</a>]
+      study when an observation can be recovered from its innovation. Here the
+      additional question is whether the law of the observed signal identifies
+      the orbit. A stationary connection has zero force, so a force
+      measurement alone cannot distinguish stationary orbits. This explains
+      the need for a non-concentration estimate.
+    </p>
+    <p>
+      Cao and Chatterjee [<a href="#bib-CCr21">CCr21</a>, <a href="#bib-CC">CC</a>] start from
+      rough random initial data and construct the heat flow and regularised
+      observables. The converse question here is whether the distributional
+      trace of a typical limiting trajectory determines that trajectory up to
+      gauge. The estimates uniform in the mesh are part of the proposed
+      construction and await independent review.
+    </p>
+    <h2 id="auto-27">Provenance<span style="margin-left: 1em"></span></h2>
     <p>
       The question and the choice of a continuous heat-flow observation came
       from the researcher directing the project. OpenAI Codex developed and
@@ -13170,7 +13212,7 @@ e_w
       bounds for the transported derivatives and the comparison of meshes,
       merit independent mathematical verification.
     </p>
-    <h2 id="auto-27">References<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-28">References<span style="margin-left: 1em"></span></h2>
     <dl>
       <p>
         <dt>
@@ -13257,6 +13299,54 @@ e_w
             <a id="bib-S"></a>M. A. Stern, <em>Geometry of minimal energy
             Yang&ndash;Mills connections</em>, Journal of Differential
             Geometry <strong>86</strong> (2010), 163&ndash;188.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[Lus10]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-Lus10"></a> M. L&uuml;scher, <em>Properties and uses of the Wilson
+            flow in lattice QCD</em>, Journal of High Energy Physics
+            <strong>08</strong> (2010), 071. <a href="https://arxiv.org/abs/1006.4518">arXiv:1006.4518</a>.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[Bon]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-Bon"></a> C. Bonati, <em>yang-mills</em>, GitHub, revision
+            <tt>c402df8</tt>. <a href="https://github.com/claudio-bonati/yang-mills/blob/c402df8d7f2909a60d9cdde948fdaabcefd76fb8/lib/gauge_conf_upd.c#L1153-L1159">Wilson flow integrator</a>.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[CCr21]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-CCr21"></a> S. Cao and S. Chatterjee, <em>The Yang&ndash;Mills
+            heat flow with random distributional initial data</em>, <a href="https://arxiv.org/abs/2111.10652">arXiv:2111.10652</a>
+            (2021).
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[WLRG]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-WLRG"></a> MathePhysics, <a href="https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/3f7946a88b4093c52097eb0d6d98a92e69882afb/Continuum%20Limit%20Manuscripts/WILSON_LOOPS_CONTINUUM_LIMIT.tex#L131-L177"><em>The continuum limit of the
+            correlation functions of Wilson loops in four-dimensional lattice
+            Yang&ndash;Mills theory</em></a>, AI-generated draft, 1 January
+            2027. <a href="https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/3f7946a88b4093c52097eb0d6d98a92e69882afb/LEAN/CoreLean/CoreLean/WilsonLoop/Axioms.lean#L24-L27">Lean dependencies for the bound and limit</a>.
           </p>
         </dd>
       </p>

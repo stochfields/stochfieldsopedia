@@ -9,6 +9,22 @@
   recent first.>
 
   <\news-item>
+    <with|font-series|bold|1 January 2027> \<cdot\>
+    <with|font-shape|italic|proposed edition><next-line><with|font-series|bold|<hlink|Literature
+    reviews and in-text citations|index.tm>>
+
+    Each account now has a literature review. Examples include the difference
+    between symmetry of a two-point function and <hlink|symmetry of a
+    law|rotation-invariance.tm#literature-review>, the <hlink|choice of the
+    boundary law|phi4-trace-gluing.tm#literature-review> and <hlink|what can
+    be recovered from observations of the Yang\UMills
+    force|yang-mills-heat.tm#literature-review>. In the text, the
+    <hlink|reconstruction of an observable from a
+    germ|theory-space-tangent-observables.tm#ts:lem:coherent> gives an
+    example of the new references to specific results.
+  </news-item>
+
+  <\news-item>
     <with|font-series|bold|27 December 2026> \<cdot\>
     <with|font-shape|italic|research draft><next-line><with|font-series|bold|<hlink|Continuous
     observation of the three-dimensional Yang\UMills heat

@@ -83,3 +83,19 @@ Corrected article SHA-256 digests
 
 66183ef06e50268495a3f51bda86e85a451bec808b7b9982e65df827b71ffb0f  abelian-higgs-3d.tm
 c45edc4ac835ddf92c4f0720bf3dcfa389bbd48b85d88dc9ff321b90bb9241d1  abelian-higgs-3d.pdf
+
+1 January 2027 · Proposed literature update
+
+Added a literature review and cited the following new entries in the main
+text where the material is used.
+
+CCHS24, CS26, GG26, K86a, K86b, MPH26.
+
+Compared the theorem, definition, lemma and proof blocks with 5a083af. Their
+contents are unchanged after normalising whitespace. The scope of the
+earlier mathematical review is unchanged.
+
+SHA256
+3d164df77e8c36d992ee72ecb90df9985c789546dbca75d54b51ca3e23f29aa1  abelian-higgs-3d.tm
+cba78a6f31d10d97a21cd8ae2e7cea6ebc5d2a0ccd4a9311a58ea5db69908e9d  abelian-higgs-3d.pdf
+38a50f341bec74d1745eb910d2da007adcc99b83dbea8819798ecc979db94147  html/abelian-higgs-3d.html

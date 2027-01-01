@@ -156,3 +156,17 @@ final stop (the TeXmacs convention); the package adds it in the text
 typesetting passes, text stable, no unresolved references; 174 pages.
 8596d8d4c31a8c5623ca02889e8730e2d1492b26dc7b8d890c9e89f15660b3e7  scalar-wilson-fisher.tm
 d9b03e13a55206da0b6b9d12b97d0219e892117410273577c381cebe056a3f41  scalar-wilson-fisher.pdf (not committed)
+
+1 January 2027 · Editorial verification of the literature update
+
+GNU TeXmacs 2.1.5 produced 175 pages in three passes. The last two PDF text
+extractions agree with no unresolved reference markers. Checked the new
+citation keys against the main text and the HTML bibliography. The HTML
+export has 34 linked citations. MathJax 3.2.2 processed 5724 formulas.
+Checked the local links and the literature review anchor.
+
+SHA256
+
+4491ede96178752373b814cb3152e94c15c713c7a31e423123962922cf39357d  scalar-wilson-fisher.tm
+7121ec3aedc341f62b482142844df50cbdba8cacb320c99d798bf40b924342d9  scalar-wilson-fisher.pdf
+4640287a49b122f15ec3a278b6de80e352e0a66a2b44dd412704950aa6415fb6  html/scalar-wilson-fisher.html

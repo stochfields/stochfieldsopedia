@@ -41,3 +41,17 @@ Addendum (11 November 2026, after audit A3).
 SHA256:
   exponential-full-space.tm  640755fcf030e170334295db716cfadc72ce67c5cbc6629f61b445472d6b1bf8
   exponential-full-space.pdf d05174aa352f89a7420a85e4b503345d660c7add1ccaadc9ab868bc552363efb
+
+1 January 2027 · Editorial verification of the literature update
+
+GNU TeXmacs 2.1.5 produced 59 pages in three passes. The last two PDF text
+extractions agree with no unresolved reference markers. Checked the new
+citation keys against the main text and the HTML bibliography. The HTML
+export has 63 linked citations. MathJax 3.2.2 processed 3522 formulas.
+Checked the local links and the literature review anchor.
+
+SHA256
+
+b776f5637eb0885f906d208f561389249faf6990f0e39a4f0696379d52aa5e7f  exponential-full-space.tm
+b61ffcc8ae644334bb4505f16060939582278934f0e19757c46f110974c394a6  exponential-full-space.pdf
+c2248c0e103fa33315d1e1584a5b4e4d768ebc8e9222b35b149dd53c46b0347b  html/exponential-full-space.html

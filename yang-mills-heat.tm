@@ -136,20 +136,26 @@
       the unmarked system> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-25><vspace|0.2fn>
 
+      <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-26><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Provenance>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-26><vspace|0.2fn>
+      <no-break><pageref|auto-27><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-27><vspace|0.2fn>
+      <no-break><pageref|auto-28><vspace|0.2fn>
     </table-of-contents>
   </with>
 
   <section|The construction><label|sec:opening>
 
   At a fixed positive time, Yang\UMills heat flow makes transport around a
-  smooth curve meaningful. The problem is to construct a law on all these
+  smooth curve meaningful. For a prescription that renormalises the loop
+  expectation itself, see Definition<nbsp>1.3 of the four-dimensional
+  draft<nbsp><cite|WLRG>. The problem is to construct a law on all these
   positive-time fields from the Wilson weights as the lattice spacing
   vanishes. The heat equation provides a possible observation of the unknown
   field. More precisely, if <math|A> denotes a heat trajectory and
@@ -160,10 +166,11 @@
   </equation*>
 
   Thus there is a continuous clock on which the quadratic term in a Gaussian
-  likelihood is exactly the change in Wilson action. This suggests observing
-  the right-hand field with white noise. The unobserved gauge and the
-  possible stationary fields require some care in turning this suggestion
-  into a construction.
+  likelihood is exactly the change in Wilson action. For the monotonicity of
+  the action along the lattice flow, see Lüscher<nbsp><cite|Lus10>,
+  equation<nbsp>(1.4). This suggests observing the right-hand field with
+  white noise. The unobserved gauge and the possible stationary fields
+  require some care in turning this suggestion into a construction.
 
   The central equation can be written down before defining any continuum
   probability on connections. Let <math|I> be cylindrical Brownian motion.
@@ -395,7 +402,9 @@
   metric, in right components. To translate conventions, dividing both the
   trace and the action by <math|N> leaves <math|G> unchanged. The same
   probability then has coupling <math|g/<sqrt|N>> in the normalised
-  convention. The heat equation is
+  convention. For a numerical integration of the link equation, see the
+  Runge\UKutta step in<nbsp><cite|Bon>, following Appendix<nbsp>C
+  of<nbsp><cite|Lus10>. The heat equation is
 
   <\equation>
     a<rsup|-1>*<around|(|\<partial\><rsub|s>*V<rsub|e>|)>*V<rsub|e><rsup|-1>=-G<rsub|e><around|(|V|)>,<space|2em>V<around|(|0|)>=U.<label|eq:heatoriginal>
@@ -10224,11 +10233,12 @@
   <section|Solving from the trace><label|sec:restart>
 
   For the trajectories constructed here, the trace loses no information about
-  the orbit. We prove this with a gauge correction applied to the difference
-  from a known trajectory. In a periodic frame we compare the potential at
-  time <math|s> with the ordinary heat smoothing of its trace at that same
-  time. Their difference tends to zero in a stronger norm than is available
-  for the trace itself.
+  the orbit. For local existence from a prescribed random distribution in
+  DeTurck gauge, see Cao and Chatterjee<nbsp><cite|CCr21>. We prove this with
+  a gauge correction applied to the difference from a known trajectory. In a
+  periodic frame we compare the potential at time <math|s> with the ordinary
+  heat smoothing of its trace at that same time. Their difference tends to
+  zero in a stronger norm than is available for the trace itself.
 
   <\theorem>
     <dueto|Recovery at the initial boundary><label|th:restart>There is a
@@ -11179,6 +11189,35 @@
   the same argument applies, with positive amplitude at every time beyond
   <math|t<rsub|a>+1>. This proves Theorem<nbsp><reference|th:orbit>.
 
+  <section*|Literature review><label|literature-review>
+
+  The Wilson flow decreases the lattice action. Lüscher<nbsp><cite|Lus10>
+  uses positive flow time to probe the field at a chosen length scale. A
+  numerical implementation of the flow step is available in Bonati's
+  code<nbsp><cite|Bon>. The present draft runs the observation clock towards
+  shorter heat times. The action lost to smoothing then supplies the
+  quadratic term in the likelihood of the observed force. Here a loop is
+  evaluated after a positive time of smoothing. In four dimensions the
+  MathePhysics draft<nbsp><cite|WLRG> divides correlations by a product of
+  loop factors. Theorem<nbsp>1.5 proposes summable changes between successive
+  cutoffs for admissible, pairwise vertex-disjoint loops at small coupling on
+  a fixed torus. The project's Lean audit still lists an unproved step in
+  this bound.
+
+  There are two distinct recovery problems. Allinger and
+  Mitter<nbsp><cite|AM> study when an observation can be recovered from its
+  innovation. Here the additional question is whether the law of the observed
+  signal identifies the orbit. A stationary connection has zero force, so a
+  force measurement alone cannot distinguish stationary orbits. This explains
+  the need for a non-concentration estimate.
+
+  Cao and Chatterjee<nbsp><cite|CCr21|CC> start from rough random initial
+  data and construct the heat flow and regularised observables. The converse
+  question here is whether the distributional trace of a typical limiting
+  trajectory determines that trajectory up to gauge. The estimates uniform in
+  the mesh are part of the proposed construction and await independent
+  review.
+
   <section*|Provenance>
 
   The question and the choice of a continuous heat-flow observation came from
@@ -11190,7 +11229,7 @@
 
   <section*|References>
 
-  <\bib-list|99>
+  <\bib-list|Lus10>
     <bibitem*|AM><label|bib-AM>D.<nbsp>F. Allinger and S.<nbsp>K. Mitter,
     <em|New results on the innovations problem for non-linear filtering>,
     Stochastics <strong|4> (1981), 339\U348.
@@ -11221,6 +11260,24 @@
     <bibitem*|S><label|bib-S>M.<nbsp>A. Stern, <em|Geometry of minimal energy
     Yang\UMills connections>, Journal of Differential Geometry <strong|86>
     (2010), 163\U188.
+
+    <bibitem*|Lus10><label|bib-Lus10> M.<nbsp>Lüscher, <em|Properties and
+    uses of the Wilson flow in lattice QCD>, Journal of High Energy Physics
+    <strong|08> (2010), 071. <hlink|arXiv:1006.4518|https://arxiv.org/abs/1006.4518>.
+
+    <bibitem*|Bon><label|bib-Bon> C.<nbsp>Bonati, <em|yang-mills>, GitHub,
+    revision <with|font-family|tt|c402df8>. <hlink|Wilson flow
+    integrator|https://github.com/claudio-bonati/yang-mills/blob/c402df8d7f2909a60d9cdde948fdaabcefd76fb8/lib/gauge_conf_upd.c#L1153-L1159>.
+
+    <bibitem*|CCr21><label|bib-CCr21> S.<nbsp>Cao and S.<nbsp>Chatterjee,
+    <em|The Yang\UMills heat flow with random distributional initial data>,
+    <hlink|arXiv:2111.10652|https://arxiv.org/abs/2111.10652> (2021).
+
+    <bibitem*|WLRG><label|bib-WLRG> MathePhysics, <hlink|<em|The continuum
+    limit of the correlation functions of Wilson loops in four-dimensional
+    lattice Yang\UMills theory>|https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/3f7946a88b4093c52097eb0d6d98a92e69882afb/Continuum%20Limit%20Manuscripts/WILSON_LOOPS_CONTINUUM_LIMIT.tex#L131-L177>,
+    AI-generated draft, 1 January 2027. <hlink|Lean dependencies for the
+    bound and limit|https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/3f7946a88b4093c52097eb0d6d98a92e69882afb/LEAN/CoreLean/CoreLean/WilsonLoop/Axioms.lean#L24-L27>.
   </bib-list>
 
   All project paths start in the directory
@@ -11249,8 +11306,8 @@
   <\collection>
     <associate|auto-1|<tuple|1|1>>
     <associate|auto-10|<tuple|10|38>>
-    <associate|auto-11|<tuple|11|48>>
-    <associate|auto-12|<tuple|12|55>>
+    <associate|auto-11|<tuple|11|49>>
+    <associate|auto-12|<tuple|12|56>>
     <associate|auto-13|<tuple|13|66>>
     <associate|auto-14|<tuple|14|71>>
     <associate|auto-15|<tuple|15|75>>
@@ -11267,20 +11324,25 @@
     <associate|auto-25|<tuple|25|125>>
     <associate|auto-26|<tuple|25.6|130>>
     <associate|auto-27|<tuple|25.6|130>>
+    <associate|auto-28|<tuple|25.6|130>>
     <associate|auto-3|<tuple|3|10>>
     <associate|auto-4|<tuple|4|12>>
     <associate|auto-5|<tuple|5|15>>
-    <associate|auto-6|<tuple|6|18>>
-    <associate|auto-7|<tuple|7|21>>
-    <associate|auto-8|<tuple|8|23>>
-    <associate|auto-9|<tuple|9|31>>
+    <associate|auto-6|<tuple|6|19>>
+    <associate|auto-7|<tuple|7|22>>
+    <associate|auto-8|<tuple|8|24>>
+    <associate|auto-9|<tuple|9|32>>
     <associate|bib-AM|<tuple|AM|130>>
+    <associate|bib-Bon|<tuple|Bon|131>>
     <associate|bib-CC|<tuple|CC|130>>
+    <associate|bib-CCr21|<tuple|CCr21|131>>
     <associate|bib-CF|<tuple|CF|130>>
     <associate|bib-DS|<tuple|DS|130>>
     <associate|bib-HF|<tuple|HF|130>>
     <associate|bib-HI|<tuple|HI|130>>
+    <associate|bib-Lus10|<tuple|Lus10|130>>
     <associate|bib-S|<tuple|S|130>>
+    <associate|bib-WLRG|<tuple|WLRG|131>>
     <associate|cor:energylimit|<tuple|21.2|106>>
     <associate|cor:tracefilters|<tuple|23.2|117>>
     <associate|eq:Bernsteinlocal|<tuple|15.4|77>>
@@ -11289,27 +11351,27 @@
     <associate|eq:Nexpand|<tuple|23.6|115>>
     <associate|eq:Nlimit|<tuple|18.1|92>>
     <associate|eq:Nmean|<tuple|23.8|115>>
-    <associate|eq:Tbound|<tuple|9.6|32>>
-    <associate|eq:Trec|<tuple|9.13|37>>
-    <associate|eq:W|<tuple|11.2|48>>
-    <associate|eq:admissible|<tuple|8.14|30>>
-    <associate|eq:basic1|<tuple|8.5|25>>
-    <associate|eq:basic2|<tuple|8.6|25>>
-    <associate|eq:blow|<tuple|11.10|51>>
+    <associate|eq:Tbound|<tuple|9.6|33>>
+    <associate|eq:Trec|<tuple|9.13|38>>
+    <associate|eq:W|<tuple|11.2|49>>
+    <associate|eq:admissible|<tuple|8.14|31>>
+    <associate|eq:basic1|<tuple|8.5|26>>
+    <associate|eq:basic2|<tuple|8.6|26>>
+    <associate|eq:blow|<tuple|11.10|52>>
     <associate|eq:bochner|<tuple|4.2|13>>
     <associate|eq:boundary|<tuple|16.9|82>>
     <associate|eq:bridge|<tuple|5.4|16>>
-    <associate|eq:bvar|<tuple|8.3|24>>
+    <associate|eq:bvar|<tuple|8.3|25>>
     <associate|eq:cacc|<tuple|4.4|14>>
     <associate|eq:coeff|<tuple|19.1|93>>
     <associate|eq:coefficient|<tuple|10.8|48>>
     <associate|eq:colour|<tuple|22.9|111>>
-    <associate|eq:compare|<tuple|12.1|55>>
+    <associate|eq:compare|<tuple|12.1|56>>
     <associate|eq:comparisoncov|<tuple|12.16|65>>
     <associate|eq:continuation|<tuple|11.13|55>>
     <associate|eq:continuum|<tuple|2.3|5>>
     <associate|eq:continuumW|<tuple|19.9|98>>
-    <associate|eq:cost|<tuple|11.5|49>>
+    <associate|eq:cost|<tuple|11.5|50>>
     <associate|eq:costsmooth|<tuple|16.4|80>>
     <associate|eq:coupled|<tuple|19.7|96>>
     <associate|eq:covapprox|<tuple|11.12|53>>
@@ -11320,7 +11382,7 @@
     <associate|eq:cubicright|<tuple|14.4|73>>
     <associate|eq:cutint|<tuple|12.8|59>>
     <associate|eq:dampbound|<tuple|24.6|122>>
-    <associate|eq:delay|<tuple|9.9|34>>
+    <associate|eq:delay|<tuple|9.9|35>>
     <associate|eq:delayed|<tuple|12.15|65>>
     <associate|eq:diag|<tuple|10.5|45>>
     <associate|eq:diff|<tuple|8.7|26>>
@@ -11332,7 +11394,7 @@
     <associate|eq:driver|<tuple|2.14|8>>
     <associate|eq:early|<tuple|12.12|63>>
     <associate|eq:energy|<tuple|2.7|6>>
-    <associate|eq:energyJ|<tuple|8.11|28>>
+    <associate|eq:energyJ|<tuple|8.11|29>>
     <associate|eq:energylimit|<tuple|21.10|106>>
     <associate|eq:entropyshift|<tuple|17.7|89>>
     <associate|eq:estimator|<tuple|2.15|8>>
@@ -11358,7 +11420,7 @@
     <associate|eq:futurelaw|<tuple|25.6|129>>
     <associate|eq:gamma|<tuple|9.2|32>>
     <associate|eq:gaussiancov|<tuple|20.2|99>>
-    <associate|eq:gfromF|<tuple|11.3|48>>
+    <associate|eq:gfromF|<tuple|11.3|49>>
     <associate|eq:greg|<tuple|8.13|30>>
     <associate|eq:h1|<tuple|7.2|22>>
     <associate|eq:heatnorm|<tuple|24.1|120>>
@@ -11367,7 +11429,7 @@
     <associate|eq:hellprocess|<tuple|17.6|88>>
     <associate|eq:hessian|<tuple|4.1|12>>
     <associate|eq:hk|<tuple|7.3|22>>
-    <associate|eq:hodge|<tuple|7.1|21>>
+    <associate|eq:hodge|<tuple|7.1|22>>
     <associate|eq:ibp|<tuple|9.1|32>>
     <associate|eq:influence|<tuple|21.6|102>>
     <associate|eq:innovlimit|<tuple|17.2|86>>
@@ -11375,23 +11437,23 @@
     <associate|eq:intdrift|<tuple|17.9|89>>
     <associate|eq:interpolate|<tuple|5.6|16>>
     <associate|eq:jacobian|<tuple|11.7|50>>
-    <associate|eq:jet|<tuple|9.7|33>>
+    <associate|eq:jet|<tuple|9.7|34>>
     <associate|eq:jetcost|<tuple|12.14|64>>
-    <associate|eq:jg|<tuple|8.1|23>>
+    <associate|eq:jg|<tuple|8.1|24>>
     <associate|eq:jointcoordinates|<tuple|17.12|91>>
     <associate|eq:killed|<tuple|22.10|112>>
-    <associate|eq:lagsize|<tuple|12.3|56>>
+    <associate|eq:lagsize|<tuple|12.3|57>>
     <associate|eq:largersquare|<tuple|22.3|108>>
     <associate|eq:lastdiv|<tuple|12.11|62>>
     <associate|eq:late|<tuple|12.13|64>>
-    <associate|eq:leadingX|<tuple|11.6|49>>
+    <associate|eq:leadingX|<tuple|11.6|50>>
     <associate|eq:liftproperty|<tuple|5.7|17>>
     <associate|eq:likelihood|<tuple|2.11|7>>
-    <associate|eq:lipH|<tuple|11.9|50>>
-    <associate|eq:listsum|<tuple|10.4|44>>
+    <associate|eq:lipH|<tuple|11.9|51>>
+    <associate|eq:listsum|<tuple|10.4|45>>
     <associate|eq:localF|<tuple|20.1|99>>
     <associate|eq:localstable|<tuple|4.5|14>>
-    <associate|eq:localtest|<tuple|11.4|49>>
+    <associate|eq:localtest|<tuple|11.4|50>>
     <associate|eq:logFBSDE|<tuple|2.16|8>>
     <associate|eq:macrot|<tuple|21.5|102>>
     <associate|eq:martmax|<tuple|17.10|89>>
@@ -11399,15 +11461,15 @@
     <associate|eq:massprobe|<tuple|25.2|127>>
     <associate|eq:massread|<tuple|25.1|126>>
     <associate|eq:maxexp|<tuple|18.3|93>>
-    <associate|eq:meanmetric|<tuple|5.9|17>>
+    <associate|eq:meanmetric|<tuple|5.9|18>>
     <associate|eq:metric|<tuple|5.8|17>>
     <associate|eq:metricterm|<tuple|12.10|60>>
     <associate|eq:motion|<tuple|8.16|31>>
     <associate|eq:movingtail|<tuple|15.2|75>>
     <associate|eq:mult|<tuple|19.3|94>>
-    <associate|eq:multcharge|<tuple|10.3|43>>
+    <associate|eq:multcharge|<tuple|10.3|44>>
     <associate|eq:negtest|<tuple|23.2|114>>
-    <associate|eq:nestedframe|<tuple|9.12|35>>
+    <associate|eq:nestedframe|<tuple|9.12|36>>
     <associate|eq:observables|<tuple|2.5|5>>
     <associate|eq:orbitFBSDE|<tuple|3.5|12>>
     <associate|eq:orbitboundary|<tuple|3.4|11>>
@@ -11427,7 +11489,7 @@
     <associate|eq:pathapprox|<tuple|16.3|79>>
     <associate|eq:pathlaw|<tuple|17.1|85>>
     <associate|eq:pathrestart|<tuple|24.2|121>>
-    <associate|eq:phimesh|<tuple|5.2|15>>
+    <associate|eq:phimesh|<tuple|5.2|16>>
     <associate|eq:picard|<tuple|17.5|87>>
     <associate|eq:pin|<tuple|5.5|16>>
     <associate|eq:prevwindow|<tuple|15.3|76>>
@@ -11440,7 +11502,7 @@
     <associate|eq:ratioest|<tuple|25.3|127>>
     <associate|eq:record|<tuple|2.6|6>>
     <associate|eq:recoverA|<tuple|2.9|6>>
-    <associate|eq:rectangle|<tuple|6.2|19>>
+    <associate|eq:rectangle|<tuple|6.2|20>>
     <associate|eq:relativedamp|<tuple|24.5|122>>
     <associate|eq:replaycharacteristic|<tuple|19.8|97>>
     <associate|eq:scalar|<tuple|12.5|58>>
@@ -11456,18 +11518,18 @@
     <associate|eq:shiftratio|<tuple|19.4|95>>
     <associate|eq:siginc|<tuple|16.2|78>>
     <associate|eq:slope|<tuple|20.3|99>>
-    <associate|eq:slots|<tuple|8.4|24>>
+    <associate|eq:slots|<tuple|8.4|25>>
     <associate|eq:smallY|<tuple|13.5|69>>
     <associate|eq:smallp|<tuple|13.6|69>>
     <associate|eq:sourceJ|<tuple|12.9|60>>
     <associate|eq:spatialpair|<tuple|13.2|67>>
     <associate|eq:splitY|<tuple|13.4|68>>
     <associate|eq:stablegaussian|<tuple|21.4|102>>
-    <associate|eq:stein|<tuple|9.4|32>>
-    <associate|eq:steinbounds|<tuple|9.5|32>>
-    <associate|eq:stopping|<tuple|11.1|48>>
+    <associate|eq:stein|<tuple|9.4|33>>
+    <associate|eq:steinbounds|<tuple|9.5|33>>
+    <associate|eq:stopping|<tuple|11.1|49>>
     <associate|eq:strongseries|<tuple|17.4|87>>
-    <associate|eq:sumF|<tuple|8.15|30>>
+    <associate|eq:sumF|<tuple|8.15|31>>
     <associate|eq:surface|<tuple|6.1|19>>
     <associate|eq:terminalforce|<tuple|23.10|118>>
     <associate|eq:timeinc|<tuple|8.10|27>>
@@ -11479,11 +11541,11 @@
     <associate|eq:twogrids|<tuple|17.8|89>>
     <associate|eq:twopath|<tuple|19.6|96>>
     <associate|eq:twopoint|<tuple|19.5|95>>
-    <associate|eq:ubound|<tuple|12.7|58>>
-    <associate|eq:upper|<tuple|7.4|23>>
-    <associate|eq:vectorpower|<tuple|10.2|41>>
+    <associate|eq:ubound|<tuple|12.7|59>>
+    <associate|eq:upper|<tuple|7.4|24>>
+    <associate|eq:vectorpower|<tuple|10.2|42>>
     <associate|eq:velocitydot|<tuple|5.11|18>>
-    <associate|eq:ward|<tuple|5.3|15>>
+    <associate|eq:ward|<tuple|5.3|16>>
     <associate|eq:weakmetric|<tuple|13.8|69>>
     <associate|eq:weakscore|<tuple|2.20|10>>
     <associate|eq:weightedprofile|<tuple|21.9|105>>
@@ -11492,41 +11554,42 @@
     <associate|eq:wholerate|<tuple|16.5|81>>
     <associate|eq:wilson|<tuple|2.1|4>>
     <associate|eq:zward|<tuple|13.7|69>>
-    <associate|lem:bridge|<tuple|5.1|16>>
+    <associate|lem:bridge|<tuple|5.1|17>>
     <associate|lem:classical|<tuple|12.2|56>>
     <associate|lem:interval|<tuple|8.1|25>>
     <associate|lem:kernel|<tuple|7.1|22>>
-    <associate|lem:lag|<tuple|12.3|56>>
-    <associate|lem:long|<tuple|8.2|30>>
+    <associate|lem:lag|<tuple|12.3|57>>
+    <associate|lem:long|<tuple|8.2|31>>
     <associate|lem:ops|<tuple|10.1|38>>
     <associate|lem:pair|<tuple|22.1|108>>
     <associate|lem:trajectories|<tuple|16.4|84>>
     <associate|lem:whole|<tuple|16.1|78>>
+    <associate|literature-review|<tuple|25.6|130>>
     <associate|prop:coupled|<tuple|19.2|96>>
-    <associate|prop:micro|<tuple|6.1|18>>
+    <associate|prop:micro|<tuple|6.1|19>>
     <associate|prop:partial|<tuple|16.3|82>>
     <associate|prop:scalar|<tuple|12.4|58>>
     <associate|sec:boundary|<tuple|17|85>>
     <associate|sec:bounds|<tuple|10|38>>
-    <associate|sec:calculus|<tuple|9|31>>
+    <associate|sec:calculus|<tuple|9|32>>
     <associate|sec:coefficients|<tuple|18|92>>
-    <associate|sec:comparison|<tuple|12|55>>
+    <associate|sec:comparison|<tuple|12|56>>
     <associate|sec:filter|<tuple|19|93>>
     <associate|sec:finiteorder|<tuple|10.5|47>>
-    <associate|sec:finitevar|<tuple|8.2|24>>
+    <associate|sec:finitevar|<tuple|8.2|25>>
     <associate|sec:fluctuations|<tuple|20|99>>
     <associate|sec:forcejet|<tuple|13.1|67>>
-    <associate|sec:freeze|<tuple|9.3|34>>
+    <associate|sec:freeze|<tuple|9.3|35>>
     <associate|sec:gain|<tuple|10.2|41>>
     <associate|sec:intrinsic|<tuple|3|10>>
-    <associate|sec:jets|<tuple|9.2|32>>
+    <associate|sec:jets|<tuple|9.2|33>>
     <associate|sec:limit|<tuple|16|78>>
-    <associate|sec:linear|<tuple|7|21>>
+    <associate|sec:linear|<tuple|7|22>>
     <associate|sec:meshes|<tuple|5|15>>
-    <associate|sec:micro|<tuple|6|18>>
+    <associate|sec:micro|<tuple|6|19>>
     <associate|sec:opening|<tuple|1|1>>
     <associate|sec:pair|<tuple|22|107>>
-    <associate|sec:parabolic|<tuple|8|23>>
+    <associate|sec:parabolic|<tuple|8|24>>
     <associate|sec:profile|<tuple|21|101>>
     <associate|sec:quotient|<tuple|25|125>>
     <associate|sec:record|<tuple|2|4>>
@@ -11536,15 +11599,15 @@
     <associate|sec:restart|<tuple|24|118>>
     <associate|sec:sharp|<tuple|15|75>>
     <associate|sec:stable|<tuple|4|12>>
-    <associate|sec:stop|<tuple|11|48>>
+    <associate|sec:stop|<tuple|11|49>>
     <associate|sec:trace|<tuple|23|113>>
-    <associate|sec:upper|<tuple|7.2|23>>
+    <associate|sec:upper|<tuple|7.2|24>>
     <associate|th:coeff|<tuple|18.1|92>>
-    <associate|th:comparison|<tuple|12.1|55>>
+    <associate|th:comparison|<tuple|12.1|56>>
     <associate|th:drift|<tuple|17.2|87>>
     <associate|th:filter|<tuple|19.1|94>>
     <associate|th:gaussian|<tuple|20.1|99>>
-    <associate|th:heat|<tuple|11.1|48>>
+    <associate|th:heat|<tuple|11.1|49>>
     <associate|th:main|<tuple|1.1|2>>
     <associate|th:orbit|<tuple|3.1|12>>
     <associate|th:profile|<tuple|21.1|101>>
@@ -11553,7 +11616,7 @@
     <associate|th:restart|<tuple|24.1|119>>
     <associate|th:sharp|<tuple|15.1|75>>
     <associate|th:stable|<tuple|4.1|13>>
-    <associate|th:stein|<tuple|9.1|32>>
+    <associate|th:stein|<tuple|9.1|33>>
     <associate|th:terminal|<tuple|16.2|81>>
     <associate|th:trace|<tuple|23.1|114>>
     <associate|th:weak|<tuple|17.1|85>>
@@ -11563,6 +11626,10 @@
 <\auxiliary>
   <\collection>
     <\associate|bib>
+      WLRG
+
+      Lus10
+
       CC
 
       CF
@@ -11577,9 +11644,27 @@
 
       AM
 
+      Bon
+
+      Lus10
+
       S
 
       CF
+
+      CCr21
+
+      Lus10
+
+      Bon
+
+      WLRG
+
+      AM
+
+      CCr21
+
+      CC
     </associate>
     <\associate|toc>
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>The
@@ -11685,13 +11770,17 @@
       the unmarked system> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-25><vspace|0.2fn>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-26><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Provenance>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-26><vspace|0.2fn>
+      <no-break><pageref|auto-27><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-27><vspace|0.2fn>
+      <no-break><pageref|auto-28><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

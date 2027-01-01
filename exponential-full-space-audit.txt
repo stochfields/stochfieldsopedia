@@ -293,3 +293,19 @@ Old -> new numbering (earlier addenda A1 and A2 use the old numbers):
   `ef:sec:scale`                                   19 -> 22
   `ef:sec:open`                                    20 -> 23
   `ef:conj:damping`                              11.5 -> 2
+
+1 January 2027 · Proposed literature update
+
+Added a literature review and cited the following new entries in the main
+text where the material is used.
+
+AL26, BG23, DGT22, HKK23, HZ25.
+
+Compared the theorem, definition, lemma and proof blocks with 5a083af. Their
+contents are unchanged after normalising whitespace. The scope of the
+earlier mathematical review is unchanged.
+
+SHA256
+b776f5637eb0885f906d208f561389249faf6990f0e39a4f0696379d52aa5e7f  exponential-full-space.tm
+b61ffcc8ae644334bb4505f16060939582278934f0e19757c46f110974c394a6  exponential-full-space.pdf
+c2248c0e103fa33315d1e1584a5b4e4d768ebc8e9222b35b149dd53c46b0347b  html/exponential-full-space.html
