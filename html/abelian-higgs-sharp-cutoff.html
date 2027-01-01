@@ -140,7 +140,7 @@
         charges the lost mass</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-15">11</a>
       </p>
       <p>
-        The region outside the ball <span style="margin-left: 5mm"></span> <a href="#auto-16">11</a>
+        The region outside the ball <span style="margin-left: 5mm"></span> <a href="#auto-16">12</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">11<span style="margin-left: 1em"></span>A uniform upper estimate on the
@@ -168,7 +168,7 @@
       </p>
       <p>
         13.2<span style="margin-left: 1em"></span>Recovering the full row, including the gauge
-        columns <span style="margin-left: 5mm"></span> <a href="#auto-23">15</a>
+        columns <span style="margin-left: 5mm"></span> <a href="#auto-23">16</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">14<span style="margin-left: 1em"></span>High gauge outputs and
@@ -188,7 +188,11 @@
         Remaining problem <span style="margin-left: 5mm"></span> <a href="#auto-28">18</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-29">18</a>
+        <b><font color="#8c1c13">Literature review</font></b> <span style="margin-left: 5mm"></span> <a
+        href="#auto-29">19</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-30">19</a>
       </p>
     </div>
     <h2 id="auto-1"><a id="model"></a>1<span style="margin-left: 1em"></span>The projected covariance and the
@@ -204,7 +208,9 @@
         propagate on the full scalar space and project the resulting field
         onto ordinary Fourier modes. The scalar precision on that ball is the
         inverse of the compressed covariance. This order of operations is
-        essential throughout the proof.
+        essential throughout the proof. In the two-dimensional regularisation
+        of [<a href="#bib-BCCKM26">BCCKM26</a>], equation (6), the cutoff instead limits the
+        range of integration over resolvents of the covariant operator.
       </div>
     </p>
     <p>
@@ -690,6 +696,10 @@ Vn^3 / (2 K^2) .\)
     <p>
       for fixed smooth transverse mean-zero \(a\). All vectors in <class
       style="font-style: normal">(<a href="#subg">4.1</a>)</class> are in the retained transverse space.
+      The use of positive loop weights to bound the gauge marginal has a
+      lattice counterpart in Section 4 of Chandra and Chevyrev [<a href="#bib-CC24">CC24</a>].
+      Here the bound applies to the reference before the scalar likelihood is
+      included.
     </p>
     <p>
       Here are the details. The magnetic heat kernel bridge formula used in
@@ -749,7 +759,9 @@ Vn^3 / (2 K^2) .\)
       \(H - A\). The Maxwell cross terms cancel in their geometric mean and
       <class style="font-style: normal">(<a href="#qshift">4.2</a>)</class> controls the remaining
       determinant. Only the reference enjoys <class style="font-style: normal">(<a href="#subg">4.1</a>)</class>.
-      We use both scalar estimates to handle the physical marginal.
+      We use both scalar estimates to handle the physical marginal. For
+      diamagnetic inequalities on the physical lattice gauge marginal with
+      minimally coupled matter see Brydges, Fr&ouml;hlich and Seiler [<a href="#bib-BFS79">BFS79</a>].
     </p>
     <h2 id="auto-7">5<span style="margin-left: 1em"></span>A transverse shear and a charged test
     field<span style="margin-left: 1em"></span></h2>
@@ -1044,7 +1056,9 @@ G_u^l)\|_{\text{HS} (L^2, H^{- s})}^2
         compression and the specified leading scalar mass. The argument is
         insensitive to \(o (n)\) changes in \(\beta_n\). The argument uses
         projection after inversion. The construction with covariant links has
-        its own mass prescription.
+        its own mass prescription. In two dimensions He [<a href="#bib-He26">He26</a>]
+        exploits the lattice diamagnetic estimate to control low gauge
+        frequencies as the volume grows.
       </div>
     </p>
     <h2 id="auto-12"><a id="threshold"></a>7<span style="margin-left: 1em"></span>The threshold for escape at the
@@ -2185,7 +2199,32 @@ n^3 \} \to 0 \quad \text{for every } \epsilon >
         the renormalized nonlinear products.
       </div>
     </p>
-    <h2 id="auto-29">References<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-29"><a id="literature-review"></a>Literature review<span style="margin-left: 1em"></span></h2>
+    <p>
+      The diamagnetic inequalities of Brydges, Fr&ouml;hlich and Seiler [<a
+      href="#bib-BFS79">BFS79</a>] control the effect of coupling lattice matter to a
+      gauge field. For a two-dimensional Villain lattice, Chandra and Chevyrev
+      [<a href="#bib-CC24">CC24</a>] expand the scalar integral in loops and obtain
+      bounds on the gauge marginal uniform in the mesh. He [<a href="#bib-He26">He26</a>]
+      adapts this quantitative estimate to control low frequencies as the
+      volume grows. These arguments use the way the link phases enter the
+      scalar integral.
+    </p>
+    <p>
+      The order of operations also matters for continuum regularisations. In
+      two dimensions Barashkov and coauthors [<a href="#bib-BCCKM26">BCCKM26</a>] truncate a
+      stochastic integral of resolvents of a shifted covariant Laplacian. Here
+      we apply an ordinary Fourier projection after inverting the magnetic
+      operator. A change of phase can carry a scalar mode outside the retained
+      ball even when its covariant kinetic energy is small.
+    </p>
+    <p>
+      The threshold in this account concerns escape of the connection at the
+      cutoff scale for this particular projection. Below the threshold and at
+      equality, the estimate still allows growth on smaller scales. It gives
+      no phase boundary for the covariant lattice model.
+    </p>
+    <h2 id="auto-30">References<span style="margin-left: 1em"></span></h2>
     <dl>
       <p>
         <dt>
@@ -2209,6 +2248,56 @@ n^3 \} \to 0 \quad \text{for every } \epsilon >
             <a id="bib-G"></a>M. Gubinelli, <a href="https://mgubi.org/docs/teaching/sissa-2026/cqft_lecture_4.html">Forward&ndash;backward
             equations</a>, <a href="https://mgubi.org/docs/teaching/sissa-2026/cqft_lecture_7.html">A priori estimates, UV stability and the
             limiting FBSDE</a>, SISSA Lectures 4 and 7, 2026.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[BFS79]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-BFS79"></a> D. C. Brydges, J. Fr&ouml;hlich and E. Seiler. <a
+            href="https://doi.org/10.1016/0003-4916(79)90098-8"><em>On the construction of quantized gauge fields. I.
+            General results</em></a>. Ann. Phys. <strong>121</strong> (1979),
+            227&ndash;284.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[CC24]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-CC24"></a> A. Chandra and I. Chevyrev. <a href="https://doi.org/10.1007/s00220-024-05008-4"><em>Gauge field
+            marginal of an Abelian Higgs model</em></a>. Commun. Math. Phys.
+            <strong>405</strong> (2024), article 143.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[He26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-He26"></a> Z. He. <em>An FBSDE approach to the two-dimensional
+            Abelian-Higgs model</em>. Preprint, <a href="https://arxiv.org/abs/2611.16875">arXiv:2611.16875</a>,
+            2026.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[BCCKM26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-BCCKM26"></a> N. Barashkov, A. Chandra, I. Chevyrev, A. Koller and
+            A. Mohamed. <em>A variational approach for the 2D Abelian
+            Yang&ndash;Mills&ndash;Higgs measure</em>. Preprint, <a href="https://arxiv.org/abs/2609.21972">arXiv:2609.21972</a>,
+            2026.
           </p>
         </dd>
       </p>

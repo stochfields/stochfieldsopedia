@@ -151,3 +151,17 @@ Addendum, 7 November 2026 (night)
   - MathJax renders all 14884 formulas of the collection;
   - the script letters were inspected in the key result.
 - The documents and PDFs are unchanged.
+
+1 January 2027 · Editorial verification of the literature update
+
+GNU TeXmacs 2.1.5 produced 71 pages in three passes. The last two PDF text
+extractions agree with no unresolved reference markers. Checked the new
+citation keys against the main text and the HTML bibliography. The HTML
+export has 15 linked citations. MathJax 3.2.2 processed 5509 formulas.
+Checked the local links and the literature review anchor.
+
+SHA256
+
+a2c76a03db3ec66885d59446e0337d6263f7bf163812a2235a50bc60ab3f6f36  long-range-symplectic-fermions.tm
+e1962f3a63011c97b078ad4b38e1ee334ad05980a674322b516ca3b29ac85703  long-range-symplectic-fermions.pdf
+23935c367105e57b8480d1eb7f1e0d922d98a1cfb5c0fed24f2a75784f7fc8db  html/long-range-symplectic-fermions.html

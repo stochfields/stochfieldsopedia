@@ -99,3 +99,19 @@ SHA256 of the reviewed edition
 
 b844a40d3aa62598e56319ccdd80778d20137d0a27e45ceb17be8b65e8bdea86  fractional-phi4-ds-fbsde.tm
 df4d7767e9ed2a1ba7800dbc85aba287db814f39db6473db44978ec709200769  fractional-phi4-ds-fbsde.pdf
+
+1 January 2027 · Proposed literature update
+
+Added a literature review and cited the following new entries in the main
+text where the material is used.
+
+BG20, G26, GM24, M26.
+
+Compared the theorem, definition, lemma and proof blocks with 5a083af. Their
+contents are unchanged after normalising whitespace. The scope of the
+earlier mathematical review is unchanged.
+
+SHA256
+e26e065924cba49395f9087084e85002337012bcb07a86e7dd79eb9055e2f808  fractional-phi4-ds-fbsde.tm
+57f94f31d567cbd83fd88c1b7f1f1a2cb7a2455b67db56f5ee89adb11d18c243  fractional-phi4-ds-fbsde.pdf
+8afb188c4dea2a120d7bdcc4b1eb7b6bd05f19de1e4f0fdac95803c3801b0873  html/fractional-phi4-ds-fbsde.html

@@ -110,9 +110,13 @@
     and limits> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-16><vspace|0.2fn>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-17><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-17><vspace|0.2fn>
+    <no-break><pageref|auto-18><vspace|0.2fn>
   </table-of-contents>
 
   <section*|Introduction>
@@ -2150,6 +2154,12 @@
 
   <section|Below <math|8*\<pi\>>><label|g:sec:below>
 
+  On the massive lattice torus, Radu<nbsp><cite|Rad26> controls the Hessian
+  of the renormalised potential at fine scales. The ultraviolet part of the
+  Lean development<nbsp><cite|RL26> treats Proposition<nbsp>2.1 of that
+  paper. The following estimate uses zero auxiliary mass and keeps the
+  transported cosine explicit.
+
   Fix <math|0\<less\>b<rsup|2>\<less\>8*\<pi\>>, so that
   <math|0\<less\>\<delta\>\<less\>1>, on <math|\<bbb-Z\><rsup|2>> with zero
   auxiliary mass, and put
@@ -2603,6 +2613,10 @@
   earlier lengths. This closes the induction.
 
   <section|Above <math|8*\<pi\>>><label|g:sec:above>
+
+  Dimock and Hurd<nbsp><cite|DH00> study this infrared regime at weak
+  coupling with a fixed ultraviolet cutoff. Here we separate the decay of the
+  charged terms from the limiting change of stiffness.
 
   Fix, on <math|\<bbb-Z\><rsup|2>> with zero auxiliary mass,
 
@@ -3374,13 +3388,16 @@
   them were not examined at general <math|b>. The theorems concern the
   effective interaction. We did not derive from them the convergence of the
   lattice measures, the scaling limit of the field, or any statement on
-  correlation functions. Below <math|8*\<pi\>> a limit is not identified with
-  the measure of the subcritical account<nbsp><cite|SG>, which uses a heat
-  cutoff on the torus and a different normalisation of the Wick ordering; the
-  mass gap is not addressed. A bare stiffness correction is not included
-  in<nbsp><eqref|g:bare>. All statements are at the lengths of a sequence
-  with ratios in <math|<around|[|M,M<rsup|2>|]>>, with constants depending on
-  <math|M>. Lengths need not be integers, since only
+  correlation functions. For a construction of products of local observables
+  at distinct points in the massive theory with
+  <math|b<rsup|2>\<less\>6*\<pi\>>, see Theorem<nbsp>1.2 of Gubinelli and
+  Paulovics<nbsp><cite|GP26>. Below <math|8*\<pi\>> a limit is not identified
+  with the measure of the subcritical account<nbsp><cite|SG>, which uses a
+  heat cutoff on the torus and a different normalisation of the Wick
+  ordering; the mass gap is not addressed. A bare stiffness correction is not
+  included in<nbsp><eqref|g:bare>. All statements are at the lengths of a
+  sequence with ratios in <math|<around|[|M,M<rsup|2>|]>>, with constants
+  depending on <math|M>. Lengths need not be integers, since only
   <math|t<rsub|l>=l<rsup|2>-1> enters, and <math|U<rsub|l>> and the
   coordinates do not depend on the sequence. Every real <math|l\<geqslant\>M>
   is the last length of an admissible sequence with equal ratios, so the
@@ -3463,9 +3480,35 @@
   of<nbsp><cite|BPR> and<nbsp><cite|BPR2> were checked; their first step was
   not compared in detail with Section<nbsp><reference|g:sec:large>.
 
+  <section*|Literature review><label|literature-review>
+
+  Dimock and Hurd<nbsp><cite|DH00> analyse the weakly coupled model in two
+  directions. They follow the ultraviolet flow below <math|8*\<pi\>> with an
+  infrared cutoff, and the infrared flow above <math|8*\<pi\>> with an
+  ultraviolet cutoff. The heat coordinates of<nbsp><cite|C> allow us to
+  follow the stiffness and first harmonic with uniform bounds as
+  <math|b<rsup|2>> approaches <math|8*\<pi\>> from below. At the endpoint the
+  bare cosine here lacks the stiffness adjustment used to select the critical
+  trajectory.
+
+  Passing from a bound on an interaction to a statement about the field
+  requires a further argument. For the high-temperature discrete Gaussian
+  model, Bauerschmidt, Park and Rodriguez<nbsp><cite|BPR|BPR2> obtain
+  Gaussian scaling limits on the torus and in infinite volume. In the
+  subcritical sine\UGordon model, Radu<nbsp><cite|Rad26> uses bounds on the
+  renormalised potential for a logarithmic Sobolev inequality. The
+  repository<nbsp><cite|RL26> separates this finite-scale estimate from two
+  infrared results. It reports logarithmic Sobolev constants of order
+  <math|L<rsup|-2>> for the weakly coupled lattice cosine above
+  <math|8*\<pi\>> and for the high-temperature discrete Gaussian model, on a
+  torus of side <math|L> with mass <math|L<rsup|-1>> or a square with
+  Dirichlet boundary. Gubinelli and Paulovics<nbsp><cite|GP26> use an
+  approximate flow to construct local observables on the plane for
+  <math|b<rsup|2>\<less\>6*\<pi\>>.
+
   <section*|References>
 
-  <\bib-list|99>
+  <\bib-list|Rad26>
     <bibitem*|B26><label|bib-B26>D. Bhattacharya, <em|The marginal
     sine-Gordon field theory>. <hlink|arXiv:2611.29024|https://arxiv.org/abs/2611.29024>.
 
@@ -3489,6 +3532,24 @@
 
     <bibitem*|SG><label|bib-SG><em|Massive sine\UGordon field in full space>.
     Stochfieldsopedia, <hlink|sine-gordon-full-space.tm|sine-gordon-full-space.tm>.
+
+    <bibitem*|DH00><label|bib-DH00> J. Dimock and T. R. Hurd,
+    <hlink|<em|Sine-Gordon revisited>|https://doi.org/10.1007/s000230050005>,
+    Ann. Henri Poincaré 1 (2000), 499\U541.
+    <hlink|arXiv:math-ph/9907017|https://arxiv.org/abs/math-ph/9907017>.
+
+    <bibitem*|Rad26><label|bib-Rad26> A. F. Radu, <em|Log-Sobolev inequality
+    for the sine-Gordon model in the subcritical regime>, preprint,
+    <hlink|arXiv:2611.01403|https://arxiv.org/abs/2611.01403> (2026).
+
+    <bibitem*|GP26><label|bib-GP26> M. Gubinelli and P. Paulovics,
+    <em|Composite local observables of sine-Gordon via stochastic analysis>,
+    preprint, <hlink|arXiv:2611.14296|https://arxiv.org/abs/2611.14296>
+    (2026).
+
+    <bibitem*|RL26><label|bib-RL26> <hlink|<em|radu-lean>|https://bitbucket.org/rolandb/radu-lean/src/bf24372386a89790b67c3bdec4229629b0e7b963/README.md>,
+    Lean 4 formalisation of finite-scale and infrared estimates for
+    sine\UGordon and the discrete Gaussian model, revision bf24372.
   </bib-list>
 </body>
 
@@ -3521,6 +3582,7 @@
     <associate|auto-15|<tuple|11|31>>
     <associate|auto-16|<tuple|12|34>>
     <associate|auto-17|<tuple|5|35>>
+    <associate|auto-18|<tuple|5|35>>
     <associate|auto-2|<tuple|1|2>>
     <associate|auto-3|<tuple|I|4>>
     <associate|auto-4|<tuple|2|4>>
@@ -3530,11 +3592,15 @@
     <associate|auto-8|<tuple|5|12>>
     <associate|auto-9|<tuple|6|17>>
     <associate|bib-B26|<tuple|B26|35>>
-    <associate|bib-BPR|<tuple|BPR|35>>
-    <associate|bib-BPR2|<tuple|BPR2|35>>
-    <associate|bib-C|<tuple|C|35>>
-    <associate|bib-RS17|<tuple|RS17|35>>
-    <associate|bib-SG|<tuple|SG|35>>
+    <associate|bib-BPR|<tuple|BPR|36>>
+    <associate|bib-BPR2|<tuple|BPR2|36>>
+    <associate|bib-C|<tuple|C|36>>
+    <associate|bib-DH00|<tuple|DH00|36>>
+    <associate|bib-GP26|<tuple|GP26|36>>
+    <associate|bib-RL26|<tuple|RL26|36>>
+    <associate|bib-RS17|<tuple|RS17|36>>
+    <associate|bib-Rad26|<tuple|Rad26|36>>
+    <associate|bib-SG|<tuple|SG|36>>
     <associate|eq:B|<tuple|2.5|5>>
     <associate|eq:Q|<tuple|2.4|5>>
     <associate|eq:at0|<tuple|7.4|20>>
@@ -3602,7 +3668,7 @@
     <associate|g:Rstep|<tuple|9.7|26>>
     <associate|g:Y|<tuple|10.6|29>>
     <associate|g:above|<tuple|10.1|27>>
-    <associate|g:abovemain|<tuple|10.3|28>>
+    <associate|g:abovemain|<tuple|10.3|27>>
     <associate|g:abovereal|<tuple|10.5|28>>
     <associate|g:aboverec|<tuple|10.7|29>>
     <associate|g:abovestep|<tuple|10.8|29>>
@@ -3647,7 +3713,7 @@
     <associate|g:range|<tuple|5.19|17>>
     <associate|g:rem:dg|<tuple|11.5|34>>
     <associate|g:rem:kappa|<tuple|8.3|25>>
-    <associate|g:rem:threshold|<tuple|9.3|27>>
+    <associate|g:rem:threshold|<tuple|9.3|26>>
     <associate|g:sec:above|<tuple|10|27>>
     <associate|g:sec:aboveproof|<tuple|10.4|31>>
     <associate|g:sec:abovereal|<tuple|10.3|29>>
@@ -3667,13 +3733,13 @@
     <associate|g:stephyp|<tuple|9.4|25>>
     <associate|g:stiffstep|<tuple|8.5|24>>
     <associate|g:theta|<tuple|1.3|3>>
-    <associate|g:thm:above|<tuple|10.1|28>>
+    <associate|g:thm:above|<tuple|10.1|27>>
     <associate|g:thm:below|<tuple|8.1|23>>
     <associate|g:thm:large|<tuple|11.4|33>>
     <associate|g:thm:main|<tuple|1.1|3>>
     <associate|g:thm:upto|<tuple|9.1|25>>
     <associate|g:transport|<tuple|10.10|30>>
-    <associate|g:twostep|<tuple|9.6|26>>
+    <associate|g:twostep|<tuple|9.6|25>>
     <associate|g:update|<tuple|9.5|25>>
     <associate|g:upto|<tuple|9.2|25>>
     <associate|g:uptoreal|<tuple|9.3|25>>
@@ -3683,6 +3749,7 @@
     <associate|lem:phase|<tuple|5.1|13>>
     <associate|lem:slack|<tuple|2.2|6>>
     <associate|lem:theta|<tuple|7.1|19>>
+    <associate|literature-review|<tuple|5|35>>
     <associate|prop:free|<tuple|5.3|15>>
     <associate|prop:noise|<tuple|3.1|7>>
     <associate|prop:quadratic|<tuple|6.1|18>>
@@ -3729,7 +3796,13 @@
 
       C
 
+      Rad26
+
+      RL26
+
       C
+
+      DH00
 
       BPR
 
@@ -3745,6 +3818,8 @@
 
       C
 
+      GP26
+
       SG
 
       SG
@@ -3754,6 +3829,20 @@
       BPR
 
       BPR2
+
+      DH00
+
+      C
+
+      BPR
+
+      BPR2
+
+      Rad26
+
+      RL26
+
+      GP26
     </associate>
     <\associate|toc>
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Introduction>
@@ -3825,9 +3914,13 @@
       and limits> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-16><vspace|0.2fn>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-17><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-17><vspace|0.2fn>
+      <no-break><pageref|auto-18><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

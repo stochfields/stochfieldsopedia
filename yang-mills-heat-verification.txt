@@ -62,3 +62,17 @@ anchors. Checked local links, including the two review records and the
 earlier Yang–Mills account. The catalogue and news pages each passed
 three typesetting runs with identical text on the last two passes.
 Inspected the table of contents, the Yang–Mills entries and the news.
+
+1 January 2027 · Editorial verification of the literature update
+
+GNU TeXmacs 2.1.5 produced 131 pages in three passes. The last two PDF text
+extractions agree with no unresolved reference markers. Checked the new
+citation keys against the main text and the HTML bibliography. The HTML
+export has 20 linked citations. MathJax 3.2.2 processed 5509 formulas.
+Checked the local links and the literature review anchor.
+
+SHA256
+
+5826a13ae29ebe83aefae334a53aedd5a8bebf8421703b7256bb2bc61c2d2865  yang-mills-heat.tm
+786599eb5f96ffd23643df8dfeb896201782ac601e996040432769d362854671  yang-mills-heat.pdf
+55dd0bf636e867ccca4581254f85ade8b2e824401ff8b7b5e54ad26a4674e0af  html/yang-mills-heat.html

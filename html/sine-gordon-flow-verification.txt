@@ -32,3 +32,17 @@ SHA256 (edition after the second audit)
 
 38a57da49b7e110cb65cf750984397c41a5510c457e96629197bfd44711b21b2  sine-gordon-flow.tm
 ddb49022c3e5f9aa5bdb452cf507565d7402171c85e6dbdf3e93bfd9eda8a27c  sine-gordon-flow.pdf
+
+1 January 2027 · Editorial verification of the literature update
+
+GNU TeXmacs 2.1.5 produced 36 pages in three passes. The last two PDF text
+extractions agree with no unresolved reference markers. Checked the new
+citation keys against the main text and the HTML bibliography. The HTML
+export has 38 linked citations. MathJax 3.2.2 processed 1974 formulas.
+Checked the local links and the literature review anchor.
+
+SHA256
+
+1c986b59d86486685bf5cc8319e0393ea2c818905a4ef8b7446f60c5dcc4f233  sine-gordon-flow.tm
+584fede67969b408a1e4b20bc8042230fbb08a1b0eb5a94b336687403d2d9045  sine-gordon-flow.pdf
+cbc08e315b08006e10234060bac9fa2eb5b87891d3578869e675aafaada45902  html/sine-gordon-flow.html

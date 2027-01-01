@@ -40,3 +40,19 @@ This is a synthesis of previously reviewed arguments. The full body
 has not received a second independent line-by-line mathematical
 review in its new order. Cross-reference checks verify destinations,
 not the applicability of each cited result. External review is pending.
+
+1 January 2027 · Proposed literature update
+
+Added a literature review and cited the following new entries in the main
+text where the material is used.
+
+N73, NF73.
+
+Compared the theorem, definition, lemma and proof blocks with 5a083af. Their
+contents are unchanged after normalising whitespace. The scope of the
+earlier mathematical review is unchanged.
+
+SHA256
+a379643b07dfe69f5757cff801f3f1ca0dd16c143f8761c48798adca2f8aa766  phi4-domain-markov.tm
+97ea21db60201cbe5ebb9de6112817eb3906482ccfaaae880b62ec3d3a1f3188  phi4-domain-markov.pdf
+0f541f212fbbf2b1aa3beccd2ca71d1012b01fa8e8c20fdb3531498f30410d51  html/phi4-domain-markov.html

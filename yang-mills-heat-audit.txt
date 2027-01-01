@@ -115,3 +115,19 @@ The public article reproduces the revised TeXmacs manuscript unchanged.
 The index distinguishes this continuous heat-flow construction from
 the earlier covariant filter. The independent analytic review described
 above remains outstanding.
+
+1 January 2027 · Proposed literature update
+
+Added a literature review and cited the following new entries in the main
+text where the material is used.
+
+Bon, CCr21, Lus10, WLRG.
+
+Compared the theorem, definition, lemma and proof blocks with 5a083af. Their
+contents are unchanged after normalising whitespace. The scope of the
+earlier mathematical review is unchanged.
+
+SHA256
+5826a13ae29ebe83aefae334a53aedd5a8bebf8421703b7256bb2bc61c2d2865  yang-mills-heat.tm
+786599eb5f96ffd23643df8dfeb896201782ac601e996040432769d362854671  yang-mills-heat.pdf
+55dd0bf636e867ccca4581254f85ade8b2e824401ff8b7b5e54ad26a4674e0af  html/yang-mills-heat.html

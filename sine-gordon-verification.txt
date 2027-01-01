@@ -190,3 +190,17 @@ Text unchanged; three typesetting passes, text stable, no unresolved
 references; 52 pages.
 3cafac180adfda0bfa45b0f2fbaa48a31a07b6876332405606f1c19ccba9c5fc  sine-gordon-full-space.tm
 4f6b0fb4203d27adbfb505257474e23f0aae73c6e433141208d1c537cb9a3b21  sine-gordon-full-space.pdf (not committed)
+
+1 January 2027 · Editorial verification of the literature update
+
+GNU TeXmacs 2.1.5 produced 54 pages in three passes. The last two PDF text
+extractions agree with no unresolved reference markers. Checked the new
+citation keys against the main text and the HTML bibliography. The HTML
+export has 19 linked citations. MathJax 3.2.2 processed 1784 formulas.
+Checked the local links and the literature review anchor.
+
+SHA256
+
+72f24e622275a4e08e81f4330d4faf4699626ac1fef280fd0cfb3a74c7b459f3  sine-gordon-full-space.tm
+b7090231665970d79f5ed7497f53b107f66dbd58fc0073354a0114143adbd5b0  sine-gordon-full-space.pdf
+60d85b60ad2e9928836696968701c126aed5e9a61e9fd2a7f3a8513345d93491  html/sine-gordon-full-space.html

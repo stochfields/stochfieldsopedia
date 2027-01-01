@@ -31,3 +31,17 @@ ab7ace47a3f7ee5d090464b09f93d72bd86c22ed3218e9ce78ddd184fb951932  html/phi4-doma
 b770cb619421f225b1ea47f8eecb7def1082562b9c1bcc8b3d9a9004e550694a  html/index.html
 b59778aeb7f353081ddce90d8213f52a1417eaf799783b75e7cb55b956fd63b7  html/whats-new.pdf
 fd5b1c77d8ec08700a40965dd4e626b81d895cccc1fef8c597b99a954c449261  html/whats-new.html
+
+1 January 2027 · Editorial verification of the literature update
+
+GNU TeXmacs 2.1.5 produced 397 pages in three passes. The last two PDF text
+extractions agree with no unresolved reference markers. Checked the new
+citation keys against the main text and the HTML bibliography. The HTML
+export has 21 linked citations. MathJax 3.2.2 processed 17621 formulas.
+Checked the local links and the literature review anchor.
+
+SHA256
+
+a379643b07dfe69f5757cff801f3f1ca0dd16c143f8761c48798adca2f8aa766  phi4-domain-markov.tm
+97ea21db60201cbe5ebb9de6112817eb3906482ccfaaae880b62ec3d3a1f3188  phi4-domain-markov.pdf
+0f541f212fbbf2b1aa3beccd2ca71d1012b01fa8e8c20fdb3531498f30410d51  html/phi4-domain-markov.html

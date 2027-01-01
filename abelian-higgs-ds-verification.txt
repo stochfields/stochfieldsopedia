@@ -82,3 +82,17 @@ Output SHA-256 digests in stochfieldsopedia
 38e3a61b63983c87f368dbe02d707173bd6ed455f9e2b799b4d2b2a94b2e4e8b  abelian-higgs-ds-audit.txt
 1cb3b9771fd77353bbc1a1fe34697d820bb4cf931fbece6e5c2414dc7092c489  html/abelian-higgs-ds.html
 5f46ccc41bd1f9ae24efaf212fc26417a9c7901c12d04a8c6e50ec7038a71259  html/abelian-higgs-ds.pdf
+
+1 January 2027 · Editorial verification of the literature update
+
+GNU TeXmacs 2.1.5 produced 17 pages in three passes. The last two PDF text
+extractions agree with no unresolved reference markers. Checked the new
+citation keys against the main text and the HTML bibliography. The HTML
+export has 14 linked citations. MathJax 3.2.2 processed 612 formulas.
+Checked the local links and the literature review anchor.
+
+SHA256
+
+30f695f1b422be25e5ca5484943f1c9e85bea7f29dc52ea3a2173621c69d0e3f  abelian-higgs-ds.tm
+bf0bc99b84b37f8038c6ba7b668ecf91b53c1731170d98e3af07fa43082fcb1b  abelian-higgs-ds.pdf
+dddb220b1db3ca9615e6c923d43edd694fa66ccde13807b7cb4d201967996807  html/abelian-higgs-ds.html

@@ -135,3 +135,19 @@ Not verified
   1253-1359 and 1360-1398).
 - This is an internal AI review, not a formal proof check or external
   refereeing.
+
+1 January 2027 · Proposed literature update
+
+Added a literature review and cited the following new entries in the main
+text where the material is used.
+
+DH00, GP26, RL26, Rad26.
+
+Compared the theorem, definition, lemma and proof blocks with 5a083af. Their
+contents are unchanged after normalising whitespace. The scope of the
+earlier mathematical review is unchanged.
+
+SHA256
+1c986b59d86486685bf5cc8319e0393ea2c818905a4ef8b7446f60c5dcc4f233  sine-gordon-flow.tm
+584fede67969b408a1e4b20bc8042230fbb08a1b0eb5a94b336687403d2d9045  sine-gordon-flow.pdf
+cbc08e315b08006e10234060bac9fa2eb5b87891d3578869e675aafaada45902  html/sine-gordon-flow.html

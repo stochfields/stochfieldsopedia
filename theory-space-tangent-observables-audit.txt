@@ -86,3 +86,19 @@ by the curvature, response and metric), the drift formula of Proposition
 - 9 table: hypothesis, propagator citations, large-distance conditions,
   metric hedged; "expected to" for the infinite-volume objects.
 Not verified: Hypotheses 5.1 and 7.3 themselves.
+
+1 January 2027 · Proposed literature update
+
+Added a literature review and cited the following new entries in the main
+text where the material is used.
+
+BCG23, Flo24, GP26.
+
+Compared the theorem, definition, lemma and proof blocks with 5a083af. Their
+contents are unchanged after normalising whitespace. The scope of the
+earlier mathematical review is unchanged.
+
+SHA256
+1de37ae3b22ee97c9b90a9ed5def38eb0733f7f6d9c58b566d13f2d16c9ec93a  theory-space-tangent-observables.tm
+bff563dce195cb3e1937ca05a0a63c96b72bfc526571d60b379aaa449a9b48fa  theory-space-tangent-observables.pdf
+8fe459c98734c1a67c05f820961eb718fb6cf67718d0a0ca86975fbebf698223  html/theory-space-tangent-observables.html

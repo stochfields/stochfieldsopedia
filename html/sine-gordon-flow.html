@@ -168,7 +168,11 @@
         <span style="margin-left: 5mm"></span> <a href="#auto-16">34</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-17">35</a>
+        <b><font color="#8c1c13">Literature review</font></b> <span style="margin-left: 5mm"></span> <a
+        href="#auto-17">35</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-18">35</a>
       </p>
     </div>
     <h2 id="auto-1">Introduction<span style="margin-left: 1em"></span></h2>
@@ -2753,6 +2757,13 @@ K_{\ast} / 4 + C_M
     </p>
     <h2 id="auto-12"><a id="g:sec:below"></a>8<span style="margin-left: 1em"></span>Below \(8 \pi\)<span style="margin-left: 1em"></span></h2>
     <p>
+      On the massive lattice torus, Radu [<a href="#bib-Rad26">Rad26</a>] controls the
+      Hessian of the renormalised potential at fine scales. The ultraviolet
+      part of the Lean development [<a href="#bib-RL26">RL26</a>] treats Proposition 2.1
+      of that paper. The following estimate uses zero auxiliary mass and keeps
+      the transported cosine explicit.
+    </p>
+    <p>
       Fix \(0 < b^2 < 8 \pi\), so that \(0 < \delta < 1\), on \(\mathbb{Z}^2\)
       with zero auxiliary mass, and put
     </p>
@@ -3321,6 +3332,11 @@ c_{\vartheta}^{- 1}
       earlier lengths. This closes the induction.
     </p>
     <h2 id="auto-14"><a id="g:sec:above"></a>10<span style="margin-left: 1em"></span>Above \(8 \pi\)<span style="margin-left: 1em"></span></h2>
+    <p>
+      Dimock and Hurd [<a href="#bib-DH00">DH00</a>] study this infrared regime at weak
+      coupling with a fixed ultraviolet cutoff. Here we separate the decay of
+      the charged terms from the limiting change of stiffness.
+    </p>
     <p>
       Fix, on \(\mathbb{Z}^2\) with zero auxiliary mass,
     </p>
@@ -4190,35 +4206,38 @@ N_{l_1}
         general \(b\). The theorems concern the effective interaction. We did
         not derive from them the convergence of the lattice measures, the
         scaling limit of the field, or any statement on correlation functions.
-        Below \(8 \pi\) a limit is not identified with the measure of the
-        subcritical account [<a href="#bib-SG">SG</a>], which uses a heat cutoff on the
-        torus and a different normalisation of the Wick ordering; the mass gap
-        is not addressed. A bare stiffness correction is not included in
-        <class style="font-style: normal">(<a href="#g:bare">1.1</a>)</class>. All statements are at the
-        lengths of a sequence with ratios in \([M, M^2]\), with constants
-        depending on \(M\). Lengths need not be integers, since only \(t_l =
-        l^2 - 1\) enters, and \(U_l\) and the coordinates do not depend on the
-        sequence. Every real \(l \geqslant M\) is the last length of an
-        admissible sequence with equal ratios, so the bounds hold at every \(l
-        \geqslant M\); only \(1 < l < M\) is not covered. The hypothesis of
-        Theorem <a href="#g:thm:upto">9.1</a> is on the coordinates \(\nu_{l_j}\) of the
-        flow and not on bare data: the sufficient condition of Remark <a href="#g:rem:threshold">9.3</a>
-        has a threshold depending on \(\delta\), and none independent of
-        \(\delta\) exists. The lower end \(7 \pi\) of that range is a
-        convenience; any fixed \(\delta < 1 / 2\) would do with other
-        exponents. Below \(8 \pi\) the constants are not uniform as \(b \to
-        0\). On \(\mathbb{Z}^2\) and for large \(v\) the first interaction
-        \(U_{l_1}\) of Section <a href="#g:sec:large">11</a> is defined by the site-diagonal
-        integration followed by \(\mathcal{T}'\), and the passage from tori is
-        that of Section <a href="#sec:torilimit">7.5</a> applied to \(\mathcal{T}'\); this is
-        not written out. With zero mass the Gaussian measure of precision
-        \(A\) does not exist on \(\mathbb{Z}^2\) and is degenerate on a torus;
-        only the covariances \(C_l\) and the maps of Section <a href="#sec:heat">2</a>
-        are used. The statement on the discrete Gaussian model is Remark <a
-        href="#g:rem:dg">11.5</a>; the convergence of \(U_l\) as \(v \to \infty\) is not
-        written out. Above \(8 \pi\) the dependence of \(x_{\infty}\) on \(b\)
-        and \(v\) beyond its size was not examined; its leading term should be
-        \(a_{1, \infty} v^2\) with the coefficient <class style="font-style: normal">(<a href="#eq:kernelB">6.1</a>)</class>,
+        For a construction of products of local observables at distinct points
+        in the massive theory with \(b^2 < 6 \pi\), see Theorem 1.2 of
+        Gubinelli and Paulovics [<a href="#bib-GP26">GP26</a>]. Below \(8 \pi\) a limit
+        is not identified with the measure of the subcritical account [<a
+        href="#bib-SG">SG</a>], which uses a heat cutoff on the torus and a different
+        normalisation of the Wick ordering; the mass gap is not addressed. A
+        bare stiffness correction is not included in <class style="font-style: normal">(<a href="#g:bare">1.1</a>)</class>.
+        All statements are at the lengths of a sequence with ratios in \([M,
+        M^2]\), with constants depending on \(M\). Lengths need not be
+        integers, since only \(t_l = l^2 - 1\) enters, and \(U_l\) and the
+        coordinates do not depend on the sequence. Every real \(l \geqslant
+        M\) is the last length of an admissible sequence with equal ratios, so
+        the bounds hold at every \(l \geqslant M\); only \(1 < l < M\) is not
+        covered. The hypothesis of Theorem <a href="#g:thm:upto">9.1</a> is on the
+        coordinates \(\nu_{l_j}\) of the flow and not on bare data: the
+        sufficient condition of Remark <a href="#g:rem:threshold">9.3</a> has a threshold
+        depending on \(\delta\), and none independent of \(\delta\) exists.
+        The lower end \(7 \pi\) of that range is a convenience; any fixed
+        \(\delta < 1 / 2\) would do with other exponents. Below \(8 \pi\) the
+        constants are not uniform as \(b \to 0\). On \(\mathbb{Z}^2\) and for
+        large \(v\) the first interaction \(U_{l_1}\) of Section <a href="#g:sec:large">11</a>
+        is defined by the site-diagonal integration followed by
+        \(\mathcal{T}'\), and the passage from tori is that of Section <a
+        href="#sec:torilimit">7.5</a> applied to \(\mathcal{T}'\); this is not written out.
+        With zero mass the Gaussian measure of precision \(A\) does not exist
+        on \(\mathbb{Z}^2\) and is degenerate on a torus; only the covariances
+        \(C_l\) and the maps of Section <a href="#sec:heat">2</a> are used. The statement
+        on the discrete Gaussian model is Remark <a href="#g:rem:dg">11.5</a>; the
+        convergence of \(U_l\) as \(v \to \infty\) is not written out. Above
+        \(8 \pi\) the dependence of \(x_{\infty}\) on \(b\) and \(v\) beyond
+        its size was not examined; its leading term should be \(a_{1, \infty}
+        v^2\) with the coefficient <class style="font-style: normal">(<a href="#eq:kernelB">6.1</a>)</class>,
         whose sum over \(y\) converges for \(b^2 > 8 \pi\).
       </div>
     </p>
@@ -4281,7 +4300,33 @@ N_{l_1}
         detail with Section <a href="#g:sec:large">11</a>.
       </div>
     </p>
-    <h2 id="auto-17">References<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-17"><a id="literature-review"></a>Literature review<span style="margin-left: 1em"></span></h2>
+    <p>
+      Dimock and Hurd [<a href="#bib-DH00">DH00</a>] analyse the weakly coupled model in
+      two directions. They follow the ultraviolet flow below \(8 \pi\) with an
+      infrared cutoff, and the infrared flow above \(8 \pi\) with an
+      ultraviolet cutoff. The heat coordinates of [<a href="#bib-C">C</a>] allow us to
+      follow the stiffness and first harmonic with uniform bounds as \(b^2\)
+      approaches \(8 \pi\) from below. At the endpoint the bare cosine here
+      lacks the stiffness adjustment used to select the critical trajectory.
+    </p>
+    <p>
+      Passing from a bound on an interaction to a statement about the field
+      requires a further argument. For the high-temperature discrete Gaussian
+      model, Bauerschmidt, Park and Rodriguez [<a href="#bib-BPR">BPR</a>, <a href="#bib-BPR2">BPR2</a>]
+      obtain Gaussian scaling limits on the torus and in infinite volume. In
+      the subcritical sine&ndash;Gordon model, Radu [<a href="#bib-Rad26">Rad26</a>] uses
+      bounds on the renormalised potential for a logarithmic Sobolev
+      inequality. The repository [<a href="#bib-RL26">RL26</a>] separates this
+      finite-scale estimate from two infrared results. It reports logarithmic
+      Sobolev constants of order \(L^{- 2}\) for the weakly coupled lattice
+      cosine above \(8 \pi\) and for the high-temperature discrete Gaussian
+      model, on a torus of side \(L\) with mass \(L^{- 1}\) or a square with
+      Dirichlet boundary. Gubinelli and Paulovics [<a href="#bib-GP26">GP26</a>] use an
+      approximate flow to construct local observables on the plane for \(b^2 <
+      6 \pi\).
+    </p>
+    <h2 id="auto-18">References<span style="margin-left: 1em"></span></h2>
     <dl>
       <p>
         <dt>
@@ -4352,6 +4397,54 @@ N_{l_1}
           <p>
             <a id="bib-SG"></a><em>Massive sine&ndash;Gordon field in full space</em>.
             Stochfieldsopedia, <a href="sine-gordon-full-space.html">sine-gordon-full-space.tm</a>.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[DH00]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-DH00"></a> J. Dimock and T. R. Hurd, <a href="https://doi.org/10.1007/s000230050005"><em>Sine-Gordon
+            revisited</em></a>, Ann. Henri Poincar&eacute; 1 (2000),
+            499&ndash;541. <a href="https://arxiv.org/abs/math-ph/9907017">arXiv:math-ph/9907017</a>.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[Rad26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-Rad26"></a> A. F. Radu, <em>Log-Sobolev inequality for the
+            sine-Gordon model in the subcritical regime</em>, preprint, <a
+            href="https://arxiv.org/abs/2611.01403">arXiv:2611.01403</a> (2026).
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[GP26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-GP26"></a> M. Gubinelli and P. Paulovics, <em>Composite local
+            observables of sine-Gordon via stochastic analysis</em>, preprint,
+            <a href="https://arxiv.org/abs/2611.14296">arXiv:2611.14296</a> (2026).
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[RL26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-RL26"></a> <a href="https://bitbucket.org/rolandb/radu-lean/src/bf24372386a89790b67c3bdec4229629b0e7b963/README.md"><em>radu-lean</em></a>, Lean 4 formalisation
+            of finite-scale and infrared estimates for sine&ndash;Gordon and
+            the discrete Gaussian model, revision bf24372.
           </p>
         </dd>
       </p>

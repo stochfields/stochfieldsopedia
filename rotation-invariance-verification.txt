@@ -104,3 +104,17 @@ ff75f6111af63951bdeb6bfb96058dbe1f8242929ed17692c77eedf6f630c5b6  whats-new.tm
 dec4146d2c9a5e38e99a50da39595f4ea3ea73083f8f086bc7a9da52d4def294  whats-new.pdf
 78402120e10022ed2e4aefa202e143cccc0e9f1eacf8ad4a6c2d6dc750bdafa6  html/whats-new.html
 dec4146d2c9a5e38e99a50da39595f4ea3ea73083f8f086bc7a9da52d4def294  html/whats-new.pdf
+
+1 January 2027 · Editorial verification of the literature update
+
+GNU TeXmacs 2.1.5 produced 36 pages in three passes. The last two PDF text
+extractions agree with no unresolved reference markers. Checked the new
+citation keys against the main text and the HTML bibliography. The HTML
+export has 80 linked citations. MathJax 3.2.2 processed 1308 formulas.
+Checked the local links and the literature review anchor.
+
+SHA256
+
+6616aa01c70e4a7ab88b220556cc91306f405ebd4e91df0782998f4b7e42af3c  rotation-invariance.tm
+9053a5426b43db95f1e1fba8ff72ac1cec44b8546a12fedbe161eb63c04e2fa9  rotation-invariance.pdf
+fcbbbc00e4cf2d476e48cbc177e34be0002ce4f5826e8255bcc5dcfd30eaa84d  html/rotation-invariance.html

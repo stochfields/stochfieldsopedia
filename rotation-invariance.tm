@@ -170,9 +170,13 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-36>>
 
+      <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-37><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-37><vspace|0.2fn>
+      <no-break><pageref|auto-38><vspace|0.2fn>
     </table-of-contents>
   </with>
 
@@ -234,6 +238,16 @@
   the coordinate-plane result of<nbsp><cite|D>. Constants throughout can
   depend on the fixed parameters, including the distance to the critical
   endpoint.
+
+  For a construction in which rotations are already present in finite volume,
+  see the spherical approximation of Duch, Dybalski and
+  Jahandideh<nbsp><cite|DDJ24> in two dimensions. For the ordinary scalar
+  field in three dimensions, Theorem<nbsp>1.10(i) of Peroni and
+  Weber<nbsp><cite|PW26> gives Euclidean invariance in the uniqueness regime
+  specified there. For the deduction of rotational symmetry from reflection
+  positivity in coordinate and diagonal planes, compare the two-point theorem
+  of Qiu<nbsp><cite|Qiu26> and the proposed spectral argument in the
+  draft<nbsp><cite|RPM1>.
 
   <subsection|Why look at translations?>
 
@@ -3058,9 +3072,34 @@
     <math|L<rsup|1>>. This gives<nbsp><eqref|eq:conditional>.
   </proof>
 
+  <section*|Literature review><label|literature-review>
+
+  One way to preserve rotations in an infinite-volume limit is to start on
+  spheres, as Duch, Dybalski and Jahandideh<nbsp><cite|DDJ24> do for
+  polynomial interactions in two dimensions. Periodic boxes have fewer
+  symmetries. For the scalar <math|\<Phi\><rsub|3><rsup|4>> model, Peroni and
+  Weber<nbsp><cite|PW26> use the uniqueness of the invariant law of a
+  rotation-covariant evolution. Their mass parameter must lie strictly above
+  the threshold defined by the lattice susceptibility. Duch<nbsp><cite|Du>
+  instead derives rotation invariance of the planar quartic law from
+  reflection positivity, translation invariance and an integration by parts
+  identity under regularity and moment assumptions.
+
+  The observable being tested matters. Qiu<nbsp><cite|Qiu26> proves rotation
+  invariance for scaling limits of normalised two-point functions in several
+  cubic lattice models. The unverified GitHub manuscript<nbsp><cite|RPM1>
+  proposes a spectral argument for correlations away from coincidences under
+  reflection positivity in both coordinate and diagonal planes.
+
+  For the periodic limits of<nbsp><cite|Q|S> the test here is an arbitrary
+  smooth bounded cylinder. A nonzero odd response would produce a periodic
+  state. The cost of translating this state is controlled using Duch's
+  estimate on odd averages. This gives symmetry of each limiting law before
+  any average over orientations, even when uniqueness of that law is open.
+
   <section*|References>
 
-  <\bib-list|99>
+  <\bib-list|DDJ24>
     <bibitem*|Du><label|bib-Du>Pawe\<#142\> Duch, <em|Rotational invariance
     of the <math|\<Phi\><rsup|4>> model on the plane>,
     <hlink|arXiv:2612.26637|https://arxiv.org/abs/2612.26637>, 2026.
@@ -3079,6 +3118,28 @@
 
     <bibitem*|R><label|bib-R><hlink|A regularity theory for Euclidean
     fields|sine-gordon-regularity.tm>, Stochfieldsopedia, 2026.
+
+    <bibitem*|DDJ24><label|bib-DDJ24> P. Duch, W. Dybalski and A. Jahandideh,
+    <hlink|<em|Stochastic quantization of two-dimensional
+    <math|P<around|(|\<Phi\>|)>> quantum field
+    theory>|https://doi.org/10.1007/s00023-024-01447-w>, Annales Henri
+    Poincaré 26 (2025), 1055\U1086. <hlink|arXiv:2311.04137|https://arxiv.org/abs/2311.04137>.
+
+    <bibitem*|Qiu26><label|bib-Qiu26> Z. Qiu, <em|Universal rotational
+    invariance of two-point functions in cubic lattice models: Ising, Potts
+    and <math|O<around|(|N|)>>>, preprint,
+    <hlink|arXiv:2611.35889|https://arxiv.org/abs/2611.35889> (2026).
+
+    <bibitem*|RPM1><label|bib-RPM1> <em|Rotation invariance from lattice
+    symmetry and reflection positivity>, in the GitHub repository of L.
+    Alpöge and E. Sussman, <hlink|manuscript
+    RPM1|https://github.com/ethanwsussman/Yang--Mills-LLM-experiment/blob/0507d38d206d678d1fb02133271697bf437178c9/RP%20O%28d%29%20trick%20%28RP1%29/RPM1.tex>,
+    unverified draft (2026).
+
+    <bibitem*|PW26><label|bib-PW26> J. Peroni and H. Weber, <em|Ergodicity of
+    the infinite-volume <math|\<Phi\><rsub|3><rsup|4>> dynamics up to the
+    critical temperature>, <hlink|arXiv:2612.37339v2|https://arxiv.org/abs/2612.37339>
+    (2026).
   </bib-list>
 </body>
 
@@ -3102,8 +3163,8 @@
   <\collection>
     <associate|auto-1|<tuple|I|2>>
     <associate|auto-10|<tuple|4.1|10>>
-    <associate|auto-11|<tuple|II|10>>
-    <associate|auto-12|<tuple|5|10>>
+    <associate|auto-11|<tuple|II|11>>
+    <associate|auto-12|<tuple|5|11>>
     <associate|auto-13|<tuple|5.1|11>>
     <associate|auto-14|<tuple|5.2|12>>
     <associate|auto-15|<tuple|6|14>>
@@ -3115,34 +3176,39 @@
     <associate|auto-20|<tuple|7.2|21>>
     <associate|auto-21|<tuple|III|22>>
     <associate|auto-22|<tuple|8|22>>
-    <associate|auto-23|<tuple|8.1|22>>
+    <associate|auto-23|<tuple|8.1|23>>
     <associate|auto-24|<tuple|8.2|24>>
     <associate|auto-25|<tuple|9|26>>
     <associate|auto-26|<tuple|9.1|26>>
     <associate|auto-27|<tuple|9.2|27>>
     <associate|auto-28|<tuple|9.3|28>>
-    <associate|auto-29|<tuple|9.4|28>>
+    <associate|auto-29|<tuple|9.4|29>>
     <associate|auto-3|<tuple|1.1|2>>
-    <associate|auto-30|<tuple|IV|29>>
-    <associate|auto-31|<tuple|10|29>>
-    <associate|auto-32|<tuple|11|30>>
+    <associate|auto-30|<tuple|IV|30>>
+    <associate|auto-31|<tuple|10|30>>
+    <associate|auto-32|<tuple|11|31>>
     <associate|auto-33|<tuple|11.1|31>>
-    <associate|auto-34|<tuple|11.2|31>>
-    <associate|auto-35|<tuple|11.3|32>>
+    <associate|auto-34|<tuple|11.2|32>>
+    <associate|auto-35|<tuple|11.3|33>>
     <associate|auto-36|<tuple|11.4|35>>
-    <associate|auto-37|<tuple|11.9|35>>
+    <associate|auto-37|<tuple|11.9|36>>
+    <associate|auto-38|<tuple|11.9|36>>
     <associate|auto-4|<tuple|2|3>>
     <associate|auto-5|<tuple|2.1|4>>
     <associate|auto-6|<tuple|3|5>>
     <associate|auto-7|<tuple|3.1|6>>
     <associate|auto-8|<tuple|3.2|6>>
     <associate|auto-9|<tuple|4|8>>
-    <associate|bib-D|<tuple|D|35>>
-    <associate|bib-Du|<tuple|Du|35>>
-    <associate|bib-F|<tuple|F|35>>
-    <associate|bib-Q|<tuple|Q|35>>
-    <associate|bib-R|<tuple|R|35>>
-    <associate|bib-S|<tuple|S|35>>
+    <associate|bib-D|<tuple|D|36>>
+    <associate|bib-DDJ24|<tuple|DDJ24|36>>
+    <associate|bib-Du|<tuple|Du|36>>
+    <associate|bib-F|<tuple|F|36>>
+    <associate|bib-PW26|<tuple|PW26|36>>
+    <associate|bib-Q|<tuple|Q|36>>
+    <associate|bib-Qiu26|<tuple|Qiu26|36>>
+    <associate|bib-R|<tuple|R|36>>
+    <associate|bib-RPM1|<tuple|RPM1|36>>
+    <associate|bib-S|<tuple|S|36>>
     <associate|cor:conditional|<tuple|11.4|35>>
     <associate|cor:ward|<tuple|10.1|30>>
     <associate|eq:P|<tuple|6.5|15>>
@@ -3160,7 +3226,7 @@
     <associate|eq:entropy|<tuple|3.3|6>>
     <associate|eq:exact|<tuple|8.2|22>>
     <associate|eq:four|<tuple|6.7|16>>
-    <associate|eq:girs|<tuple|8.7|24>>
+    <associate|eq:girs|<tuple|8.7|25>>
     <associate|eq:growth|<tuple|9.1|26>>
     <associate|eq:heat|<tuple|8.1|22>>
     <associate|eq:heatT|<tuple|11.3|32>>
@@ -3175,23 +3241,23 @@
     <associate|eq:modified|<tuple|6.4|15>>
     <associate|eq:observe|<tuple|6.3|15>>
     <associate|eq:odd|<tuple|2.1|3>>
-    <associate|eq:output|<tuple|11.2|31>>
-    <associate|eq:pathenergy|<tuple|11.6|32>>
+    <associate|eq:output|<tuple|11.2|32>>
+    <associate|eq:pathenergy|<tuple|11.6|33>>
     <associate|eq:post|<tuple|5.1|11>>
-    <associate|eq:press|<tuple|4.2|8>>
+    <associate|eq:press|<tuple|4.2|9>>
     <associate|eq:projection|<tuple|11.4|32>>
     <associate|eq:qbound|<tuple|7.5|21>>
     <associate|eq:quadratic|<tuple|8.9|25>>
     <associate|eq:quart|<tuple|5.3|12>>
-    <associate|eq:record|<tuple|11.5|32>>
+    <associate|eq:record|<tuple|11.5|33>>
     <associate|eq:ref|<tuple|8.3|23>>
     <associate|eq:refbounds|<tuple|8.4|23>>
-    <associate|eq:refdefect|<tuple|8.5|23>>
+    <associate|eq:refdefect|<tuple|8.5|24>>
     <associate|eq:replace|<tuple|9.3|27>>
     <associate|eq:result|<tuple|1.1|2>>
     <associate|eq:riccati|<tuple|7.2|17>>
-    <associate|eq:scalar|<tuple|8.6|24>>
-    <associate|eq:sgcomp|<tuple|9.4|27>>
+    <associate|eq:scalar|<tuple|8.6|25>>
+    <associate|eq:sgcomp|<tuple|9.4|28>>
     <associate|eq:sgdiff|<tuple|8.8|25>>
     <associate|eq:sgfinal|<tuple|9.5|29>>
     <associate|eq:short|<tuple|6.1|14>>
@@ -3199,8 +3265,8 @@
     <associate|eq:small|<tuple|6.8|16>>
     <associate|eq:subquad|<tuple|9.2|26>>
     <associate|eq:terminal|<tuple|7.3|17>>
-    <associate|eq:variation|<tuple|3.5|6>>
-    <associate|eq:ward|<tuple|2.6|4>>
+    <associate|eq:variation|<tuple|3.5|7>>
+    <associate|eq:ward|<tuple|2.6|5>>
     <associate|eq:weight|<tuple|7.4|20>>
     <associate|lem:channel|<tuple|11.3|32>>
     <associate|lem:comb|<tuple|2.1|3>>
@@ -3216,21 +3282,22 @@
     <associate|lem:ref|<tuple|8.1|23>>
     <associate|lem:replace|<tuple|9.2|27>>
     <associate|lem:sgpress|<tuple|9.1|26>>
+    <associate|literature-review|<tuple|11.9|36>>
     <associate|part:method|<tuple|I|2>>
-    <associate|part:observations|<tuple|IV|29>>
-    <associate|part:quartic|<tuple|II|10>>
+    <associate|part:observations|<tuple|IV|30>>
+    <associate|part:quartic|<tuple|II|11>>
     <associate|part:sine|<tuple|III|22>>
-    <associate|prop:controls|<tuple|11.1|30>>
+    <associate|prop:controls|<tuple|11.1|31>>
     <associate|prop:decay|<tuple|7.1|17>>
-    <associate|prop:exact|<tuple|8.2|24>>
+    <associate|prop:exact|<tuple|8.2|25>>
     <associate|prop:quartlimit|<tuple|7.2|18>>
-    <associate|prop:rigid|<tuple|2.3|4>>
+    <associate|prop:rigid|<tuple|2.3|5>>
     <associate|prop:sgrp|<tuple|9.3|28>>
-    <associate|sec:mass|<tuple|5|10>>
-    <associate|sec:obs|<tuple|10|29>>
+    <associate|sec:mass|<tuple|5|11>>
+    <associate|sec:obs|<tuple|10|30>>
     <associate|sec:pressure|<tuple|4|8>>
     <associate|sec:quarticlimit|<tuple|7|17>>
-    <associate|sec:record|<tuple|11|30>>
+    <associate|sec:record|<tuple|11|31>>
     <associate|sec:result|<tuple|1|2>>
     <associate|sec:sgpressure|<tuple|9|26>>
     <associate|sec:sine|<tuple|8|22>>
@@ -3251,6 +3318,14 @@
       S
 
       D
+
+      DDJ24
+
+      PW26
+
+      Qiu26
+
+      RPM1
 
       Du
 
@@ -3379,6 +3454,20 @@
       D
 
       D
+
+      S
+
+      DDJ24
+
+      PW26
+
+      Du
+
+      Qiu26
+
+      RPM1
+
+      Q
 
       S
     </associate>
@@ -3527,9 +3616,13 @@
       observables <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-36>>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-37><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-37><vspace|0.2fn>
+      <no-break><pageref|auto-38><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

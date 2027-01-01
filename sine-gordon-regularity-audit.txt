@@ -143,3 +143,19 @@ revisions. Findings applied:
   chosen depth in the identification with nu_SG; ell^nu vs torus side.
 Not re-verified: the multi-cluster proof of [SG, (16.1)], used as a black
 box as before.
+
+1 January 2027 · Proposed literature update
+
+Added a literature review and cited the following new entries in the main
+text where the material is used.
+
+BCG23, CHS18, GP26, LSI26, RL26, Rad26.
+
+Compared the theorem, definition, lemma and proof blocks with 5a083af. Their
+contents are unchanged after normalising whitespace. The scope of the
+earlier mathematical review is unchanged.
+
+SHA256
+2bc1c3d0bf046ec201d9f5152a9c929e0e20f8a91572e14ad7b8015aafae570b  sine-gordon-regularity.tm
+cbd80bdcb9c4a89f720380c1f3a89ecc4029f1b1b80492f61b51683ce3bfb7b0  sine-gordon-regularity.pdf
+4715c7e3969997d2b1176f5dd2722b30b46e16bbc5a281dd465321bae7ad6b8e  html/sine-gordon-regularity.html

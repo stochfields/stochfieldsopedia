@@ -197,9 +197,13 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-37><vspace|0.2fn>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-38><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-38><vspace|0.2fn>
+    <no-break><pageref|auto-39><vspace|0.2fn>
   </table-of-contents>
 
   <new-page>
@@ -390,7 +394,9 @@
 
   Vary the mean height through one period on the support of a fixed probe. We
   measure the curvature of the mean action in the probe direction and keep
-  its first cosine coefficient. For this experiment alone take
+  its first cosine coefficient. For a physical calibration of the marginal
+  model and the relation of the exit length to the mass, see
+  Bhattacharya<nbsp><cite|B26>. For this experiment alone take
   <math|D=<around|\<lfloor\>|\<varepsilon\><rsup|-1>+1/2|\<rfloor\>>> and
   <math|m=1>. Write <math|\<cal-W\><around|(|J|)>=log \<bbb-E\>*exp
   <around|(|\<phi\><rsup|T>*J|)>> under the probability measure
@@ -540,7 +546,9 @@
   independent Gaussian coordinates from fine to coarse, in the order of
   integration. This gives <math|r=h+O<around|(|h<rsup|2>|)>> and allows us to
   tune the lattice law. Theorem<nbsp><reference|th:calibrated> completes the
-  construction in a fixed square.
+  construction in a fixed square. For a comparison at fixed positive
+  activity, see the variance estimate in Section<nbsp>27 of the
+  draft<nbsp><cite|IG26>.
 
   <paragraph|From a periodic observable to the real height>
 
@@ -8221,7 +8229,11 @@
 
   A priori the bottom of the spectrum in the orthogonal complement of the
   vacuum could be missed by the linear observables. We show that the positive
-  correlations used to prove the gap also exclude this possibility.
+  correlations used to prove the gap also exclude this possibility. For a
+  proposed identification of the decay rate with the vacuum gap strictly
+  below <math|8*\<pi\>>, see the draft<nbsp><cite|MG26>. At
+  <math|b<rsup|2>=4*\<pi\>>, Bauerschmidt and Webb<nbsp><cite|BW24> obtain
+  exponential decay through the free fermion correspondence.
 
   <\proposition>
     <dueto|The lower edge><label|prop:edge> In reference units let <math|R>
@@ -9037,9 +9049,33 @@
   comes from the finite-scale gap, before the expansion in the measured
   coupling.
 
+  <section*|Literature review><label|literature-review>
+
+  How is the mass measured when the Gaussian mass is removed? At the free
+  fermion point <math|b<rsup|2>=4*\<pi\>>, Bauerschmidt and
+  Webb<nbsp><cite|BW24> identify charge and gradient correlations with those
+  of free massive Dirac fermions. At <math|b<rsup|2>=8*\<pi\>>,
+  Bhattacharya's preprint<nbsp><cite|B26> calibrates the stiffness and the
+  activity together. Pinning the real height and comparing charged and
+  neutral sectors then relate the physical mass to the length at which the
+  flow leaves weak coupling.
+
+  Here the first harmonic of a response in a fixed square defines the
+  coupling <math|r>. The bare activity changes with the cutoff to keep that
+  response fixed. The draft<nbsp><cite|IG26> takes the thermodynamic limit
+  first at fixed positive activity. At <math|8*\<pi\>> it proposes a strict
+  reduction in variance relative to the free field for nonzero smooth
+  compactly supported tests of integral zero. This bound alone gives no decay
+  rate at large distance. Two steps enter the mass formula. Winding estimates
+  and reflection give a positive gap. The cubic term of the flow and the
+  second term of the calibration give the factor
+  <math|<sqrt|r>*\<mathe\><rsup|-1/r>> in reference units. The unverified
+  draft<nbsp><cite|MG26> also relates the vacuum gap to two-point decay, for
+  strictly subcritical frequencies and an ordered removal of the cutoffs.
+
   <section*|References>
 
-  <\bib-list|99>
+  <\bib-list|RS17>
     <bibitem*|B26><label|bib-B26>D. Bhattacharya, <em|The marginal
     sine-Gordon field theory>. <hlink|arXiv:2611.29024|https://arxiv.org/abs/2611.29024>.
 
@@ -9050,6 +9086,21 @@
     <bibitem*|RS17><label|bib-RS17>O. Regev and N. Stephens-Davidowitz,
     <em|An inequality for Gaussians on lattices>. <hlink|SIAM Journal on
     Discrete Mathematics 31 (2017)|https://doi.org/10.1137/15M1052226>.
+
+    <bibitem*|BW24><label|bib-BW24> R. Bauerschmidt and C. Webb,
+    <hlink|<em|The Coleman correspondence at the free fermion
+    point>|https://doi.org/10.4171/JEMS/1329>, J. Eur. Math. Soc. 26 (2024),
+    3137\U3241.
+
+    <bibitem*|MG26><label|bib-MG26> <hlink|bauerscr/sg-slop,
+    mg-subcritical.tex|https://github.com/bauerscr/sg-slop/blob/093b3ca05ac20f2340afabb18c821b264213b334/mg-subcritical.tex>.
+    Unverified GitHub draft on the subcritical vacuum mass gap, revision
+    093b3ca (2026).
+
+    <bibitem*|IG26><label|bib-IG26> <hlink|<em|Integrability of the Sinh- and
+    Sine-Gordon models>|https://github.com/TrishenGunaratnam/Integrable-qfts/blob/cb693658b1620162a48de3e393709a3e425f2a67/Integrability%20of%20the%20Sinh-%20and%20Sine-Gordon%20models/Integrability%20of%20the%20Sinh-%20and%20Sine-Gordon%20models.tex#L8963-L8971>,
+    Section<nbsp>27, AI-generated draft in T. S. Gunaratnam's <em|Integrable
+    QFTs> repository (2026).
   </bib-list>
 </body>
 
@@ -9163,15 +9214,19 @@
     <associate|auto-36|<tuple|29|98>>
     <associate|auto-37|<tuple|29.11|102>>
     <associate|auto-38|<tuple|29.11|102>>
+    <associate|auto-39|<tuple|29.11|103>>
     <associate|auto-4|<tuple|2|6>>
     <associate|auto-5|<tuple|3|9>>
     <associate|auto-6|<tuple|4|11>>
     <associate|auto-7|<tuple|5|15>>
     <associate|auto-8|<tuple|6|18>>
     <associate|auto-9|<tuple|7|20>>
-    <associate|bib-B26|<tuple|B26|102>>
-    <associate|bib-D24|<tuple|D24|102>>
-    <associate|bib-RS17|<tuple|RS17|102>>
+    <associate|bib-B26|<tuple|B26|103>>
+    <associate|bib-BW24|<tuple|BW24|103>>
+    <associate|bib-D24|<tuple|D24|103>>
+    <associate|bib-IG26|<tuple|IG26|103>>
+    <associate|bib-MG26|<tuple|MG26|103>>
+    <associate|bib-RS17|<tuple|RS17|103>>
     <associate|cor:deficit|<tuple|14.3|46>>
     <associate|cor:localtest|<tuple|17.2|55>>
     <associate|eq:B|<tuple|2.5|7>>
@@ -9317,7 +9372,7 @@
     <associate|eq:radialpart|<tuple|28.3|95>>
     <associate|eq:rawsaddle|<tuple|25.3|89>>
     <associate|eq:reachpair|<tuple|26.4|92>>
-    <associate|eq:readleading|<tuple|15.4|47>>
+    <associate|eq:readleading|<tuple|15.4|48>>
     <associate|eq:real|<tuple|2.10|8>>
     <associate|eq:realap|<tuple|3.5|10>>
     <associate|eq:realresult|<tuple|7.4|21>>
@@ -9357,7 +9412,7 @@
     <associate|eq:telescope|<tuple|7.7|22>>
     <associate|eq:terminal|<tuple|3.8|10>>
     <associate|eq:theta|<tuple|7.1|21>>
-    <associate|eq:three|<tuple|15.3|47>>
+    <associate|eq:three|<tuple|15.3|48>>
     <associate|eq:time|<tuple|23.1|82>>
     <associate|eq:tn|<tuple|8.1|25>>
     <associate|eq:transient|<tuple|22.5|81>>
@@ -9386,7 +9441,7 @@
     <associate|lem:ancient|<tuple|8.2|26>>
     <associate|lem:eval|<tuple|4.1|11>>
     <associate|lem:first|<tuple|14.2|45>>
-    <associate|lem:firstdisk|<tuple|22.2|76>>
+    <associate|lem:firstdisk|<tuple|22.2|77>>
     <associate|lem:freeedges|<tuple|16.1|50>>
     <associate|lem:growthwall|<tuple|10.2|30>>
     <associate|lem:heat|<tuple|2.1|7>>
@@ -9400,6 +9455,7 @@
     <associate|lem:slack|<tuple|2.2|8>>
     <associate|lem:theta|<tuple|7.1|21>>
     <associate|lem:thin|<tuple|20.1|70>>
+    <associate|literature-review|<tuple|29.11|102>>
     <associate|part:cell|<tuple|III|49>>
     <associate|part:current|<tuple|IV|69>>
     <associate|part:flow|<tuple|I|6>>
@@ -9472,7 +9528,11 @@
 <\auxiliary>
   <\collection>
     <\associate|bib>
+      B26
+
       D24
+
+      IG26
 
       B26
 
@@ -9487,6 +9547,18 @@
       B26
 
       B26
+
+      MG26
+
+      BW24
+
+      BW24
+
+      B26
+
+      IG26
+
+      MG26
     </associate>
     <\associate|toc>
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Introduction>
@@ -9650,9 +9722,13 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-37><vspace|0.2fn>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-38><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-38><vspace|0.2fn>
+      <no-break><pageref|auto-39><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

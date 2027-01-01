@@ -66,3 +66,17 @@ SHA256 of the stable extracted text
 
 f68bf6c3ac1a66d0cda2c65682e5695d7fa925bde732f7e0ae14475b526b8a6b  account
 c2c343fdfa956402e8c9b9daf21d19fc2ab925be83613a8effa06754b855eec6  index
+
+1 January 2027 · Editorial verification of the literature update
+
+GNU TeXmacs 2.1.5 produced 61 pages in three passes. The last two PDF text
+extractions agree with no unresolved reference markers. Checked the new
+citation keys against the main text and the HTML bibliography. The HTML
+export has 12 linked citations. MathJax 3.2.2 processed 3748 formulas.
+Checked the local links and the literature review anchor.
+
+SHA256
+
+e26e065924cba49395f9087084e85002337012bcb07a86e7dd79eb9055e2f808  fractional-phi4-ds-fbsde.tm
+57f94f31d567cbd83fd88c1b7f1f1a2cb7a2455b67db56f5ee89adb11d18c243  fractional-phi4-ds-fbsde.pdf
+8afb188c4dea2a120d7bdcc4b1eb7b6bd05f19de1e4f0fdac95803c3801b0873  html/fractional-phi4-ds-fbsde.html

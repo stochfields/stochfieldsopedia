@@ -242,3 +242,19 @@ Bakry-Gentil-Ledoux reference checked, 4 November 2026: Grundlehren der
 mathematischen Wissenschaften 348, Springer 2014, DOI
 10.1007/978-3-319-00227-9 (added to the entry). All 27 references are now
 checked against arXiv, publishers or library records.
+
+1 January 2027 · Proposed literature update
+
+Added a literature review and cited the following new entries in the main
+text where the material is used.
+
+Ho26, Par26.
+
+Compared the theorem, definition, lemma and proof blocks with 5a083af. Their
+contents are unchanged after normalising whitespace. The scope of the
+earlier mathematical review is unchanged.
+
+SHA256
+4491ede96178752373b814cb3152e94c15c713c7a31e423123962922cf39357d  scalar-wilson-fisher.tm
+7121ec3aedc341f62b482142844df50cbdba8cacb320c99d798bf40b924342d9  scalar-wilson-fisher.pdf
+4640287a49b122f15ec3a278b6de80e352e0a66a2b44dd412704950aa6415fb6  html/scalar-wilson-fisher.html

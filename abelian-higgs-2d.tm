@@ -215,9 +215,13 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-47>>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-48><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-48><vspace|0.2fn>
+    <no-break><pageref|auto-49><vspace|0.2fn>
   </table-of-contents>
 
   <section|The construction and the proof>
@@ -232,7 +236,8 @@
   a fixed Coulomb chart with fixed holonomy, unit charge, an arbitrary
   positive quartic coupling and the prescribed finite mass. We use matched
   nested circular Fourier cutoffs. The time parameter measures the resolution
-  of the observation.
+  of the observation. In the stochastic quantisation equations of Bringmann
+  and Cao<nbsp><cite|BC24>, time instead parametrises the Langevin evolution.
 
   <\key-result>
     <\theorem>
@@ -277,6 +282,8 @@
   The theorem asserts existence and convergence for this approximation. It
   does not include uniqueness among all continuum solutions, integration over
   holonomy, other cutoff prescriptions or a three-dimensional construction.
+  For the infinite-volume construction in terms of gauge-invariant local
+  fields see Brydges, Fröhlich and Seiler<nbsp><cite|BFS81>.
 
   The proof has four steps. First, a linear scalar source equation gives an
   exact moving Gaussian reference. An explicit determinant and Schur
@@ -314,13 +321,14 @@
   parameter <math|m<rsup|2>\<in\>\<bbb-R\>>. The harmonic part
   <math|h\<in\>\<bbb-R\><rsup|2>> of the connection is fixed. Coulomb gauge
   writes the remaining connection as a mean-zero divergence-free field
-  <math|b>, so <math|a=h+b>. We use nested circular Fourier balls of radius
-  <math|N>, retaining the nonzero transverse gauge frequencies and all scalar
-  frequencies, including the scalar constant mode. The scalar projection is
-  <math|P<rsub|N>> and the gauge projection is <math|P<rsub|N><rsup|A>>.
-  Frequencies belong to <math|2*\<pi\>*\<bbb-Z\><rsup|2>>. The cutoff is
-  spatial; the scale variable <math|t\<in\><around|[|0,\<infty\>|)>> remains
-  continuous.
+  <math|b>, so <math|a=h+b>. For the action of large gauge transformations on
+  the harmonic part see Appendix<nbsp>C of<nbsp><cite|BCCKM26>. We use nested
+  circular Fourier balls of radius <math|N>, retaining the nonzero transverse
+  gauge frequencies and all scalar frequencies, including the scalar constant
+  mode. The scalar projection is <math|P<rsub|N>> and the gauge projection is
+  <math|P<rsub|N><rsup|A>>. Frequencies belong to
+  <math|2*\<pi\>*\<bbb-Z\><rsup|2>>. The cutoff is spatial; the scale
+  variable <math|t\<in\><around|[|0,\<infty\>|)>> remains continuous.
 
   Scalar fields are complex, but their Gaussian covariances, stochastic
   integrals and Hessians are realified, using the real and imaginary
@@ -2753,7 +2761,9 @@
   <appendix|Determinant estimates><label|sec:determinant>
 
   All traces in this appendix are complex traces. The resolvent expansion
-  keeps the current and seagull contractions together.
+  keeps the current and seagull contractions together. For the role of the
+  centred vacuum polarisation in the determinant ratio see Sections<nbsp>4.1
+  and<nbsp>6.2 of<nbsp><cite|BCCKM26>.
 
   Throughout this section <math|0\<less\>\<epsilon\>\<less\>1/32>,
   <math|<around|(|a,v|)>> is the enhanced real Coulomb connection of
@@ -3422,9 +3432,32 @@
     assertion.
   </proof>
 
+  <section*|Literature review><label|literature-review>
+
+  Brydges, Fröhlich and Seiler<nbsp><cite|BFS81> removed the cutoffs and
+  constructed the infinite-volume theory for gauge-invariant local fields. A
+  different question concerns the evolution of a representative of the field.
+  Bringmann and Cao<nbsp><cite|BC24> used covariant heat kernel estimates and
+  a monotonicity formula to prove global well-posedness of the stochastic
+  Abelian Higgs equations in two dimensions.
+
+  On the torus, Barashkov, Chandra, Chevyrev, Koller and
+  Mohamed<nbsp><cite|BCCKM26> first treat the Higgs field conditional on the
+  connection. A second variational problem controls the resulting weight on
+  the connection. Their reference measure averages the harmonic component
+  over a fundamental domain, and they obtain convergence of joint Laplace
+  transforms. Here we fix that component and let the magnetic covariance
+  evolve with the observed connection.
+
+  The iterated forward\Ubackward equations in the preprint by
+  He<nbsp><cite|He> give tightness of joint lattice laws as the mesh shrinks
+  and the volume grows. At fixed volume the question here is whether all
+  circular cutoffs can be driven by the same Brownian pair. The resulting
+  coupling gives convergence in probability of the terminal fields.
+
   <section*|References>
 
-  <\bib-list|99>
+  <\bib-list|BCCKM26>
     <bibitem*|G><label|bib-G>M. Gubinelli, <hlink|Forward\Ubackward
     equations|https://mgubi.org/docs/teaching/sissa-2026/cqft_lecture_4.html>.
     SISSA Lecture<nbsp>4, 2026.
@@ -3432,6 +3465,22 @@
     <bibitem*|He><label|bib-He>Z. He, <hlink|An FBSDE approach to the
     two-dimensional Abelian-Higgs model|https://arxiv.org/abs/2611.16875>.
     2026.
+
+    <bibitem*|BFS81><label|bib-BFS81> D.<nbsp>C.<nbsp>Brydges,
+    J.<nbsp>Fröhlich and E.<nbsp>Seiler. <hlink|<em|On the construction of
+    quantized gauge fields. III. The two-dimensional abelian Higgs model
+    without cutoffs>|https://doi.org/10.1007/BF01208500>. Commun. Math. Phys.
+    <strong|79> (1981), 353\U399.
+
+    <bibitem*|BC24><label|bib-BC24> B.<nbsp>Bringmann and S.<nbsp>Cao.
+    <em|Global well-posedness of the stochastic Abelian-Higgs equations in
+    two dimensions>. <hlink|arXiv:2403.16878|https://arxiv.org/abs/2403.16878>,
+    2024.
+
+    <bibitem*|BCCKM26><label|bib-BCCKM26> N.<nbsp>Barashkov, A.<nbsp>Chandra,
+    I.<nbsp>Chevyrev, A.<nbsp>Koller and A.<nbsp>Mohamed. <em|A variational
+    approach for the 2D Abelian Yang\UMills\UHiggs measure>. Preprint,
+    <hlink|arXiv:2609.21972|https://arxiv.org/abs/2609.21972>, 2026.
   </bib-list>
 </body>
 
@@ -3496,11 +3545,15 @@
     <associate|auto-46|<tuple|B.5|35>>
     <associate|auto-47|<tuple|B.6|36>>
     <associate|auto-48|<tuple|B.26|38>>
+    <associate|auto-49|<tuple|B.26|38>>
     <associate|auto-5|<tuple|4|5>>
     <associate|auto-6|<tuple|5|6>>
     <associate|auto-7|<tuple|6|7>>
     <associate|auto-8|<tuple|7|8>>
     <associate|auto-9|<tuple|1|9>>
+    <associate|bib-BC24|<tuple|BC24|38>>
+    <associate|bib-BCCKM26|<tuple|BCCKM26|38>>
+    <associate|bib-BFS81|<tuple|BFS81|38>>
     <associate|bib-G|<tuple|G|38>>
     <associate|bib-He|<tuple|He|38>>
     <associate|eq:control-products|<tuple|B.22|36>>
@@ -3614,6 +3667,7 @@
     <associate|lem:flat-wick-self|<tuple|A.3|27>>
     <associate|lem:magnetic-variance|<tuple|A.5|30>>
     <associate|lem:polarization|<tuple|B.3|33>>
+    <associate|literature-review|<tuple|B.26|38>>
     <associate|prop:covariant-shift-form|<tuple|A.4|28>>
     <associate|prop:det-mass-zero|<tuple|B.5|36>>
     <associate|prop:det-remainder|<tuple|B.2|32>>
@@ -3628,7 +3682,23 @@
 <\auxiliary>
   <\collection>
     <\associate|bib>
+      BC24
+
+      BFS81
+
       G
+
+      He
+
+      BCCKM26
+
+      BCCKM26
+
+      BFS81
+
+      BC24
+
+      BCCKM26
 
       He
     </associate>
@@ -3832,9 +3902,13 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-47>>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-48><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-48><vspace|0.2fn>
+      <no-break><pageref|auto-49><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>
